@@ -2,6 +2,16 @@
 
 A small push at the right moment makes a body answer.
 
+## In plain words
+
+Push a child on a swing. If you push at the right moment, small pushes make a big swing. Push at any other moment and nothing much happens. That is resonance.
+
+Everything that can swing has such a moment: a glass, a bridge, a radio, an atom. For old writers it was also a picture for sympathy, the way one being answers another. This almanac takes its name and its aim from here.
+
+Try it: Hold down the right pedal of a piano and sing into it. The strings that share your notes will sing back.
+
+A question: People say "that resonates with me". Which part of that is physics, and which part is a very good image?
+
 Also called: sympathetic vibration, natural frequency, tuning.
 
 ## The word
@@ -10,21 +20,22 @@ Etymology still to be read.
 
 ## What the sources say
 
-- Every body has a rhythm of its own and answers most to that one. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVIII, the lecture of 1893, on electrical resonance.
-- A glass can be burst by singing its note. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVIII, the lecture of 1893.
-- Losses always hold resonance back. It cannot grow without end. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVIII, the lecture of 1893.
-- Soldiers break step on a bridge, so that their rhythm does not bring it down. [Single witness] For: Yogi Ramacharaka, The Hindu-Yogi Science of Breath, ch. XIII, p. 47.
-- The Tacoma Narrows bridge fell through resonance. [No source found] Against: D. Green and W. G. Unruh, Tacoma Bridge Failure: a Physical Model, the wind had no matching rhythm: the movement of the bridge fed itself.
-- The heartbeat is the measure for breathing: six beats in, three held, six out, three empty. [Single witness] For: Yogi Ramacharaka, The Hindu-Yogi Science of Breath, ch. XIII, p. 48.
-- In a tuned cavity sound grows strong enough to hold a small object in the air. [Single witness] For: M. A. B. Andrade, N. Perez and J. C. Adamowski, Review of Progress in Acoustic Levitation.
-- Many light taps keep a bell sounding with less energy than a few heavy blows. Light should be made the same way. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVII, the London lecture of 1892, on lamps.
-- A well made vibrator keeps its own time. A stronger push makes the swing longer, not faster. Note: As told by the editor. Tesla compares it with a stretched string and a heavy pendulum. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XLIII, on the oscillators, Chicago 1893.
-- Give a machine and its electric circuit the same period, and they fall into step. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XLIII, on the oscillators, Chicago 1893.
-- The ear could notice tones far above its usual limit, if they were strong enough. The eye could not do the same with light. Note: A conviction he drew from his own tests, not a measured limit. Loud sound can harm hearing, even where it is hard to hear. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXIX, from an article of February 1891.
-- At Dodona brass vases stood in a row. Strike one, and the sound passed on to all the others. Note: Hall gives this as what some writers say. Others describe a single vase, struck by small metal balls when the wind blew. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 183.
-- Touch one string and its neighbours answer without being touched. In the same way, a rite was thought to bring the mind into accord with the god. Note: Kircher on the Table of Isis, quoted by Hall. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 162.
-- Chanted names, songs and instruments were a way of healing: sound was to undo the discord of the body. Note: Hall reports this as the second of seven Hermetic ways. He names no ancient text for it, and it is not proof of an effect. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 341.
-- A lyre can stir another lyre, because they share one tuning. The universe is tuned as one too, even though it is made of opposites. Note: The answering string is a real effect, and easy to try. That the whole universe works this way is Plotinus' step, made to explain how a prayer is answered. [Single witness] For: Plotinus, Enneads IV.4.41, tr. Stephen MacKenna and B. S. Page, IV.4.41.
+- Every body has a rhythm of its own and answers most to that one. [Single witness. Can be tested] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVIII, the lecture of 1893, on electrical resonance.
+- A glass can be burst by singing its note. [Single witness. Can be tested] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVIII, the lecture of 1893.
+- Losses always hold resonance back. It cannot grow without end. [Single witness. Can be tested] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVIII, the lecture of 1893.
+- Soldiers break step on a bridge, so that their rhythm does not bring it down. [Single witness. Can be tested] For: Yogi Ramacharaka, The Hindu-Yogi Science of Breath, ch. XIII, p. 47.
+- The Tacoma Narrows bridge fell through resonance. [No source found. Can be tested] Against: D. Green and W. G. Unruh, Tacoma Bridge Failure: a Physical Model, the wind had no matching rhythm: the movement of the bridge fed itself.
+- The heartbeat is the measure for breathing: six beats in, three held, six out, three empty. [Single witness. Taught or told] For: Yogi Ramacharaka, The Hindu-Yogi Science of Breath, ch. XIII, p. 48.
+- In a tuned cavity sound grows strong enough to hold a small object in the air. [Single witness. Can be tested] For: M. A. B. Andrade, N. Perez and J. C. Adamowski, Review of Progress in Acoustic Levitation.
+- Many light taps keep a bell sounding with less energy than a few heavy blows. Light should be made the same way. [Single witness. Can be tested] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVII, the London lecture of 1892, on lamps.
+- A well made vibrator keeps its own time. A stronger push makes the swing longer, not faster. Note: As told by the editor. Tesla compares it with a stretched string and a heavy pendulum. [Single witness. Can be tested] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XLIII, on the oscillators, Chicago 1893.
+- Give a machine and its electric circuit the same period, and they fall into step. [Single witness. Can be tested] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XLIII, on the oscillators, Chicago 1893.
+- The ear could notice tones far above its usual limit, if they were strong enough. The eye could not do the same with light. Note: A conviction he drew from his own tests, not a measured limit. Loud sound can harm hearing, even where it is hard to hear. [Single witness. Can be tested] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXIX, from an article of February 1891.
+- At Dodona brass vases stood in a row. Strike one, and the sound passed on to all the others. Note: Hall gives this as what some writers say. Others describe a single vase, struck by small metal balls when the wind blew. [Single witness. About the past] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 183.
+- Touch one string, and another that is tuned alike answers without being touched. Note: You can try it: hold down the pedal of a piano and sing. [Several witnesses. Can be tested] For: Plotinus, Enneads IV.4.41, tr. Stephen MacKenna and B. S. Page, IV.4.41; Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XXXVII; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 162, quoting Kircher.
+- A rite brings the mind into accord with the god, as one string wakes its neighbour. Note: Kircher on the Table of Isis, quoted by Hall. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 162.
+- Chanted names, songs and instruments were a way of healing: sound was to undo the discord of the body. Note: Hall reports this as the second of seven Hermetic ways. He names no ancient text for it, and it is not proof of an effect. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 341.
+- A lyre can stir another lyre, because they share one tuning. The universe is tuned as one too, even though it is made of opposites. Note: The answering string is a real effect, and easy to try. That the whole universe works this way is Plotinus' step, made to explain how a prayer is answered. [Single witness. Taught or told] For: Plotinus, Enneads IV.4.41, tr. Stephen MacKenna and B. S. Page, IV.4.41.
 
 ## History
 
@@ -42,6 +53,7 @@ Sound > Resonance. Holds: Cymatics, Transduction, The resonant room.
 - [Cymatics](cymatics.md): Sand on a sounding plate moves to the lines that stay still.
 - [Flying saucers](flying-saucers.md): A closed cavity in resonance can push itself forward.
 - [The number forty-two](forty-two.md): The rainbow stands forty-two degrees away from the point opposite the Sun.
+- [Fractals](fractals.md): In music the rise and fall of loudness and pitch follows a pattern that is alike on short and long times.
 - [Gematria](gematria.md): God made the world with numbers, letters and sounds, and in him the three are one.
 - [Gospel of Thomas](gospel-of-thomas.md): The sign of the Father in you is movement and rest.
 - [Homeopathy](homeopathy.md): Water keeps an imprint of what was in it.
@@ -52,6 +64,8 @@ Sound > Resonance. Holds: Cymatics, Transduction, The resonant room.
 - [Quadrivium](quadrivium.md): In a shorter form: number alone, number in space, number in time, and number in space and time.
 - [Quantum](quantum.md): The whole numbers of the atom arise as they do on a vibrating string, from the number of still points.
 - [Nikola Tesla](tesla.md): Every body has a rhythm of its own and answers most to that one.
-- [Transduction](transduction.md): In a tuned cavity sound grows strong enough to hold a small object in the air.
-- [The resonant room](resonant-room.md): Chanted names, songs and instruments were a way of healing: sound was to undo the discord of the body.
+- [Transduction](transduction.md): A glass can be burst by singing its note.
+- [The resonant room](resonant-room.md): At Dodona brass vases stood in a row. Strike one, and the sound passed on to all the others.
+- [One law, many bodies](same-law.md): A weight on a spring and a current in a circuit obey the same equation.
+- [Solfeggio tones](solfeggio-tones.md): The tones heal.
 - [Sounding cosmos](sounding-cosmos.md): The Sun rings like a bell, in millions of tones at once.

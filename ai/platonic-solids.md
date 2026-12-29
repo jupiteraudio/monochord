@@ -2,6 +2,16 @@
 
 The five regular bodies: four elements and the universe.
 
+## In plain words
+
+Make a solid from equal flat shapes, all with equal sides, so that every corner looks the same. You can do it in exactly five ways: with 4, 6, 8, 12 or 20 faces.
+
+That there are only five surprised the Greeks, and it still surprises. Plato gave four of them to the elements and the fifth to the universe. Kepler tried to fit them between the planets.
+
+Try it: Look at a set of dice for games. The ones with 4, 6, 8, 12 and 20 sides are Plato's solids.
+
+A question: A short list feels like a message. How do you tell a law from a message?
+
 Also called: regular solids, tetrahedron, octahedron, icosahedron, dodecahedron, five elements, fire, air, water, earth. Numbers: 4, 5, 6, 8, 12, 20.
 
 ## The word
@@ -10,13 +20,13 @@ Named after Plato, whose Timaeus matches them to the elements. Etymologies of th
 
 ## What the sources say
 
-- Fire is the tetrahedron, air the octahedron, water the icosahedron, earth the cube. [Single witness] For: Plato, Timaeus 53-56, tr. R. G. Bury (1929), 55-56.
-- A fifth figure was used by the god for the universe. The translator's note calls the passage obscure and suggests the twelve signs of the zodiac. [Single witness] For: Plato, Timaeus 53-56, tr. R. G. Bury (1929), 55.
-- There are constructions for all five: pyramid, octahedron, cube, icosahedron and dodecahedron. [Single witness] For: Euclid, Elements, Book XIII, Prop. 13-18.
-- The dodecahedron and the golden ratio belong together. [Single witness] For: Euclid, Elements, Book XIII, Prop. 17, corollary.
-- In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 5, p. 62.
-- The four elements stand in proportion: fire is twice as thin as air, three times as mobile and four times as bright, and so on down to earth. Note: Agrippa gives it as an opinion of Plato. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. III.
-- The four old elements became four new ones: water is hydrogen, air is oxygen, fire is nitrogen and earth is carbon. Note: Hall's own match. These four make up most of living matter, as he notes from Henry Drummond. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 319.
+- Fire is the tetrahedron, air the octahedron, water the icosahedron, earth the cube. [Single witness. Taught or told] For: Plato, Timaeus 53-56, tr. R. G. Bury (1929), 55-56.
+- A fifth figure was used by the god for the universe. The translator's note calls the passage obscure and suggests the twelve signs of the zodiac. [Single witness. Taught or told] For: Plato, Timaeus 53-56, tr. R. G. Bury (1929), 55.
+- There are constructions for all five: pyramid, octahedron, cube, icosahedron and dodecahedron. [Single witness. Can be worked out] For: Euclid, Elements, Book XIII, Prop. 13-18.
+- The dodecahedron and the golden ratio belong together. [Single witness. Can be worked out] For: Euclid, Elements, Book XIII, Prop. 17, corollary.
+- In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe. [Single witness. Taught or told] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 5, p. 62.
+- The four elements stand in proportion: fire is twice as thin as air, three times as mobile and four times as bright, and so on down to earth. Note: Agrippa gives it as an opinion of Plato. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. III.
+- The four old elements became four new ones: water is hydrogen, air is oxygen, fire is nitrogen and earth is carbon. Note: Hall's own match. These four make up most of living matter, as he notes from Henry Drummond. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 319.
 
 ## History
 

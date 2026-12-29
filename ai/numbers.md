@@ -2,6 +2,16 @@
 
 Each number as a character: what different schools hear in one, two, three and on.
 
+## In plain words
+
+A number does two jobs. It counts, and it means something. When you say "seven days" you count. When you say "seventh heaven" you do not.
+
+This page puts the second job side by side: what several schools heard in each number from one to twelve. They agree less than you might expect, and the places where they agree are worth a closer look.
+
+Try it: Choose your favourite number and read its row. Which reading would you have guessed?
+
+A question: If two schools agree about a number, did they notice the same thing, or read the same book?
+
 Also called: numerology, arithmology, number symbolism, digits.
 
 ## The word
@@ -21,14 +31,14 @@ Etymology still to be read.
 
 ## What the sources say
 
-- Numbers have powers of their own, hidden in things and at work in nature. Note: He argues from herbs, fevers and the number of the beast. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. III.
-- Numbers act on the soul, figures on the body, and harmony on the whole living being. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. III.
-- Odd numbers are male and even ones female. Note: All three hand on the Pythagoreans, so they may share one root. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 206; Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §13; Plutarch, tr. ed. W. W. Goodwin (1874), On the E at Delphi, ch. 8.
-- Add the digits of any number until one is left. So every number goes back to one of the first nine. Note: The digit left over is the remainder after dividing by nine. It depends on counting in tens. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 203; Wikipedia, Digital root.
-- The old meanings of the numbers were passed on by mouth only, and the key was lost with Pythagoras. Note: He goes on to give a list of meanings, gathered from Nicomachus, Theon, Proclus, Plutarch and others. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 201.
-- Number is like measure in all God made. For that reason the science of numbers should not be despised. Note: He leans on a verse of the Book of Wisdom, 11:20. [Single witness] For: Augustine of Hippo, tr. M. Dods, The City of God, book XI, ch. 30.
-- Each number has a planet, and all schools agree on which. Note: They do not agree. The squares of Agrippa give 3 to Saturn, 8 to Mercury and 9 to the Moon. Sepharial gives 3 to Jupiter, 8 to Saturn and 9 to Mars. [No source found] Against: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XXII; Sepharial (Walter Gorn Old), The Kabala of Numbers, table of planets and colours.
-- Heaven gave a wise king a plan of rule in nine numbered parts. [Single witness] For: Book of Documents, tr. J. Legge (1879), The Great Plan, the nine divisions.
+- Numbers have powers of their own, hidden in things and at work in nature. Note: He argues from herbs, fevers and the number of the beast. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. III.
+- Numbers act on the soul, figures on the body, and harmony on the whole living being. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. III.
+- Odd numbers are male and even ones female. Note: All three hand on the Pythagoreans, so they may share one root. [Several witnesses. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 206; Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §13; Plutarch, tr. ed. W. W. Goodwin (1874), On the E at Delphi, ch. 8.
+- Add the digits of any number until one is left. So every number goes back to one of the first nine. Note: The digit left over is the remainder after dividing by nine. It depends on counting in tens. [Several witnesses. Can be worked out] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 203; Wikipedia, Digital root.
+- The old meanings of the numbers were passed on by mouth only, and the key was lost with Pythagoras. Note: He goes on to give a list of meanings, gathered from Nicomachus, Theon, Proclus, Plutarch and others. [Single witness. About the past] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 201.
+- Number is like measure in all God made. For that reason the science of numbers should not be despised. Note: He leans on a verse of the Book of Wisdom, 11:20. [Single witness. Taught or told] For: Augustine of Hippo, tr. M. Dods, The City of God, book XI, ch. 30.
+- Each number has a planet, and all schools agree on which. Note: They do not agree. The squares of Agrippa give 3 to Saturn, 8 to Mercury and 9 to the Moon. Sepharial gives 3 to Jupiter, 8 to Saturn and 9 to Mars. [No source found. About the past] Against: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XXII; Sepharial (Walter Gorn Old), The Kabala of Numbers, table of planets and colours.
+- Heaven gave a wise king a plan of rule in nine numbered parts. [Single witness. Taught or told] For: Book of Documents, tr. J. Legge (1879), The Great Plan, the nine divisions.
 
 ## History
 
@@ -45,6 +55,8 @@ Number > Numbers and their meanings. Holds: The number one, The number two, The 
 - [Numbers beyond twelve](beyond-twelve.md): 108: the beads of the mala, one for each delusion of the human mind.
 - [The number eleven](eleven.md): Eleven has no scale of its own.
 - [The number forty-two](forty-two.md): Before forty-two judges the dead in Egypt declare that they are innocent, one fault before each judge.
+- [Fractals](fractals.md): A coast has no fixed length. The shorter your ruler, the longer the coast.
+- [Ley lines](ley-lines.md): Scatter enough points on a map, and straight lines through four, five or more appear by chance.
 - [As above, so below](macrocosm-and-microcosm.md): Skin is like the sky, flesh like the earth, bones like mountains, veins like rivers, blood like the sea and hair like plants.
 - [The number one](one.md): Numbers have powers of their own, hidden in things and at work in nature.
 - [Quadrivium](quadrivium.md): Numbers act on the soul, figures on the body, and harmony on the whole living being.
@@ -59,4 +71,6 @@ Number > Numbers and their meanings. Holds: The number one, The number two, The 
 - [The number eight](eight.md): Each number has a planet, and all schools agree on which.
 - [The number five](five.md): Heaven gave a wise king a plan of rule in nine numbered parts.
 - [Squares of the planets](planetary-squares.md): The rows add up to 15, 34, 65, 111, 175, 260 and 369.
+- [One law, many bodies](same-law.md): Mathematics made for one purpose turns out to describe quite another.
 - [The number seven](seven.md): Seven letters are double: they can be said hard or soft. With them the planets, the days and the gates of the head were made.
+- [Western esotericism](western-esotericism.md): Agrippa says that he reports many things rather than affirms them, and that he later took back much of the book.

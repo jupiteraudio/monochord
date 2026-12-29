@@ -2,6 +2,16 @@
 
 Four studies, one subject: number alone, at rest, in relation and in motion.
 
+## In plain words
+
+Four subjects once made up the higher part of learning: arithmetic, geometry, music and astronomy. They look like four fields. For the old schools they were one.
+
+Arithmetic is number itself. Geometry is number in space. Music is number in time. Astronomy is number in space and time together. This almanac is built on that idea.
+
+Try it: Take the ratio 2 to 3. Write it, draw it as a rectangle, sing it as a fifth, and tap it as a rhythm.
+
+A question: What do we lose when we study music in one building and mathematics in another?
+
 Also called: four ways, liberal arts, arithmetic, geometry, music, astronomy. Numbers: 4.
 
 ## The word
@@ -13,9 +23,9 @@ Boethius made the Latin word when he translated Nicomachus. Source: Lesley-Anne 
 
 ## What the sources say
 
-- Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion. Note: Both call it the teaching of the Pythagoreans. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 206, after Thomas Taylor; Wikipedia, Quadrivium, quoting Proclus.
-- In a shorter form: number alone, number in space, number in time, and number in space and time. [Single witness] For: Wikipedia, Quadrivium.
-- Arithmetic comes first. Take it away and the other three fall. Take one of them away and it still stands. Note: Calcidius put geometry first instead, and Martianus Capella ranked music highest. [Disputed] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 205, after Thomas Taylor; Lesley-Anne Dyer Williams, University of Notre Dame, The Quadrivium and the Stakes for Ordering the Mathematical Arts, on Nicomachus and Boethius. Against: Lesley-Anne Dyer Williams, University of Notre Dame, The Quadrivium and the Stakes for Ordering the Mathematical Arts, on Calcidius and Martianus Capella.
+- Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion. Note: Both call it the teaching of the Pythagoreans. [Several witnesses. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 206, after Thomas Taylor; Wikipedia, Quadrivium, quoting Proclus.
+- In a shorter form: number alone, number in space, number in time, and number in space and time. [Single witness. Taught or told] For: Wikipedia, Quadrivium.
+- Arithmetic comes first. Take it away and the other three fall. Take one of them away and it still stands. Note: Calcidius put geometry first instead, and Martianus Capella ranked music highest. [Disputed. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 205, after Thomas Taylor; Lesley-Anne Dyer Williams, University of Notre Dame, The Quadrivium and the Stakes for Ordering the Mathematical Arts, on Nicomachus and Boethius. Against: Lesley-Anne Dyer Williams, University of Notre Dame, The Quadrivium and the Stakes for Ordering the Mathematical Arts, on Calcidius and Martianus Capella.
 
 ## History
 
@@ -34,3 +44,6 @@ Number > Quadrivium.
 - [Music of the spheres](music-of-the-spheres.md): Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion.
 - [Resonance](resonance.md): In a shorter form: number alone, number in space, number in time, and number in space and time.
 - [Orbits in step](orbits-in-step.md): In a shorter form: number alone, number in space, number in time, and number in space and time.
+- [One law, many bodies](same-law.md): Mathematics made for one purpose turns out to describe quite another.
+- [Solomon's temple](solomons-temple.md): The temple was built on the harmonies of music.
+- [The Theosophical Society](theosophy.md): The Society was born after a talk on the lost canon of proportion of the Egyptians.

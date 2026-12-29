@@ -2,6 +2,16 @@
 
 The circle in space, and for Plato the shape of the world.
 
+## In plain words
+
+Turn a circle around and you get a sphere. Drops, bubbles, planets and stars all come close to it, because a force that pulls equally from all sides leaves no other shape.
+
+Plato made the world a sphere because it is the most complete shape. He was close, for another reason than the one he gave.
+
+Try it: Blow a soap bubble through a square wire. It still comes out round.
+
+A question: When a beautiful idea and a law of nature meet, which one came first?
+
 Also called: globe, ball, sphaera, cosmos. Numbers: 1.
 
 ## The word
@@ -16,11 +26,11 @@ Origin unknown before Greek: no certain relatives outside it. The root stops her
 
 ## What the sources say
 
-- The world was made as a sphere, equidistant every way from its centre. [Single witness] For: Plato, Timaeus, tr. B. Jowett (excerpts), the making of the world's body.
-- The regular solids can be constructed inside a sphere. [Single witness] For: Euclid, Elements, Book XIII, Prop. 13-17.
-- A ball rests on a point and a cube on a face. So the ball stands for spirit and movement, the cube for matter and weight. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 453, on the plates of Georg von Welling, 1735.
-- A cone, a ball and a cylinder of the same width and height fill space as 1 to 2 to 3. Note: This can be checked. The first three numbers also give the octave, 2 to 1, and the fifth, 3 to 2. The book does not say so. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 376, after Archimedes.
-- The first human beings were round, with four arms, four legs and two faces. They were cut in half, and each half still looks for the other. Note: In Plato's dialogue the comic poet Aristophanes tells this as a story about love. [Single witness] For: Plato, tr. B. Jowett, Symposium, 189e-191d.
+- The world was made as a sphere, equidistant every way from its centre. [Single witness. Taught or told] For: Plato, Timaeus, tr. B. Jowett (excerpts), the making of the world's body.
+- The regular solids can be constructed inside a sphere. [Single witness. Can be worked out] For: Euclid, Elements, Book XIII, Prop. 13-17.
+- A ball rests on a point and a cube on a face. So the ball stands for spirit and movement, the cube for matter and weight. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 453, on the plates of Georg von Welling, 1735.
+- A cone, a ball and a cylinder of the same width and height fill space as 1 to 2 to 3. Note: This can be checked. The first three numbers also give the octave, 2 to 1, and the fifth, 3 to 2. The book does not say so. [Single witness. Can be worked out] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 376, after Archimedes.
+- The first human beings were round, with four arms, four legs and two faces. They were cut in half, and each half still looks for the other. Note: In Plato's dialogue the comic poet Aristophanes tells this as a story about love. [Single witness. Taught or told] For: Plato, tr. B. Jowett, Symposium, 189e-191d.
 
 ## History
 
@@ -36,11 +46,13 @@ Form > Sphere. Holds: Platonic solids, Close packing.
 
 ## Connected to
 
+- [Circle](circle.md): A circle is a plane figure bounded by one line, with all straight lines from one inner point to that line equal.
 - [Close packing](close-packing.md): Equal balls fill at most about 74 percent of space, as in a pile of oranges.
 - [Cube](cube.md): The cube can be constructed inside a sphere.
 - [As above, so below](macrocosm-and-microcosm.md): The human being is the third living being, made in the image of the cosmos, which is made in the image of God.
 - [Music of the spheres](music-of-the-spheres.md): The heavens really sound as they turn.
 - [Platonic solids](platonic-solids.md): There are constructions for all five: pyramid, octahedron, cube, icosahedron and dodecahedron.
-- [Circle](circle.md): A cone, a ball and a cylinder of the same width and height fill space as 1 to 2 to 3.
+- [One law, many bodies](same-law.md): Light, sound, gravity and electric force from a point fade with the square of the distance.
 - [The number two](two.md): The first human beings were round, with four arms, four legs and two faces. They were cut in half, and each half still looks for the other.
 - [The number one](one.md): The first human beings were round, with four arms, four legs and two faces. They were cut in half, and each half still looks for the other.
+- [Symmetry](symmetry.md): For each smooth symmetry in the laws of nature, something stays the same for ever.

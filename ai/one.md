@@ -2,6 +2,16 @@
 
 The beginning of number, and for many schools not yet a number.
 
+## In plain words
+
+One looks like the easiest number. For many old schools it was not a number at all. A number was a collection of things, and one was what you collect.
+
+This made one a good picture for a beginning: the point before the line, the seed before the plant, a god before the world. In sound it is the whole string, before anyone has touched it.
+
+Try it: Draw a point, then a second point, then the line between them. You have just told the oldest story about number.
+
+A question: If one is a number like the others, what was there before you started counting?
+
 Also called: 1, monad, unity, unit. Numbers: 1.
 
 ## The word
@@ -29,14 +39,14 @@ Etymology still to be read.
 
 ## What the sources say
 
-- One is not a number but the source of them all. It measures every number and nothing divides it. Note: Hall gathers the Pythagorean names from late authors. [Several witnesses] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IV; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 209-211.
-- One is both odd and even. Added to an even number it makes it odd, and added to an odd one it makes it even. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 206 and 209; Plutarch, tr. ed. W. W. Goodwin (1874), On the E at Delphi, ch. 8.
-- The Way produced one, one produced two, two produced three, and three produced all things. Note: The translator reads the two as yin and yang, and does not dare to say what the three are. [Single witness] For: Laozi, tr. J. Legge (1891), Tao Teh King, chapter 42, 42.
-- One is the point, from which line, surface and body follow. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §49.
-- Its Pythagorean names include mind, Apollo, the seed, the axis and the tower of Jupiter. Note: Hall gathers the Pythagorean names from late authors. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 209-210.
-- In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IV.
-- The first of the ten Sefirot is the Spirit of the living God. Note: His version of the Sefer Yetzirah. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 352, his version.
-- The One is a harmony that holds all things: at peace and at war with itself, simple and made of parts at once. Note: Reported by an opponent. [Single witness] For: Hippolytus of Rome, tr. J. H. Macmahon, The Refutation of All Heresies, book VIII: Monoimus the Arabian, ch. 5, on Monoimus.
+- One is not a number but the source of them all. It measures every number and nothing divides it. Note: Hall gathers the Pythagorean names from late authors. [Several witnesses. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IV; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 209-211.
+- One is both odd and even. Added to an even number it makes it odd, and added to an odd one it makes it even. [Several witnesses. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 206 and 209; Plutarch, tr. ed. W. W. Goodwin (1874), On the E at Delphi, ch. 8.
+- The Way produced one, one produced two, two produced three, and three produced all things. Note: The translator reads the two as yin and yang, and does not dare to say what the three are. [Single witness. Taught or told] For: Laozi, tr. J. Legge (1891), Tao Teh King, chapter 42, 42.
+- One is the point, from which line, surface and body follow. [Single witness. Taught or told] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §49.
+- Its Pythagorean names include mind, Apollo, the seed, the axis and the tower of Jupiter. Note: Hall gathers the Pythagorean names from late authors. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 209-210.
+- In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IV.
+- The first of the ten Sefirot is the Spirit of the living God. Note: His version of the Sefer Yetzirah. [Repeated. Taught or told] For: anonymous, tr. W. W. Westcott (1887), Sepher Yetzirah, or the Book of Creation, ch. I, 9; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 352, his version.
+- The One is a harmony that holds all things: at peace and at war with itself, simple and made of parts at once. Note: Reported by an opponent. [Single witness. Taught or told] For: Hippolytus of Rome, tr. J. H. Macmahon, The Refutation of All Heresies, book VIII: Monoimus the Arabian, ch. 5, on Monoimus.
 
 ## History
 

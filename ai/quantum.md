@@ -2,6 +2,16 @@
 
 Inside the atom, whole numbers appear by themselves, as on a string.
 
+## In plain words
+
+Inside an atom, only certain energies are allowed, as if a piano had no notes between its keys. Nobody put the whole numbers in. They come from waves that must fit.
+
+A string held at both ends does the same: it can swing in one part, two or three, but not in two and a half. This is a true likeness, since the mathematics is related. It does not make the mind steer the atom.
+
+Try it: Shake a rope that is tied to a door. At the right speeds you get one, two, then three bulges, and nothing steady in between.
+
+A question: Which other things in life only come in whole steps?
+
 Also called: quantum physics, quantum mechanics, hydrogen spectrum, wave function, electron cloud, atom.
 
 ## The word
@@ -13,9 +23,9 @@ An everyday Latin question, how much, became the name of the smallest step. Sour
 
 ## What the sources say
 
-- The colours of glowing hydrogen follow a simple rule of whole numbers. Note: Balmer multiplied one basic length by 9/5, 4/3, 25/21 and 9/8 and met the four visible lines. [Single witness] For: Johann Jacob Balmer, Note on the Spectral Lines of Hydrogen, tr. Boorse and Motz.
-- The whole numbers of the atom arise as they do on a vibrating string, from the number of still points. [Single witness] For: Erwin Schrödinger, Quantisation as an eigenvalue problem, in M. Longair, Quantum Concepts in Physics, ch. 14, first paragraph.
-- In a magnet near absolute zero, the two lowest tones come close to the golden ratio. Note: The ratio follows from a symmetry called E8. It was predicted before it was measured. [Single witness] For: R. Coldea and others, Quantum Criticality in an Ising Chain: Experimental Evidence for Emergent E8 Symmetry, abstract.
+- The colours of glowing hydrogen follow a simple rule of whole numbers. Note: Balmer multiplied one basic length by 9/5, 4/3, 25/21 and 9/8 and met the four visible lines. [Single witness. Can be tested] For: Johann Jacob Balmer, Note on the Spectral Lines of Hydrogen, tr. Boorse and Motz.
+- The whole numbers of the atom arise as they do on a vibrating string, from the number of still points. [Single witness. Can be tested] For: Erwin Schrödinger, Quantisation as an eigenvalue problem, in M. Longair, Quantum Concepts in Physics, ch. 14, first paragraph.
+- In a magnet near absolute zero, the two lowest tones come close to the golden ratio. Note: The ratio follows from a symmetry called E8. It was predicted before it was measured. [Single witness. Can be tested] For: R. Coldea and others, Quantum Criticality in an Ising Chain: Experimental Evidence for Emergent E8 Symmetry, abstract.
 
 ## History
 
@@ -30,7 +40,10 @@ Matter > Quantum. Holds: Law of octaves.
 
 ## Connected to
 
+- [Cymatics](cymatics.md): Chladni found a formula that foretells the figures of round plates.
+- [Homeopathy](homeopathy.md): Beyond the step called 12C it is unlikely that one molecule of the substance is left.
+- [Law of octaves](law-of-octaves.md): The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number.
 - [Music of the spheres](music-of-the-spheres.md): The colours of glowing hydrogen follow a simple rule of whole numbers.
 - [Resonance](resonance.md): The whole numbers of the atom arise as they do on a vibrating string, from the number of still points.
-- [Cymatics](cymatics.md): The whole numbers of the atom arise as they do on a vibrating string, from the number of still points.
 - [Golden ratio](golden-ratio.md): In a magnet near absolute zero, the two lowest tones come close to the golden ratio.
+- [Symmetry](symmetry.md): For each smooth symmetry in the laws of nature, something stays the same for ever.

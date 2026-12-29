@@ -2,6 +2,16 @@
 
 The first perfect number: the days of making.
 
+## In plain words
+
+Add up the numbers that divide six: one, two and three. You get six again. Such numbers are called perfect, and they are rare.
+
+Readers of the Bible saw in this a reason for the six days of making. Nature has a six of its own: lay equal coins flat, and exactly six fit around one. Honeycomb and snow come from that same fact.
+
+Try it: Put one coin on the table and push others against it. Count how many fit around it.
+
+A question: Two sixes, one from sums and one from coins. Are they the same six?
+
 Also called: 6, hexad, senary. Numbers: 6.
 
 ## The word
@@ -33,14 +43,15 @@ Etymology still to be read.
 
 ## What the sources say
 
-- Six is perfect, because its parts one, two and three add up to six again. Note: 1 + 2 + 3 = 6, and 1 x 2 x 3 = 6 as well. [Several witnesses] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §13; Augustine of Hippo, tr. M. Dods, The City of God, book XI, ch. 30; Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IX; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212.
-- The world was made in six days because six is perfect, not because time was needed. [Several witnesses] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §13; Augustine of Hippo, tr. M. Dods, The City of God, book XI, ch. 30.
-- Six joins male and female, because it is two times three. Note: Five joins the same two numbers by adding. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §13-14.
-- Six is marriage: two triangles set into each other, one male and one female. Note: Other lists give marriage to five. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212.
-- Six is the scale of the world. In six days it was finished, and on the sixth the human being was made. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IX.
-- Six directions hold the world: up, down, east, west, north and south. [Several witnesses] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IX; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 213 and 352.
-- Small balls lie closest in sixes, six around one. Snow and honeycomb follow. [Single witness] For: Philip Ball, Nature 480, On the Six-Cornered Snowflake.
-- The square of the Sun has six rows. Each adds up to 111, and all of it to 666. Note: 6 x 111 = 666, and 1 to 36 add up to 666. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XXII.
+- Six is perfect, because its parts one, two and three add up to six again. Note: 1 + 2 + 3 = 6, and 1 x 2 x 3 = 6 as well. [Several witnesses. Can be worked out] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §13; Augustine of Hippo, tr. M. Dods, The City of God, book XI, ch. 30; Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IX; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212.
+- The world was made in six days because six is perfect, not because time was needed. [Several witnesses. Taught or told] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §13; Augustine of Hippo, tr. M. Dods, The City of God, book XI, ch. 30.
+- Six joins male and female, because it is two times three. Note: Five joins the same two numbers by adding. [Single witness. Taught or told] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §13-14.
+- Six is marriage: two triangles set into each other, one male and one female. Note: Other lists give marriage to five. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212.
+- Six is the scale of the world. In six days it was finished, and on the sixth the human being was made. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IX.
+- Six directions hold the world: up, down, east, west, north and south. [Several witnesses. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IX; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 213 and 352.
+- Small balls lie closest in sixes, six around one. Snow and honeycomb follow. [Several witnesses. Can be tested] For: Philip Ball, Nature 480, On the Six-Cornered Snowflake; International Union of Crystallography, Johannes Kepler: the first scientific crystallographer.
+- The square of the Sun has six rows. Each adds up to 111, and all of it to 666. Note: 6 x 111 = 666, and 1 to 36 add up to 666. [Single witness. Can be worked out] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XXII.
+- Soap films always meet in threes, at 120 degrees. Cells of six sides cut a surface into equal parts with the least wall. Note: Three equal angles share a full circle, and that is the corner of a hexagon. People guessed the second part since antiquity. Thomas Hales proved it in 1999. [Several witnesses. Can be worked out] For: Trinity College Dublin, Plateau's rules; Aladár Heppes and Frank Morgan, Planar Clusters, on the theorem of Hales; David Wakeham, Why is a soap bubble like a railway?.
 
 ## History
 
@@ -53,9 +64,10 @@ Number > Numbers and their meanings > The number six.
 ## Connected to
 
 - [The number forty-two](forty-two.md): Forty-two books of Hermes held all the wisdom of the Egyptian priests: thirty-six of philosophy and six of medicine.
+- [Gematria](gematria.md): 666 is the emperor Nero, written in Hebrew letters.
 - [Measured temples](measured-temples.md): Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep.
 - [Numbers and their meanings](numbers.md): Number is like measure in all God made. For that reason the science of numbers should not be despised.
-- [The number seven](seven.md): Six is perfect, because its parts one, two and three add up to six again.
+- [The number seven](seven.md): Twenty-eight is a perfect number: its parts 14, 7, 4, 2 and 1 add up to 28 again. The one before it is 6, the next is 496.
 - [The number two](two.md): Six joins male and female, because it is two times three.
 - [The number three](three.md): Six joins male and female, because it is two times three.
 - [The number five](five.md): Six joins male and female, because it is two times three.
@@ -65,5 +77,4 @@ Number > Numbers and their meanings > The number six.
 - [Close packing](close-packing.md): Small balls lie closest in sixes, six around one. Snow and honeycomb follow.
 - [Crystals](crystals.md): Small balls lie closest in sixes, six around one. Snow and honeycomb follow.
 - [Flower of life](flower-of-life.md): Small balls lie closest in sixes, six around one. Snow and honeycomb follow.
-- [Gematria](gematria.md): The square of the Sun has six rows. Each adds up to 111, and all of it to 666.
 - [Squares of the planets](planetary-squares.md): The square of the Sun has six rows. Each adds up to 111, and all of it to 666.

@@ -2,6 +2,16 @@
 
 One line, every point equally far from a centre.
 
+## In plain words
+
+Fix one end of a thread and walk around it. Every point of your path is equally far from the middle. That is all a circle is.
+
+From this simple rule follow its fame: no beginning, no end, no corner to prefer. It became the picture of the sky, of eternity, of equality at a table. It also holds more ground than any other shape with the same fence.
+
+Try it: Tie a string into a loop and lay out a square, a triangle and a circle. Which one holds the most rice?
+
+A question: No perfect circle exists in the world. How do we know so much about it?
+
 Also called: cercle, circulus, ring, round. Numbers: 1.
 
 ## The word
@@ -17,17 +27,17 @@ Whether Latin circus comes from Greek kirkos or is only related to it is left op
 
 ## What the sources say
 
-- A circle is a plane figure bounded by one line, with all straight lines from one inner point to that line equal. [Single witness] For: Euclid, Elements, Book I, Def. 15.
-- Two circles, each centred on the end of the other's radius, give the equilateral triangle. [Single witness] For: Euclid, Elements, Book I, Prop. 1.
-- Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this. Note: This can be checked: the squares of a sine and a cosine always add up to one. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. III, his paper of May 1888.
-- Take the height of the Great Pyramid as a radius: the circle has the same length as the four sides of the base. Note: With Hall's round figures, 486 and 764 feet, the ratio comes to 3.144. Pi is 3.142. The match says nothing on whether the builders intended it. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 111; J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 104, after John Taylor.
-- Arthur gave his knights a round table, so that no seat stood above another. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 597, after Hargrave Jennings; Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 179: a perfect figure, with no first and no last.
-- The stone temples of the Druids are round because the circle stands for the universe. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 128.
-- Of all figures with the same outline length, the circle holds the most space. Of the regular ones, the triangle holds the least. Note: This is a known result of geometry. Parker built his own value for the circle on it, and that value does not hold. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 41-42, after John A. Parker.
-- A circle 113 wide measures 355 around. Note: This is very close: 355 divided by 113 gives 3.1415929, and pi is 3.1415927. The same was known in China long before. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 39 and 47, on Metius.
-- The exact numbers of the circle are 6,561 across and 20,612 around, and the ancient measures grew from them. Note: The numbers are not exact. They give 3.1415943, and pi is 3.1415927. Pi has no exact fraction at all, as Lambert showed in the 18th century. The whole book rests on this claim. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 28-32, after John A. Parker.
-- Old Indian tables cut the circle into 21,600 parts and give its radius as 3,438 of the same parts. Note: This can be checked: it makes pi 3.1414. The 21,600 parts are the minutes in 360 degrees. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 112, after John Bentley.
-- Truth stands at the centre, and falsehood on the rim. Note: Khunrath adds an old saying: in the middle you go most safely. [Single witness] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), p. 7, first step.
+- A circle is a plane figure bounded by one line, with all straight lines from one inner point to that line equal. [Single witness. Can be worked out] For: Euclid, Elements, Book I, Def. 15.
+- Two circles, each centred on the end of the other's radius, give the equilateral triangle. [Single witness. Can be worked out] For: Euclid, Elements, Book I, Prop. 1.
+- Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this. Note: This can be checked: the squares of a sine and a cosine always add up to one. [Single witness. Can be worked out] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. III, his paper of May 1888.
+- Take the height of the Great Pyramid as a radius: the circle has the same length as the four sides of the base. Note: With Hall's round figures, 486 and 764 feet, the ratio comes to 3.144. Pi is 3.142. The match says nothing on whether the builders intended it. [Several witnesses. Can be tested] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 111; J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 104, after John Taylor.
+- Arthur gave his knights a round table, so that no seat stood above another. [Several witnesses. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 597, after Hargrave Jennings; Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 179: a perfect figure, with no first and no last.
+- The stone temples of the Druids are round because the circle stands for the universe. [Single witness. Taught or told] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 128.
+- Of all figures with the same outline length, the circle holds the most space. Of the regular ones, the triangle holds the least. Note: This is a known result of geometry. Parker built his own value for the circle on it, and that value does not hold. [Single witness. Can be worked out] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 41-42, after John A. Parker.
+- A circle 113 wide measures 355 around. Note: This is very close: 355 divided by 113 gives 3.1415929, and pi is 3.1415927. The same was known in China long before. [Single witness. Can be worked out] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 39 and 47, on Metius.
+- The exact numbers of the circle are 6,561 across and 20,612 around, and the ancient measures grew from them. Note: The numbers are not exact. They give 3.1415943, and pi is 3.1415927. Pi has no exact fraction at all, as Lambert showed in the 18th century. The whole book rests on this claim. [Single witness. Taught or told] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 28-32, after John A. Parker.
+- Old Indian tables cut the circle into 21,600 parts and give its radius as 3,438 of the same parts. Note: This can be checked: it makes pi 3.1414. The 21,600 parts are the minutes in 360 degrees. [Single witness. About the past] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 112, after John Bentley.
+- Truth stands at the centre, and falsehood on the rim. Note: Khunrath adds an old saying: in the middle you go most safely. [Single witness. Taught or told] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), p. 7, first step.
 
 ## History
 
@@ -43,20 +53,27 @@ Form > Circle. Holds: Vesica piscis.
 ## Connected to
 
 - [Numbers beyond twelve](beyond-twelve.md): 360: the degrees of the circle come from Babylonian astronomy.
+- [Sphere](sphere.md): A circle is a plane figure bounded by one line, with all straight lines from one inner point to that line equal.
 - [Equilateral triangle](triangle.md): Two circles, each centred on the end of the other's radius, give the equilateral triangle.
 - [Vesica piscis](vesica-piscis.md): Two circles, each centred on the end of the other's radius, give the equilateral triangle.
 - [Nikola Tesla](tesla.md): Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this.
 - [Resonance](resonance.md): Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this.
 - [Square](square.md): Take the height of the Great Pyramid as a radius: the circle has the same length as the four sides of the base.
+- [The number twelve](twelve.md): Arthur gave his knights a round table, so that no seat stood above another.
 - [As above, so below](macrocosm-and-microcosm.md): The stone temples of the Druids are round because the circle stands for the universe.
+- [Measured temples](measured-temples.md): A circle 113 wide measures 355 around.
+- [Western esotericism](western-esotericism.md): Truth stands at the centre, and falsehood on the rim.
 - [Cymatics](cymatics.md): The shape of the plate decides which figures can appear. The tone only picks one of them.
 - [Flower of life](flower-of-life.md): The pattern is built from circles whose radius equals the distance between their centres.
 - [The number forty-two](forty-two.md): The rainbow stands forty-two degrees away from the point opposite the Sun.
+- [Fractals](fractals.md): Villages in Africa were laid out as circles made of circles.
 - [Gematria](gematria.md): The number 318 is a sign for Christ. It is also how wide a circle is that measures 1,000 around.
 - [Leaf spirals](leaf-spirals.md): New leaves often stand about 137.5 degrees from the last one: the circle cut in the golden ratio.
-- [Measured temples](measured-temples.md): The Great Pyramid was built to hold the ratio of a circle to its width.
+- [Ley lines](ley-lines.md): Scatter enough points on a map, and straight lines through four, five or more appear by chance.
 - [Music of the spheres](music-of-the-spheres.md): On each of eight circles a Siren sings one note, and the eight make one harmony.
 - [The number one](one.md): One is the point, from which line, surface and body follow.
+- [Phi, pi and four](phi-pi-four.md): Four divided by the square root of phi is 3.1446. Pi is 3.1416. They differ by less than one part in a thousand.
 - [Quadrivium](quadrivium.md): Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion.
 - [The resonant room](resonant-room.md): People call rounded rooms beautiful more often than straight-lined ones.
-- [Sphere](sphere.md): A cone, a ball and a cylinder of the same width and height fill space as 1 to 2 to 3.
+- [One law, many bodies](same-law.md): Mathematics made for one purpose turns out to describe quite another.
+- [Symmetry](symmetry.md): For each smooth symmetry in the laws of nature, something stays the same for ever.

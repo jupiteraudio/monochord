@@ -2,6 +2,16 @@
 
 The whole of number: all are counted, and counting starts again.
 
+## In plain words
+
+Ten is what you have when you run out of fingers. Most peoples stop there and start again, and that is all our number system does.
+
+The Pythagoreans had another reason. One, two, three and four add up to ten, and those four hold the main intervals of music. For them ten was the world in short.
+
+Try it: Count to ten on your fingers, then to twenty. Notice where you begin again.
+
+A question: If we had six fingers on each hand, which number would the philosophers have called perfect?
+
 Also called: 10, decad, decade, denary. Numbers: 10.
 
 ## The word
@@ -28,14 +38,14 @@ Etymology still to be read.
 
 ## What the sources say
 
-- Ten is complete, because all peoples count up to it and then begin again from one. Note: Not all: the Maya counted in twenties, the Babylonians in sixties. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 214; Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XIII.
-- Ten is the limit around which the numbers turn like runners around a post. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §47.
-- Ten Sefirot out of nothing: ten and not nine, ten and not eleven. Note: Hall prints his own version of the text. [Repeated] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 351, his version; anonymous, tr. W. W. Westcott, Sepher Yetzirah, the Book of Formation, ch. I.
-- Ten holds every ratio of harmony within itself. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 214.
-- Ten powers come in the new birth and drive out twelve torments. The human being is then made divine. [Single witness] For: Corpus Hermeticum, Books I and XIII (Italian edition), XIII, 7-10.
-- Counting in tens comes from the fingers. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 214.
-- Atlas belongs to ten, because he carries all numbers on his shoulders. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 214.
-- The first human is one, and his son is the letter iota, which means ten. All number lies in that one stroke. Note: Monoimus, as his opponent reports him. In Greek numerals iota is 10. [Single witness] For: Hippolytus of Rome, tr. J. H. Macmahon, The Refutation of All Heresies, book VIII: Monoimus the Arabian, book VIII, and again in the summary of book X.
+- Ten is complete, because all peoples count up to it and then begin again from one. Note: Not all: the Maya counted in twenties, the Babylonians in sixties. [Several witnesses. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 214; Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XIII.
+- Ten is the limit around which the numbers turn like runners around a post. [Single witness. Taught or told] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §47.
+- Ten Sefirot out of nothing: ten and not nine, ten and not eleven. Note: Hall prints his own version of the text. [Repeated. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 351, his version; anonymous, tr. W. W. Westcott, Sepher Yetzirah, the Book of Formation, ch. I.
+- Ten holds every ratio of harmony within itself. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 214.
+- Ten powers come in the new birth and drive out twelve torments. The human being is then made divine. [Single witness. Taught or told] For: Corpus Hermeticum, Books I and XIII (Italian edition), XIII, 7-10.
+- Counting in tens comes from the fingers. [Single witness. About the past] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 214.
+- Atlas belongs to ten, because he carries all numbers on his shoulders. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 214.
+- The first human is one, and his son is the letter iota, which means ten. All number lies in that one stroke. Note: Monoimus, as his opponent reports him. In Greek numerals iota is 10. [Single witness. Taught or told] For: Hippolytus of Rome, tr. J. H. Macmahon, The Refutation of All Heresies, book VIII: Monoimus the Arabian, book VIII, and again in the summary of book X.
 
 ## History
 

@@ -2,6 +2,16 @@
 
 One signal passes from one body to another and stays recognisable.
 
+## In plain words
+
+A microphone turns moving air into electricity. A loudspeaker turns it back. The rhythm stays, and the thing that carries it changes. That is transduction.
+
+Your ear does it, a leaf does it with light, quartz does it with pressure. For some healers thought does it too, which nobody has shown. The word helps to ask one clear question: what passes over, and by what means?
+
+Try it: Hold a balloon in front of a loudspeaker. Now you hear with your fingers.
+
+A question: When a poem moves you, what has passed from the page to your body?
+
 Also called: transducer, translation of energy, conversion, same thing in another key.
 
 ## The word
@@ -10,17 +20,17 @@ Etymology still to be read.
 
 ## What the sources say
 
-- The energy of one alternating current can show itself as heat, light, movement or chemical change. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVII, the London lecture of 1892.
-- Many transducers work both ways. What listens can also speak. [Several witnesses] For: IEEE, Transducers, topic page; Wikipedia, Transducer.
-- The ear turns movement into an electrical signal and keeps the rhythm of the sound. [Single witness] For: D. Purves and others, Neuroscience, 2nd ed.: Hair cells and the mechanoelectrical transduction of sound waves.
-- Quartz turns pressure into voltage and voltage into pressure. [Several witnesses] For: Wikipedia, Crystal oscillator; IEEE, Transducers, topic page.
-- Living cells hand on information through water by electromagnetic signals. [Disputed] For: L. Montagnier and others, Transduction of DNA information through water and electromagnetic waves. Against: Wikipedia, Water memory, on the lack of confirmed water memory.
-- A healer's thought crosses space like Marconi's waves and reaches the person tuned to it. Note: A teaching of its time, told by one author. No test of it has been read for this almanac. [Single witness] For: Yogi Ramacharaka, The Science of Psychic Healing, ch. IX, p. 88.
-- All schools of mind healing cure about equally often, whatever they believe. So one common power must be at work. Note: He gives no figures. [Single witness] For: Yogi Ramacharaka, The Science of Psychic Healing, ch. XVI, p. 159, and ch. XVIII, p. 169.
-- Iron rings hang from a magnet in a chain, and each holds more weakly than the one before. So every copy is fainter than its model. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §141.
-- Iron loses its magnetism when it glows and finds it again when it cools. So a flame can keep a piece of iron swinging, or make a current. Note: In one small test the iron swung 400 to 500 times a minute. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXXVI.
-- A turning magnetic field spins copper balls and eggs without touching them. Note: It spins them. It does not lift them. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XLII, on the Chicago exhibition of 1893.
-- Give each letter its own note, and two musicians can talk through their instruments. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 573-574, on John Wilkins.
+- The energy of one alternating current can show itself as heat, light, movement or chemical change. [Single witness. Can be tested] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVII, the London lecture of 1892.
+- Many transducers work both ways. What listens can also speak. [Several witnesses. Can be tested] For: IEEE, Transducers, topic page; Wikipedia, Transducer.
+- The ear turns movement into an electrical signal and keeps the rhythm of the sound. [Single witness. Can be tested] For: D. Purves and others, Neuroscience, 2nd ed.: Hair cells and the mechanoelectrical transduction of sound waves.
+- Quartz turns pressure into voltage and voltage into pressure. [Several witnesses. Can be tested] For: Wikipedia, Crystal oscillator; IEEE, Transducers, topic page.
+- Living cells hand on information through water by electromagnetic signals. [Disputed. Can be tested] For: L. Montagnier and others, Transduction of DNA information through water and electromagnetic waves. Against: Wikipedia, Water memory, on the lack of confirmed water memory.
+- A healer's thought crosses space like Marconi's waves and reaches the person tuned to it. Note: A teaching of its time, told by one author. No test of it has been read for this almanac. [Single witness. Can be tested] For: Yogi Ramacharaka, The Science of Psychic Healing, ch. IX, p. 88.
+- All schools of mind healing cure about equally often, whatever they believe. So one common power must be at work. Note: He gives no figures. [Single witness. Can be tested] For: Yogi Ramacharaka, The Science of Psychic Healing, ch. XVI, p. 159, and ch. XVIII, p. 169.
+- Iron rings hang from a magnet in a chain, and each holds more weakly than the one before. So every copy is fainter than its model. [Single witness. Can be tested] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §141.
+- Iron loses its magnetism when it glows and finds it again when it cools. So a flame can keep a piece of iron swinging, or make a current. Note: In one small test the iron swung 400 to 500 times a minute. [Single witness. Can be tested] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXXVI.
+- A turning magnetic field spins copper balls and eggs without touching them. Note: It spins them. It does not lift them. [Single witness. Can be tested] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XLII, on the Chicago exhibition of 1893.
+- Give each letter its own note, and two musicians can talk through their instruments. [Single witness. Can be tested] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 573-574, on John Wilkins.
 
 ## Movement and electricity
 
@@ -93,10 +103,14 @@ Sound > Resonance > Transduction.
 - [Gospel of Thomas](gospel-of-thomas.md): Light is in all things: in split wood and under a lifted stone.
 - [Homeopathy](homeopathy.md): Shaking and diluting raise the power of a remedy.
 - [Floating bodies](levitation.md): A strong magnet lifts a living frog, drops of water and hazelnuts, because almost all matter is weakly pushed away by magnets.
-- [Resonance](resonance.md): In a tuned cavity sound grows strong enough to hold a small object in the air.
+- [Music of the spheres](music-of-the-spheres.md): We do not hear the sound because it is too great for our ears.
+- [Resonance](resonance.md): A glass can be burst by singing its note.
 - [The resonant room](resonant-room.md): Near 110 Hz, brain activity at the front of the head shifted from the left side to the right.
+- [One law, many bodies](same-law.md): A weight on a spring and a current in a circuit obey the same equation.
 - [Sounding cosmos](sounding-cosmos.md): Two black holes that fell together gave a rising tone from 35 to 250 Hz, inside the range of hearing.
-- [Nikola Tesla](tesla.md): Energy moves through all space. One day machines will run on it at any point of the universe.
+- [Symmetry](symmetry.md): Energy is never lost because the laws of today are the laws of tomorrow.
+- [Nikola Tesla](tesla.md): High-frequency currents can warm the human body. Whether they do good remains to be shown.
+- [The Theosophical Society](theosophy.md): A thought has a colour and a shape, and music builds forms in the air.
 - [Crystals](crystals.md): Quartz turns pressure into voltage and voltage into pressure.
 - [As above, so below](macrocosm-and-microcosm.md): Iron rings hang from a magnet in a chain, and each holds more weakly than the one before. So every copy is fainter than its model.
 - [Gematria](gematria.md): Give each letter its own note, and two musicians can talk through their instruments.

@@ -2,6 +2,16 @@
 
 One too many or one too few. For modern numerology, a master number.
 
+## In plain words
+
+Eleven lives between two famous neighbours, ten and twelve. Old writers judged it by them: one too many for the law, one too few for grace.
+
+Modern numerology turned this around. It calls eleven a master number and does not add its digits. The same number went from fault to gift within a few centuries.
+
+Try it: Multiply 11 by 11, then 111 by 111. The answers read the same both ways.
+
+A question: A meaning can turn into its opposite. Who decides when it does?
+
 Also called: 11, hendecad, master number. Numbers: 11, 22, 33.
 
 ## The word
@@ -25,11 +35,11 @@ Etymology still to be read.
 
 ## What the sources say
 
-- Eleven oversteps ten, the number of the commandments, and does not reach twelve, the number of grace. So it stands for sin and penance. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XIIII.
-- Eleven curtains of goat hair covered the tent of Moses, a sign of penance. Note: Hall gives the eleven curtains, Agrippa the meaning. [Several witnesses] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XIIII; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 414.
-- Eleven has no scale of its own. Note: He gives a table for every number from one to twelve, but not for eleven. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XIIII.
-- Eleven and twenty-two are master numbers and are not added up to one digit. Note: Credited to L. Dow Balliett, early 20th century. Her own books are still to be read here. [Single witness] For: Alicia Editions, publisher's text, On L. Dow Balliett and the master numbers.
-- Ten and not eleven: the Sefer Yetzirah warns against one more Sefira. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 351, his version.
+- Eleven oversteps ten, the number of the commandments, and does not reach twelve, the number of grace. So it stands for sin and penance. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XIIII.
+- Eleven curtains of goat hair covered the tent of Moses, a sign of penance. Note: Hall gives the eleven curtains, Agrippa the meaning. [Several witnesses. Taught or told] For: The Bible, Exodus 26, the tent of meeting, 26:7; Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XIIII; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 414.
+- Eleven has no scale of its own. Note: He gives a table for every number from one to twelve, but not for eleven. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XIIII.
+- Eleven and twenty-two are master numbers and are not added up to one digit. Note: Credited to L. Dow Balliett, early 20th century. Her own books are still to be read here. [Single witness. Taught or told] For: Alicia Editions, publisher's text, On L. Dow Balliett and the master numbers.
+- Ten and not eleven: the Sefer Yetzirah warns against one more Sefira. [Repeated. Taught or told] For: anonymous, tr. W. W. Westcott (1887), Sepher Yetzirah, or the Book of Creation, ch. I; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 351, his version.
 
 ## History
 

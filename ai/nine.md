@@ -2,6 +2,16 @@
 
 The last digit: the edge before the return to one.
 
+## In plain words
+
+Nine is as far as a single digit goes. After it comes the one again, with a nought beside it.
+
+So nine is an edge. Some call it almost perfect, others call it a lack. In our way of counting it also has a strange habit: multiply it by anything, add the digits, and nine returns.
+
+Try it: Take 9 x 47. Add the digits of the answer until one digit is left.
+
+A question: The trick works because we count in tens. In twelves it belongs to eleven. Does a number have a character of its own, then?
+
 Also called: 9, ennead. Numbers: 9.
 
 ## The word
@@ -32,14 +42,14 @@ Etymology still to be read.
 
 ## What the sources say
 
-- Nine is the horizon, because nothing lies beyond it but ten. Note: Hall gathers the Pythagorean names from late authors. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 213.
-- Nine falls short of ten by one. So it stands for lack and failing. [Several witnesses] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XII; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 213.
-- Nine is the number of the human being, after the nine months in the womb. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 213 and 234.
-- The world tree carries nine worlds. Note: The poem does not list them. The translator can name eight with certainty. [Repeated] For: Poetic Edda, tr. H. A. Bellows (1923), Voluspo, the prophecy of the seeress, stanza 2; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 66-67.
-- Nine Muses answer to the nine spheres. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XII.
-- One to nine in a square give fifteen in every row, column and diagonal. A turtle brought the figure out of the river Luo. Note: 1 to 9 add up to 45, and 45 / 3 = 15. The square is ancient, the story is a legend. [Several witnesses] For: Mathematical Association of America, Page on the Lo Shu and magic squares; Wikipedia, Luoshu Square.
-- Nine multiplied by any number leads back to nine. Note: 9 x 7 = 63 and 6 + 3 = 9. In every base the last digit does this. Counting in twelves it is eleven. [Single witness] For: Wikipedia, Digital root.
-- Both the beast, 666, and the saved, 144,000, lead to nine, the number of the human being. Note: 6 + 6 + 6 = 18, 1 + 8 = 9. 1 + 4 + 4 = 9. One number in nine does this. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 203.
+- Nine is the horizon, because nothing lies beyond it but ten. Note: Hall gathers the Pythagorean names from late authors. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 213.
+- Nine falls short of ten by one. So it stands for lack and failing. [Several witnesses. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XII; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 213.
+- Nine is the number of the human being, after the nine months in the womb. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 213 and 234.
+- The world tree carries nine worlds. Note: The poem does not list them. The translator can name eight with certainty. [Repeated. Taught or told] For: Poetic Edda, tr. H. A. Bellows (1923), Voluspo, the prophecy of the seeress, stanza 2; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 66-67.
+- Nine Muses answer to the nine spheres. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XII.
+- One to nine in a square give fifteen in every row, column and diagonal. A turtle brought the figure out of the river Luo. Note: 1 to 9 add up to 45, and 45 / 3 = 15. The square is ancient, the story is a legend. [Several witnesses. Can be worked out] For: Mathematical Association of America, Page on the Lo Shu and magic squares; Wikipedia, Luoshu Square.
+- Nine multiplied by any number leads back to nine. Note: 9 x 7 = 63 and 6 + 3 = 9. In every base the last digit does this. Counting in twelves it is eleven. [Single witness. Can be worked out] For: Wikipedia, Digital root.
+- Both the beast, 666, and the saved, 144,000, lead to nine, the number of the human being. Note: 6 + 6 + 6 = 18, 1 + 8 = 9. 1 + 4 + 4 = 9. One number in nine does this. [Single witness. Can be worked out] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 203.
 
 ## History
 
@@ -53,6 +63,7 @@ Number > Numbers and their meanings > The number nine.
 
 - [Numbers beyond twelve](beyond-twelve.md): 108: twelve parts of the sky times nine planets. So the number stands for the universe.
 - [Ways of counting](counting-systems.md): A digit sum belongs to counting in tens. Count in twelves, and the same number leads to another digit.
+- [Gematria](gematria.md): The Hebrew word for 'alive', chai, adds up to 18, and 18 became a lucky number.
 - [The number ten](ten.md): Nine is the horizon, because nothing lies beyond it but ten.
 - [As above, so below](macrocosm-and-microcosm.md): Nine is the number of the human being, after the nine months in the womb.
 - [The number three](three.md): The world tree carries nine worlds.
@@ -60,6 +71,5 @@ Number > Numbers and their meanings > The number nine.
 - [Squares of the planets](planetary-squares.md): One to nine in a square give fifteen in every row, column and diagonal. A turtle brought the figure out of the river Luo.
 - [The number five](five.md): One to nine in a square give fifteen in every row, column and diagonal. A turtle brought the figure out of the river Luo.
 - [Vortex mathematics](vortex-mathematics.md): Nine multiplied by any number leads back to nine.
-- [Gematria](gematria.md): Both the beast, 666, and the saved, 144,000, lead to nine, the number of the human being.
 - [Numbers and their meanings](numbers.md): Each number has a planet, and all schools agree on which.
 - [World tree](world-tree.md): A great tree with roots under the ground holds nine worlds.
