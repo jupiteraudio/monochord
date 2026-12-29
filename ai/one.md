@@ -36,6 +36,7 @@ Etymology still to be read.
 - Its Pythagorean names include mind, Apollo, the seed, the axis and the tower of Jupiter. Note: Hall gathers the Pythagorean names from late authors. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 209-210.
 - In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IV.
 - The first of the ten Sefirot is the Spirit of the living God. Note: His version of the Sefer Yetzirah. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 352, his version.
+- The One is a harmony that holds all things: at peace and at war with itself, simple and made of parts at once. Note: Reported by an opponent. [Single witness] For: Hippolytus of Rome, tr. J. H. Macmahon, The Refutation of All Heresies, book VIII: Monoimus the Arabian, ch. 5, on Monoimus.
 
 ## History
 
@@ -57,3 +58,4 @@ Number > Numbers and their meanings > The number one.
 - [As above, so below](macrocosm-and-microcosm.md): In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements.
 - [Gematria](gematria.md): The first of the ten Sefirot is the Spirit of the living God.
 - [The number ten](ten.md): The first of the ten Sefirot is the Spirit of the living God.
+- [Music of the spheres](music-of-the-spheres.md): The One is a harmony that holds all things: at peace and at war with itself, simple and made of parts at once.

@@ -25,6 +25,8 @@ No etymology read yet.
 - In a plant the root belongs to Saturn, the wood to Mars, the leaf to the Moon, the flower to Venus, the seed and bark to Mercury and the fruit to Jupiter. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XXX.
 - The tent of Moses is a small universe: two parts for land and sea, one for heaven, seven lamps for the planets and twelve loaves for the months. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 417, quoting Josephus.
 - A temple needs exact proportion between its parts, as a well made body has: the face is a tenth of the height, the head an eighth, the foot a sixth, the forearm a quarter. Note: These are the figures of one ideal man. Real bodies differ. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 580-581, quoting Vitruvius.
+- Do not look for God in the made world. Look in yourself, and ask who there says: my mind, my soul, my body. Note: A letter of the Gnostic Monoimus. It survives only because his opponent copied it. [Single witness] For: Hippolytus of Rome, tr. J. H. Macmahon, The Refutation of All Heresies, book VIII: Monoimus the Arabian, ch. 8, letter to Theophrastus.
+- Skin is like the sky, flesh like the earth, bones like mountains, veins like rivers, blood like the sea and hair like plants. Note: A Zoroastrian book in Middle Persian, written down about the 9th century from older matter. [Single witness] For: Encyclopaedia Iranica, Microcosm and macrocosm, quoting the Bundahishn, ch. 28.
 
 ## History
 
@@ -58,8 +60,8 @@ Cosmos > As above, so below.
 - [Western esotericism](western-esotericism.md): The stars give signs, but they are not the first cause of what happens.
 - [Resonance](resonance.md): The world is one long string from the First Cause to the lowest thing. Touch one end and the whole of it trembles, like strings in a well tuned lute.
 - [The resonant room](resonant-room.md): The tent of Moses is a small universe: two parts for land and sea, one for heaven, seven lamps for the planets and twelve loaves for the months.
+- [Numbers and their meanings](numbers.md): Skin is like the sky, flesh like the earth, bones like mountains, veins like rivers, blood like the sea and hair like plants.
 - [The number nine](nine.md): Nine is the number of the human being, after the nine months in the womb.
-- [Numbers and their meanings](numbers.md): Numbers have powers of their own, hidden in things and at work in nature.
 - [The number one](one.md): In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements.
 - [The number six](six.md): Six is the scale of the world. In six days it was finished, and on the sixth the human being was made.
 - [Nikola Tesla](tesla.md): Atoms and molecules spin and move in orbits, much as the heavenly bodies do. He said this in 1891, 22 years before Bohr's model.
