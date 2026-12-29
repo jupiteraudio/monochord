@@ -16,6 +16,7 @@
 - c. 360 BCE: Plato's creator makes the world in the form of a sphere. (Plato, Timaeus, tr. B. Jowett (excerpts))
 - c. 360 BCE: Plato calls the square face more stable than the triangular one. (Plato, Timaeus 53-56, tr. R. G. Bury (1929))
 - c. 360 BCE: Plato builds matter from two kinds of right-angled triangle. (Plato, Timaeus 53-56, tr. R. G. Bury (1929))
+- c. 360 BCE: Plato calls the human being a plant of heaven. (Plato, Timaeus 89-92, tr. R. G. Bury (1929))
 - c. 350 BCE: Aristotle finds the theory beautiful and says it is false. (Aristotle, On the Heavens II.9, tr. J. L. Stocks (1922))
 - c. 350 BCE: Aristotle records why the Pythagoreans gave the whole world the number three. (Aristotle, On the Heavens I.1, tr. J. L. Stocks (1922))
 - c. 300 BCE: Euclid defines the circle by its equal distances from one point. (Euclid, Elements, Book I)

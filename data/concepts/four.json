@@ -178,6 +178,21 @@
       ],
       "against": [],
       "note": "Jung signed the text with the name of Basilides, a Gnostic teacher of the 2nd century, but wrote it himself. Most other sources on this page see four as solid and just."
+    },
+    {
+      "text": "One becomes two, two becomes three, and out of the third comes the one as the fourth.",
+      "sources": [
+        {
+          "id": "wiki-axiom-maria",
+          "at": "overview"
+        }
+      ],
+      "links": [
+        "alchemy",
+        "three"
+      ],
+      "against": [],
+      "note": "Said to come from Maria, an early alchemist. Her own books are lost, and later writers quote the saying in more than one form."
     }
   ]
 }

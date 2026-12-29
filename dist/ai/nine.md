@@ -62,3 +62,4 @@ Number > Numbers and their meanings > The number nine.
 - [Vortex mathematics](vortex-mathematics.md): Nine multiplied by any number leads back to nine.
 - [Gematria](gematria.md): Both the beast, 666, and the saved, 144,000, lead to nine, the number of the human being.
 - [Numbers and their meanings](numbers.md): Each number has a planet, and all schools agree on which.
+- [World tree](world-tree.md): A great tree with roots under the ground holds nine worlds.

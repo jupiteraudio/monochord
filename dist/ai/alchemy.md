@@ -22,6 +22,7 @@ No etymology read yet.
 - The metals did not always have the same planets. An older list gives tin to Venus, iron to Mercury and copper to Jupiter. The later one gives copper to Venus, iron to Mars and tin to Jupiter. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 242-243.
 - The metals form a rising scale of purity that ends in gold. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 242-243.
 - An alchemist dreams of an altar shaped like a bowl of boiling water. A priest tells him that he was cut apart by the rule of harmony, burned, and became spirit. Note: Zosimos of Panopolis, about 300. On waking he takes the dream to be about the mixing of the waters in his craft. C. G. Jung read it in 1937 as a picture of inner change; other scholars read it through Egyptian temple rites. [Single witness] For: Wikipedia, Zosimos of Panopolis, on the Visions.
+- Nature delights in nature, nature conquers nature, nature rules nature. Note: In the story a pupil finds this one sentence in a temple column that split open, and takes it as his master's whole teaching. The text is from the 1st century and only borrows the name of Democritus. [Single witness] For: Wikipedia, Pseudo-Democritus, on the saying of Ostanes.
 
 ## History
 
@@ -42,6 +43,7 @@ Teachings > Western esotericism > Alchemy.
 - [Crystals](crystals.md): The same three make up the human being. Salt is the body.
 - [The number seven](seven.md): The metals did not always have the same planets. An older list gives tin to Venus, iron to Mercury and copper to Jupiter. The later one gives copper to Venus, iron to Mars and tin to Jupiter.
 - [The number four](four.md): An alchemist dreams of an altar shaped like a bowl of boiling water. A priest tells him that he was cut apart by the rule of harmony, burned, and became spirit.
+- [The number two](two.md): Nature delights in nature, nature conquers nature, nature rules nature.
 - [Gematria](gematria.md): A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55.
 - [The number one](one.md): In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements.
 - [Platonic solids](platonic-solids.md): In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe.

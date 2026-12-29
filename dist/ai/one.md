@@ -49,6 +49,7 @@ Number > Numbers and their meanings > The number one.
 ## Connected to
 
 - [The number four](four.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
+- [As above, so below](macrocosm-and-microcosm.md): The world was made from the body of one giant being, Purusha: the Moon from his mind, the Sun from his eye. One quarter of him is all creatures, and three quarters are immortal in heaven.
 - [Numbers and their meanings](numbers.md): Numbers have powers of their own, hidden in things and at work in nature.
 - [The number two](two.md): One is both odd and even. Added to an even number it makes it odd, and added to an odd one it makes it even.
 - [The number three](three.md): The Way produced one, one produced two, two produced three, and three produced all things.
@@ -56,8 +57,8 @@ Number > Numbers and their meanings > The number one.
 - [Circle](circle.md): One is the point, from which line, surface and body follow.
 - [Western esotericism](western-esotericism.md): Its Pythagorean names include mind, Apollo, the seed, the axis and the tower of Jupiter.
 - [Alchemy](alchemy.md): In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements.
-- [As above, so below](macrocosm-and-microcosm.md): In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements.
 - [Gematria](gematria.md): The first of the ten Sefirot is the Spirit of the living God.
 - [The number ten](ten.md): The first of the ten Sefirot is the Spirit of the living God.
 - [Music of the spheres](music-of-the-spheres.md): The One is a harmony that holds all things: at peace and at war with itself, simple and made of parts at once.
 - [Sphere](sphere.md): The first human beings were round, with four arms, four legs and two faces. They were cut in half, and each half still looks for the other.
+- [World tree](world-tree.md): An eternal tree grows upside down, with its roots above and its branches below. All worlds rest in it.

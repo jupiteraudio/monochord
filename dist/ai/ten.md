@@ -61,3 +61,4 @@ Number > Numbers and their meanings > The number ten.
 - [Music of the spheres](music-of-the-spheres.md): Ten holds every ratio of harmony within itself.
 - [The number twelve](twelve.md): Ten powers come in the new birth and drive out twelve torments. The human being is then made divine.
 - [Western esotericism](western-esotericism.md): Ten powers come in the new birth and drive out twelve torments. The human being is then made divine.
+- [World tree](world-tree.md): The ten Sefirot are drawn as a tree, which shows how the universe came into being.

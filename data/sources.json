@@ -3079,5 +3079,82 @@
     "rights": "Public domain",
     "url": "https://www.ellopos.net/elpenor/greek-texts/ancient-greece/plato/plato-symposium.asp?pg=14",
     "witness": "plato"
+  },
+  {
+    "id": "rigveda-10-90",
+    "author": "Rig Veda, tr. R. T. H. Griffith",
+    "title": "Hymn of Purusha, 10.90",
+    "year": -1000,
+    "when": "late layer of the Rig Veda, about 1000 BCE; tr. 1896",
+    "kind": "primary",
+    "rights": "Public domain",
+    "url": "https://sacred-texts.com/hin/rigveda/rv10090.htm",
+    "witness": "rigveda"
+  },
+  {
+    "id": "wiki-pseudo-democritus",
+    "author": "Wikipedia",
+    "title": "Pseudo-Democritus",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "CC BY-SA 4.0",
+    "url": "https://en.wikipedia.org/wiki/Pseudo-Democritus",
+    "witness": "pseudo-democritus"
+  },
+  {
+    "id": "katha-upanishad",
+    "author": "Katha Upanishad, tr. F. Max Müller",
+    "title": "Katha Upanishad, sixth section",
+    "year": -400,
+    "when": "some centuries BCE; Sacred Books of the East 15",
+    "kind": "primary",
+    "rights": "Public domain",
+    "url": "https://sacred-texts.com/hin/sbe15/sbe15015.htm",
+    "witness": "katha-upanishad"
+  },
+  {
+    "id": "plato-timaeus-90",
+    "author": "Plato",
+    "title": "Timaeus 89-92, tr. R. G. Bury (1929)",
+    "year": -360,
+    "when": "c. 360 BCE",
+    "kind": "primary",
+    "rights": "Ancient text; translation hosted by Perseids",
+    "url": "https://cts.perseids.org/read/greekLit/tlg0059/tlg031/perseus-eng2/89-92",
+    "witness": "plato"
+  },
+  {
+    "id": "bahman-yasht",
+    "author": "Bahman Yasht, tr. E. W. West",
+    "title": "Bahman Yasht, chapter I",
+    "year": 1100,
+    "when": "medieval Persian text on older ground; tr. 1880",
+    "kind": "primary",
+    "rights": "Public domain",
+    "url": "https://sacred-texts.com/zor/sbe05/sbe0557.htm",
+    "witness": "bahman-yasht"
+  },
+  {
+    "id": "wiki-tree-kabbalah",
+    "author": "Wikipedia",
+    "title": "Tree of life (Kabbalah)",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "CC BY-SA 4.0",
+    "url": "https://en.wikipedia.org/wiki/Tree_of_life_(Kabbalah)",
+    "witness": "wiki-tree-kabbalah"
+  },
+  {
+    "id": "wiki-axiom-maria",
+    "author": "Wikipedia",
+    "title": "Axiom of Maria",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "CC BY-SA 4.0",
+    "url": "https://en.wikipedia.org/wiki/Axiom_of_Maria",
+    "witness": "maria-prophetissa"
   }
 ]

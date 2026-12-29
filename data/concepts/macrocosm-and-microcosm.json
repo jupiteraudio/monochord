@@ -274,6 +274,21 @@
       ],
       "against": [],
       "note": "A Zoroastrian book in Middle Persian, written down about the 9th century from older matter."
+    },
+    {
+      "text": "The world was made from the body of one giant being, Purusha: the Moon from his mind, the Sun from his eye. One quarter of him is all creatures, and three quarters are immortal in heaven.",
+      "sources": [
+        {
+          "id": "rigveda-10-90",
+          "at": "verses 1-4 and 13"
+        }
+      ],
+      "links": [
+        "four",
+        "one"
+      ],
+      "against": [],
+      "note": "One of the oldest texts on this page. The Iranian Bundahishn, used in another claim here, also compares a human body with the world."
     }
   ]
 }

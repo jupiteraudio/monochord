@@ -1,0 +1,102 @@
+{
+  "id": "world-tree",
+  "name": "World tree",
+  "also": [
+    "tree of life",
+    "cosmic tree",
+    "yggdrasil",
+    "inverted tree",
+    "ashvattha",
+    "axis of the world"
+  ],
+  "numbers": [
+    4,
+    9,
+    10
+  ],
+  "summary": "One tree that holds all the worlds, sometimes with its roots in the sky.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": -360,
+      "when": "c. 360 BCE",
+      "text": "Plato calls the human being a plant of heaven.",
+      "source": "plato-timaeus-90",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "A great tree with roots under the ground holds nine worlds.",
+      "sources": [
+        {
+          "id": "voluspo",
+          "at": "stanza 2"
+        }
+      ],
+      "links": [
+        "nine"
+      ],
+      "against": [],
+      "note": "The translator's note names eight of the worlds and says the ninth is uncertain."
+    },
+    {
+      "text": "An eternal tree grows upside down, with its roots above and its branches below. All worlds rest in it.",
+      "sources": [
+        {
+          "id": "katha-upanishad",
+          "at": "section 6, verse 1"
+        }
+      ],
+      "links": [
+        "one"
+      ],
+      "against": [],
+      "note": "An old commentary says the tree is the world and its root is Brahman. The translator objects that the verse makes the whole tree Brahman."
+    },
+    {
+      "text": "The human being is a plant of heaven, not of earth. The head is its root, and it hangs from the sky.",
+      "sources": [
+        {
+          "id": "plato-timaeus-90",
+          "at": "90a-b"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "note": "Plato adds that we set the turnings in our head right by learning the harmonies of the universe."
+    },
+    {
+      "text": "Zoroaster sees a tree with four branches: gold, silver, steel and mixed iron. They are four ages still to come.",
+      "sources": [
+        {
+          "id": "bahman-yasht",
+          "at": "chapter I, 1-5"
+        }
+      ],
+      "links": [
+        "four"
+      ],
+      "against": [],
+      "note": "The third chapter of the same text tells the vision again with seven branches and seven ages."
+    },
+    {
+      "text": "The ten Sefirot are drawn as a tree, which shows how the universe came into being.",
+      "sources": [
+        {
+          "id": "wiki-tree-kabbalah",
+          "at": "overview and History"
+        }
+      ],
+      "links": [
+        "ten"
+      ],
+      "against": [],
+      "note": "The idea is in medieval Kabbalah. The drawing most people know took shape in the 14th century."
+    }
+  ]
+}
