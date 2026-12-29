@@ -24,6 +24,7 @@ No etymology read yet.
 - The seven openings of the head belong to the seven planets. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XXII, giving Hermes as its source.
 - In a plant the root belongs to Saturn, the wood to Mars, the leaf to the Moon, the flower to Venus, the seed and bark to Mercury and the fruit to Jupiter. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XXX.
 - The tent of Moses is a small universe: two parts for land and sea, one for heaven, seven lamps for the planets and twelve loaves for the months. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 417, quoting Josephus.
+- A temple needs exact proportion between its parts, as a well made body has: the face is a tenth of the height, the head an eighth, the foot a sixth, the forearm a quarter. Note: These are the figures of one ideal man. Real bodies differ. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 580-581, quoting Vitruvius.
 
 ## History
 

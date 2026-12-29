@@ -33,6 +33,7 @@ This is the root of 'harmony'. Before it was music it was carpentry: the joint t
 - The universe is a monochord: one string, fixed above to spirit and below to matter. Note: Hall gives it as the view of Pythagoras. The drawings he shows are by Robert Fludd. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 245.
 - From the Earth to the highest heaven is two octaves, with the Sun in the middle. Note: Robert Fludd's world string, as Hall describes it. Another tradition in this list counts one octave from the Earth to the stars. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 246.
 - Hammers on metal do not give the tones of the old story. Pythagoras more likely worked with a single string and movable frets. Note: This weighs against the tale of the smithy and the weights. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 241.
+- The turning dance of the Mevlevi dervishes follows the movements of the heavens. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 588.
 
 ## History
 

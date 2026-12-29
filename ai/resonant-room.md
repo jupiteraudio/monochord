@@ -18,6 +18,9 @@ Etymology still to be read.
 - Longer stays among visible wood tended to calm the body and lift the mood. Note: The authors say that the results are not clear-cut and that more research is needed. [Single witness] For: Dean Lipovac and Michael D. Burnard, Effects of visual exposure to wood on human affective states, physiological arousal and cognitive performance, summary: nine trials, 386 people.
 - After stress, a sign of tension in the skin fell faster with nature sounds than with noise. Note: The heart rate showed no clear effect. [Single witness] For: Jesper Alvarsson, Stress recovery during exposure to natural sounds and environmental noise, summary.
 - Light in a room steers sleep and waking: bright by day, dim before bed, dark at night. [Single witness] For: Timothy M. Brown and others, Recommendations for daytime, evening, and nighttime indoor light exposure, the recommendations, for healthy adults of 18 to 55.
+- Bronze vases, set around a room in the right places, change the tone of the voice. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 582, after Vitruvius.
+- By size, material, line and curve a builder can call up a chosen feeling in the person who looks. Note: Hall describes a guild of ancient temple builders. He gives no ancient text for this rule. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 582, on the builders of Dionysos.
+- A building should suit the one it is for: strong plain columns for Mars, slender ones with leaves for Venus. Note: An old rule for fitting form to purpose. It rests on custom and meaning, not on measurement. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 582-583, quoting Vitruvius.
 
 ## History
 
@@ -38,3 +41,4 @@ Sound > Resonance > The resonant room.
 - [Sounding cosmos](sounding-cosmos.md): Ancient stone chambers were tuned near 110 Hz, to carry a chanting voice.
 - [Transduction](transduction.md): Near 110 Hz, brain activity at the front of the head shifted from the left side to the right.
 - [Circle](circle.md): People call rounded rooms beautiful more often than straight-lined ones.
+- [Golden ratio](golden-ratio.md): By size, material, line and curve a builder can call up a chosen feeling in the person who looks.

@@ -114,6 +114,7 @@ One line, every point equally far from a centre.
 - Two circles, each centred on the end of the other's radius, give the equilateral triangle. [Single witness] For: Euclid, Elements, Book I, Prop. 1.
 - Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this. Note: This can be checked: the squares of a sine and a cosine always add up to one. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. III, his paper of May 1888.
 - Take the height of the Great Pyramid as a radius: the circle has the same length as the four sides of the base. Note: With Hall's round figures, 486 and 764 feet, the ratio comes to 3.144. Pi is 3.142. The match says nothing on whether the builders intended it. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 111.
+- Arthur gave his knights a round table, so that no seat stood above another. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 597, after Hargrave Jennings.
 
 ## Close packing
 
@@ -151,6 +152,9 @@ Six squares; in Plato, the shape of earth.
 - The cube can be constructed inside a sphere. [Single witness] For: Euclid, Elements, Book XIII, Prop. 15.
 - Cutting the cube's side in extreme and mean ratio gives the side of the dodecahedron in the same sphere. [Single witness] For: Euclid, Elements, Book XIII, Prop. 17, corollary.
 - The holiest room in the tent of Moses was a cube, ten cubits each way. Note: For sound a cube is the hardest room of all, because its lowest tones fall on one another. This tent, though, had walls of cloth and boards. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 414, after Josephus.
+- The New Jerusalem is a perfect cube: its length, breadth and height are equal. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 626-627, on Revelation 21.
+- The Kaaba in Mecca is built close to a cube, though its sides are not quite equal. Note: Hall gives about 38 by 30 feet, and 35 feet high. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 636.
+- Unfold a cube and it becomes a cross. So the cross came to stand for the earth. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 608.
 
 ## Cymatics
 
@@ -200,6 +204,7 @@ Every letter is also a number, so every word has a sum.
 - God made the world with numbers, letters and sounds, and in him the three are one. Note: Hall blended five English translations and rewrote passages. For exact wording use a scholarly edition. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 351, his version of the Sefer Yetzirah.
 - Twenty-two letters, joined two by two, open 231 gates. Two stones build two houses, three build six, and seven build 5,040. Note: The sums are right. The first counts pairs, the second counts orders in a row. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 354 and 357, his version of the Sefer Yetzirah.
 - Adam is 46 in Greek letters, and the Temple was forty-six years in the building. So the first human being is an image of the Temple. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 390, after Augustine.
+- In Greek letters the name Jesus adds up to 888, and names proposed for the beast, such as Lateinos and Teitan, add up to 666. Note: The sums are right. Many other names reach 666 as well, which is why the reading stays open. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 625, after Kircher and Pryse.
 
 ## Golden ratio
 
@@ -296,6 +301,7 @@ The human being as a small world, the world as a great human being.
 - The seven openings of the head belong to the seven planets. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XXII, giving Hermes as its source.
 - In a plant the root belongs to Saturn, the wood to Mars, the leaf to the Moon, the flower to Venus, the seed and bark to Mercury and the fruit to Jupiter. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XXX.
 - The tent of Moses is a small universe: two parts for land and sea, one for heaven, seven lamps for the planets and twelve loaves for the months. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 417, quoting Josephus.
+- A temple needs exact proportion between its parts, as a well made body has: the face is a tenth of the height, the head an eighth, the foot a sixth, the forearm a quarter. Note: These are the figures of one ideal man. Real bodies differ. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 580-581, quoting Vitruvius.
 
 ## Music of the spheres
 
@@ -318,6 +324,7 @@ The idea that the turning heavens are tuned like an instrument.
 - The universe is a monochord: one string, fixed above to spirit and below to matter. Note: Hall gives it as the view of Pythagoras. The drawings he shows are by Robert Fludd. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 245.
 - From the Earth to the highest heaven is two octaves, with the Sun in the middle. Note: Robert Fludd's world string, as Hall describes it. Another tradition in this list counts one octave from the Earth to the stars. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 246.
 - Hammers on metal do not give the tones of the old story. Pythagoras more likely worked with a single string and movable frets. Note: This weighs against the tale of the smithy and the weights. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 241.
+- The turning dance of the Mevlevi dervishes follows the movements of the heavens. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 588.
 
 ## Orbits in step
 
@@ -396,6 +403,9 @@ A room is an instrument, and the people in it stand inside.
 - Longer stays among visible wood tended to calm the body and lift the mood. Note: The authors say that the results are not clear-cut and that more research is needed. [Single witness] For: Dean Lipovac and Michael D. Burnard, Effects of visual exposure to wood on human affective states, physiological arousal and cognitive performance, summary: nine trials, 386 people.
 - After stress, a sign of tension in the skin fell faster with nature sounds than with noise. Note: The heart rate showed no clear effect. [Single witness] For: Jesper Alvarsson, Stress recovery during exposure to natural sounds and environmental noise, summary.
 - Light in a room steers sleep and waking: bright by day, dim before bed, dark at night. [Single witness] For: Timothy M. Brown and others, Recommendations for daytime, evening, and nighttime indoor light exposure, the recommendations, for healthy adults of 18 to 55.
+- Bronze vases, set around a room in the right places, change the tone of the voice. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 582, after Vitruvius.
+- By size, material, line and curve a builder can call up a chosen feeling in the person who looks. Note: Hall describes a guild of ancient temple builders. He gives no ancient text for this rule. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 582, on the builders of Dionysos.
+- A building should suit the one it is for: strong plain columns for Mars, slender ones with leaves for Venus. Note: An old rule for fitting form to purpose. It rests on custom and meaning, not on measurement. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 582-583, quoting Vitruvius.
 
 ## The number seven
 
@@ -498,6 +508,7 @@ One signal passes from one body to another and stays recognisable.
 - Iron rings hang from a magnet in a chain, and each holds more weakly than the one before. So every copy is fainter than its model. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §141.
 - Iron loses its magnetism when it glows and finds it again when it cools. So a flame can keep a piece of iron swinging, or make a current. Note: In one small test the iron swung 400 to 500 times a minute. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXXVI.
 - A turning magnetic field spins copper balls and eggs without touching them. Note: It spins them. It does not lift them. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XLII, on the Chicago exhibition of 1893.
+- Give each letter its own note, and two musicians can talk through their instruments. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 573-574, on John Wilkins.
 
 ## Equilateral triangle
 

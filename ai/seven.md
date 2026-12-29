@@ -35,13 +35,13 @@ Number > The number seven.
 ## Connected to
 
 - [Crystals](crystals.md): Each planet and each sign of the zodiac has its own stones, but the old lists do not agree. The emerald, for one, goes to Jupiter and also to Venus.
+- [Cube](cube.md): The Kaaba in Mecca is built close to a cube, though its sides are not quite equal.
 - [Gematria](gematria.md): The Hebrew letters mirror the sky: twelve simple ones for the signs, seven double ones for the planets and three mothers for fire, water and earth.
 - [Law of octaves](law-of-octaves.md): Put the elements in order of weight, and every eighth one is like the first, as in a scale.
 - [As above, so below](macrocosm-and-microcosm.md): A human being is a small heaven that lives a short time, and carries starlike natures within.
 - [Western esotericism](western-esotericism.md): Seven is the birthday of the world: a feast for all the Earth, not for one city.
 - [Tetractys](tetractys.md): Within ten, seven neither makes another number nor is made by one. So it was called motherless, and likened to the ruler of all.
 - [Music of the spheres](music-of-the-spheres.md): Seven strings of the lyre answer to seven planets.
-- [Cube](cube.md): Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729.
 - [Square](square.md): Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729.
 - [Vortex mathematics](vortex-mathematics.md): Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729.
 - [Golden ratio](golden-ratio.md): The tomb of Christian Rosenkreutz had seven sides, each five feet wide and eight feet high.

@@ -273,7 +273,7 @@
 - Il ritorno dello gnosticismo, not named in the opening pages, PDF of 2015. Read in part. From a lecture in Turin, 386 pages. It places Qumran in Egypt. Qumran lies by the Dead Sea, so check its facts elsewhere.
 - The Planetary System (video channel), The Planetary System, read 2026. Still to read. Takes the solar system as a model for thought and cooperation. Only its description has been read. https://www.youtube.com/@theplanetarysystem
 - Three Books of Occult Philosophy, book I: Natural Magic, Heinrich Cornelius Agrippa, 1533, English of 1651, edition of 1898. Read whole. How things below answer to the stars above. With a life of Agrippa and texts by the editor. http://www.archive.org/details/cu31924028928236
-- The Secret Teachings of All Ages, Manly P. Hall, 1928. Read in part. A wide tour through symbols, mysteries and secret orders.
+- The Secret Teachings of All Ages, Manly P. Hall, 1928. Read whole. A wide tour through symbols, mysteries and secret orders. Often leans on older compilers, so check its sources. The chapters on Bacon and Shakespeare are the author's own theory.
 - The Secret Societies of All Ages and Countries, Charles William Heckethorn, 1875. Still to read. From the mysteries of antiquity to the orders of the 19th century. http://archive.org/details/cu31924092567050
 - Key to the Hebrew-Egyptian Mystery in the Source of Measures, J. Ralston Skinner, 1875. Still to read. Ties Hebrew letters, the circle and old measures together. The author's own theory. https://archive.org/details/keytohebrewegypt00skin
 - Elements, Book I, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html

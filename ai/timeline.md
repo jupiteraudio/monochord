@@ -81,6 +81,7 @@
 - early 17th century: Robert Fludd draws the Sun and the heart as a pair. (Wikipedia, Macrocosm and microcosm)
 - 1619: Kepler gives each planet a voice, and says the sky is silent. (Johannes Kepler, Harmonies of the World, book V, tr. C. G. Wallis (1939))
 - 1630s to 1663: People report that the friar Joseph of Cupertino rises into the air. (Psi Encyclopedia, Society for Psychical Research, Religious Levitation)
+- 1641: John Wilkins describes a language of musical notes, one note for each letter. (Manly P. Hall, The Secret Teachings of All Ages)
 - 1640s: A 'circle' of people: the word turns social. (Online Etymology Dictionary, circle)
 - 1655–60: Thomas Stanley uses the word in English, writing about the Pythagoreans. (Wikipedia, Western esotericism)
 - 8 July 1680: Robert Hooke draws a bow along a plate covered with powder and sees figures. (American Physical Society, This Month in Physics History: the first experiments that inspired Chladni figures)

@@ -20,6 +20,7 @@ Etymology still to be read.
 - Iron rings hang from a magnet in a chain, and each holds more weakly than the one before. So every copy is fainter than its model. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §141.
 - Iron loses its magnetism when it glows and finds it again when it cools. So a flame can keep a piece of iron swinging, or make a current. Note: In one small test the iron swung 400 to 500 times a minute. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXXVI.
 - A turning magnetic field spins copper balls and eggs without touching them. Note: It spins them. It does not lift them. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XLII, on the Chicago exhibition of 1893.
+- Give each letter its own note, and two musicians can talk through their instruments. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 573-574, on John Wilkins.
 
 ## Movement and electricity
 
@@ -79,6 +80,7 @@ No instrument has measured this one. It is told.
 
 ## History
 
+- 1641: John Wilkins describes a language of musical notes, one note for each letter. (Manly P. Hall, The Secret Teachings of All Ages)
 - 1892: Tesla lists the forms one current can take: heat, light, movement, chemical action. (Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla)
 
 ## Its place
@@ -97,3 +99,4 @@ Sound > Resonance > Transduction.
 - [Nikola Tesla](tesla.md): Energy moves through all space. One day machines will run on it at any point of the universe.
 - [Crystals](crystals.md): Quartz turns pressure into voltage and voltage into pressure.
 - [As above, so below](macrocosm-and-microcosm.md): Iron rings hang from a magnet in a chain, and each holds more weakly than the one before. So every copy is fainter than its model.
+- [Gematria](gematria.md): Give each letter its own note, and two musicians can talk through their instruments.
