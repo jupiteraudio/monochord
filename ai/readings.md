@@ -420,3 +420,4 @@
 - A formal proof of the Kepler conjecture, Thomas Hales and others, 2017. Cited in the almanac. https://arxiv.org/abs/1501.02155
 - Misconceptions about the Golden Ratio, College Mathematics Journal 23, George Markowsky, 1992. Cited in the almanac. https://www.jstor.org/stable/2686193
 - Review of the golden ratio and idealized human proportions, Maxillofacial Plastic and Reconstructive Surgery, 2024. Cited in the almanac. https://link.springer.com/article/10.1186/s40902-024-00411-2
+- The Quadrivium and the Stakes for Ordering the Mathematical Arts, Lesley-Anne Dyer Williams, University of Notre Dame, 2023. Cited in the almanac. https://sites.nd.edu/manuscript-studies/?p=9365

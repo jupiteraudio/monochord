@@ -81,6 +81,10 @@ No instrument has measured this one. It is told.
 
 - 1892: Tesla lists the forms one current can take: heat, light, movement, chemical action. (Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla)
 
+## Its place
+
+Sound > Resonance > Transduction.
+
 ## Connected to
 
 - [Cymatics](cymatics.md): Sand on a sounding plate moves to the lines that stay still.

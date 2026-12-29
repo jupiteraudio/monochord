@@ -51,6 +51,10 @@ This is the root of 'harmony'. Before it was music it was carpentry: the joint t
 - 1619: Kepler gives each planet a voice, and says the sky is silent. (Johannes Kepler, Harmonies of the World, book V, tr. C. G. Wallis (1939))
 - 1690s: Newton drafts notes saying Pythagoras knew the law of gravity. He does not print them. (J. E. McGuire and P. M. Rattansi, Newton y las 'Flautas de Pan' (Spanish version of the 1966 article))
 
+## Its place
+
+Cosmos > Music of the spheres. Holds: Orbits in step, Sounding cosmos.
+
 ## Connected to
 
 - [Cosmic octave](cosmic-octave.md): A tone doubled or halved stays the same note. So a day, doubled 24 times, is heard as a G at 194.18 Hz.
@@ -63,6 +67,7 @@ This is the root of 'harmony'. Before it was music it was carpentry: the joint t
 - [Platonic solids](platonic-solids.md): Kepler tied the spacing of the planets to the five regular solids and their speeds to musical ratios.
 - [Resonance](resonance.md): The universe is a monochord: one string, fixed above to spirit and below to matter.
 - [Orbits in step](orbits-in-step.md): Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves.
+- [Quadrivium](quadrivium.md): Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion.
 - [Quantum](quantum.md): The colours of glowing hydrogen follow a simple rule of whole numbers.
 - [The number seven](seven.md): Seven strings of the lyre answer to seven planets.
 - [Sounding cosmos](sounding-cosmos.md): The Sun rings like a bell, in millions of tones at once.

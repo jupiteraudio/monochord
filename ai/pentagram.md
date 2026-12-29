@@ -24,6 +24,10 @@ The gloss 'five-lined' is given by the source for the variant pentegrammos. Sour
 - c. 300 BCE: Euclid shows the ratio hidden in the pentagon's diagonals. (Euclid, Elements, Book XIII)
 - 2nd century CE: Lucian reports it as a Pythagorean password. (Lucian of Samosata, A Slip of the Tongue in Greeting, tr. Fowler & Fowler (1905))
 
+## Its place
+
+Form > Golden ratio > Pentagram.
+
 ## Connected to
 
 - [Crystals](crystals.md): No crystal can have fivefold symmetry.

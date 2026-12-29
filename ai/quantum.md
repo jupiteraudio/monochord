@@ -24,6 +24,10 @@ An everyday Latin question, how much, became the name of the smallest step. Sour
 - 1926: Schrödinger describes the electron as a wave. (Erwin Schrödinger, Quantisation as an eigenvalue problem, in M. Longair, Quantum Concepts in Physics, ch. 14)
 - 2010: The golden ratio is measured between two tones of a quantum magnet. (R. Coldea and others, Quantum Criticality in an Ising Chain: Experimental Evidence for Emergent E8 Symmetry)
 
+## Its place
+
+Matter > Quantum. Holds: Law of octaves.
+
 ## Connected to
 
 - [Music of the spheres](music-of-the-spheres.md): The colours of glowing hydrogen follow a simple rule of whole numbers.

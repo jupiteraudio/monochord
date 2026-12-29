@@ -31,6 +31,10 @@ A chain of names, not of sounds: each age renamed the same ratio. Source: D. H. 
 - 1608: Kepler writes proportio divina in a letter. (D. H. Fowler, A Generalization of the Golden Section, Fibonacci Quarterly 20)
 - 1835: Martin Ohm prints goldener Schnitt. (D. H. Fowler, A Generalization of the Golden Section, Fibonacci Quarterly 20)
 
+## Its place
+
+Form > Golden ratio. Holds: Pentagram, Leaf spirals.
+
 ## Connected to
 
 - [Crystals](crystals.md): In quasicrystals the distances between atoms are tied to the golden ratio, and the pattern never repeats.

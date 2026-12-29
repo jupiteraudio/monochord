@@ -27,6 +27,10 @@ Etymology still to be read.
 
 - first half of the 1st century: Philo of Alexandria writes a long praise of the number seven. (Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi))
 
+## Its place
+
+Number > The number seven.
+
 ## Connected to
 
 - [Crystals](crystals.md): Each planet and each sign of the zodiac has its own stones, but the old lists do not agree. The emerald, for one, goes to Jupiter and also to Venus.

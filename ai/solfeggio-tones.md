@@ -20,6 +20,10 @@ No etymology read yet.
 - 11th century: Do, re, mi: the names of the notes are taken from the lines of a chant. (Ian Le Guillou, Science Feedback, Review of a claim about Solfeggio frequencies)
 - 1970s: Joseph Puleo reads tones out of verse numbers in the Book of Numbers. (Ian Le Guillou, Science Feedback, Review of a claim about Solfeggio frequencies)
 
+## Its place
+
+Sound > Cosmic octave > Solfeggio tones.
+
 ## Connected to
 
 - [Gematria](gematria.md): Six of the tones come from the verse numbers of Numbers 7, reduced to one digit.

@@ -19,6 +19,10 @@ The word orbit still has to be looked up here.
 
 - 2017: Seven planets of the star TRAPPIST-1 are found, close to a chain of small ratios. (M. Gillon and others, Seven temperate terrestrial planets around the nearby ultracool dwarf star TRAPPIST-1)
 
+## Its place
+
+Cosmos > Music of the spheres > Orbits in step.
+
 ## Connected to
 
 - [Cosmic octave](cosmic-octave.md): Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves.
@@ -26,3 +30,4 @@ The word orbit still has to be looked up here.
 - [Resonance](resonance.md): Six planets of TRAPPIST-1 have periods close to 8:5, 5:3, 3:2, 3:2 and 4:3. The last ones are fifths and a fourth.
 - [Pentagram](pentagram.md): In eight years Venus and Earth meet five times and draw a five-petalled figure.
 - [Golden ratio](golden-ratio.md): Venus and Earth are locked in the exact ratio 13 to 8.
+- [Quadrivium](quadrivium.md): In a shorter form: number alone, number in space, number in time, and number in space and time.

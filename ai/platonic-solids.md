@@ -23,6 +23,10 @@ Named after Plato, whose Timaeus matches them to the elements. Etymologies of th
 - c. 360 BCE: Plato pairs four solids with fire, air, water and earth. (Plato, Timaeus 53-56, tr. R. G. Bury (1929))
 - c. 300 BCE: Euclid constructs all five and compares their sides. (Euclid, Elements, Book XIII)
 
+## Its place
+
+Form > Sphere > Platonic solids.
+
 ## Connected to
 
 - [Close packing](close-packing.md): In that stack each ball touches twelve others.

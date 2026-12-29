@@ -27,6 +27,10 @@ The word was made by Hans Jenny, a Swiss doctor, in the 20th century. Source: Wi
 - 1787: Ernst Chladni prints 166 sound figures and founds a science. (American Physical Society, This Month in Physics History: the first experiments that inspired Chladni figures)
 - 1960s: Hans Jenny films powders, pastes and liquids in sound, and names the field. (Wikipedia, Cymatics)
 
+## Its place
+
+Sound > Resonance > Cymatics.
+
 ## Connected to
 
 - [Resonance](resonance.md): Sand on a sounding plate moves to the lines that stay still.

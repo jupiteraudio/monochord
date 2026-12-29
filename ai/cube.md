@@ -24,6 +24,10 @@ The source gives the chain without meanings for the older forms. Source: Wiktion
 - c. 360 BCE: Plato gives the cube to earth. (Plato, Timaeus 53-56, tr. R. G. Bury (1929))
 - c. 300 BCE: Euclid constructs it inside a sphere. (Euclid, Elements, Book XIII)
 
+## Its place
+
+Form > Square > Cube.
+
 ## Connected to
 
 - [Crystals](crystals.md): The regular solids of Plato and the shapes of crystals share a principle: order fixes the form.

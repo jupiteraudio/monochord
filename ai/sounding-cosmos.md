@@ -22,6 +22,10 @@ For the older words, see Music of the spheres.
 - 2003: Sound waves are found in the gas around a black hole. (NASA, Chandra X-ray Observatory, Chandra 'Hears' A Black Hole For The First Time)
 - 14 September 2015: The first gravitational wave is measured. (LIGO Scientific and Virgo Collaborations, Observation of Gravitational Waves from a Binary Black Hole Merger)
 
+## Its place
+
+Cosmos > Music of the spheres > Sounding cosmos.
+
 ## Connected to
 
 - [Resonance](resonance.md): The Sun rings like a bell, in millions of tones at once.

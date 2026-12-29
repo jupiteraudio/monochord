@@ -78,6 +78,10 @@ Six fills the plane. Five does not, and that made it special.
 - 1928: Warren Marrison builds the first quartz clock. (Wikipedia, Crystal oscillator)
 - 1982: Dan Shechtman sees a crystal with a symmetry that was thought impossible. (Wikipedia, Quasicrystal)
 
+## Its place
+
+Matter > Crystals.
+
 ## Connected to
 
 - [Alchemy](alchemy.md): The same three make up the human being. Salt is the body.

@@ -20,6 +20,10 @@ The book calls its writer Didymos Judas Thomas. Etymology still to be read.
 
 - 3rd century: A Greek leaf with sayings of Thomas is copied at Oxyrhynchus in Egypt. (Smithsonian, National Museum of Asian Art, The Earliest Scriptures: Logia Jesou (Gospel of Thomas))
 
+## Its place
+
+Teachings > Western esotericism > Gospel of Thomas.
+
 ## Connected to
 
 - [As above, so below](macrocosm-and-microcosm.md): The Kingdom is within you and outside you.

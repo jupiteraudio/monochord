@@ -18,6 +18,10 @@ Plain English. No older root is claimed here.
 - 1611: Kepler writes that no stack of equal balls is denser than the one now called cubic close packing. (Thomas Hales and others, A formal proof of the Kepler conjecture)
 - 2017: The proof is published, checked by computer step by step. (Thomas Hales and others, A formal proof of the Kepler conjecture)
 
+## Its place
+
+Form > Sphere > Close packing.
+
 ## Connected to
 
 - [Sphere](sphere.md): Equal balls fill at most about 74 percent of space, as in a pile of oranges.

@@ -18,6 +18,10 @@ No etymology read yet.
 
 - 1978: Hans Cousto works out audible tones for the day, the year and the planets. (Gongs Unlimited, The Cosmic Octave: Planets and their spiritual qualities)
 
+## Its place
+
+Sound > Cosmic octave. Holds: Solfeggio tones.
+
 ## Connected to
 
 - [Music of the spheres](music-of-the-spheres.md): A tone doubled or halved stays the same note. So a day, doubled 24 times, is heard as a G at 194.18 Hz.

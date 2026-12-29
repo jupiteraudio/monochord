@@ -23,6 +23,10 @@ Etymology still to be read.
 - 2022: A resonant cavity said to push without fuel shows no thrust in Dresden. (M. Tajmar, O. Neunzig and M. Weikert, High-accuracy thrust measurements of the EMDrive)
 - 2024: The Pentagon's office reports no evidence of technology from beyond the Earth. Some cases stay open. (US Department of Defense, AARO, Consolidated Annual Report on Unidentified Anomalous Phenomena, FY 2024)
 
+## Its place
+
+Matter > Floating bodies > Flying saucers.
+
 ## Connected to
 
 - [Floating bodies](levitation.md): A disc under high voltage loses weight. This is how saucers fly.

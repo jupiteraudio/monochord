@@ -25,6 +25,10 @@ Etymology still to be read.
 - 1988: Benveniste reports in Nature that water can act without the substance. A second test under watch finds nothing. (Wikipedia, Benveniste affair)
 - 2024: An Australian review of 93 studies finds little to no benefit over placebo for most outcomes. (HTAnalysts for NHMRC, Australia, Homeopathy for preventing and treating health conditions: evidence evaluation)
 
+## Its place
+
+Matter > Homeopathy.
+
 ## Connected to
 
 - [As above, so below](macrocosm-and-microcosm.md): Like is healed by like: a remedy is chosen by the signs it causes in the healthy.
