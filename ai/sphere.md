@@ -29,6 +29,7 @@ Origin unknown before Greek: no certain relatives outside it. The root stops her
 
 ## Connected to
 
+- [Close packing](close-packing.md): Equal balls fill at most about 74 percent of space, as in a pile of oranges.
 - [Cube](cube.md): The cube can be constructed inside a sphere.
 - [As above, so below](macrocosm-and-microcosm.md): The human being is the third living being, made in the image of the cosmos, which is made in the image of God.
 - [Music of the spheres](music-of-the-spheres.md): The heavens really sound as they turn.

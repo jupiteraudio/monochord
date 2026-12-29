@@ -31,6 +31,7 @@ No etymology read yet.
 
 - [Alchemy](alchemy.md): The same three make up the human being. Salt is the body.
 - [Cosmic octave](cosmic-octave.md): The year, doubled 32 times, is a C sharp at 136.10 Hz.
+- [Golden ratio](golden-ratio.md): The ideal human face and body are built on the golden ratio.
 - [Gospel of Thomas](gospel-of-thomas.md): The Kingdom is within you and outside you.
 - [Homeopathy](homeopathy.md): Like is healed by like: a remedy is chosen by the signs it causes in the healthy.
 - [Floating bodies](levitation.md): Whoever holds the mind on the bond of body and space, or on the lightness of cotton, passes through space.

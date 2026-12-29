@@ -36,4 +36,5 @@ Whether Latin circus comes from Greek kirkos or is only related to it is left op
 - [Resonance](resonance.md): Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this.
 - [Cymatics](cymatics.md): The shape of the plate decides which figures can appear. The tone only picks one of them.
 - [Flower of life](flower-of-life.md): The pattern is built from circles whose radius equals the distance between their centres.
+- [Leaf spirals](leaf-spirals.md): New leaves often stand about 137.5 degrees from the last one: the circle cut in the golden ratio.
 - [Music of the spheres](music-of-the-spheres.md): On each of eight circles a Siren sings one note, and the eight make one harmony.

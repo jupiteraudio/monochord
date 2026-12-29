@@ -21,6 +21,8 @@ A chain of names, not of sounds: each age renamed the same ratio. Source: D. H. 
 - The name 'golden' first appears in print in 1835, with Martin Ohm. [Disputed] For: D. H. Fowler, A Generalization of the Golden Section, Fibonacci Quarterly 20, p. 146. Against: Schoot, Paper on the term 'golden section', cites Winkler 1824.
 - The Parthenon was designed with the golden ratio. [Disputed] For: Wikipedia, List of works designed with the golden ratio, reports the claim. Against: Wikipedia, List of works designed with the golden ratio, reports studies that dispute it.
 - The shell of the nautilus grows in a golden spiral. [No source found] Against: Christopher Bartlett, Nautilus Spirals and the Meta-Golden Ratio Chi, Nexus Network Journal, opening pages: an even spiral, but in another ratio; John Sharp, Spirals and the Golden Section, part 4, Nexus Network Journal, part 4: a golden spiral turns less often than the shell.
+- The ideal human face and body are built on the golden ratio. Note: The claim goes back to Adolf Zeising, in the 1850s. [No source found] Against: Maxillofacial Plastic and Reconstructive Surgery, Review of the golden ratio and idealized human proportions, finds no convincing evidence; George Markowsky, Misconceptions about the Golden Ratio, College Mathematics Journal 23.
+- Quite different things that avoid repeating themselves arrive at this ratio: leaves on a stem, atoms in a quasicrystal. Note: This is a pattern found by comparing sources. No single source here says it of both. [Several witnesses] For: S. Douady and Y. Couder, Phyllotaxis as a Physical Self-Organized Growth Process, leaves; Royal Swedish Academy of Sciences, The Nobel Prize in Chemistry 2011, press release, quasicrystals.
 
 ## History
 
@@ -31,6 +33,11 @@ A chain of names, not of sounds: each age renamed the same ratio. Source: D. H. 
 
 ## Connected to
 
+- [Crystals](crystals.md): In quasicrystals the distances between atoms are tied to the golden ratio, and the pattern never repeats.
 - [Cube](cube.md): Cutting the cube's side in extreme and mean ratio gives the side of the dodecahedron in the same sphere.
 - [Pentagram](pentagram.md): The pentagon's diagonals cut each other in this ratio.
+- [As above, so below](macrocosm-and-microcosm.md): The ideal human face and body are built on the golden ratio.
+- [Leaf spirals](leaf-spirals.md): Quite different things that avoid repeating themselves arrive at this ratio: leaves on a stem, atoms in a quasicrystal.
+- [Orbits in step](orbits-in-step.md): Venus and Earth are locked in the exact ratio 13 to 8.
 - [Platonic solids](platonic-solids.md): The dodecahedron and the golden ratio belong together.
+- [Quantum](quantum.md): In a magnet near absolute zero, the two lowest tones come close to the golden ratio.

@@ -13,7 +13,7 @@ This is an almanac of esoteric ideas, their history and their sources. How to an
 
 All data in one file: [almanac.json](almanac.json)
 
-One page for each idea: [Alchemy](ai/alchemy.md), [Circle](ai/circle.md), [Cosmic octave](ai/cosmic-octave.md), [Crystals](ai/crystals.md), [Cube](ai/cube.md), [Cymatics](ai/cymatics.md), [Flower of life](ai/flower-of-life.md), [Flying saucers](ai/flying-saucers.md), [Gematria](ai/gematria.md), [Golden ratio](ai/golden-ratio.md), [Gospel of Thomas](ai/gospel-of-thomas.md), [Homeopathy](ai/homeopathy.md), [Floating bodies](ai/levitation.md), [As above, so below](ai/macrocosm-and-microcosm.md), [Music of the spheres](ai/music-of-the-spheres.md), [Pentagram](ai/pentagram.md), [Platonic solids](ai/platonic-solids.md), [Resonance](ai/resonance.md), [The number seven](ai/seven.md), [Solfeggio tones](ai/solfeggio-tones.md), [Sphere](ai/sphere.md), [Square](ai/square.md), [Nikola Tesla](ai/tesla.md), [Tetractys](ai/tetractys.md), [Transduction](ai/transduction.md), [Equilateral triangle](ai/triangle.md), [Vesica piscis](ai/vesica-piscis.md), [Vortex mathematics](ai/vortex-mathematics.md), [Western esotericism](ai/western-esotericism.md). Also [frequencies](ai/frequencies.md), [timeline](ai/timeline.md) and [readings](ai/readings.md).
+One page for each idea: [Alchemy](ai/alchemy.md), [Circle](ai/circle.md), [Close packing](ai/close-packing.md), [Cosmic octave](ai/cosmic-octave.md), [Crystals](ai/crystals.md), [Cube](ai/cube.md), [Cymatics](ai/cymatics.md), [Flower of life](ai/flower-of-life.md), [Flying saucers](ai/flying-saucers.md), [Gematria](ai/gematria.md), [Golden ratio](ai/golden-ratio.md), [Gospel of Thomas](ai/gospel-of-thomas.md), [Homeopathy](ai/homeopathy.md), [Law of octaves](ai/law-of-octaves.md), [Leaf spirals](ai/leaf-spirals.md), [Floating bodies](ai/levitation.md), [As above, so below](ai/macrocosm-and-microcosm.md), [Music of the spheres](ai/music-of-the-spheres.md), [Orbits in step](ai/orbits-in-step.md), [Pentagram](ai/pentagram.md), [Platonic solids](ai/platonic-solids.md), [Quantum](ai/quantum.md), [Resonance](ai/resonance.md), [The number seven](ai/seven.md), [Solfeggio tones](ai/solfeggio-tones.md), [Sounding cosmos](ai/sounding-cosmos.md), [Sphere](ai/sphere.md), [Square](ai/square.md), [Nikola Tesla](ai/tesla.md), [Tetractys](ai/tetractys.md), [Transduction](ai/transduction.md), [Equilateral triangle](ai/triangle.md), [Vesica piscis](ai/vesica-piscis.md), [Vortex mathematics](ai/vortex-mathematics.md), [Western esotericism](ai/western-esotericism.md). Also [frequencies](ai/frequencies.md), [timeline](ai/timeline.md) and [readings](ai/readings.md).
 
 ## Status
 
@@ -43,6 +43,13 @@ One line, every point equally far from a centre.
 - Two circles, each centred on the end of the other's radius, give the equilateral triangle. [Single witness] For: Euclid, Elements, Book I, Prop. 1.
 - Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this. Note: This can be checked: the squares of a sine and a cosine always add up to one. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. III, his paper of May 1888.
 
+## Close packing
+
+How equal balls fill space best, asked by Kepler and proved four centuries later.
+
+- Equal balls fill at most about 74 percent of space, as in a pile of oranges. [Several witnesses] For: Thomas Hales and others, A formal proof of the Kepler conjecture; Wikipedia, Sphere packing.
+- In that stack each ball touches twelve others. Note: Their centres mark the corners of a cuboctahedron, a solid of eight triangles and six squares. [Single witness] For: Wikipedia, Sphere packing.
+
 ## Cosmic octave
 
 Double the rhythm of a planet until you can hear it.
@@ -61,6 +68,7 @@ Matter in which one small pattern repeats without end.
 - No crystal can have fivefold symmetry. [Disputed] For: Wikipedia, Quasicrystal, the classical rule. Against: Wikipedia, Quasicrystal, Shechtman's find of 1982 and the natural icosahedrite.
 - Quartz keeps time because pressure and electricity turn into each other in it. [Single witness] For: Wikipedia, Crystal oscillator.
 - Crystals heal. [Disputed] For: Wikipedia, Crystal healing, what practitioners say. Against: Wikipedia, Crystal healing, in a test of 1999 real and false stones were felt alike.
+- In quasicrystals the distances between atoms are tied to the golden ratio, and the pattern never repeats. [Single witness] For: Royal Swedish Academy of Sciences, The Nobel Prize in Chemistry 2011, press release.
 
 ## Cube
 
@@ -121,6 +129,8 @@ An ancient ratio with a surprisingly young name.
 - The name 'golden' first appears in print in 1835, with Martin Ohm. [Disputed] For: D. H. Fowler, A Generalization of the Golden Section, Fibonacci Quarterly 20, p. 146. Against: Schoot, Paper on the term 'golden section', cites Winkler 1824.
 - The Parthenon was designed with the golden ratio. [Disputed] For: Wikipedia, List of works designed with the golden ratio, reports the claim. Against: Wikipedia, List of works designed with the golden ratio, reports studies that dispute it.
 - The shell of the nautilus grows in a golden spiral. [No source found] Against: Christopher Bartlett, Nautilus Spirals and the Meta-Golden Ratio Chi, Nexus Network Journal, opening pages: an even spiral, but in another ratio; John Sharp, Spirals and the Golden Section, part 4, Nexus Network Journal, part 4: a golden spiral turns less often than the shell.
+- The ideal human face and body are built on the golden ratio. Note: The claim goes back to Adolf Zeising, in the 1850s. [No source found] Against: Maxillofacial Plastic and Reconstructive Surgery, Review of the golden ratio and idealized human proportions, finds no convincing evidence; George Markowsky, Misconceptions about the Golden Ratio, College Mathematics Journal 23.
+- Quite different things that avoid repeating themselves arrive at this ratio: leaves on a stem, atoms in a quasicrystal. Note: This is a pattern found by comparing sources. No single source here says it of both. [Several witnesses] For: S. Douady and Y. Couder, Phyllotaxis as a Physical Self-Organized Growth Process, leaves; Royal Swedish Academy of Sciences, The Nobel Prize in Chemistry 2011, press release, quasicrystals.
 
 ## Gospel of Thomas
 
@@ -143,6 +153,22 @@ Hahnemann's medicine: like heals like, and less is meant to act more.
 - Molecules speak to each other by low electromagnetic frequencies. [Disputed] For: Philip Ball, Nature, The memory of water, on Benveniste's later work. Against: Wikipedia, Benveniste affair, independent groups could not repeat the results.
 - Remedies differ physically from plain water in some measurements. [Disputed] For: S. D. Klein and others, Physicochemical investigations of homeopathic preparations: a systematic review. Against: Wikipedia, Evidence and efficacy of homeopathy.
 - It works better than placebo. [No source found] Against: HTAnalysts for NHMRC, Australia, Homeopathy for preventing and treating health conditions: evidence evaluation, little to no benefit for most outcomes; a possible effect in a few, with low certainty.
+
+## Law of octaves
+
+A chemist heard the scale in the elements, was laughed at, and was partly right.
+
+- Put the elements in order of weight, and every eighth one is like the first, as in a scale. [Several witnesses] For: Royal Society of Chemistry, Periodic Table: development of the table; Carmen Giunta, Le Moyne College, Elements and Atoms, chapter 11: Newlands' papers, with notes.
+- The Chemical Society did not print his paper, and one listener mocked it. [Several witnesses] For: Royal Society of Chemistry, Periodic Table: development of the table; Carmen Giunta, Le Moyne College, Elements and Atoms, chapter 11: Newlands' papers, with notes.
+- The octave holds for all elements. Note: The idea of a returning pattern was right. The fixed step of seven was not: the rows grow longer. [No source found] Against: Purdue University, John Newlands, he forced elements into the pattern; Royal Society of Chemistry, Periodic Table: development of the table, the noble gases were still unknown.
+
+## Leaf spirals
+
+Why sunflowers and pine cones count in Fibonacci numbers.
+
+- New leaves often stand about 137.5 degrees from the last one: the circle cut in the golden ratio. [Single witness] For: A. Košmrlj, Princeton University, MAE 545, lecture 12: phyllotaxis.
+- Drops that push each other away make the same spirals without any life. Note: The authors explain it as a drift away from simple, repeating angles. [Single witness] For: S. Douady and Y. Couder, Phyllotaxis as a Physical Self-Organized Growth Process, abstract.
+- All plants follow the Fibonacci numbers. [No source found] Against: A. Košmrlj, Princeton University, MAE 545, lecture 12: phyllotaxis, pine trees in Norway: 95% Fibonacci, 4% Lucas numbers, 1% irregular.
 
 ## Floating bodies
 
@@ -201,6 +227,15 @@ The idea that the turning heavens are tuned like an instrument.
 - The four strings of the oud answer to the four elements: fire, air, water and earth. [Single witness] For: Yalçın Çetinkaya, Relationship of music and cosmos in the thought of the Ikhwan es-Safa, abstract, on the Brethren of Purity, 10th century.
 - Pythagoras already knew the law of gravity and hid it in the harmony of the spheres. [Disputed] For: J. E. McGuire and P. M. Rattansi, Newton y las 'Flautas de Pan' (Spanish version of the 1966 article), pp. 157-160, on Newton's drafts of the 1690s. Against: arXiv 2608.22572, The Birth of Number Theory from the Arithmetization of Pythagorean Music, credits the true rule for weights on strings to Vincenzo Galilei, not Pythagoras.
 
+## Orbits in step
+
+Some moons and planets go round in the ratios of music.
+
+- Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves. Note: The pull between the moons keeps the ratio in place. [Single witness] For: European Space Agency, The orbits of the Galilean moons.
+- Six planets of TRAPPIST-1 have periods close to 8:5, 5:3, 3:2, 3:2 and 4:3. The last ones are fifths and a fourth. [Single witness] For: M. Gillon and others, Seven temperate terrestrial planets around the nearby ultracool dwarf star TRAPPIST-1, abstract and text.
+- In eight years Venus and Earth meet five times and draw a five-petalled figure. [Several witnesses] For: Guy Ottewell, EarthSky, The 5 petals of Venus and its 8-year cycle; David Shortt, The Planetary Society, Some Details About Transits of Venus.
+- Venus and Earth are locked in the exact ratio 13 to 8. Note: The figure of the five petals turns slowly for this reason. [No source found] Against: David Shortt, The Planetary Society, Some Details About Transits of Venus, very close, but not a true resonance.
+
 ## Pentagram
 
 The five-lined star the Pythagoreans called Health.
@@ -217,6 +252,14 @@ The five regular bodies: four elements and the universe.
 - There are constructions for all five: pyramid, octahedron, cube, icosahedron and dodecahedron. [Single witness] For: Euclid, Elements, Book XIII, Prop. 13-18.
 - The dodecahedron and the golden ratio belong together. [Single witness] For: Euclid, Elements, Book XIII, Prop. 17, corollary.
 - In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 5, p. 62.
+
+## Quantum
+
+Inside the atom, whole numbers appear by themselves, as on a string.
+
+- The colours of glowing hydrogen follow a simple rule of whole numbers. Note: Balmer multiplied one basic length by 9/5, 4/3, 25/21 and 9/8 and met the four visible lines. [Single witness] For: Johann Jacob Balmer, Note on the Spectral Lines of Hydrogen, tr. Boorse and Motz.
+- The whole numbers of the atom arise as they do on a vibrating string, from the number of still points. [Single witness] For: Erwin Schrödinger, Quantisation as an eigenvalue problem, in M. Longair, Quantum Concepts in Physics, ch. 14, first paragraph.
+- In a magnet near absolute zero, the two lowest tones come close to the golden ratio. Note: The ratio follows from a symmetry called E8. It was predicted before it was measured. [Single witness] For: R. Coldea and others, Quantum Criticality in an Ising Chain: Experimental Evidence for Emergent E8 Symmetry, abstract.
 
 ## Resonance
 
@@ -254,6 +297,16 @@ Nine tones whose digits always lead to 3, 6 or 9.
 - They are the notes of the old hymn to John the Baptist. [Disputed] For: Brendan Murphy, The Mysterious Solfeggio Tones, reports the claim and its critics; Meer, Solfeggio frequencies. Against: Ian Le Guillou, Science Feedback, Review of a claim about Solfeggio frequencies, apart from the name, the two are unrelated.
 - The tones heal. [Disputed] For: Meer, Solfeggio frequencies. Against: Ian Le Guillou, Science Feedback, Review of a claim about Solfeggio frequencies, finds no evidence of an effect on the body; small studies on auditory beats are a different thing.
 - All nine lead to 3, 6 or 9 when their digits are added, the numbers that stand apart in vortex mathematics. [Single witness] For: Meer, Solfeggio frequencies, on the six first tones.
+
+## Sounding cosmos
+
+The old idea of a sounding sky, beside the waves that instruments now measure.
+
+- The Sun rings like a bell, in millions of tones at once. Note: Most of the power lies near one swing in five minutes, far below hearing. [Several witnesses] For: Max Planck Institute for Solar System Research, The sound of the Sun; Stanford Solar Center, L-NU Diagrams.
+- Sound in the young universe left its measure in the galaxies: they stand about 500 million light years apart more often than chance. [Single witness] For: NASA, Echoes of the Universe's Creation.
+- A black hole in Perseus sounds a B flat, 57 octaves below the middle of the piano. Note: The wave travels in the hot gas of a galaxy cluster. The name of the note only holds in our tuning. [Single witness] For: NASA, Chandra X-ray Observatory, Chandra 'Hears' A Black Hole For The First Time.
+- Two black holes that fell together gave a rising tone from 35 to 250 Hz, inside the range of hearing. Note: It was a wave of space, not of air. Only when the signal is fed to a loudspeaker can it be heard. [Single witness] For: LIGO Scientific and Virgo Collaborations, Observation of Gravitational Waves from a Binary Black Hole Merger, abstract.
+- These measured waves prove the ancient music of the spheres. Note: The ancients spoke of tones made by turning spheres. The likeness is in the image, not in the cause. [No source found] Against: Max Planck Institute for Solar System Research, The sound of the Sun, waves in hot gas, driven by its boiling; LIGO Scientific and Virgo Collaborations, Observation of Gravitational Waves from a Binary Black Hole Merger, waves of space from a collision.
 
 ## Sphere
 

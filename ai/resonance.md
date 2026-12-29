@@ -35,6 +35,9 @@ Etymology still to be read.
 - [Gospel of Thomas](gospel-of-thomas.md): The sign of the Father in you is movement and rest.
 - [Homeopathy](homeopathy.md): Water keeps an imprint of what was in it.
 - [Floating bodies](levitation.md): Strong sound pushes. In a standing wave it holds small things at the quiet points.
+- [Orbits in step](orbits-in-step.md): Six planets of TRAPPIST-1 have periods close to 8:5, 5:3, 3:2, 3:2 and 4:3. The last ones are fifths and a fourth.
+- [Quantum](quantum.md): The whole numbers of the atom arise as they do on a vibrating string, from the number of still points.
 - [Nikola Tesla](tesla.md): Every body has a rhythm of its own and answers most to that one.
 - [As above, so below](macrocosm-and-microcosm.md): The heartbeat is the measure for breathing: six beats in, three held, six out, three empty.
 - [Transduction](transduction.md): In a tuned cavity sound grows strong enough to hold a small object in the air.
+- [Sounding cosmos](sounding-cosmos.md): The Sun rings like a bell, in millions of tones at once.
