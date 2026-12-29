@@ -1,0 +1,233 @@
+{
+  "id": "beyond-twelve",
+  "name": "Numbers beyond twelve",
+  "also": [
+    "13",
+    "20",
+    "22",
+    "24",
+    "28",
+    "30",
+    "32",
+    "36",
+    "40",
+    "60",
+    "72",
+    "108",
+    "260",
+    "360",
+    "365"
+  ],
+  "numbers": [
+    13,
+    18,
+    20,
+    24,
+    32,
+    36,
+    40,
+    60,
+    72,
+    108,
+    260,
+    360,
+    365
+  ],
+  "summary": "From thirteen to 365: calendars, letters, names and beads.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": 100,
+      "when": "about AD 100",
+      "text": "Plutarch says that the Pythagoreans swear by 36 and call it the world.",
+      "source": "hall-secret",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "13: with twenty day names it makes the sacred count of the Maya, 260 days.",
+      "sources": [
+        {
+          "id": "nmai-maya",
+          "at": ""
+        }
+      ],
+      "links": [
+        "counting-systems"
+      ],
+      "against": [],
+      "note": "13 x 20 = 260. The two have no common part, so every pair comes once."
+    },
+    {
+      "text": "22: the letters of the Hebrew alphabet, from which everything made and still to be made was formed.",
+      "sources": [
+        {
+          "id": "yetzirah",
+          "at": "ch. II"
+        },
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 352-353, his version",
+          "witness": "yetzirah"
+        }
+      ],
+      "links": [
+        "gematria"
+      ],
+      "against": []
+    },
+    {
+      "text": "32: ten Sefirot and twenty-two letters are the thirty-two paths of wisdom.",
+      "sources": [
+        {
+          "id": "yetzirah",
+          "at": "ch. I"
+        },
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 350 and 379, his version",
+          "witness": "yetzirah"
+        }
+      ],
+      "links": [
+        "ten",
+        "gematria"
+      ],
+      "against": [],
+      "note": "10 + 22 = 32."
+    },
+    {
+      "text": "36: the first four odd and the first four even numbers together. The Pythagoreans swore by it and called it the world.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 201, quoting Plutarch, and 211",
+          "witness": "plutarch"
+        }
+      ],
+      "links": [
+        "tetractys"
+      ],
+      "against": [],
+      "note": "1 + 3 + 5 + 7 = 16, 2 + 4 + 6 + 8 = 20. It is also 1 to 8 added up, and 6 x 6."
+    },
+    {
+      "text": "40: Moses stayed forty days on the mountain, three times over: for the law, its soul and the soul of its soul.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 346"
+        }
+      ],
+      "links": [
+        "three",
+        "gematria"
+      ],
+      "against": []
+    },
+    {
+      "text": "60: the Babylonians counted in sixties, and hours and minutes still do.",
+      "sources": [
+        {
+          "id": "mactutor-babylon",
+          "at": ""
+        }
+      ],
+      "links": [
+        "counting-systems"
+      ],
+      "against": [],
+      "note": "Sixty can be divided by 2, 3, 4, 5, 6, 10, 12, 15, 20 and 30."
+    },
+    {
+      "text": "72: the sacred names of God, one for every five degrees of the sky.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 157 and 348"
+        }
+      ],
+      "links": [
+        "gematria",
+        "five"
+      ],
+      "against": [],
+      "note": "72 x 5 = 360."
+    },
+    {
+      "text": "72: in as many years the spring point moves one degree through the zodiac.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 134"
+        }
+      ],
+      "links": [
+        "music-of-the-spheres"
+      ],
+      "against": [],
+      "note": "72 x 360 = 25,920 years. The measured value is about 71.6 years for a degree."
+    },
+    {
+      "text": "108: the beads of the mala, one for each delusion of the human mind.",
+      "sources": [
+        {
+          "id": "tricycle-mala",
+          "at": ""
+        }
+      ],
+      "links": [
+        "numbers"
+      ],
+      "against": [],
+      "note": "The Buddhist reading."
+    },
+    {
+      "text": "108: twelve parts of the sky times nine planets. So the number stands for the universe.",
+      "sources": [
+        {
+          "id": "guardian-tt-mala",
+          "at": ""
+        }
+      ],
+      "links": [
+        "twelve",
+        "nine"
+      ],
+      "against": [],
+      "note": "The Hindu reading, one of several. 12 x 9 = 108."
+    },
+    {
+      "text": "360: the degrees of the circle come from Babylonian astronomy.",
+      "sources": [
+        {
+          "id": "historytoday-360",
+          "at": ""
+        }
+      ],
+      "links": [
+        "circle",
+        "counting-systems"
+      ],
+      "against": [],
+      "note": "The article adds that it does not simply follow from counting in sixties."
+    },
+    {
+      "text": "365: the letters of Abraxas add up to the days of the year.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 202"
+        }
+      ],
+      "links": [
+        "gematria"
+      ],
+      "against": [],
+      "note": "1 + 2 + 100 + 1 + 60 + 1 + 200 = 365."
+    }
+  ]
+}

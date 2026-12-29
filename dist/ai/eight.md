@@ -1,0 +1,63 @@
+# The number eight
+
+The first cube, and the step beyond the seven planets.
+
+Also called: 8, ogdoad, octad, octave. Numbers: 8.
+
+## The word
+
+Etymology still to be read.
+
+## 8 in each system
+
+- Pythagorean: Law, counsel, love (Manly P. Hall, The Secret Teachings of All Ages, pdf p. 209-214)
+- Agrippa: Justice and fullness (Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IV-XIIII)
+- Squares of the planets: Mercury, sum 260 (Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XXII)
+- Modern numerology: Saturn, contraction (Sepharial (Walter Gorn Old), The Kabala of Numbers, table of planets and colours)
+- Sefer Yetzirah: West (Manly P. Hall, The Secret Teachings of All Ages, pdf p. 350-353, his version)
+- The Great Plan: Signs of the weather (Book of Documents, tr. J. Legge (1879), The Great Plan, the nine divisions)
+- Book of Changes: Eight trigrams (Book of Changes, tr. J. Legge (1882), Yi King, the Great Appendix, section I, 70)
+- Vortex mathematics: In the circuit of six (Rodin Aerodynamics, Vortex Based Mathematics, the number map)
+
+## By arithmetic alone
+
+- It can be divided by 1, 2, 4, 8.
+- Its smaller parts add up to 7, less than itself. The old word is deficient.
+- A cube: 2 times 2 times 2.
+- The numbers from 1 to 8 add up to 36.
+- A circle in 8 equal parts: 45 degrees each.
+- Written: Hebrew letters ח; Greek letters ηʹ; Roman VIII; In twos 1000; In twelves 8; In twenties 8; In sixties 8.
+- One part in 8 of a string sounds the same note as the open string, 3 octaves higher.
+
+## What the sources say
+
+- Eight is justice, because it can be halved again and again into equal parts down to one. Note: 8 = 4 + 4, 4 = 2 + 2, 2 = 1 + 1. Agrippa gives it to justice, Hall lists law, counsel and love. [Several witnesses] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XI; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 213.
+- Eight is the first cube. Note: 2 x 2 x 2 = 8, and a cube has eight corners. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 213.
+- Above the seven planets lies an eighth nature. The soul lays down one fault at each sphere and enters it free, singing. [Single witness] For: Corpus Hermeticum, Books I and XIII (Italian edition), I, 25-26.
+- The path that ends suffering has eight parts. [Single witness] For: Pali canon, tr. T. W. Rhys Davids (1881), Dhamma-kakka-ppavattana Sutta, the first sermon.
+- Four symbols produced eight trigrams, and from them come 64 hexagrams. Note: 8 x 8 = 64. [Single witness] For: Book of Changes, tr. J. Legge (1882), Yi King, the Great Appendix, section I, 70.
+- Eight is the day after the week: circumcision on the eighth day, David the eighth son. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XI.
+- Orpheus swore by eight gods. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XI.
+- As in a scale, the eighth is the first again. Newlands saw it in the elements. Note: A scale has seven different notes. The octave counts both ends. [Single witness] For: Royal Society of Chemistry, Periodic Table: development of the table.
+
+## History
+
+- about 3rd to 2nd century BCE: The eight trigrams are explained as the third doubling of one. (Book of Changes, tr. J. Legge (1882), Yi King, the Great Appendix)
+
+## Its place
+
+Number > Numbers and their meanings > The number eight.
+
+## Connected to
+
+- [Ways of counting](counting-systems.md): The Book of Changes is built by doubling: 1, 2, 4, 8, and on to 64.
+- [The number four](four.md): Eight is justice, because it can be halved again and again into equal parts down to one.
+- [Cube](cube.md): Eight is the first cube.
+- [The number seven](seven.md): Above the seven planets lies an eighth nature. The soul lays down one fault at each sphere and enters it free, singing.
+- [Music of the spheres](music-of-the-spheres.md): Above the seven planets lies an eighth nature. The soul lays down one fault at each sphere and enters it free, singing.
+- [The number two](two.md): Four symbols produced eight trigrams, and from them come 64 hexagrams.
+- [Western esotericism](western-esotericism.md): Orpheus swore by eight gods.
+- [Law of octaves](law-of-octaves.md): As in a scale, the eighth is the first again. Newlands saw it in the elements.
+- [Cosmic octave](cosmic-octave.md): As in a scale, the eighth is the first again. Newlands saw it in the elements.
+- [Numbers and their meanings](numbers.md): Each number has a planet, and all schools agree on which.
+- [The number three](three.md): Three is justice, because it stands in the middle between doing wrong and suffering it.

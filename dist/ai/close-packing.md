@@ -27,3 +27,5 @@ Form > Sphere > Close packing.
 - [Sphere](sphere.md): Equal balls fill at most about 74 percent of space, as in a pile of oranges.
 - [Crystals](crystals.md): Equal balls fill at most about 74 percent of space, as in a pile of oranges.
 - [Platonic solids](platonic-solids.md): In that stack each ball touches twelve others.
+- [The number six](six.md): Small balls lie closest in sixes, six around one. Snow and honeycomb follow.
+- [The number twelve](twelve.md): Twelve equal balls fit around one, each touching it.

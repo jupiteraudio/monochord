@@ -1,0 +1,125 @@
+{
+  "id": "counting-systems",
+  "name": "Ways of counting",
+  "also": [
+    "base",
+    "decimal",
+    "duodecimal",
+    "vigesimal",
+    "sexagesimal",
+    "binary",
+    "numerals"
+  ],
+  "numbers": [
+    2,
+    5,
+    10,
+    12,
+    20,
+    60
+  ],
+  "summary": "Tens, twelves, twenties, sixties. The base a people counts in shapes what its numbers seem to say.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": -2000,
+      "when": "around 2000 BCE",
+      "text": "Scribes in Mesopotamia write numbers in places of sixty.",
+      "source": "mactutor-babylon",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "The Babylonians counted in sixties. They had only two signs, one for a unit and one for ten.",
+      "sources": [
+        {
+          "id": "mactutor-babylon",
+          "at": ""
+        }
+      ],
+      "links": [
+        "ten",
+        "beyond-twelve"
+      ],
+      "against": [],
+      "note": "Why sixty is not known. One proposal: it lets weights and measures be cut in thirds."
+    },
+    {
+      "text": "The Maya counted in twenties, on fingers and toes. Five has a sign of its own.",
+      "sources": [
+        {
+          "id": "mactutor-maya",
+          "at": ""
+        }
+      ],
+      "links": [
+        "five",
+        "ten"
+      ],
+      "against": []
+    },
+    {
+      "text": "The Book of Changes is built by doubling: 1, 2, 4, 8, and on to 64.",
+      "sources": [
+        {
+          "id": "yi-appendix",
+          "at": "section I, 70"
+        }
+      ],
+      "links": [
+        "two",
+        "eight"
+      ],
+      "against": []
+    },
+    {
+      "text": "Ifá, the oracle of the Yoruba, has 256 parts.",
+      "sources": [
+        {
+          "id": "unesco-ifa",
+          "at": ""
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "note": "256 is 2 doubled eight times, or 16 x 16."
+    },
+    {
+      "text": "Hebrew and Greek had no separate digits. Letters were numbers, so every word had a sum.",
+      "sources": [
+        {
+          "id": "wiki-gematria",
+          "at": ""
+        },
+        {
+          "id": "wiki-isopsephy",
+          "at": ""
+        }
+      ],
+      "links": [
+        "gematria"
+      ],
+      "against": []
+    },
+    {
+      "text": "A digit sum belongs to counting in tens. Count in twelves, and the same number leads to another digit.",
+      "sources": [
+        {
+          "id": "wiki-digital-root",
+          "at": ""
+        }
+      ],
+      "links": [
+        "vortex-mathematics",
+        "nine"
+      ],
+      "against": [],
+      "note": "666 leads to 9 in tens. In twelves it is written 4, 7, 6 and leads to 6. Try it in the decoder."
+    }
+  ]
+}

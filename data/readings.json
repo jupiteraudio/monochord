@@ -6812,6 +6812,48 @@
       "read": "whole",
       "note": "Reads the Great Pyramid, Solomon's temple and Genesis as one book of measures. It rests on a value for pi that is wrong from the sixth decimal on, so its fine matches prove little. The history of the numbers is the useful part.",
       "pages": 420
+    },
+    {
+      "title": "Three Books of Occult Philosophy, book II: Celestial Magic",
+      "author": "Heinrich Cornelius Agrippa",
+      "when": "1533, English of 1651",
+      "theme": "Magic and astrology",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "numbers",
+        "planetary-squares",
+        "twelve"
+      ],
+      "url": "https://www.esotericarchives.com/agrippa/op2.htm",
+      "read": "part",
+      "note": "Chapters III-XIIII on the numbers and XXII on the squares, through a reading tool. Still to read: chapter XV on the numbers above twelve, and the rest word for word."
+    },
+    {
+      "title": "Numbers: Their Occult Power and Mystic Virtues",
+      "author": "W. Wynn Westcott",
+      "when": "1890, third edition 1911",
+      "theme": "Number and geometry",
+      "kind": "Original text",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "numbers",
+        "eleven",
+        "beyond-twelve"
+      ],
+      "url": "https://archive.org/details/numberstheiroccu1911west",
+      "read": "no",
+      "note": "One chapter for each number to thirteen, then higher ones. Hall leans on it."
     }
   ]
 }

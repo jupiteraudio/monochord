@@ -31,6 +31,7 @@ Form > Golden ratio > Pentagram.
 ## Connected to
 
 - [Crystals](crystals.md): No crystal can have fivefold symmetry.
+- [The number five](five.md): Wood overcomes earth, earth water, water fire, fire metal, and metal wood.
 - [Golden ratio](golden-ratio.md): The pentagon's diagonals cut each other in this ratio.
 - [Orbits in step](orbits-in-step.md): In eight years Venus and Earth meet five times and draw a five-petalled figure.
 - [Western esotericism](western-esotericism.md): Lucian, who reports the pentagram as a Pythagorean password, is also the first author known to use the word 'esoteric'.

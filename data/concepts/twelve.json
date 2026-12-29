@@ -1,0 +1,127 @@
+{
+  "id": "twelve",
+  "name": "The number twelve",
+  "also": [
+    "12",
+    "dodecad",
+    "dozen",
+    "duodecimal"
+  ],
+  "numbers": [
+    12
+  ],
+  "summary": "The circle of the year: months, signs, tribes and hours.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": 1533,
+      "when": "1533",
+      "text": "Agrippa gives twelve a double table, one of the Bible and one of Orpheus.",
+      "source": "agrippa-2",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Twelve is the measure of the sky: twelve signs, twelve months, and twelve years for one round of Jupiter.",
+      "sources": [
+        {
+          "id": "agrippa-2",
+          "at": "ch. XIIII"
+        }
+      ],
+      "links": [
+        "orbits-in-step",
+        "music-of-the-spheres"
+      ],
+      "against": [],
+      "note": "Jupiter needs 11.86 years."
+    },
+    {
+      "text": "Twelve tribes, twelve prophets, twelve apostles: one twelvefold God shows himself in twelve ways.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 419"
+        }
+      ],
+      "links": [
+        "western-esotericism"
+      ],
+      "against": []
+    },
+    {
+      "text": "Twelve jewels on the breast of the high priest stand for the twelve signs.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 419"
+        }
+      ],
+      "links": [
+        "crystals"
+      ],
+      "against": []
+    },
+    {
+      "text": "Twelve simple letters made the signs, the months and the limbs of the body.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 356-357, his version",
+          "witness": "yetzirah"
+        },
+        {
+          "id": "agrippa-1",
+          "at": "ch. LXXIV"
+        }
+      ],
+      "links": [
+        "gematria",
+        "macrocosm-and-microcosm"
+      ],
+      "against": []
+    },
+    {
+      "text": "The Sun has six gates in the east and six in the west, and goes through them in the course of the year.",
+      "sources": [
+        {
+          "id": "enoch-luminaries",
+          "at": "ch. 72, v. 2-6"
+        }
+      ],
+      "links": [
+        "seven"
+      ],
+      "against": []
+    },
+    {
+      "text": "Twelve torments of matter leave the soul when ten powers come.",
+      "sources": [
+        {
+          "id": "hermetica-it",
+          "at": "XIII, 7-10"
+        }
+      ],
+      "links": [
+        "ten"
+      ],
+      "against": []
+    },
+    {
+      "text": "Twelve equal balls fit around one, each touching it.",
+      "sources": [
+        {
+          "id": "wiki-packing",
+          "at": ""
+        }
+      ],
+      "links": [
+        "close-packing"
+      ],
+      "against": []
+    }
+  ]
+}

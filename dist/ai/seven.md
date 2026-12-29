@@ -8,6 +8,24 @@ Also called: 7, heptad, sabbath, week. Numbers: 7, 28, 64.
 
 Etymology still to be read.
 
+## 7 in each system
+
+- Pythagorean: Life, law, the motherless one (Manly P. Hall, The Secret Teachings of All Ages, pdf p. 209-214)
+- Agrippa: The vehicle of human life (Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IV-XIIII)
+- Squares of the planets: Venus, sum 175 (Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XXII)
+- Sefer Yetzirah: East; also the seven double letters (Manly P. Hall, The Secret Teachings of All Ages, pdf p. 350-353, his version)
+- The Great Plan: Asking the oracle in doubt (Book of Documents, tr. J. Legge (1879), The Great Plan, the nine divisions)
+- Vortex mathematics: In the circuit of six (Rodin Aerodynamics, Vortex Based Mathematics, the number map)
+
+## By arithmetic alone
+
+- Prime: only one and itself divide it.
+- Its smaller parts add up to 1, less than itself. The old word is deficient.
+- The numbers from 1 to 7 add up to 28.
+- A circle in 7 equal parts: about 51.43 degrees each.
+- Written: Hebrew letters ז; Greek letters ζʹ; Roman VII; In twos 111; In twelves 7; In twenties 7; In sixties 7.
+- One part in 7 of a string sounds a minor seventh above the open string, 2 octaves higher, and 31 cents flat of the piano.
+
 ## What the sources say
 
 - Seven is the birthday of the world: a feast for all the Earth, not for one city. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §89.
@@ -29,6 +47,8 @@ Etymology still to be read.
 - Samson is the Sun, and his seven locks are the seven warm months. When they are cut, his strength is gone until spring. Note: The name Samson does come from the Hebrew word for sun. The rest is Skinner's reading. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 215.
 - On the way up to the highest god, the seeker greets seven maidens of fate with the faces of snakes, then seven young lords of the pole with the faces of bulls, each by name. Note: The usual name is Mithras Liturgy. Many scholars now doubt that it belonged to the cult of Mithras. [Single witness] For: Paris magical papyrus, tr. G. R. S. Mead, A Mithriac Ritual (the Mithras Liturgy), lines 657-692 of the papyrus.
 - The year has four parts of three months, and one extra day stands at the head of each part: 360 and 4 make 364. Note: 364 is 4 times 91, and 91 is 13 weeks. The Sun takes about 365.24 days, so such a year drifts by a month in some 24 years. [Single witness] For: Book of Enoch, tr. R. H. Charles, The Book of Enoch, part III: the heavenly luminaries, ch. 82, v. 4-11.
+- Seven joins soul and body, because it is three and four together. Note: Three for the soul, four for the body. [Several witnesses] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. X; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 213.
+- Seven letters are double: they can be said hard or soft. With them the planets, the days and the gates of the head were made. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 355-356, his version.
 
 ## History
 
@@ -36,19 +56,26 @@ Etymology still to be read.
 
 ## Its place
 
-Number > The number seven.
+Number > Numbers and their meanings > The number seven.
 
 ## Connected to
 
 - [Alchemy](alchemy.md): The metals did not always have the same planets. An older list gives tin to Venus, iron to Mercury and copper to Jupiter. The later one gives copper to Venus, iron to Mars and tin to Jupiter.
 - [Crystals](crystals.md): Each planet and each sign of the zodiac has its own stones, but the old lists do not agree. The emerald, for one, goes to Jupiter and also to Venus.
 - [Cube](cube.md): The Kaaba in Mecca is built close to a cube, though its sides are not quite equal.
+- [The number eight](eight.md): Above the seven planets lies an eighth nature. The soul lays down one fault at each sphere and enters it free, singing.
 - [Gematria](gematria.md): The Hebrew letters mirror the sky: twelve simple ones for the signs, seven double ones for the planets and three mothers for fire, water and earth.
 - [Law of octaves](law-of-octaves.md): Put the elements in order of weight, and every eighth one is like the first, as in a scale.
 - [As above, so below](macrocosm-and-microcosm.md): A human being is a small heaven that lives a short time, and carries starlike natures within.
+- [Squares of the planets](planetary-squares.md): Each planet has its square: Saturn three rows, Jupiter four, Mars five, the Sun six, Venus seven, Mercury eight, the Moon nine.
 - [Western esotericism](western-esotericism.md): Seven is the birthday of the world: a feast for all the Earth, not for one city.
 - [Tetractys](tetractys.md): Within ten, seven neither makes another number nor is made by one. So it was called motherless, and likened to the ruler of all.
 - [Music of the spheres](music-of-the-spheres.md): Seven strings of the lyre answer to seven planets.
 - [Square](square.md): Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729.
 - [Vortex mathematics](vortex-mathematics.md): Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729.
 - [Golden ratio](golden-ratio.md): The tomb of Christian Rosenkreutz had seven sides, each five feet wide and eight feet high.
+- [The number three](three.md): Seven joins soul and body, because it is three and four together.
+- [The number four](four.md): Seven joins soul and body, because it is three and four together.
+- [Numbers and their meanings](numbers.md): Seven letters are double: they can be said hard or soft. With them the planets, the days and the gates of the head were made.
+- [The number six](six.md): Six is perfect, because its parts one, two and three add up to six again.
+- [The number twelve](twelve.md): The Sun has six gates in the east and six in the west, and goes through them in the course of the year.

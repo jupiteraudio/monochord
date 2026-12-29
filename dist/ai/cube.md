@@ -43,3 +43,6 @@ Form > Square > Cube.
 - [The resonant room](resonant-room.md): The holiest room in the tent of Moses was a cube, ten cubits each way.
 - [As above, so below](macrocosm-and-microcosm.md): The holiest room in the tent of Moses was a cube, ten cubits each way.
 - [The number seven](seven.md): The Kaaba in Mecca is built close to a cube, though its sides are not quite equal.
+- [The number eight](eight.md): Eight is the first cube.
+- [The number eleven](eleven.md): Eleven curtains of goat hair covered the tent of Moses, a sign of penance.
+- [The number six](six.md): Six directions hold the world: up, down, east, west, north and south.

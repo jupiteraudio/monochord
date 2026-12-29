@@ -34,3 +34,4 @@ Cosmos > Music of the spheres > Orbits in step.
 - [Pentagram](pentagram.md): In eight years Venus and Earth meet five times and draw a five-petalled figure.
 - [Golden ratio](golden-ratio.md): Venus and Earth are locked in the exact ratio 13 to 8.
 - [Quadrivium](quadrivium.md): In a shorter form: number alone, number in space, number in time, and number in space and time.
+- [The number twelve](twelve.md): Twelve is the measure of the sky: twelve signs, twelve months, and twelve years for one round of Jupiter.

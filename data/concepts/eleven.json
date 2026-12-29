@@ -1,0 +1,105 @@
+{
+  "id": "eleven",
+  "name": "The number eleven",
+  "also": [
+    "11",
+    "hendecad",
+    "master number"
+  ],
+  "numbers": [
+    11,
+    22,
+    33
+  ],
+  "summary": "One too many or one too few. For modern numerology, a master number.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": 1908,
+      "when": "1908",
+      "text": "L. Dow Balliett writes on the vibration of numbers. The master numbers are credited to her.",
+      "source": "balliett",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Eleven oversteps ten, the number of the commandments, and does not reach twelve, the number of grace. So it stands for sin and penance.",
+      "sources": [
+        {
+          "id": "agrippa-2",
+          "at": "ch. XIIII"
+        }
+      ],
+      "links": [
+        "ten",
+        "twelve"
+      ],
+      "against": []
+    },
+    {
+      "text": "Eleven curtains of goat hair covered the tent of Moses, a sign of penance.",
+      "sources": [
+        {
+          "id": "agrippa-2",
+          "at": "ch. XIIII"
+        },
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 414"
+        }
+      ],
+      "links": [
+        "cube"
+      ],
+      "against": [],
+      "note": "Hall gives the eleven curtains, Agrippa the meaning."
+    },
+    {
+      "text": "Eleven has no scale of its own.",
+      "sources": [
+        {
+          "id": "agrippa-2",
+          "at": "ch. XIIII"
+        }
+      ],
+      "links": [
+        "numbers"
+      ],
+      "against": [],
+      "note": "He gives a table for every number from one to twelve, but not for eleven."
+    },
+    {
+      "text": "Eleven and twenty-two are master numbers and are not added up to one digit.",
+      "sources": [
+        {
+          "id": "balliett-publisher",
+          "at": ""
+        }
+      ],
+      "links": [
+        "numbers",
+        "beyond-twelve"
+      ],
+      "against": [],
+      "note": "Credited to L. Dow Balliett, early 20th century. Her own books are still to be read here."
+    },
+    {
+      "text": "Ten and not eleven: the Sefer Yetzirah warns against one more Sefira.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 351, his version",
+          "witness": "yetzirah"
+        }
+      ],
+      "links": [
+        "ten",
+        "gematria"
+      ],
+      "against": []
+    }
+  ]
+}

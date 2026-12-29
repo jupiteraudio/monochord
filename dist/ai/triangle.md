@@ -27,6 +27,8 @@ Form > Equilateral triangle.
 
 - [Alchemy](alchemy.md): All things consist of three principles: sulphur burns, mercury flows, salt remains.
 - [Circle](circle.md): Two circles, each centred on the end of the other's radius, give the equilateral triangle.
+- [The number six](six.md): Six is marriage: two triangles set into each other, one male and one female.
 - [Tetractys](tetractys.md): One, two, three and four make ten, and ten is a perfect triangle.
+- [The number three](three.md): Three is the first true odd number, and one and two together make it. So the triangle is its sign.
 - [Vesica piscis](vesica-piscis.md): An equilateral triangle can be constructed on any given straight line.
 - [Platonic solids](platonic-solids.md): Two half-equilateral triangles joined give the equilateral triangle; the faces of the solids of fire, air and water are made from them.

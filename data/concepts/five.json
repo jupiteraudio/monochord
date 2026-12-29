@@ -1,0 +1,153 @@
+{
+  "id": "five",
+  "name": "The number five",
+  "also": [
+    "5",
+    "pentad",
+    "quinary"
+  ],
+  "numbers": [
+    5
+  ],
+  "summary": "Marriage of two and three: the hand, the senses, the living being.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": 100,
+      "when": "about AD 100",
+      "text": "Plutarch asks why a letter E, the sign for five, hangs in the temple at Delphi.",
+      "source": "plutarch-e",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Five is marriage, because it joins the first even number with the first odd one.",
+      "sources": [
+        {
+          "id": "plutarch-e",
+          "at": "ch. 8"
+        },
+        {
+          "id": "agrippa-2",
+          "at": "ch. VIII"
+        },
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 212"
+        }
+      ],
+      "links": [
+        "two",
+        "three"
+      ],
+      "against": []
+    },
+    {
+      "text": "Five is the number of living beings, because they differ from dead things by their five senses.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§62"
+        }
+      ],
+      "links": [
+        "four"
+      ],
+      "against": [],
+      "note": "Plutarch says it too: at four a body is solid, and with the fifth step comes a soul."
+    },
+    {
+      "text": "Five times five ends in five. So it is an image of nature, which turns back into its own seed.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 212"
+        }
+      ],
+      "links": [
+        "leaf-spirals"
+      ],
+      "against": [],
+      "note": "25, 125, 625. One and six do the same."
+    },
+    {
+      "text": "Five holds the middle of ten and shares it in two equal halves. So it was called justice.",
+      "sources": [
+        {
+          "id": "agrippa-2",
+          "at": "ch. VIII"
+        },
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 212"
+        }
+      ],
+      "links": [
+        "ten"
+      ],
+      "against": []
+    },
+    {
+      "text": "Five powers make up the world: water, fire, wood, metal and earth.",
+      "sources": [
+        {
+          "id": "great-plan",
+          "at": "the first division"
+        }
+      ],
+      "links": [
+        "four"
+      ],
+      "against": [],
+      "note": "Greek schools counted four, or added a fifth, the ether."
+    },
+    {
+      "text": "Wood overcomes earth, earth water, water fire, fire metal, and metal wood.",
+      "sources": [
+        {
+          "id": "carus-chinese",
+          "at": ""
+        }
+      ],
+      "links": [
+        "pentagram"
+      ],
+      "against": [],
+      "note": "Draw the five on a circle in the order in which each feeds the next, and this order makes a five-pointed star."
+    },
+    {
+      "text": "The five-pointed star was the sign of health for the Pythagoreans.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 212 and 303"
+        },
+        {
+          "id": "lucian-slip",
+          "at": "5"
+        }
+      ],
+      "links": [
+        "pentagram"
+      ],
+      "against": []
+    },
+    {
+      "text": "Two arms, two legs and a head: five is the sign of the human being.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 221"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm",
+        "pentagram"
+      ],
+      "against": []
+    }
+  ]
+}

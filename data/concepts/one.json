@@ -1,0 +1,136 @@
+{
+  "id": "one",
+  "name": "The number one",
+  "also": [
+    "1",
+    "monad",
+    "unity",
+    "unit"
+  ],
+  "numbers": [
+    1
+  ],
+  "summary": "The beginning of number, and for many schools not yet a number.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": -300,
+      "when": "about 4th to 3rd century BCE",
+      "text": "The book of Laozi lets one, two, three and all things come out of the Way.",
+      "source": "tao-42",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "One is not a number but the source of them all. It measures every number and nothing divides it.",
+      "sources": [
+        {
+          "id": "agrippa-2",
+          "at": "ch. IV"
+        },
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 209-211"
+        }
+      ],
+      "links": [
+        "numbers"
+      ],
+      "against": [],
+      "note": "Hall gathers the Pythagorean names from late authors."
+    },
+    {
+      "text": "One is both odd and even. Added to an even number it makes it odd, and added to an odd one it makes it even.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 206 and 209"
+        },
+        {
+          "id": "plutarch-e",
+          "at": "ch. 8"
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": []
+    },
+    {
+      "text": "The Way produced one, one produced two, two produced three, and three produced all things.",
+      "sources": [
+        {
+          "id": "tao-42",
+          "at": "42"
+        }
+      ],
+      "links": [
+        "two",
+        "three"
+      ],
+      "against": [],
+      "note": "The translator reads the two as yin and yang, and does not dare to say what the three are."
+    },
+    {
+      "text": "One is the point, from which line, surface and body follow.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§49"
+        }
+      ],
+      "links": [
+        "tetractys",
+        "circle"
+      ],
+      "against": []
+    },
+    {
+      "text": "Its Pythagorean names include mind, Apollo, the seed, the axis and the tower of Jupiter.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 209-210"
+        }
+      ],
+      "links": [
+        "western-esotericism"
+      ],
+      "against": [],
+      "note": "Hall gathers the Pythagorean names from late authors."
+    },
+    {
+      "text": "In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements.",
+      "sources": [
+        {
+          "id": "agrippa-2",
+          "at": "ch. IV"
+        }
+      ],
+      "links": [
+        "alchemy",
+        "macrocosm-and-microcosm"
+      ],
+      "against": []
+    },
+    {
+      "text": "The first of the ten Sefirot is the Spirit of the living God.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 352, his version",
+          "witness": "yetzirah"
+        }
+      ],
+      "links": [
+        "gematria",
+        "ten"
+      ],
+      "against": [],
+      "note": "His version of the Sefer Yetzirah."
+    }
+  ]
+}

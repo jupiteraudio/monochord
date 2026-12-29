@@ -26,6 +26,7 @@ Matter > Quantum > Law of octaves.
 
 ## Connected to
 
+- [The number eight](eight.md): As in a scale, the eighth is the first again. Newlands saw it in the elements.
 - [The number seven](seven.md): Put the elements in order of weight, and every eighth one is like the first, as in a scale.
 - [Music of the spheres](music-of-the-spheres.md): Put the elements in order of weight, and every eighth one is like the first, as in a scale.
 - [Cosmic octave](cosmic-octave.md): The octave holds for all elements.

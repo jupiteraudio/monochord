@@ -1,0 +1,141 @@
+{
+  "id": "three",
+  "name": "The number three",
+  "also": [
+    "3",
+    "triad",
+    "trinity",
+    "ternary"
+  ],
+  "numbers": [
+    3
+  ],
+  "summary": "The first whole with a beginning, a middle and an end.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": -350,
+      "when": "c. 350 BCE",
+      "text": "Aristotle records why the Pythagoreans gave the whole world the number three.",
+      "source": "aristotle-heavens-1",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Three is the number of the whole, because everything has a beginning, a middle and an end.",
+      "sources": [
+        {
+          "id": "aristotle-heavens-1",
+          "at": "I.1"
+        }
+      ],
+      "links": [
+        "numbers"
+      ],
+      "against": [],
+      "note": "He gives it as a saying of the Pythagoreans. Of two things we say both. Of three we first say all."
+    },
+    {
+      "text": "Three is justice, because it stands in the middle between doing wrong and suffering it.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 201, quoting Plutarch",
+          "witness": "plutarch"
+        }
+      ],
+      "links": [
+        "eight"
+      ],
+      "against": [],
+      "note": "Other lists give justice to four, five or eight."
+    },
+    {
+      "text": "Three is the first true odd number, and one and two together make it. So the triangle is its sign.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 210-211"
+        }
+      ],
+      "links": [
+        "triangle"
+      ],
+      "against": [],
+      "note": "Hall gathers the Pythagorean names from late authors."
+    },
+    {
+      "text": "Apollo spoke from a tripod, and offerings are poured three times.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 210"
+        }
+      ],
+      "links": [
+        "western-esotericism"
+      ],
+      "against": []
+    },
+    {
+      "text": "Three is a holy number: three persons in God, three virtues, rites said three times.",
+      "sources": [
+        {
+          "id": "agrippa-2",
+          "at": "ch. VI"
+        }
+      ],
+      "links": [
+        "four"
+      ],
+      "against": []
+    },
+    {
+      "text": "Three letters are mothers of the rest: Aleph, Mem and Shin, for air, water and fire.",
+      "sources": [
+        {
+          "id": "yetzirah",
+          "at": "ch. II"
+        },
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 352, his version",
+          "witness": "yetzirah"
+        }
+      ],
+      "links": [
+        "gematria"
+      ],
+      "against": []
+    },
+    {
+      "text": "Salt, sulphur and mercury: three principles make up all bodies.",
+      "sources": [
+        {
+          "id": "oxford-tria-prima",
+          "at": "on Paracelsus"
+        }
+      ],
+      "links": [
+        "alchemy"
+      ],
+      "against": []
+    },
+    {
+      "text": "Three Norns live by the well under the world tree: Urth, Verthandi and Skuld.",
+      "sources": [
+        {
+          "id": "voluspo",
+          "at": "stanza 20"
+        }
+      ],
+      "links": [
+        "nine"
+      ],
+      "against": []
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "eight",
+  "name": "The number eight",
+  "also": [
+    "8",
+    "ogdoad",
+    "octad",
+    "octave"
+  ],
+  "numbers": [
+    8
+  ],
+  "summary": "The first cube, and the step beyond the seven planets.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": -200,
+      "when": "about 3rd to 2nd century BCE",
+      "text": "The eight trigrams are explained as the third doubling of one.",
+      "source": "yi-appendix",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Eight is justice, because it can be halved again and again into equal parts down to one.",
+      "sources": [
+        {
+          "id": "agrippa-2",
+          "at": "ch. XI"
+        },
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 213"
+        }
+      ],
+      "links": [
+        "four"
+      ],
+      "against": [],
+      "note": "8 = 4 + 4, 4 = 2 + 2, 2 = 1 + 1. Agrippa gives it to justice, Hall lists law, counsel and love."
+    },
+    {
+      "text": "Eight is the first cube.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 213"
+        }
+      ],
+      "links": [
+        "cube"
+      ],
+      "against": [],
+      "note": "2 x 2 x 2 = 8, and a cube has eight corners."
+    },
+    {
+      "text": "Above the seven planets lies an eighth nature. The soul lays down one fault at each sphere and enters it free, singing.",
+      "sources": [
+        {
+          "id": "hermetica-it",
+          "at": "I, 25-26"
+        }
+      ],
+      "links": [
+        "seven",
+        "music-of-the-spheres"
+      ],
+      "against": []
+    },
+    {
+      "text": "The path that ends suffering has eight parts.",
+      "sources": [
+        {
+          "id": "buddha-wheel",
+          "at": ""
+        }
+      ],
+      "links": [
+        "four"
+      ],
+      "against": []
+    },
+    {
+      "text": "Four symbols produced eight trigrams, and from them come 64 hexagrams.",
+      "sources": [
+        {
+          "id": "yi-appendix",
+          "at": "section I, 70"
+        }
+      ],
+      "links": [
+        "two",
+        "four"
+      ],
+      "against": [],
+      "note": "8 x 8 = 64."
+    },
+    {
+      "text": "Eight is the day after the week: circumcision on the eighth day, David the eighth son.",
+      "sources": [
+        {
+          "id": "agrippa-2",
+          "at": "ch. XI"
+        }
+      ],
+      "links": [
+        "seven"
+      ],
+      "against": []
+    },
+    {
+      "text": "Orpheus swore by eight gods.",
+      "sources": [
+        {
+          "id": "agrippa-2",
+          "at": "ch. XI"
+        }
+      ],
+      "links": [
+        "western-esotericism"
+      ],
+      "against": []
+    },
+    {
+      "text": "As in a scale, the eighth is the first again. Newlands saw it in the elements.",
+      "sources": [
+        {
+          "id": "rsc-newlands",
+          "at": ""
+        }
+      ],
+      "links": [
+        "law-of-octaves",
+        "cosmic-octave"
+      ],
+      "against": [],
+      "note": "A scale has seven different notes. The octave counts both ends."
+    }
+  ]
+}

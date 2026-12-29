@@ -1,0 +1,135 @@
+{
+  "id": "ten",
+  "name": "The number ten",
+  "also": [
+    "10",
+    "decad",
+    "decade",
+    "denary"
+  ],
+  "numbers": [
+    10
+  ],
+  "summary": "The whole of number: all are counted, and counting starts again.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": 300,
+      "when": "date disputed, about 2nd to 6th century",
+      "text": "The Sefer Yetzirah builds the world from ten Sefirot and twenty-two letters.",
+      "source": "yetzirah",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Ten is complete, because all peoples count up to it and then begin again from one.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 214"
+        },
+        {
+          "id": "agrippa-2",
+          "at": "ch. XIII"
+        }
+      ],
+      "links": [
+        "one",
+        "counting-systems"
+      ],
+      "against": [],
+      "note": "Not all: the Maya counted in twenties, the Babylonians in sixties."
+    },
+    {
+      "text": "Ten is the limit around which the numbers turn like runners around a post.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§47"
+        }
+      ],
+      "links": [
+        "tetractys"
+      ],
+      "against": []
+    },
+    {
+      "text": "Ten Sefirot out of nothing: ten and not nine, ten and not eleven.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 351, his version",
+          "witness": "yetzirah"
+        },
+        {
+          "id": "yetzirah",
+          "at": "ch. I"
+        }
+      ],
+      "links": [
+        "gematria",
+        "eleven"
+      ],
+      "against": [],
+      "note": "Hall prints his own version of the text."
+    },
+    {
+      "text": "Ten holds every ratio of harmony within itself.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 214"
+        }
+      ],
+      "links": [
+        "tetractys",
+        "music-of-the-spheres"
+      ],
+      "against": []
+    },
+    {
+      "text": "Ten powers come in the new birth and drive out twelve torments. The human being is then made divine.",
+      "sources": [
+        {
+          "id": "hermetica-it",
+          "at": "XIII, 7-10"
+        }
+      ],
+      "links": [
+        "twelve",
+        "western-esotericism"
+      ],
+      "against": []
+    },
+    {
+      "text": "Counting in tens comes from the fingers.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 214"
+        }
+      ],
+      "links": [
+        "counting-systems",
+        "five"
+      ],
+      "against": []
+    },
+    {
+      "text": "Atlas belongs to ten, because he carries all numbers on his shoulders.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 214"
+        }
+      ],
+      "links": [
+        "western-esotericism"
+      ],
+      "against": []
+    }
+  ]
+}

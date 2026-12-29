@@ -39,7 +39,12 @@ Teachings > Western esotericism. Holds: Alchemy, Gospel of Thomas.
 
 ## Connected to
 
+- [The number eight](eight.md): Orpheus swore by eight gods.
 - [As above, so below](macrocosm-and-microcosm.md): The stars give signs, but they are not the first cause of what happens.
 - [Music of the spheres](music-of-the-spheres.md): Hidden groups of the Middle Ages matched each grade of their teaching to one of the spheres, and spoke in signs taken from that harmony.
+- [The number one](one.md): Its Pythagorean names include mind, Apollo, the seed, the axis and the tower of Jupiter.
 - [The number seven](seven.md): Seven is the birthday of the world: a feast for all the Earth, not for one city.
+- [The number ten](ten.md): Ten powers come in the new birth and drive out twelve torments. The human being is then made divine.
+- [The number three](three.md): Apollo spoke from a tripod, and offerings are poured three times.
+- [The number twelve](twelve.md): Twelve tribes, twelve prophets, twelve apostles: one twelvefold God shows himself in twelve ways.
 - [Pentagram](pentagram.md): Lucian, who reports the pentagram as a Pythagorean password, is also the first author known to use the word 'esoteric'.

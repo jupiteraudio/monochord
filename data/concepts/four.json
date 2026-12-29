@@ -1,0 +1,154 @@
+{
+  "id": "four",
+  "name": "The number four",
+  "also": [
+    "4",
+    "tetrad",
+    "quaternary"
+  ],
+  "numbers": [
+    4
+  ],
+  "summary": "The first solid: elements, seasons, corners of the world.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": 40,
+      "when": "first half of the 1st century",
+      "text": "Philo of Alexandria praises four as the source of ten and of the elements.",
+      "source": "philo-creation",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Four holds ten inside it, because one, two, three and four add up to ten.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§47"
+        },
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 211"
+        }
+      ],
+      "links": [
+        "tetractys",
+        "ten"
+      ],
+      "against": []
+    },
+    {
+      "text": "Four elements and four seasons make the world and its year.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§52"
+        },
+        {
+          "id": "agrippa-2",
+          "at": "ch. VII"
+        }
+      ],
+      "links": [
+        "platonic-solids",
+        "square"
+      ],
+      "against": []
+    },
+    {
+      "text": "Four is the first solid body: three points on the ground and one above.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§49-50"
+        },
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 211"
+        },
+        {
+          "id": "plutarch-e",
+          "at": "ch. 13"
+        }
+      ],
+      "links": [
+        "tetractys",
+        "platonic-solids"
+      ],
+      "against": []
+    },
+    {
+      "text": "Four carries all the harmonies of music: the fourth, the fifth, the octave and the double octave.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§48"
+        }
+      ],
+      "links": [
+        "music-of-the-spheres",
+        "tetractys"
+      ],
+      "against": [],
+      "note": "As ratios: 4:3, 3:2, 2:1 and 4:1."
+    },
+    {
+      "text": "Four is the measure of justice and equality, the first square, and the only number that two and two give by adding and by multiplying.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§51"
+        }
+      ],
+      "links": [
+        "square"
+      ],
+      "against": [],
+      "note": "2 + 2 = 4 and 2 x 2 = 4."
+    },
+    {
+      "text": "The holiest name of God has four letters.",
+      "sources": [
+        {
+          "id": "agrippa-2",
+          "at": "ch. VII"
+        }
+      ],
+      "links": [
+        "gematria"
+      ],
+      "against": []
+    },
+    {
+      "text": "The teaching of the Buddha rests on four noble truths.",
+      "sources": [
+        {
+          "id": "buddha-wheel",
+          "at": ""
+        }
+      ],
+      "links": [
+        "eight"
+      ],
+      "against": []
+    },
+    {
+      "text": "Two forms produced four symbols: the whole and the broken line, each set over both.",
+      "sources": [
+        {
+          "id": "yi-appendix",
+          "at": "section I, 70"
+        }
+      ],
+      "links": [
+        "two",
+        "eight"
+      ],
+      "against": []
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+# The number ten
+
+The whole of number: all are counted, and counting starts again.
+
+Also called: 10, decad, decade, denary. Numbers: 10.
+
+## The word
+
+Etymology still to be read.
+
+## 10 in each system
+
+- Pythagorean: Heaven, the world, completeness (Manly P. Hall, The Secret Teachings of All Ages, pdf p. 209-214)
+- Agrippa: The whole, return to one (Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IV-XIIII)
+- Sefer Yetzirah: South; also the number of the Sefirot (Manly P. Hall, The Secret Teachings of All Ages, pdf p. 350-353, his version)
+
+## By arithmetic alone
+
+- It can be divided by 1, 2, 5, 10.
+- Its smaller parts add up to 8, less than itself. The old word is deficient.
+- A triangle of pebbles: 1 to 4 add up to 10.
+- The numbers from 1 to 10 add up to 55.
+- A circle in 10 equal parts: 36 degrees each.
+- Written: Hebrew letters י; Greek letters ιʹ; Roman X; In twos 1010; In twelves 10; In twenties 10; In sixties 10.
+- One part in 10 of a string sounds a major third above the open string, 3 octaves higher, and 14 cents flat of the piano.
+
+## What the sources say
+
+- Ten is complete, because all peoples count up to it and then begin again from one. Note: Not all: the Maya counted in twenties, the Babylonians in sixties. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 214; Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XIII.
+- Ten is the limit around which the numbers turn like runners around a post. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §47.
+- Ten Sefirot out of nothing: ten and not nine, ten and not eleven. Note: Hall prints his own version of the text. [Repeated] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 351, his version; anonymous, tr. W. W. Westcott, Sepher Yetzirah, the Book of Formation, ch. I.
+- Ten holds every ratio of harmony within itself. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 214.
+- Ten powers come in the new birth and drive out twelve torments. The human being is then made divine. [Single witness] For: Corpus Hermeticum, Books I and XIII (Italian edition), XIII, 7-10.
+- Counting in tens comes from the fingers. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 214.
+- Atlas belongs to ten, because he carries all numbers on his shoulders. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 214.
+
+## History
+
+- date disputed, about 2nd to 6th century: The Sefer Yetzirah builds the world from ten Sefirot and twenty-two letters. (anonymous, tr. W. W. Westcott, Sepher Yetzirah, the Book of Formation)
+
+## Its place
+
+Number > Numbers and their meanings > The number ten.
+
+## Connected to
+
+- [Numbers beyond twelve](beyond-twelve.md): 32: ten Sefirot and twenty-two letters are the thirty-two paths of wisdom.
+- [Ways of counting](counting-systems.md): The Babylonians counted in sixties. They had only two signs, one for a unit and one for ten.
+- [The number eleven](eleven.md): Eleven oversteps ten, the number of the commandments, and does not reach twelve, the number of grace. So it stands for sin and penance.
+- [The number five](five.md): Five holds the middle of ten and shares it in two equal halves. So it was called justice.
+- [The number four](four.md): Four holds ten inside it, because one, two, three and four add up to ten.
+- [The number nine](nine.md): Nine is the horizon, because nothing lies beyond it but ten.
+- [The number one](one.md): The first of the ten Sefirot is the Spirit of the living God.
+- [Tetractys](tetractys.md): Ten is the limit around which the numbers turn like runners around a post.
+- [Gematria](gematria.md): Ten Sefirot out of nothing: ten and not nine, ten and not eleven.
+- [Music of the spheres](music-of-the-spheres.md): Ten holds every ratio of harmony within itself.
+- [The number twelve](twelve.md): Ten powers come in the new birth and drive out twelve torments. The human being is then made divine.
+- [Western esotericism](western-esotericism.md): Ten powers come in the new birth and drive out twelve torments. The human being is then made divine.

@@ -1,0 +1,109 @@
+{
+  "id": "planetary-squares",
+  "name": "Squares of the planets",
+  "also": [
+    "magic square",
+    "magic squares",
+    "kamea",
+    "lo shu",
+    "luoshu"
+  ],
+  "numbers": [
+    15,
+    34,
+    65,
+    111,
+    175,
+    260,
+    369
+  ],
+  "summary": "Numbers set in a square so that every row gives the same sum.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": 1533,
+      "when": "1533",
+      "text": "Agrippa prints seven squares, one for each planet.",
+      "source": "agrippa-2",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Each planet has its square: Saturn three rows, Jupiter four, Mars five, the Sun six, Venus seven, Mercury eight, the Moon nine.",
+      "sources": [
+        {
+          "id": "agrippa-2",
+          "at": "ch. XXII"
+        }
+      ],
+      "links": [
+        "seven",
+        "music-of-the-spheres"
+      ],
+      "against": [],
+      "note": "The order is that of the old sky, from the slowest planet to the fastest."
+    },
+    {
+      "text": "The rows add up to 15, 34, 65, 111, 175, 260 and 369.",
+      "sources": [
+        {
+          "id": "agrippa-2",
+          "at": "ch. XXII"
+        }
+      ],
+      "links": [
+        "numbers"
+      ],
+      "against": [],
+      "note": "Checked: a square of n rows holds 1 to n x n, and each row gives n x (n x n + 1) / 2."
+    },
+    {
+      "text": "The square of three rows is the oldest. In China it is the Lo Shu, with five in the middle.",
+      "sources": [
+        {
+          "id": "wiki-luoshu",
+          "at": ""
+        },
+        {
+          "id": "maa-luoshu",
+          "at": ""
+        }
+      ],
+      "links": [
+        "nine",
+        "five"
+      ],
+      "against": []
+    },
+    {
+      "text": "Apart from turning and mirroring there is only one such square with three rows.",
+      "sources": [
+        {
+          "id": "wiki-luoshu",
+          "at": ""
+        }
+      ],
+      "links": [
+        "nine"
+      ],
+      "against": []
+    },
+    {
+      "text": "The halls of ancient Chinese temples followed its nine fields.",
+      "sources": [
+        {
+          "id": "maa-luoshu",
+          "at": ""
+        }
+      ],
+      "links": [
+        "nine",
+        "resonant-room"
+      ],
+      "against": []
+    }
+  ]
+}

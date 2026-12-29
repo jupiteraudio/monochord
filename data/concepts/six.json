@@ -1,0 +1,161 @@
+{
+  "id": "six",
+  "name": "The number six",
+  "also": [
+    "6",
+    "hexad",
+    "senary"
+  ],
+  "numbers": [
+    6
+  ],
+  "summary": "The first perfect number: the days of making.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": 420,
+      "when": "early 5th century",
+      "text": "Augustine explains the six days of the world by the perfection of six.",
+      "source": "augustine-city",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Six is perfect, because its parts one, two and three add up to six again.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§13"
+        },
+        {
+          "id": "augustine-city",
+          "at": "ch. 30"
+        },
+        {
+          "id": "agrippa-2",
+          "at": "ch. IX"
+        },
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 212"
+        }
+      ],
+      "links": [
+        "seven"
+      ],
+      "against": [],
+      "note": "1 + 2 + 3 = 6, and 1 x 2 x 3 = 6 as well."
+    },
+    {
+      "text": "The world was made in six days because six is perfect, not because time was needed.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§13"
+        },
+        {
+          "id": "augustine-city",
+          "at": "ch. 30"
+        }
+      ],
+      "links": [
+        "seven"
+      ],
+      "against": []
+    },
+    {
+      "text": "Six joins male and female, because it is two times three.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§13-14"
+        }
+      ],
+      "links": [
+        "two",
+        "three",
+        "five"
+      ],
+      "against": [],
+      "note": "Five joins the same two numbers by adding."
+    },
+    {
+      "text": "Six is marriage: two triangles set into each other, one male and one female.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 212"
+        }
+      ],
+      "links": [
+        "triangle"
+      ],
+      "against": [],
+      "note": "Other lists give marriage to five."
+    },
+    {
+      "text": "Six is the scale of the world. In six days it was finished, and on the sixth the human being was made.",
+      "sources": [
+        {
+          "id": "agrippa-2",
+          "at": "ch. IX"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": []
+    },
+    {
+      "text": "Six directions hold the world: up, down, east, west, north and south.",
+      "sources": [
+        {
+          "id": "agrippa-2",
+          "at": "ch. IX"
+        },
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 213 and 352"
+        }
+      ],
+      "links": [
+        "cube",
+        "seven"
+      ],
+      "against": []
+    },
+    {
+      "text": "Small balls lie closest in sixes, six around one. Snow and honeycomb follow.",
+      "sources": [
+        {
+          "id": "ball-snowflake",
+          "at": ""
+        }
+      ],
+      "links": [
+        "close-packing",
+        "crystals",
+        "flower-of-life"
+      ],
+      "against": []
+    },
+    {
+      "text": "The square of the Sun has six rows. Each adds up to 111, and all of it to 666.",
+      "sources": [
+        {
+          "id": "agrippa-2",
+          "at": "ch. XXII"
+        }
+      ],
+      "links": [
+        "gematria",
+        "planetary-squares"
+      ],
+      "against": [],
+      "note": "6 x 111 = 666, and 1 to 36 add up to 666."
+    }
+  ]
+}

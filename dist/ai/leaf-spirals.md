@@ -28,6 +28,7 @@ Form > Golden ratio > Leaf spirals.
 
 ## Connected to
 
+- [The number five](five.md): Five times five ends in five. So it is an image of nature, which turns back into its own seed.
 - [Golden ratio](golden-ratio.md): Quite different things that avoid repeating themselves arrive at this ratio: leaves on a stem, atoms in a quasicrystal.
 - [Circle](circle.md): New leaves often stand about 137.5 degrees from the last one: the circle cut in the golden ratio.
 - [Cymatics](cymatics.md): Drops that push each other away make the same spirals without any life.

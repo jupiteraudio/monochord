@@ -1,0 +1,173 @@
+{
+  "id": "numbers",
+  "name": "Numbers and their meanings",
+  "also": [
+    "numerology",
+    "arithmology",
+    "number symbolism",
+    "digits"
+  ],
+  "numbers": [],
+  "summary": "Each number as a character: what different schools hear in one, two, three and on.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": -200,
+      "when": "about 3rd to 2nd century BCE",
+      "text": "An appendix to the Book of Changes tells how one became two, four and eight.",
+      "source": "yi-appendix",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1533,
+      "when": "1533",
+      "text": "Agrippa prints a table of meanings for each number from one to twelve.",
+      "source": "agrippa-2",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1908,
+      "when": "1908",
+      "text": "Mrs. L. Dow Balliett publishes a book on numbers, their tones and colours, in Atlantic City. Later numerologists look back to her.",
+      "source": "balliett",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Numbers have powers of their own, hidden in things and at work in nature.",
+      "sources": [
+        {
+          "id": "agrippa-2",
+          "at": "ch. III"
+        }
+      ],
+      "links": [
+        "one",
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "note": "He argues from herbs, fevers and the number of the beast."
+    },
+    {
+      "text": "Numbers act on the soul, figures on the body, and harmony on the whole living being.",
+      "sources": [
+        {
+          "id": "agrippa-2",
+          "at": "ch. III"
+        }
+      ],
+      "links": [
+        "quadrivium",
+        "music-of-the-spheres"
+      ],
+      "against": []
+    },
+    {
+      "text": "Odd numbers are male and even ones female.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 206"
+        },
+        {
+          "id": "philo-creation",
+          "at": "§13"
+        },
+        {
+          "id": "plutarch-e",
+          "at": "ch. 8"
+        }
+      ],
+      "links": [
+        "two",
+        "three"
+      ],
+      "against": [],
+      "note": "All three hand on the Pythagoreans, so they may share one root."
+    },
+    {
+      "text": "Add the digits of any number until one is left. So every number goes back to one of the first nine.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 203"
+        },
+        {
+          "id": "wiki-digital-root",
+          "at": ""
+        }
+      ],
+      "links": [
+        "vortex-mathematics",
+        "gematria"
+      ],
+      "against": [],
+      "note": "The digit left over is the remainder after dividing by nine. It depends on counting in tens."
+    },
+    {
+      "text": "The old meanings of the numbers were passed on by mouth only, and the key was lost with Pythagoras.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 201"
+        }
+      ],
+      "links": [
+        "tetractys"
+      ],
+      "against": [],
+      "note": "He goes on to give a list of meanings, gathered from Nicomachus, Theon, Proclus, Plutarch and others."
+    },
+    {
+      "text": "Number is like measure in all God made. For that reason the science of numbers should not be despised.",
+      "sources": [
+        {
+          "id": "augustine-city",
+          "at": "ch. 30"
+        }
+      ],
+      "links": [
+        "six"
+      ],
+      "against": [],
+      "note": "He leans on a verse of the Book of Wisdom, 11:20."
+    },
+    {
+      "text": "Each number has a planet, and all schools agree on which.",
+      "sources": [],
+      "links": [
+        "nine",
+        "eight",
+        "three"
+      ],
+      "against": [
+        {
+          "id": "agrippa-2",
+          "at": "ch. XXII"
+        },
+        {
+          "id": "sepharial",
+          "at": "table of planets and colours"
+        }
+      ],
+      "note": "They do not agree. The squares of Agrippa give 3 to Saturn, 8 to Mercury and 9 to the Moon. Sepharial gives 3 to Jupiter, 8 to Saturn and 9 to Mars."
+    },
+    {
+      "text": "Heaven gave a wise king a plan of rule in nine numbered parts.",
+      "sources": [
+        {
+          "id": "great-plan",
+          "at": "the nine divisions"
+        }
+      ],
+      "links": [
+        "nine",
+        "five"
+      ],
+      "against": []
+    }
+  ]
+}

@@ -30,3 +30,4 @@ Teachings > Western esotericism > Gospel of Thomas.
 - [Transduction](transduction.md): Light is in all things: in split wood and under a lifted stone.
 - [Resonance](resonance.md): The sign of the Father in you is movement and rest.
 - [Cymatics](cymatics.md): The sign of the Father in you is movement and rest.
+- [The number two](two.md): Make the two one.

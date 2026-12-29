@@ -1,0 +1,148 @@
+{
+  "id": "two",
+  "name": "The number two",
+  "also": [
+    "2",
+    "dyad",
+    "duad",
+    "pair",
+    "duality"
+  ],
+  "numbers": [
+    2
+  ],
+  "summary": "The first division: pair, opposition, mother and strife.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": 100,
+      "when": "about AD 100",
+      "text": "Plutarch hands on the Pythagorean names: two is strife and boldness.",
+      "source": "plutarch-e",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Two stands for strife and boldness, because it was the first to step away from one.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 201, quoting Plutarch",
+          "witness": "plutarch"
+        },
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 210, quoting Westcott",
+          "witness": "westcott"
+        }
+      ],
+      "links": [
+        "one"
+      ],
+      "against": []
+    },
+    {
+      "text": "Two is the mother, as one is the father. Isis, Rhea and Ceres belong to it.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 210"
+        }
+      ],
+      "links": [
+        "one",
+        "three"
+      ],
+      "against": [],
+      "note": "Hall gathers the Pythagorean names from late authors."
+    },
+    {
+      "text": "Two is the number of marriage and of company, and also of discord and confusion.",
+      "sources": [
+        {
+          "id": "agrippa-2",
+          "at": "ch. V"
+        }
+      ],
+      "links": [
+        "numbers"
+      ],
+      "against": [],
+      "note": "He gives both sides in one chapter."
+    },
+    {
+      "text": "Two is the line, drawn out from the point.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§49"
+        }
+      ],
+      "links": [
+        "tetractys"
+      ],
+      "against": []
+    },
+    {
+      "text": "The Great Extreme produced two forms: a whole line and a broken one.",
+      "sources": [
+        {
+          "id": "yi-appendix",
+          "at": "section I, 70"
+        }
+      ],
+      "links": [
+        "four",
+        "eight"
+      ],
+      "against": []
+    },
+    {
+      "text": "Sun and Moon in the sky, earth and water below, heart and brain in the body: the scale of two.",
+      "sources": [
+        {
+          "id": "agrippa-2",
+          "at": "ch. V"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": []
+    },
+    {
+      "text": "Make the two one.",
+      "sources": [
+        {
+          "id": "thomas",
+          "at": "saying 22"
+        }
+      ],
+      "links": [
+        "gospel-of-thomas"
+      ],
+      "against": []
+    },
+    {
+      "text": "Half a string sounds the octave. Two to one is the first interval of all.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§48"
+        },
+        {
+          "id": "nicomachus",
+          "at": "VI.26-31"
+        }
+      ],
+      "links": [
+        "cosmic-octave",
+        "music-of-the-spheres"
+      ],
+      "against": []
+    }
+  ]
+}

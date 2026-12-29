@@ -95,5 +95,7 @@ Matter > Crystals.
 - [The number seven](seven.md): Each planet and each sign of the zodiac has its own stones, but the old lists do not agree. The emerald, for one, goes to Jupiter and also to Venus.
 - [Floating bodies](levitation.md): A magnet floats above a very cold superconductor, which pushes its field out.
 - [As above, so below](macrocosm-and-microcosm.md): Every compound body has a number, and without number nothing can be put together or dissolved.
+- [The number six](six.md): Small balls lie closest in sixes, six around one. Snow and honeycomb follow.
 - [Nikola Tesla](tesla.md): A crystal shows a life-principle that gives form. It is a living being, though we do not understand its life.
 - [Transduction](transduction.md): Quartz turns pressure into voltage and voltage into pressure.
+- [The number twelve](twelve.md): Twelve jewels on the breast of the high priest stand for the twelve signs.

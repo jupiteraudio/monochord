@@ -1,0 +1,62 @@
+# The number two
+
+The first division: pair, opposition, mother and strife.
+
+Also called: 2, dyad, duad, pair, duality. Numbers: 2.
+
+## The word
+
+Etymology still to be read.
+
+## 2 in each system
+
+- Pythagorean: Mother, matter, opposition (Manly P. Hall, The Secret Teachings of All Ages, pdf p. 209-214)
+- Agrippa: Marriage and discord (Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IV-XIIII)
+- Modern numerology: The Moon (Sepharial (Walter Gorn Old), The Kabala of Numbers, table of planets and colours)
+- Sefer Yetzirah: Air (Manly P. Hall, The Secret Teachings of All Ages, pdf p. 350-353, his version)
+- The Great Plan: Five personal matters (Book of Documents, tr. J. Legge (1879), The Great Plan, the nine divisions)
+- Book of Changes: Two forms: whole and broken line (Book of Changes, tr. J. Legge (1882), Yi King, the Great Appendix, section I, 70)
+- Vortex mathematics: In the circuit of six (Rodin Aerodynamics, Vortex Based Mathematics, the number map)
+
+## By arithmetic alone
+
+- Prime: only one and itself divide it.
+- Its smaller parts add up to 1, less than itself. The old word is deficient.
+- The numbers from 1 to 2 add up to 3.
+- Written: Hebrew letters ב; Greek letters βʹ; Roman II; In twos 10; In twelves 2; In twenties 2; In sixties 2.
+- One part in 2 of a string sounds the same note as the open string, 1 octave higher.
+
+## What the sources say
+
+- Two stands for strife and boldness, because it was the first to step away from one. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 201, quoting Plutarch; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 210, quoting Westcott.
+- Two is the mother, as one is the father. Isis, Rhea and Ceres belong to it. Note: Hall gathers the Pythagorean names from late authors. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 210.
+- Two is the number of marriage and of company, and also of discord and confusion. Note: He gives both sides in one chapter. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. V.
+- Two is the line, drawn out from the point. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §49.
+- The Great Extreme produced two forms: a whole line and a broken one. [Single witness] For: Book of Changes, tr. J. Legge (1882), Yi King, the Great Appendix, section I, 70.
+- Sun and Moon in the sky, earth and water below, heart and brain in the body: the scale of two. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. V.
+- Make the two one. [Single witness] For: anonymous, Gospel of Thomas (Italian translation), saying 22.
+- Half a string sounds the octave. Two to one is the first interval of all. [Several witnesses] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §48; Nicomachus of Gerasa, Handbook of Harmonics, in Godwin, The Harmony of the Spheres (Google Books preview), VI.26-31.
+
+## History
+
+- about AD 100: Plutarch hands on the Pythagorean names: two is strife and boldness. (Plutarch, tr. ed. W. W. Goodwin (1874), On the E at Delphi)
+
+## Its place
+
+Number > Numbers and their meanings > The number two.
+
+## Connected to
+
+- [Ways of counting](counting-systems.md): The Book of Changes is built by doubling: 1, 2, 4, 8, and on to 64.
+- [The number eight](eight.md): Four symbols produced eight trigrams, and from them come 64 hexagrams.
+- [The number five](five.md): Five is marriage, because it joins the first even number with the first odd one.
+- [The number four](four.md): Two forms produced four symbols: the whole and the broken line, each set over both.
+- [Numbers and their meanings](numbers.md): Odd numbers are male and even ones female.
+- [The number one](one.md): One is both odd and even. Added to an even number it makes it odd, and added to an odd one it makes it even.
+- [The number six](six.md): Six joins male and female, because it is two times three.
+- [The number three](three.md): Two is the mother, as one is the father. Isis, Rhea and Ceres belong to it.
+- [Tetractys](tetractys.md): Two is the line, drawn out from the point.
+- [As above, so below](macrocosm-and-microcosm.md): Sun and Moon in the sky, earth and water below, heart and brain in the body: the scale of two.
+- [Gospel of Thomas](gospel-of-thomas.md): Make the two one.
+- [Cosmic octave](cosmic-octave.md): Half a string sounds the octave. Two to one is the first interval of all.
+- [Music of the spheres](music-of-the-spheres.md): Half a string sounds the octave. Two to one is the first interval of all.

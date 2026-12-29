@@ -51,6 +51,14 @@ What is still to do, in order inside each part. Move an item to the changelog of
 - Astrophysics: Kepler's three laws in the text, Titius-Bode and its failure at Neptune, pulsars, the overtones of the microwave background, black hole ringing.
 - Where esoteric authors use these words, and whether the science says the same.
 
+## Numbers
+
+- Done: a page for each number from one to twelve, one for those beyond, ways of counting, squares of the planets, eight systems side by side (`data/numbers.json`).
+- Read Agrippa II, chapter XV, and all of book II word for word: so far it was read through a tool that sums up. Then Westcott, *Numbers*, and Balliett, 1908.
+- Sepharial: check the table in the book, above all five and seven. Add Cheiro.
+- More systems: Chinese lucky and unlucky numbers, India, Islam and the Arabic letters, the Tarot, the Maya numbers one to thirteen.
+- Roots of the number words, in every language family.
+
 ## Data
 
 - Older words behind orbit, octave, element, chemistry.

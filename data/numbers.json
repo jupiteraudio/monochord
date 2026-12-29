@@ -1,0 +1,200 @@
+{
+  "note": "Each line is what one source says, in short. An empty place means that the source says nothing of that number, or that it was not read there.",
+  "pages": [
+    {
+      "id": "one",
+      "n": 1
+    },
+    {
+      "id": "two",
+      "n": 2
+    },
+    {
+      "id": "three",
+      "n": 3
+    },
+    {
+      "id": "four",
+      "n": 4
+    },
+    {
+      "id": "five",
+      "n": 5
+    },
+    {
+      "id": "six",
+      "n": 6
+    },
+    {
+      "id": "seven",
+      "n": 7
+    },
+    {
+      "id": "eight",
+      "n": 8
+    },
+    {
+      "id": "nine",
+      "n": 9
+    },
+    {
+      "id": "ten",
+      "n": 10
+    },
+    {
+      "id": "eleven",
+      "n": 11
+    },
+    {
+      "id": "twelve",
+      "n": 12
+    },
+    {
+      "id": "beyond-twelve",
+      "n": 0
+    }
+  ],
+  "systems": [
+    {
+      "id": "pythagoras",
+      "name": "Pythagorean",
+      "source": "hall-secret",
+      "at": "pdf p. 209-214",
+      "about": "Names from late Greek and Latin authors, gathered by Hall.",
+      "says": {
+        "1": "Mind, Apollo, the source",
+        "2": "Mother, matter, opposition",
+        "3": "Wisdom, peace, the first balance",
+        "4": "Root of all things, the solid",
+        "5": "Balance, nature, health",
+        "6": "Harmony of the parts, the soul",
+        "7": "Life, law, the motherless one",
+        "8": "Law, counsel, love",
+        "9": "Horizon, limit, shortfall",
+        "10": "Heaven, the world, completeness"
+      }
+    },
+    {
+      "id": "agrippa",
+      "name": "Agrippa",
+      "source": "agrippa-2",
+      "at": "ch. IV-XIIII",
+      "about": "Christian magic of the Renaissance, 1533.",
+      "says": {
+        "1": "Concord, one God, the Sun",
+        "2": "Marriage and discord",
+        "3": "Holiness, the three persons of God",
+        "4": "Firm ground, the name of God",
+        "5": "Wedlock and justice",
+        "6": "Perfection, the six days",
+        "7": "The vehicle of human life",
+        "8": "Justice and fullness",
+        "9": "The Muses, the spheres, a lack",
+        "10": "The whole, return to one",
+        "11": "Sin and penance",
+        "12": "Grace, the measure of the sky"
+      }
+    },
+    {
+      "id": "squares",
+      "name": "Squares of the planets",
+      "source": "agrippa-2",
+      "at": "ch. XXII",
+      "about": "The planet whose square has this many rows.",
+      "says": {
+        "3": "Saturn, sum 15",
+        "4": "Jupiter, sum 34",
+        "5": "Mars, sum 65",
+        "6": "The Sun, sum 111",
+        "7": "Venus, sum 175",
+        "8": "Mercury, sum 260",
+        "9": "The Moon, sum 369"
+      }
+    },
+    {
+      "id": "numerology",
+      "name": "Modern numerology",
+      "source": "sepharial",
+      "at": "table of planets and colours",
+      "about": "The planets as Sepharial gives them. Five and seven still to be checked in the book.",
+      "says": {
+        "1": "The Sun",
+        "2": "The Moon",
+        "3": "Jupiter, expansion",
+        "4": "The Sun, second number",
+        "6": "Venus",
+        "8": "Saturn, contraction",
+        "9": "Mars"
+      }
+    },
+    {
+      "id": "sefirot",
+      "name": "Sefer Yetzirah",
+      "source": "hall-secret",
+      "at": "pdf p. 350-353, his version",
+      "about": "The ten Sefirot in their order, and the groups of letters.",
+      "says": {
+        "1": "Spirit of the living God",
+        "2": "Air",
+        "3": "Water; also the three mother letters",
+        "4": "Fire",
+        "5": "Height",
+        "6": "Depth",
+        "7": "East; also the seven double letters",
+        "8": "West",
+        "9": "North",
+        "10": "South; also the number of the Sefirot",
+        "12": "The twelve simple letters"
+      }
+    },
+    {
+      "id": "plan",
+      "name": "The Great Plan",
+      "source": "great-plan",
+      "at": "the nine divisions",
+      "about": "The nine parts of good rule in ancient China, in their order.",
+      "says": {
+        "1": "Five elements",
+        "2": "Five personal matters",
+        "3": "Eight tasks of government",
+        "4": "Five dividers of time",
+        "5": "The royal standard, in the middle",
+        "6": "Three virtues",
+        "7": "Asking the oracle in doubt",
+        "8": "Signs of the weather",
+        "9": "Five blessings and six ills"
+      }
+    },
+    {
+      "id": "changes",
+      "name": "Book of Changes",
+      "source": "yi-appendix",
+      "at": "section I, 70",
+      "about": "The world by doubling.",
+      "says": {
+        "1": "The Great Extreme",
+        "2": "Two forms: whole and broken line",
+        "4": "Four symbols",
+        "8": "Eight trigrams"
+      }
+    },
+    {
+      "id": "vortex",
+      "name": "Vortex mathematics",
+      "source": "vbm-site",
+      "at": "the number map",
+      "about": "Rodin: where a digit stands when you keep doubling.",
+      "says": {
+        "1": "In the circuit of six",
+        "2": "In the circuit of six",
+        "3": "Swings to 6 and back",
+        "4": "In the circuit of six",
+        "5": "In the circuit of six",
+        "6": "Swings to 3 and back",
+        "7": "In the circuit of six",
+        "8": "In the circuit of six",
+        "9": "Stays itself"
+      }
+    }
+  ]
+}

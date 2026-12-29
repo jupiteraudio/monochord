@@ -276,6 +276,40 @@
       "links": [],
       "against": [],
       "note": "364 is 4 times 91, and 91 is 13 weeks. The Sun takes about 365.24 days, so such a year drifts by a month in some 24 years."
+    },
+    {
+      "text": "Seven joins soul and body, because it is three and four together.",
+      "sources": [
+        {
+          "id": "agrippa-2",
+          "at": "ch. X"
+        },
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 213"
+        }
+      ],
+      "links": [
+        "three",
+        "four"
+      ],
+      "against": [],
+      "note": "Three for the soul, four for the body."
+    },
+    {
+      "text": "Seven letters are double: they can be said hard or soft. With them the planets, the days and the gates of the head were made.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 355-356, his version",
+          "witness": "yetzirah"
+        }
+      ],
+      "links": [
+        "gematria",
+        "numbers"
+      ],
+      "against": []
     }
   ]
 }
