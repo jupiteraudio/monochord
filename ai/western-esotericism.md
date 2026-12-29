@@ -21,6 +21,7 @@ The order follows the first recorded uses. It does not show that each form was b
 - Faivre asks for four traits: correspondences, living nature, imagination with mediations, and transmutation. Two more are optional: concordance and transmission. [Repeated] For: Marco Pasi, Esotericism Emergent, On Faivre; Wikipedia, Western esotericism, Definitions.
 - Esotericism is a practical label chosen by scholars, not a thing with an essence of its own. [Single witness] For: Wouter J. Hanegraaff, Here, There & Everywhere, p. 304.
 - Esotericism is one hidden inner tradition behind all religions. [Disputed] For: Wikipedia, Western esotericism, Definitions, as the view of esotericists such as A. E. Waite. Against: Wouter J. Hanegraaff, Here, There & Everywhere, p. 304: no essence behind the label.
+- Agrippa says that he reports many things rather than affirms them, and that he later took back much of the book. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, To the Reader.
 
 ## History
 

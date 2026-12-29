@@ -19,12 +19,17 @@ No etymology read yet.
 - A human being is a small heaven that lives a short time, and carries starlike natures within. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §82.
 - The world was first a plan in the mind of God, as a city is first a plan in its architect. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §17–20.
 - The stars give signs, but they are not the first cause of what happens. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §45–46 and 58–59.
+- The world is one long string from the First Cause to the lowest thing. Touch one end and the whole of it trembles, like strings in a well tuned lute. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XXXVII.
+- There are three worlds, elementary, celestial and intellectual, and each lower one is ruled by the one above. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. I.
+- The seven openings of the head belong to the seven planets. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XXII, giving Hermes as its source.
+- In a plant the root belongs to Saturn, the wood to Mars, the leaf to the Moon, the flower to Venus, the seed and bark to Mercury and the fruit to Jupiter. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XXX.
 
 ## History
 
 - 4th century BCE: Plato's Timaeus calls the cosmos alive, with a soul of its own. (Wikipedia, Macrocosm and microcosm)
 - 10th century: The Brethren of Purity take up the human being as a small world. (Wikipedia, Macrocosm and microcosm)
 - 12th century: The Emerald Tablet is put into Latin. (Wikipedia, Emerald Tablet)
+- 1510 to 1533: Agrippa writes, and later prints, his Occult Philosophy. (Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic)
 - early 17th century: Robert Fludd draws the Sun and the heart as a pair. (Wikipedia, Macrocosm and microcosm)
 
 ## Connected to
@@ -42,6 +47,6 @@ No etymology read yet.
 - [The number seven](seven.md): A human being is a small heaven that lives a short time, and carries starlike natures within.
 - [Platonic solids](platonic-solids.md): The world was first a plan in the mind of God, as a city is first a plan in its architect.
 - [Western esotericism](western-esotericism.md): The stars give signs, but they are not the first cause of what happens.
-- [Resonance](resonance.md): The heartbeat is the measure for breathing: six beats in, three held, six out, three empty.
+- [Resonance](resonance.md): The world is one long string from the First Cause to the lowest thing. Touch one end and the whole of it trembles, like strings in a well tuned lute.
 - [Nikola Tesla](tesla.md): Atoms and molecules spin and move in orbits, much as the heavenly bodies do. He said this in 1891, 22 years before Bohr's model.
 - [Transduction](transduction.md): Iron rings hang from a magnet in a chain, and each holds more weakly than the one before. So every copy is fainter than its model.

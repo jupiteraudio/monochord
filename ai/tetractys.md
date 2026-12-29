@@ -28,6 +28,6 @@ Where the k comes from is unexplained, says the source. Source: Wiktionary, τε
 
 - [Gematria](gematria.md): Aristotle links the Greek practice with the Pythagoreans.
 - [Music of the spheres](music-of-the-spheres.md): The numbers of the tetractys give the main consonances: octave 2:1, fifth 3:2, fourth 4:3.
+- [Platonic solids](platonic-solids.md): The four elements stand in proportion: fire is twice as thin as air, three times as mobile and four times as bright, and so on down to earth.
 - [The number seven](seven.md): Within ten, seven neither makes another number nor is made by one. So it was called motherless, and likened to the ruler of all.
 - [Equilateral triangle](triangle.md): One, two, three and four make ten, and ten is a perfect triangle.
-- [Platonic solids](platonic-solids.md): One is the point, two the line, three the surface, four the solid. Four nuts show it: three on the floor and one on top.
