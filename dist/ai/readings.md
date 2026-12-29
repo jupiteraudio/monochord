@@ -421,3 +421,14 @@
 - Misconceptions about the Golden Ratio, College Mathematics Journal 23, George Markowsky, 1992. Cited in the almanac. https://www.jstor.org/stable/2686193
 - Review of the golden ratio and idealized human proportions, Maxillofacial Plastic and Reconstructive Surgery, 2024. Cited in the almanac. https://link.springer.com/article/10.1186/s40902-024-00411-2
 - The Quadrivium and the Stakes for Ordering the Mathematical Arts, Lesley-Anne Dyer Williams, University of Notre Dame, 2023. Cited in the almanac. https://sites.nd.edu/manuscript-studies/?p=9365
+- Acoustical resonances of assorted ancient structures, Robert G. Jahn, Paul Devereux and Michael Ibison, 1996. Cited in the almanac. https://doi.org/10.1121/1.414642
+- Lay-language paper 3pAA4 for the Acoustical Society of America, Matthew C. M. Wright, University of Southampton, 6 June 2007. Cited in the almanac. https://acoustics.org/pressroom/httpdocs/153rd/wright.html
+- Ancient Architectural Acoustic Resonance Patterns and Regional Brain Activity, Ian A. Cook, Sarah K. Pajot and Andrew F. Leuchter, 2008. Cited in the almanac. https://doi.org/10.2752/175169608783489099
+- Impact of contour on aesthetic judgments and approach-avoidance decisions in architecture, Oshin Vartanian and others, 2013. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC3690611
+- Preference for Curvilinear Contour in Interior Architectural Spaces, Oshin Vartanian and others, 2019. Cited in the almanac. https://aesthetics.univie.ac.at/publications/details/pure/8f1a225b-7274-49a6-b4cf-48211b5082bd/show/publ/Pure
+- Effects of visual exposure to wood on human affective states, physiological arousal and cognitive performance, Dean Lipovac and Michael D. Burnard, 2020. Cited in the almanac. https://zenodo.org/record/3877140
+- Recommendations for daytime, evening, and nighttime indoor light exposure, Timothy M. Brown and others, 2022. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC8929548
+- Stress recovery during exposure to natural sounds and environmental noise, Jesper Alvarsson, read 2026. Cited in the almanac. https://www.diva-portal.org/smash/get/diva2:219600/FULLTEXT01.pdf
+- Bass à la Mode, Stuart Litobarski, read 2026. Cited in the almanac. https://www.muzines.co.uk/articles/bass-á-la-mode/8219
+- Room Acoustics, University of Trieste, course notes, read 2026. Cited in the almanac. https://moodle2.units.it/pluginfile.php/850603/mod_resource/content/3/Room%20Acoustics.html
+- Materials database, Pyroomacoustics project, read 2026. Cited in the almanac. https://pyroomacoustics.readthedocs.io/en/pypi-release/pyroomacoustics.materials.database.html

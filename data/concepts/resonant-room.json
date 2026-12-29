@@ -1,0 +1,159 @@
+{
+  "id": "resonant-room",
+  "name": "The resonant room",
+  "also": [
+    "room acoustics",
+    "archaeoacoustics",
+    "chamber resonance",
+    "architecture and the body"
+  ],
+  "numbers": [
+    110
+  ],
+  "summary": "A room is an instrument, and the people in it stand inside.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": 1996.1,
+      "when": "1996",
+      "text": "Tones are measured in six ancient chambers. Each answers strongly somewhere between 95 and 120 Hz.",
+      "source": "jahn-1996",
+      "lane": "wider"
+    },
+    {
+      "year": 2007.4,
+      "when": "June 2007",
+      "text": "Matthew Wright answers that chambers of this size would be expected to do so.",
+      "source": "wright-2007",
+      "lane": "wider"
+    },
+    {
+      "year": 2013.5,
+      "when": "2013",
+      "text": "A brain scanner study compares pictures of rounded and straight-lined rooms.",
+      "source": "vartanian-2013",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Ancient stone chambers were tuned near 110 Hz, to carry a chanting voice.",
+      "sources": [
+        {
+          "id": "cook-2008",
+          "at": "summary: a possible purpose"
+        }
+      ],
+      "links": [
+        "resonance",
+        "sounding-cosmos"
+      ],
+      "against": [
+        {
+          "id": "wright-2007",
+          "at": "the whole paper: size alone predicts it"
+        }
+      ],
+      "note": "The tones themselves were measured. That they were intended is the open question."
+    },
+    {
+      "text": "Six ancient chambers of different shapes all answered strongly between 95 and 120 Hz.",
+      "sources": [
+        {
+          "id": "jahn-1996",
+          "at": "summary"
+        }
+      ],
+      "links": [
+        "resonance"
+      ],
+      "against": []
+    },
+    {
+      "text": "Near 110 Hz, brain activity at the front of the head shifted from the left side to the right.",
+      "sources": [
+        {
+          "id": "cook-2008",
+          "at": "summary"
+        }
+      ],
+      "links": [
+        "resonance",
+        "transduction"
+      ],
+      "against": [],
+      "note": "One study. It measured a change, not a benefit."
+    },
+    {
+      "text": "People call rounded rooms beautiful more often than straight-lined ones.",
+      "sources": [
+        {
+          "id": "vartanian-2013",
+          "at": "summary"
+        }
+      ],
+      "links": [
+        "circle"
+      ],
+      "against": [
+        {
+          "id": "vartanian-2019",
+          "at": "summary: found for designers, not for other people"
+        }
+      ],
+      "note": "Both studies used pictures of rooms, not a stay in them."
+    },
+    {
+      "text": "Slanted walls end the fluttering echo between two walls, but they do not cure uneven bass.",
+      "sources": [
+        {
+          "id": "litobarski",
+          "at": "opening of the article"
+        }
+      ],
+      "links": [
+        "resonance"
+      ],
+      "against": []
+    },
+    {
+      "text": "Longer stays among visible wood tended to calm the body and lift the mood.",
+      "sources": [
+        {
+          "id": "lipovac-2020",
+          "at": "summary: nine trials, 386 people"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "note": "The authors say that the results are not clear-cut and that more research is needed."
+    },
+    {
+      "text": "After stress, a sign of tension in the skin fell faster with nature sounds than with noise.",
+      "sources": [
+        {
+          "id": "alvarsson",
+          "at": "summary"
+        }
+      ],
+      "links": [
+        "transduction"
+      ],
+      "against": [],
+      "note": "The heart rate showed no clear effect."
+    },
+    {
+      "text": "Light in a room steers sleep and waking: bright by day, dim before bed, dark at night.",
+      "sources": [
+        {
+          "id": "brown-2022",
+          "at": "the recommendations, for healthy adults of 18 to 55"
+        }
+      ],
+      "links": [],
+      "against": []
+    }
+  ]
+}

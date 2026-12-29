@@ -28,6 +28,7 @@ Cosmos > Music of the spheres > Sounding cosmos.
 
 ## Connected to
 
+- [The resonant room](resonant-room.md): Ancient stone chambers were tuned near 110 Hz, to carry a chanting voice.
 - [Resonance](resonance.md): The Sun rings like a bell, in millions of tones at once.
 - [Music of the spheres](music-of-the-spheres.md): The Sun rings like a bell, in millions of tones at once.
 - [Cymatics](cymatics.md): Sound in the young universe left its measure in the galaxies: they stand about 500 million light years apart more often than chance.

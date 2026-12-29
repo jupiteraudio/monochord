@@ -92,6 +92,7 @@ Sound > Resonance > Transduction.
 - [Homeopathy](homeopathy.md): Shaking and diluting raise the power of a remedy.
 - [Floating bodies](levitation.md): A strong magnet lifts a living frog, drops of water and hazelnuts, because almost all matter is weakly pushed away by magnets.
 - [Resonance](resonance.md): In a tuned cavity sound grows strong enough to hold a small object in the air.
+- [The resonant room](resonant-room.md): Near 110 Hz, brain activity at the front of the head shifted from the left side to the right.
 - [Sounding cosmos](sounding-cosmos.md): Two black holes that fell together gave a rising tone from 35 to 250 Hz, inside the range of hearing.
 - [Nikola Tesla](tesla.md): Energy moves through all space. One day machines will run on it at any point of the universe.
 - [Crystals](crystals.md): Quartz turns pressure into voltage and voltage into pressure.

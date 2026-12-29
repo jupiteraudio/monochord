@@ -31,7 +31,7 @@ Etymology still to be read.
 
 ## Its place
 
-Sound > Resonance. Holds: Cymatics, Transduction.
+Sound > Resonance. Holds: Cymatics, Transduction, The resonant room.
 
 ## Connected to
 
@@ -48,4 +48,5 @@ Sound > Resonance. Holds: Cymatics, Transduction.
 - [Quantum](quantum.md): The whole numbers of the atom arise as they do on a vibrating string, from the number of still points.
 - [Nikola Tesla](tesla.md): Every body has a rhythm of its own and answers most to that one.
 - [Transduction](transduction.md): In a tuned cavity sound grows strong enough to hold a small object in the air.
+- [The resonant room](resonant-room.md): Ancient stone chambers were tuned near 110 Hz, to carry a chanting voice.
 - [Sounding cosmos](sounding-cosmos.md): The Sun rings like a bell, in millions of tones at once.

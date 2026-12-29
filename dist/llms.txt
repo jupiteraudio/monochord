@@ -49,6 +49,7 @@ Quantity in relation: intervals, rhythm and what answers to them.
 - [Resonance](ai/resonance.md)
   - [Cymatics](ai/cymatics.md)
   - [Transduction](ai/transduction.md)
+  - [The resonant room](ai/resonant-room.md)
 - [Cosmic octave](ai/cosmic-octave.md)
   - [Solfeggio tones](ai/solfeggio-tones.md)
 
@@ -373,6 +374,19 @@ A small push at the right moment makes a body answer.
 - The ear could notice tones far above its usual limit, if they were strong enough. The eye could not do the same with light. Note: A conviction he drew from his own tests, not a measured limit. Loud sound can harm hearing, even where it is hard to hear. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXIX, from an article of February 1891.
 - At Dodona brass vases stood in a row. Strike one, and the sound passed on to all the others. Note: Hall gives this as what some writers say. Others describe a single vase, struck by small metal balls when the wind blew. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 183.
 - Touch one string and its neighbours answer without being touched. In the same way, a rite was thought to bring the mind into accord with the god. Note: Kircher on the Table of Isis, quoted by Hall. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 162.
+
+## The resonant room
+
+A room is an instrument, and the people in it stand inside.
+
+- Ancient stone chambers were tuned near 110 Hz, to carry a chanting voice. Note: The tones themselves were measured. That they were intended is the open question. [Disputed] For: Ian A. Cook, Sarah K. Pajot and Andrew F. Leuchter, Ancient Architectural Acoustic Resonance Patterns and Regional Brain Activity, summary: a possible purpose. Against: Matthew C. M. Wright, University of Southampton, Lay-language paper 3pAA4 for the Acoustical Society of America, the whole paper: size alone predicts it.
+- Six ancient chambers of different shapes all answered strongly between 95 and 120 Hz. [Single witness] For: Robert G. Jahn, Paul Devereux and Michael Ibison, Acoustical resonances of assorted ancient structures, summary.
+- Near 110 Hz, brain activity at the front of the head shifted from the left side to the right. Note: One study. It measured a change, not a benefit. [Single witness] For: Ian A. Cook, Sarah K. Pajot and Andrew F. Leuchter, Ancient Architectural Acoustic Resonance Patterns and Regional Brain Activity, summary.
+- People call rounded rooms beautiful more often than straight-lined ones. Note: Both studies used pictures of rooms, not a stay in them. [Disputed] For: Oshin Vartanian and others, Impact of contour on aesthetic judgments and approach-avoidance decisions in architecture, summary. Against: Oshin Vartanian and others, Preference for Curvilinear Contour in Interior Architectural Spaces, summary: found for designers, not for other people.
+- Slanted walls end the fluttering echo between two walls, but they do not cure uneven bass. [Single witness] For: Stuart Litobarski, Bass à la Mode, opening of the article.
+- Longer stays among visible wood tended to calm the body and lift the mood. Note: The authors say that the results are not clear-cut and that more research is needed. [Single witness] For: Dean Lipovac and Michael D. Burnard, Effects of visual exposure to wood on human affective states, physiological arousal and cognitive performance, summary: nine trials, 386 people.
+- After stress, a sign of tension in the skin fell faster with nature sounds than with noise. Note: The heart rate showed no clear effect. [Single witness] For: Jesper Alvarsson, Stress recovery during exposure to natural sounds and environmental noise, summary.
+- Light in a room steers sleep and waking: bright by day, dim before bed, dark at night. [Single witness] For: Timothy M. Brown and others, Recommendations for daytime, evening, and nighttime indoor light exposure, the recommendations, for healthy adults of 18 to 55.
 
 ## The number seven
 
