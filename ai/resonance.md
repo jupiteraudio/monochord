@@ -24,6 +24,7 @@ Etymology still to be read.
 - At Dodona brass vases stood in a row. Strike one, and the sound passed on to all the others. Note: Hall gives this as what some writers say. Others describe a single vase, struck by small metal balls when the wind blew. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 183.
 - Touch one string and its neighbours answer without being touched. In the same way, a rite was thought to bring the mind into accord with the god. Note: Kircher on the Table of Isis, quoted by Hall. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 162.
 - Chanted names, songs and instruments were a way of healing: sound was to undo the discord of the body. Note: Hall reports this as the second of seven Hermetic ways. He names no ancient text for it, and it is not proof of an effect. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 341.
+- A lyre can stir another lyre, because they share one tuning. The universe is tuned as one too, even though it is made of opposites. Note: The answering string is a real effect, and easy to try. That the whole universe works this way is Plotinus' step, made to explain how a prayer is answered. [Single witness] For: Plotinus, Enneads IV.4.41, tr. Stephen MacKenna and B. S. Page, IV.4.41.
 
 ## History
 

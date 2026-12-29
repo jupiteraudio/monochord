@@ -29,6 +29,7 @@ No etymology read yet.
 - Skin is like the sky, flesh like the earth, bones like mountains, veins like rivers, blood like the sea and hair like plants. Note: A Zoroastrian book in Middle Persian, written down about the 9th century from older matter. [Single witness] For: Encyclopaedia Iranica, Microcosm and macrocosm, quoting the Bundahishn, ch. 28.
 - The world was made from the body of one giant being, Purusha: the Moon from his mind, the Sun from his eye. One quarter of him is all creatures, and three quarters are immortal in heaven. Note: One of the oldest texts on this page. The Iranian Bundahishn, used in another claim here, also compares a human body with the world. [Single witness] For: Rig Veda, tr. R. T. H. Griffith, Hymn of Purusha, 10.90, verses 1-4 and 13.
 - What is hidden in a thing shows itself outside, in a certain proportion, shape and bearing. This is the alphabet of natural magic. Note: Khunrath finds these signs in the four elements, plants, animals, stones and metals, and most of all in the human face. [Single witness] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), p. 141, fifth step.
+- The human being stands in the middle of the world with no fixed nature, free to shape itself. Note: This is a claim about freedom, not about a place in space. [Single witness] For: Giovanni Pico della Mirandola, Oration on the Dignity of Man (excerpt in English), God speaks to Adam.
 
 ## History
 
