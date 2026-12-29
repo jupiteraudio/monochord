@@ -12,7 +12,11 @@
     "octave",
     "fifth",
     "fourth",
-    "siren"
+    "siren",
+    "hammers",
+    "blacksmith",
+    "monochord",
+    "tone"
   ],
   "numbers": [
     7,
@@ -78,6 +82,18 @@
       "source": "cicero-scipio"
     },
     {
+      "year": 77,
+      "when": "before 79 CE",
+      "text": "Pliny cannot say if the sky makes a sound: for us the world glides by in silence.",
+      "source": "pliny"
+    },
+    {
+      "year": 100,
+      "when": "c. 50–150 CE",
+      "text": "Nicomachus names the strings of the lyre after the planets.",
+      "source": "nicomachus"
+    },
+    {
       "year": 510,
       "when": "early 6th century",
       "text": "Boethius divides music into cosmic, human and instrumental.",
@@ -113,6 +129,10 @@
         {
           "id": "cicero-scipio",
           "at": "10"
+        },
+        {
+          "id": "nicomachus",
+          "at": "III.10, as something 'they say'"
         }
       ],
       "links": [
@@ -169,10 +189,19 @@
         {
           "id": "cicero-scipio",
           "at": "10"
+        },
+        {
+          "id": "theon",
+          "at": "II.15, verses of Alexander of Aetolia: Earth low, stars high",
+          "witness": "alexander-of-aetolia"
         }
       ],
       "links": [],
       "against": [
+        {
+          "id": "nicomachus",
+          "at": "III.13-14: Saturn has the lowest note, the Moon the string at the other end"
+        },
         {
           "id": "kepler-harmony",
           "at": "ch. 8: the outer planets Saturn and Jupiter are the bass, the inner planet Mercury the soprano"
@@ -213,6 +242,44 @@
         "tetractys"
       ],
       "against": []
+    },
+    {
+      "text": "From the Earth to the stars is one octave.",
+      "sources": [
+        {
+          "id": "pliny",
+          "at": "II.20: counts seven tones, and calls it playful"
+        },
+        {
+          "id": "theon",
+          "at": "II.15, verses of Alexander of Aetolia: counts six tones",
+          "witness": "alexander-of-aetolia"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "Pythagoras found the musical ratios by hanging weights of 12, 9, 8 and 6 on equal strings.",
+      "sources": [
+        {
+          "id": "nicomachus",
+          "at": "VI.26-31"
+        }
+      ],
+      "links": [
+        "tetractys"
+      ],
+      "against": [
+        {
+          "id": "arxiv-music",
+          "at": "the weight must be four times greater for an octave, not twice; credited to Vincenzo Galilei"
+        },
+        {
+          "id": "wiki-hammers",
+          "at": "calls the hammer story demonstrably false"
+        }
+      ]
     },
     {
       "text": "Music is threefold: of the cosmos, of the human being, and of instruments.",

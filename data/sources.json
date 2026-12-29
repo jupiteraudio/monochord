@@ -350,5 +350,71 @@
     "url": "https://www.etymonline.com/word/harmony",
     "id": "etym-harmony",
     "witness": "etym-harmony"
+  },
+  {
+    "author": "Pliny the Elder",
+    "title": "Natural History, book II, in Godwin, The Harmony of the Spheres (Google Books preview)",
+    "year": 77,
+    "when": "before 79 CE",
+    "kind": "primary",
+    "rights": "Ancient text; modern translation in copyright, read in the publisher's authorised preview",
+    "url": "https://books.google.it/books?id=K18oDwAAQBAJ",
+    "id": "pliny",
+    "witness": "pliny"
+  },
+  {
+    "author": "Nicomachus of Gerasa",
+    "title": "Handbook of Harmonics, in Godwin, The Harmony of the Spheres (Google Books preview)",
+    "year": 100,
+    "when": "c. 50–150 CE",
+    "kind": "primary",
+    "rights": "Ancient text; modern translation in copyright, read in the publisher's authorised preview",
+    "url": "https://books.google.it/books?id=K18oDwAAQBAJ",
+    "id": "nicomachus",
+    "witness": "nicomachus"
+  },
+  {
+    "author": "Theon of Smyrna",
+    "title": "Mathematics Useful for Understanding Plato, in Godwin, The Harmony of the Spheres (Google Books preview)",
+    "year": 130,
+    "when": "fl. 115–140 CE",
+    "kind": "primary",
+    "rights": "Ancient text; modern translation in copyright, read in the publisher's authorised preview",
+    "url": "https://books.google.it/books?id=K18oDwAAQBAJ",
+    "id": "theon",
+    "witness": "theon"
+  },
+  {
+    "author": "Joscelyn Godwin",
+    "title": "The Harmony of the Spheres, editor's introductions (Google Books preview)",
+    "year": 1993,
+    "when": "1993",
+    "kind": "scholarship",
+    "rights": "In copyright; publisher's authorised preview",
+    "url": "https://books.google.it/books?id=K18oDwAAQBAJ",
+    "id": "godwin",
+    "witness": "godwin"
+  },
+  {
+    "author": "arXiv 2608.22572",
+    "title": "The Birth of Number Theory from the Arithmetization of Pythagorean Music",
+    "year": 2026,
+    "when": "2026",
+    "kind": "scholarship",
+    "rights": "Open preprint, not yet checked for peer review",
+    "url": "https://arxiv.org/pdf/2608.22572",
+    "id": "arxiv-music",
+    "witness": "arxiv-music"
+  },
+  {
+    "author": "Wikipedia",
+    "title": "Pythagorean hammers",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "CC BY-SA 4.0",
+    "url": "https://en.wikipedia.org/wiki/Pythagorean_hammers",
+    "id": "wiki-hammers",
+    "witness": "wiki-hammers"
   }
 ]
