@@ -2484,5 +2484,16 @@
     "url": "https://pyroomacoustics.readthedocs.io/en/pypi-release/pyroomacoustics.materials.database.html",
     "id": "pyroom",
     "witness": "pyroom"
+  },
+  {
+    "author": "Charles William Heckethorn",
+    "title": "The Secret Societies of All Ages and Countries, volume I",
+    "year": 1875,
+    "when": "1875",
+    "kind": "secondary",
+    "rights": "Public domain",
+    "url": "http://archive.org/details/cu31924092567050",
+    "id": "heckethorn",
+    "witness": "heckethorn"
   }
 ]

@@ -195,6 +195,19 @@
       ],
       "against": [],
       "note": "An old rule for fitting form to purpose. It rests on custom and meaning, not on measurement."
+    },
+    {
+      "text": "A lodge is built as a small world: it lies from east to west, with a ceiling of stars above and a floor of many colours for the Earth.",
+      "sources": [
+        {
+          "id": "heckethorn",
+          "at": "pdf p. 284-286, on lodges of the 18th and 19th centuries"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": []
     }
   ]
 }

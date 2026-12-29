@@ -198,6 +198,28 @@
       ],
       "against": [],
       "note": "Five and eight also follow each other in the row of Fibonacci. The text itself does not say so."
+    },
+    {
+      "text": "In the rites of Mithras a ladder of seven steps leads up from the cave to the place of joy.",
+      "sources": [
+        {
+          "id": "heckethorn",
+          "at": "pdf p. 73"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "Nature works through seven properties: drawing in, pushing back, circling, fire, light, sound and body. Fire stands in the middle, and body holds the other six at rest.",
+      "sources": [
+        {
+          "id": "heckethorn",
+          "at": "pdf p. 39-40"
+        }
+      ],
+      "links": [],
+      "against": []
     }
   ]
 }

@@ -23,6 +23,8 @@ Etymology still to be read.
 - Seven ages of life follow the planets: Moon, Mercury, Venus, Sun, Mars, Jupiter and, last, Saturn. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 159.
 - Twenty-eight is a perfect number: its parts 14, 7, 4, 2 and 1 add up to 28 again. The one before it is 6, the next is 496. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 208.
 - The tomb of Christian Rosenkreutz had seven sides, each five feet wide and eight feet high. Note: Five and eight also follow each other in the row of Fibonacci. The text itself does not say so. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 427, retelling the Fama of 1614.
+- In the rites of Mithras a ladder of seven steps leads up from the cave to the place of joy. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 73.
+- Nature works through seven properties: drawing in, pushing back, circling, fire, light, sound and body. Fire stands in the middle, and body holds the other six at rest. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 39-40.
 
 ## History
 
@@ -34,6 +36,7 @@ Number > The number seven.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): The metals did not always have the same planets. An older list gives tin to Venus, iron to Mercury and copper to Jupiter. The later one gives copper to Venus, iron to Mars and tin to Jupiter.
 - [Crystals](crystals.md): Each planet and each sign of the zodiac has its own stones, but the old lists do not agree. The emerald, for one, goes to Jupiter and also to Venus.
 - [Cube](cube.md): The Kaaba in Mecca is built close to a cube, though its sides are not quite equal.
 - [Gematria](gematria.md): The Hebrew letters mirror the sky: twelve simple ones for the signs, seven double ones for the planets and three mothers for fire, water and earth.

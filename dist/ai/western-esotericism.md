@@ -40,5 +40,6 @@ Teachings > Western esotericism. Holds: Alchemy, Gospel of Thomas.
 ## Connected to
 
 - [As above, so below](macrocosm-and-microcosm.md): The stars give signs, but they are not the first cause of what happens.
+- [Music of the spheres](music-of-the-spheres.md): Hidden groups of the Middle Ages matched each grade of their teaching to one of the spheres, and spoke in signs taken from that harmony.
 - [The number seven](seven.md): Seven is the birthday of the world: a feast for all the Earth, not for one city.
 - [Pentagram](pentagram.md): Lucian, who reports the pentagram as a Pythagorean password, is also the first author known to use the word 'esoteric'.

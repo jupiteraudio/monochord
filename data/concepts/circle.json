@@ -144,9 +144,26 @@
         {
           "id": "hall-secret",
           "at": "pdf p. 597, after Hargrave Jennings"
+        },
+        {
+          "id": "heckethorn",
+          "at": "pdf p. 179: a perfect figure, with no first and no last"
         }
       ],
       "links": [],
+      "against": []
+    },
+    {
+      "text": "The stone temples of the Druids are round because the circle stands for the universe.",
+      "sources": [
+        {
+          "id": "heckethorn",
+          "at": "pdf p. 128"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
       "against": []
     }
   ]

@@ -21,6 +21,7 @@ Etymology still to be read.
 - Bronze vases, set around a room in the right places, change the tone of the voice. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 582, after Vitruvius.
 - By size, material, line and curve a builder can call up a chosen feeling in the person who looks. Note: Hall describes a guild of ancient temple builders. He gives no ancient text for this rule. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 582, on the builders of Dionysos.
 - A building should suit the one it is for: strong plain columns for Mars, slender ones with leaves for Venus. Note: An old rule for fitting form to purpose. It rests on custom and meaning, not on measurement. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 582-583, quoting Vitruvius.
+- A lodge is built as a small world: it lies from east to west, with a ceiling of stars above and a floor of many colours for the Earth. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 284-286, on lodges of the 18th and 19th centuries.
 
 ## History
 

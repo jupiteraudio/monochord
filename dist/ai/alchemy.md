@@ -19,6 +19,8 @@ No etymology read yet.
 - Making gold is part of the art, but not the best or most needed part. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 6, p. 77.
 - The art makes nothing out of nothing. It helps along what already grows, and does quickly what nature does slowly. Note: He quotes a text by A. Dee: art should not ask for what nature refuses. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 484 and 486.
 - The elements must first die and turn black. Without that the Work cannot be done. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 491.
+- The metals did not always have the same planets. An older list gives tin to Venus, iron to Mercury and copper to Jupiter. The later one gives copper to Venus, iron to Mars and tin to Jupiter. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 242-243.
+- The metals form a rising scale of purity that ends in gold. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 242-243.
 
 ## History
 
@@ -37,5 +39,6 @@ Teachings > Western esotericism > Alchemy.
 - [Equilateral triangle](triangle.md): All things consist of three principles: sulphur burns, mercury flows, salt remains.
 - [As above, so below](macrocosm-and-microcosm.md): The same three make up the human being. Salt is the body.
 - [Crystals](crystals.md): The same three make up the human being. Salt is the body.
+- [The number seven](seven.md): The metals did not always have the same planets. An older list gives tin to Venus, iron to Mercury and copper to Jupiter. The later one gives copper to Venus, iron to Mars and tin to Jupiter.
 - [Gematria](gematria.md): A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55.
 - [Platonic solids](platonic-solids.md): In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe.

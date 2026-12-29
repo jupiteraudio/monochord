@@ -6762,7 +6762,7 @@
       "pages": 675
     },
     {
-      "title": "The Secret Societies of All Ages and Countries",
+      "title": "The Secret Societies of All Ages and Countries, volume I",
       "author": "Charles William Heckethorn",
       "when": "1875",
       "theme": "Foundations",
@@ -6774,11 +6774,17 @@
         "Europe"
       ],
       "concepts": [
-        "western-esotericism"
+        "western-esotericism",
+        "seven",
+        "alchemy",
+        "orbits-in-step",
+        "circle",
+        "resonant-room",
+        "music-of-the-spheres"
       ],
       "url": "http://archive.org/details/cu31924092567050",
-      "read": "no",
-      "note": "From the mysteries of antiquity to the orders of the 19th century.",
+      "read": "whole",
+      "note": "From the old mysteries to the lodges of the 19th century. Few exact references. It rests on the author's idea of one lost first knowledge, and on ideas of race from its time that scholarship has dropped.",
       "pages": 422
     },
     {
