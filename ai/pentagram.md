@@ -17,6 +17,7 @@ The gloss 'five-lined' is given by the source for the variant pentegrammos. Sour
 - The Pythagoreans used the pentagram as a password among themselves and called it Health. [Single witness] For: Lucian of Samosata, A Slip of the Tongue in Greeting, tr. Fowler & Fowler (1905), 5.
 - The crossing diagonals of a regular pentagon, which draw the pentagram, cut each other in extreme and mean ratio. [Single witness] For: Euclid, Elements, Book XIII, Prop. 8.
 - A dying Pythagorean drew a sign on an inn door, and a year later a stranger of the same school saw it and paid his debt. Note: Hall quotes Edouard Schuré, who says that the sign was no doubt the pentagram. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 191.
+- The Pythagoreans wrote the letters of the Greek word for health in the inner angles of the star. Note: Hall quotes the Masonic writer Albert Mackey. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 303.
 
 ## History
 

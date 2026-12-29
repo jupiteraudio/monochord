@@ -25,3 +25,4 @@ Newlands took the name from music. The word octave still has to be looked up her
 - [The number seven](seven.md): Put the elements in order of weight, and every eighth one is like the first, as in a scale.
 - [Music of the spheres](music-of-the-spheres.md): Put the elements in order of weight, and every eighth one is like the first, as in a scale.
 - [Cosmic octave](cosmic-octave.md): The octave holds for all elements.
+- [Platonic solids](platonic-solids.md): The four old elements became four new ones: water is hydrogen, air is oxygen, fire is nitrogen and earth is carbon.

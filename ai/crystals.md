@@ -21,6 +21,7 @@ The Greeks took clear quartz for water frozen for good. Source: Wikipedia, Cryst
 - Quartz keeps time because pressure and electricity turn into each other in it. [Single witness] For: Wikipedia, Crystal oscillator.
 - Crystals heal. [Disputed] For: Wikipedia, Crystal healing, what practitioners say. Against: Wikipedia, Crystal healing, in a test of 1999 real and false stones were felt alike.
 - In quasicrystals the distances between atoms are tied to the golden ratio, and the pattern never repeats. [Single witness] For: Royal Swedish Academy of Sciences, The Nobel Prize in Chemistry 2011, press release.
+- Each planet and each sign of the zodiac has its own stones, but the old lists do not agree. The emerald, for one, goes to Jupiter and also to Venus. Note: Hall put his list together from Paracelsus, Agrippa, Kircher, Lilly and others. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 304.
 
 ## Number makes the body
 
@@ -87,6 +88,7 @@ Six fills the plane. Five does not, and that made it special.
 - [Pentagram](pentagram.md): No crystal can have fivefold symmetry.
 - [Cosmic octave](cosmic-octave.md): Quartz keeps time because pressure and electricity turn into each other in it.
 - [Golden ratio](golden-ratio.md): In quasicrystals the distances between atoms are tied to the golden ratio, and the pattern never repeats.
+- [The number seven](seven.md): Each planet and each sign of the zodiac has its own stones, but the old lists do not agree. The emerald, for one, goes to Jupiter and also to Venus.
 - [Floating bodies](levitation.md): A magnet floats above a very cold superconductor, which pushes its field out.
 - [As above, so below](macrocosm-and-microcosm.md): Every compound body has a number, and without number nothing can be put together or dissolved.
 - [Nikola Tesla](tesla.md): A crystal shows a life-principle that gives form. It is a living being, though we do not understand its life.
