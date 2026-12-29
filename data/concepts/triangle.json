@@ -1,0 +1,76 @@
+{
+  "id": "triangle",
+  "name": "Equilateral triangle",
+  "also": [
+    "trigon",
+    "three",
+    "triad"
+  ],
+  "numbers": [
+    3
+  ],
+  "summary": "The first figure Euclid builds, and Plato's brick for three elements.",
+  "roots": [],
+  "roots_note": "Not filled in yet: no etymology source has been read for this word. Contributions welcome.",
+  "timeline": [
+    {
+      "year": -360,
+      "when": "c. 360 BCE",
+      "text": "Plato builds matter from two kinds of right-angled triangle.",
+      "source": "plato-bury"
+    },
+    {
+      "year": -300,
+      "when": "c. 300 BCE",
+      "text": "Euclid opens the Elements by constructing it.",
+      "source": "euclid-1"
+    }
+  ],
+  "claims": [
+    {
+      "text": "An equilateral triangle can be constructed on any given straight line.",
+      "sources": [
+        {
+          "id": "euclid-1",
+          "at": "Prop. 1"
+        }
+      ],
+      "links": [
+        "circle",
+        "vesica-piscis"
+      ],
+      "against": []
+    },
+    {
+      "text": "Two half-equilateral triangles joined give the equilateral triangle; the faces of the solids of fire, air and water are made from them.",
+      "sources": [
+        {
+          "id": "plato-bury",
+          "at": "53-55"
+        }
+      ],
+      "links": [
+        "platonic-solids"
+      ],
+      "against": []
+    },
+    {
+      "text": "The numbers 1, 2, 3 and 4 laid out in rows form a perfect triangle.",
+      "sources": [
+        {
+          "id": "lucian-sale",
+          "at": "4"
+        },
+        {
+          "id": "kalvesmaki",
+          "at": "Excursus B",
+          "witness": "lucian"
+        }
+      ],
+      "links": [
+        "tetractys"
+      ],
+      "against": []
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "platonic-solids",
+  "name": "Platonic solids",
+  "also": [
+    "regular solids",
+    "tetrahedron",
+    "octahedron",
+    "icosahedron",
+    "dodecahedron",
+    "five elements",
+    "fire",
+    "air",
+    "water",
+    "earth"
+  ],
+  "numbers": [
+    4,
+    5,
+    6,
+    8,
+    12,
+    20
+  ],
+  "summary": "The five regular bodies: four elements and the universe.",
+  "roots": [],
+  "roots_note": "Named after Plato, whose Timaeus matches them to the elements. Etymologies of the five separate names are still to be added.",
+  "timeline": [
+    {
+      "year": -360,
+      "when": "c. 360 BCE",
+      "text": "Plato pairs four solids with fire, air, water and earth.",
+      "source": "plato-bury"
+    },
+    {
+      "year": -300,
+      "when": "c. 300 BCE",
+      "text": "Euclid constructs all five and compares their sides.",
+      "source": "euclid-13"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Fire is the tetrahedron, air the octahedron, water the icosahedron, earth the cube.",
+      "sources": [
+        {
+          "id": "plato-bury",
+          "at": "55-56"
+        }
+      ],
+      "links": [
+        "cube"
+      ],
+      "against": []
+    },
+    {
+      "text": "A fifth figure was used by the god for the universe. The translator's note calls the passage obscure and suggests the twelve signs of the zodiac.",
+      "sources": [
+        {
+          "id": "plato-bury",
+          "at": "55"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "There are constructions for all five: pyramid, octahedron, cube, icosahedron and dodecahedron.",
+      "sources": [
+        {
+          "id": "euclid-13",
+          "at": "Prop. 13-18"
+        }
+      ],
+      "links": [
+        "sphere",
+        "cube"
+      ],
+      "against": []
+    },
+    {
+      "text": "The dodecahedron and the golden ratio belong together.",
+      "sources": [
+        {
+          "id": "euclid-13",
+          "at": "Prop. 17, corollary"
+        }
+      ],
+      "links": [
+        "golden-ratio"
+      ],
+      "against": []
+    }
+  ]
+}

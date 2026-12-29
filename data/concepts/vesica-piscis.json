@@ -1,0 +1,103 @@
+{
+  "id": "vesica-piscis",
+  "name": "Vesica piscis",
+  "also": [
+    "mandorla",
+    "fish bladder",
+    "almond",
+    "lens"
+  ],
+  "numbers": [
+    2,
+    3
+  ],
+  "summary": "Two circles through each other's centres. The shape is old; the Latin name is not.",
+  "roots": [
+    {
+      "form": "mandorla",
+      "lang": "Italian",
+      "gloss": "almond; the older name",
+      "translit": "",
+      "reconstructed": false
+    },
+    {
+      "form": "fischblosen",
+      "lang": "German (Dürer)",
+      "gloss": "fish bladder, spelled as in the source",
+      "translit": "",
+      "reconstructed": false
+    },
+    {
+      "form": "vesica piscis",
+      "lang": "Latin",
+      "gloss": "fish bladder; translated from the German",
+      "translit": "",
+      "reconstructed": false
+    }
+  ],
+  "roots_source": "sparavigna",
+  "roots_note": "Not an ancient Latin term, according to this source: it translates Dürer's German.",
+  "timeline": [
+    {
+      "year": -300,
+      "when": "c. 300 BCE",
+      "text": "The figure appears, unnamed, in Euclid's first proposition.",
+      "source": "euclid-1"
+    },
+    {
+      "year": 1525,
+      "when": "1525",
+      "text": "Dürer names the shape a fish bladder in his book on geometry.",
+      "source": "sparavigna"
+    },
+    {
+      "year": 1855,
+      "when": "after 1850",
+      "text": "The Latin name spreads through books.",
+      "source": "sparavigna"
+    }
+  ],
+  "claims": [
+    {
+      "text": "The two circles of Euclid's first proposition form this shape.",
+      "sources": [
+        {
+          "id": "euclid-1",
+          "at": "Prop. 1"
+        },
+        {
+          "id": "wiki-vesica",
+          "at": "",
+          "witness": "euclid"
+        }
+      ],
+      "links": [
+        "circle",
+        "triangle"
+      ],
+      "against": []
+    },
+    {
+      "text": "Dürer did not use the name for a sacred form.",
+      "sources": [
+        {
+          "id": "sparavigna",
+          "at": "abstract"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "In Christian art, some haloes around the whole body have this shape.",
+      "sources": [
+        {
+          "id": "wiki-vesica",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": []
+    }
+  ]
+}

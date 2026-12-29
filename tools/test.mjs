@@ -1,0 +1,12 @@
+import test from "node:test"; import assert from "node:assert/strict";
+import { status, edges, problems } from "./engine.mjs";
+const S = { a: { witness: "x" }, b: { witness: "x" }, c: { witness: "y" } };
+const k = (s, g = []) => ({ text: "t", links: [], sources: s.map(id => ({ id })), against: g.map(id => ({ id })) });
+test("two books with one witness are only repeated", () => assert.equal(status(k(["a", "b"]), S), "repeated"));
+test("two witnesses count as several", () => assert.equal(status(k(["a", "c"]), S), "several"));
+test("one source is single", () => assert.equal(status(k(["a"]), S), "single"));
+test("a contradiction wins over the count", () => assert.equal(status(k(["a", "c"], ["b"]), S), "disputed"));
+test("no support is none, even when disputed", () => assert.equal(status(k([], ["b"]), S), "none"));
+test("a citation can name its own witness", () => assert.equal(status({ ...k([]), sources: [{ id: "a" }, { id: "b", witness: "z" }] }, S), "several"));
+test("edges are not doubled", () => assert.equal(edges([{ id: "p", claims: [{ links: ["q"] }] }, { id: "q", claims: [{ links: ["p"] }] }]).length, 1));
+test("unknown sources and links are refused", () => assert.equal(problems([{ id: "p", name: "P", summary: "s", roots: [], timeline: [], claims: [{ text: "t", sources: [{ id: "no" }], against: [], links: ["no"] }] }], S).length, 2));

@@ -1,0 +1,104 @@
+{
+  "id": "tetractys",
+  "name": "Tetractys",
+  "also": [
+    "tetraktys",
+    "ten",
+    "decad",
+    "oath"
+  ],
+  "numbers": [
+    1,
+    2,
+    3,
+    4,
+    10
+  ],
+  "summary": "Ten points in four rows; the Pythagorean oath.",
+  "roots": [
+    {
+      "form": "τετράς",
+      "lang": "Greek",
+      "gloss": "four",
+      "translit": "tetras",
+      "reconstructed": false
+    },
+    {
+      "form": "τετρακτύς",
+      "lang": "Greek",
+      "gloss": "the first four numbers as one thing",
+      "translit": "tetraktys",
+      "reconstructed": false
+    },
+    {
+      "form": "tetractys",
+      "lang": "English",
+      "gloss": "",
+      "translit": "",
+      "reconstructed": false
+    }
+  ],
+  "roots_source": "wikt-tetractys",
+  "roots_note": "Where the k comes from is unexplained, says the source.",
+  "timeline": [
+    {
+      "year": 165,
+      "when": "2nd century CE",
+      "text": "Lucian jokes about it: four is ten, a perfect triangle and an oath.",
+      "source": "lucian-sale"
+    },
+    {
+      "year": 2013,
+      "when": "2013",
+      "text": "Kalvesmaki reviews the evidence and its dating.",
+      "source": "kalvesmaki"
+    }
+  ],
+  "claims": [
+    {
+      "text": "One, two, three and four make ten, and ten is a perfect triangle.",
+      "sources": [
+        {
+          "id": "lucian-sale",
+          "at": "4"
+        },
+        {
+          "id": "kalvesmaki",
+          "at": "Excursus B",
+          "witness": "lucian"
+        }
+      ],
+      "links": [
+        "triangle"
+      ],
+      "against": []
+    },
+    {
+      "text": "The Pythagoreans swore their oath by it.",
+      "sources": [
+        {
+          "id": "lucian-sale",
+          "at": "4"
+        },
+        {
+          "id": "kalvesmaki",
+          "at": "Excursus B, on the Golden Poem",
+          "witness": "golden-poem"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "The numbers 6, 8, 9 and 12, the main musical intervals, are also called tetractys.",
+      "sources": [
+        {
+          "id": "wikt-tetractys",
+          "at": "sense 2"
+        }
+      ],
+      "links": [],
+      "against": []
+    }
+  ]
+}

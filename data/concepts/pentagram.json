@@ -1,0 +1,79 @@
+{
+  "id": "pentagram",
+  "name": "Pentagram",
+  "also": [
+    "pentacle",
+    "five-pointed star",
+    "health",
+    "hygieia"
+  ],
+  "numbers": [
+    5
+  ],
+  "summary": "The five-lined star the Pythagoreans called Health.",
+  "roots": [
+    {
+      "form": "πεντάγραμμος",
+      "lang": "Greek",
+      "gloss": "five-lined",
+      "translit": "pentagrammos",
+      "reconstructed": false
+    },
+    {
+      "form": "πεντάγραμμον",
+      "lang": "Greek",
+      "gloss": "the figure",
+      "translit": "pentagrammon",
+      "reconstructed": false
+    },
+    {
+      "form": "pentagram",
+      "lang": "English",
+      "gloss": "",
+      "translit": "",
+      "reconstructed": false
+    }
+  ],
+  "roots_source": "wikt-pentagram",
+  "roots_note": "The gloss 'five-lined' is given by the source for the variant pentegrammos.",
+  "timeline": [
+    {
+      "year": -300,
+      "when": "c. 300 BCE",
+      "text": "Euclid shows the ratio hidden in the pentagon's diagonals.",
+      "source": "euclid-13"
+    },
+    {
+      "year": 170,
+      "when": "2nd century CE",
+      "text": "Lucian reports it as a Pythagorean password.",
+      "source": "lucian-slip"
+    }
+  ],
+  "claims": [
+    {
+      "text": "The Pythagoreans used the pentagram as a password among themselves and called it Health.",
+      "sources": [
+        {
+          "id": "lucian-slip",
+          "at": "5"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "The crossing diagonals of a regular pentagon, which draw the pentagram, cut each other in extreme and mean ratio.",
+      "sources": [
+        {
+          "id": "euclid-13",
+          "at": "Prop. 8"
+        }
+      ],
+      "links": [
+        "golden-ratio"
+      ],
+      "against": []
+    }
+  ]
+}

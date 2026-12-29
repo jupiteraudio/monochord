@@ -1,0 +1,85 @@
+{
+  "id": "square",
+  "name": "Square",
+  "also": [
+    "quadratus",
+    "four",
+    "tetragon"
+  ],
+  "numbers": [
+    4
+  ],
+  "summary": "Four equal sides, four right angles; the face of the most stable solid.",
+  "roots": [
+    {
+      "form": "quadrus",
+      "lang": "Latin",
+      "gloss": "",
+      "translit": "",
+      "reconstructed": false
+    },
+    {
+      "form": "*exquadra",
+      "lang": "Vulgar Latin",
+      "gloss": "",
+      "translit": "",
+      "reconstructed": true
+    },
+    {
+      "form": "esquarre",
+      "lang": "Old French",
+      "gloss": "",
+      "translit": "",
+      "reconstructed": false
+    },
+    {
+      "form": "square",
+      "lang": "Middle English",
+      "gloss": "",
+      "translit": "",
+      "reconstructed": false
+    }
+  ],
+  "roots_source": "wikt-square",
+  "roots_note": "The source gives the chain without meanings. The word pushed out Old English fēowerecge, 'four-edged'. English squad comes from the same family.",
+  "timeline": [
+    {
+      "year": -360,
+      "when": "c. 360 BCE",
+      "text": "Plato calls the square face more stable than the triangular one.",
+      "source": "plato-bury"
+    },
+    {
+      "year": -300,
+      "when": "c. 300 BCE",
+      "text": "Euclid defines it and constructs it.",
+      "source": "euclid-1"
+    }
+  ],
+  "claims": [
+    {
+      "text": "A square is both equilateral and right-angled.",
+      "sources": [
+        {
+          "id": "euclid-1",
+          "at": "Def. 22"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "The square is the more stable face, which is why the cube is given to earth.",
+      "sources": [
+        {
+          "id": "plato-bury",
+          "at": "55-56"
+        }
+      ],
+      "links": [
+        "cube"
+      ],
+      "against": []
+    }
+  ]
+}

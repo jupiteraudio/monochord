@@ -1,0 +1,113 @@
+{
+  "id": "circle",
+  "name": "Circle",
+  "also": [
+    "cercle",
+    "circulus",
+    "ring",
+    "round"
+  ],
+  "numbers": [
+    1
+  ],
+  "summary": "One line, every point equally far from a centre.",
+  "roots": [
+    {
+      "form": "*sker-",
+      "lang": "Proto-Indo-European",
+      "gloss": "to turn, bend (root suggested with 'perhaps')",
+      "translit": "",
+      "reconstructed": true
+    },
+    {
+      "form": "κίρκος",
+      "lang": "Greek",
+      "gloss": "circle, ring",
+      "translit": "kirkos",
+      "reconstructed": false
+    },
+    {
+      "form": "circus",
+      "lang": "Latin",
+      "gloss": "ring",
+      "translit": "",
+      "reconstructed": false
+    },
+    {
+      "form": "circulus",
+      "lang": "Latin",
+      "gloss": "small ring; circular figure",
+      "translit": "",
+      "reconstructed": false
+    },
+    {
+      "form": "cercle",
+      "lang": "Old French",
+      "gloss": "circle, ring, hoop",
+      "translit": "",
+      "reconstructed": false
+    },
+    {
+      "form": "circle",
+      "lang": "English",
+      "gloss": "from c. 1300",
+      "translit": "",
+      "reconstructed": false
+    }
+  ],
+  "roots_source": "etym-circle",
+  "roots_note": "Whether Latin circus comes from Greek kirkos or is only related to it is left open by the source. Old English used other words: trendel and hring.",
+  "timeline": [
+    {
+      "year": -300,
+      "when": "c. 300 BCE",
+      "text": "Euclid defines the circle by its equal distances from one point.",
+      "source": "euclid-1"
+    },
+    {
+      "year": 1125,
+      "when": "12th century",
+      "text": "Old French cercle: circle, ring, hoop.",
+      "source": "etym-circle"
+    },
+    {
+      "year": 1300,
+      "when": "c. 1300",
+      "text": "The word enters English as a geometric term.",
+      "source": "etym-circle"
+    },
+    {
+      "year": 1645,
+      "when": "1640s",
+      "text": "A 'circle' of people: the word turns social.",
+      "source": "etym-circle"
+    }
+  ],
+  "claims": [
+    {
+      "text": "A circle is a plane figure bounded by one line, with all straight lines from one inner point to that line equal.",
+      "sources": [
+        {
+          "id": "euclid-1",
+          "at": "Def. 15"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "Two circles, each centred on the end of the other's radius, give the equilateral triangle.",
+      "sources": [
+        {
+          "id": "euclid-1",
+          "at": "Prop. 1"
+        }
+      ],
+      "links": [
+        "triangle",
+        "vesica-piscis"
+      ],
+      "against": []
+    }
+  ]
+}

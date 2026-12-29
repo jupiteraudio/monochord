@@ -1,0 +1,112 @@
+{
+  "id": "flower-of-life",
+  "name": "Flower of life",
+  "also": [
+    "overlapping circles grid",
+    "seed of life",
+    "rosette"
+  ],
+  "numbers": [
+    6,
+    7,
+    19
+  ],
+  "summary": "Nineteen overlapping circles: an old pattern with a New Age name.",
+  "roots": [
+    {
+      "form": "flower of life",
+      "lang": "English",
+      "gloss": "modern name, tied to the New Age movement",
+      "translit": "",
+      "reconstructed": false
+    }
+  ],
+  "roots_source": "wiki-circles",
+  "roots_note": "Commonly attributed to Drunvalo Melchizedek's book of 1999.",
+  "timeline": [
+    {
+      "year": -900,
+      "when": "c. 900 BCE",
+      "text": "A Phoenician ivory with the pattern, says MathWorld.",
+      "source": "mathworld"
+    },
+    {
+      "year": -650,
+      "when": "7th or 6th century BCE",
+      "text": "An Assyrian threshold, called the oldest known example by Wikipedia.",
+      "source": "wiki-circles"
+    },
+    {
+      "year": 200,
+      "when": "early centuries CE",
+      "text": "Most likely date of the red ochre drawings at Abydos.",
+      "source": "wiki-circles"
+    },
+    {
+      "year": 1999,
+      "when": "1999",
+      "text": "The book that made the name famous.",
+      "source": "wiki-circles"
+    }
+  ],
+  "claims": [
+    {
+      "text": "The name is modern.",
+      "sources": [
+        {
+          "id": "wiki-circles",
+          "at": "",
+          "witness": "melchizedek-1999"
+        },
+        {
+          "id": "mathworld",
+          "at": "",
+          "witness": "melchizedek-1999"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "The oldest known example is an Assyrian threshold of the 7th or 6th century BCE.",
+      "sources": [
+        {
+          "id": "wiki-circles",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": [
+        {
+          "id": "mathworld",
+          "at": "dates a Phoenician ivory to about 900 BCE"
+        }
+      ]
+    },
+    {
+      "text": "The drawings at Abydos are as old as the temple.",
+      "sources": [],
+      "links": [],
+      "against": [
+        {
+          "id": "wiki-circles",
+          "at": "graffiti, mostly dated to the early centuries CE"
+        }
+      ]
+    },
+    {
+      "text": "The pattern is built from circles whose radius equals the distance between their centres.",
+      "sources": [
+        {
+          "id": "mathworld",
+          "at": ""
+        }
+      ],
+      "links": [
+        "circle",
+        "vesica-piscis"
+      ],
+      "against": []
+    }
+  ]
+}

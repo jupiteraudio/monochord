@@ -1,0 +1,140 @@
+{
+  "id": "golden-ratio",
+  "name": "Golden ratio",
+  "also": [
+    "golden section",
+    "divine proportion",
+    "extreme and mean ratio",
+    "goldener Schnitt",
+    "phi",
+    "1.618"
+  ],
+  "numbers": [
+    1.618,
+    5
+  ],
+  "summary": "An ancient ratio with a surprisingly young name.",
+  "roots": [
+    {
+      "form": "extreme and mean ratio",
+      "lang": "English, for Euclid's Greek term",
+      "gloss": "",
+      "translit": "",
+      "reconstructed": false
+    },
+    {
+      "form": "divina proportione",
+      "lang": "Italian",
+      "gloss": "divine proportion, Pacioli 1509",
+      "translit": "",
+      "reconstructed": false
+    },
+    {
+      "form": "proportio divina",
+      "lang": "Latin",
+      "gloss": "Kepler, letter of 1608",
+      "translit": "",
+      "reconstructed": false
+    },
+    {
+      "form": "goldener Schnitt",
+      "lang": "German",
+      "gloss": "golden section, Ohm 1835",
+      "translit": "",
+      "reconstructed": false
+    },
+    {
+      "form": "golden section",
+      "lang": "English",
+      "gloss": "after the German",
+      "translit": "",
+      "reconstructed": false
+    }
+  ],
+  "roots_source": "fowler",
+  "roots_note": "A chain of names, not of sounds: each age renamed the same ratio.",
+  "timeline": [
+    {
+      "year": -300,
+      "when": "c. 300 BCE",
+      "text": "Euclid defines and constructs it, with no gold in the name.",
+      "source": "euclid-6"
+    },
+    {
+      "year": 1509,
+      "when": "1509",
+      "text": "Pacioli prints Divina proportione in Venice.",
+      "source": "fowler"
+    },
+    {
+      "year": 1608,
+      "when": "1608",
+      "text": "Kepler writes proportio divina in a letter.",
+      "source": "fowler"
+    },
+    {
+      "year": 1835,
+      "when": "1835",
+      "text": "Martin Ohm prints goldener Schnitt.",
+      "source": "fowler"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Euclid defines a line cut in extreme and mean ratio and shows how to make the cut.",
+      "sources": [
+        {
+          "id": "euclid-6",
+          "at": "VI Def. 3; II.11; VI.30"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "The pentagon's diagonals cut each other in this ratio.",
+      "sources": [
+        {
+          "id": "euclid-13",
+          "at": "Prop. 8"
+        }
+      ],
+      "links": [
+        "pentagram"
+      ],
+      "against": []
+    },
+    {
+      "text": "The name 'golden' first appears in print in 1835, with Martin Ohm.",
+      "sources": [
+        {
+          "id": "fowler",
+          "at": "p. 146"
+        }
+      ],
+      "links": [],
+      "against": [
+        {
+          "id": "schoot",
+          "at": "cites Winkler 1824"
+        }
+      ]
+    },
+    {
+      "text": "The Parthenon was designed with the golden ratio.",
+      "sources": [
+        {
+          "id": "wiki-golden",
+          "at": "reports the claim"
+        }
+      ],
+      "links": [],
+      "against": [
+        {
+          "id": "wiki-golden",
+          "at": "reports studies that dispute it"
+        }
+      ]
+    }
+  ]
+}

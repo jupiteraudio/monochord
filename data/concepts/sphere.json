@@ -1,0 +1,111 @@
+{
+  "id": "sphere",
+  "name": "Sphere",
+  "also": [
+    "globe",
+    "ball",
+    "sphaera",
+    "cosmos"
+  ],
+  "numbers": [
+    1
+  ],
+  "summary": "The circle in space, and for Plato the shape of the world.",
+  "roots": [
+    {
+      "form": "σφαῖρα",
+      "lang": "Greek",
+      "gloss": "ball, playing ball, globe",
+      "translit": "sphaira",
+      "reconstructed": false
+    },
+    {
+      "form": "sphaera",
+      "lang": "Latin",
+      "gloss": "globe, celestial sphere",
+      "translit": "",
+      "reconstructed": false
+    },
+    {
+      "form": "espere",
+      "lang": "Old French",
+      "gloss": "13th century",
+      "translit": "",
+      "reconstructed": false
+    },
+    {
+      "form": "spere",
+      "lang": "Middle English",
+      "gloss": "the cosmos as a hollow globe",
+      "translit": "",
+      "reconstructed": false
+    },
+    {
+      "form": "sphere",
+      "lang": "English",
+      "gloss": "spelling from the mid-15th century",
+      "translit": "",
+      "reconstructed": false
+    }
+  ],
+  "roots_source": "etym-sphere",
+  "roots_note": "Origin unknown before Greek: no certain relatives outside it. The root stops here, and the page says so.",
+  "timeline": [
+    {
+      "year": -360,
+      "when": "c. 360 BCE",
+      "text": "Plato's creator makes the world in the form of a sphere.",
+      "source": "plato-jowett"
+    },
+    {
+      "year": -300,
+      "when": "c. 300 BCE",
+      "text": "Euclid fits the regular solids inside a sphere.",
+      "source": "euclid-13"
+    },
+    {
+      "year": 1300,
+      "when": "c. 1300",
+      "text": "English spere means the cosmos itself.",
+      "source": "etym-sphere"
+    },
+    {
+      "year": 1390,
+      "when": "late 14th century",
+      "text": "The nested heavenly spheres and their music.",
+      "source": "etym-sphere"
+    },
+    {
+      "year": 1885,
+      "when": "1885",
+      "text": "'Sphere of influence': the word turns political.",
+      "source": "etym-sphere"
+    }
+  ],
+  "claims": [
+    {
+      "text": "The world was made as a sphere, equidistant every way from its centre.",
+      "sources": [
+        {
+          "id": "plato-jowett",
+          "at": "the making of the world's body"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "The regular solids can be constructed inside a sphere.",
+      "sources": [
+        {
+          "id": "euclid-13",
+          "at": "Prop. 13-17"
+        }
+      ],
+      "links": [
+        "platonic-solids"
+      ],
+      "against": []
+    }
+  ]
+}

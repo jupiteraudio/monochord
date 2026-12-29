@@ -1,0 +1,25 @@
+# Contributing
+
+The most useful thing you can add is a **second witness** for a claim that has only one.
+
+## Add a source
+
+1. Add the work to `data/sources.json`: `id`, `author`, `title`, `year`, `when`, `kind`, `rights`, `url`, `witness`.
+2. `witness` names the independent line of transmission. If your book takes the statement from an author already listed, use that author's witness.
+3. Cite it in the claim: `{ "id": "your-source", "at": "chapter or page" }`. If only this one statement depends on someone else, add `"witness": "..."` to the citation.
+
+## Dispute a claim
+
+Add your source to the claim's `against` list and say in `at` what it states instead. Do not delete the claim.
+
+## Add a concept
+
+Copy a file in `data/concepts/`. Every root chain, date and claim needs a source. If you do not know, write that in `roots_note`.
+
+## Rules
+
+- Say it in your own words. Quotations are short and marked.
+- Give the original script, a transliteration and a gloss for old words.
+- Label AI translations and readings as drafts.
+- No links to pirated copies.
+- Run `npm test` and `npm run build` before you open a pull request.

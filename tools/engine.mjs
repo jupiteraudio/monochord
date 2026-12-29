@@ -1,0 +1,38 @@
+// Pure functions shared by the build, the checks and the tests.
+export const STATUS = {
+  several:  ["Several witnesses", "At least two sources that do not copy each other say it."],
+  repeated: ["Repeated", "Several sources say it, but they go back to one witness."],
+  single:   ["Single witness", "One witness so far. A second one is wanted."],
+  disputed: ["Disputed", "Sources contradict each other. Both sides are shown."],
+  none:     ["No source found", "Often said, but no source read so far supports it."]
+};
+// Counts witnesses, not books: sources that share a witness count once.
+export function status(claim, sources) {
+  if (!claim.sources.length) return "none";
+  if (claim.against.length) return "disputed";
+  const w = new Set(claim.sources.map(s => s.witness || sources[s.id].witness));
+  return w.size > 1 ? "several" : claim.sources.length > 1 ? "repeated" : "single";
+}
+export function edges(concepts) {
+  const seen = new Map();
+  for (const c of concepts) for (const k of c.claims) for (const to of k.links) {
+    const key = [c.id, to].sort().join("|");
+    if (!seen.has(key)) seen.set(key, { a: c.id, b: to, why: k.text });
+  }
+  return [...seen.values()];
+}
+export function problems(concepts, sources) {
+  const ids = new Set(concepts.map(c => c.id)), out = [];
+  for (const c of concepts) {
+    const at = m => out.push(`${c.id}: ${m}`);
+    for (const f of ["name", "summary", "roots", "timeline", "claims"]) if (!c[f]) at(`missing ${f}`);
+    if (c.roots?.length && !sources[c.roots_source]) at("roots have no known source");
+    for (const t of c.timeline || []) if (!sources[t.source]) at(`timeline ${t.when}: unknown source ${t.source}`);
+    for (const k of c.claims || []) {
+      for (const s of [...k.sources, ...k.against]) if (!sources[s.id]) at(`unknown source ${s.id}`);
+      if (!k.sources.length && !k.against.length) at(`claim with no source at all: ${k.text}`);
+      for (const l of k.links) if (!ids.has(l)) at(`unknown link ${l}`);
+    }
+  }
+  return out;
+}

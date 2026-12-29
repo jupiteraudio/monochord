@@ -1,0 +1,103 @@
+{
+  "id": "cube",
+  "name": "Cube",
+  "also": [
+    "hexahedron",
+    "die",
+    "earth"
+  ],
+  "numbers": [
+    4,
+    6
+  ],
+  "summary": "Six squares; in Plato, the shape of earth.",
+  "roots": [
+    {
+      "form": "κύβος",
+      "lang": "Greek",
+      "gloss": "",
+      "translit": "kubos",
+      "reconstructed": false
+    },
+    {
+      "form": "cubus",
+      "lang": "Latin",
+      "gloss": "",
+      "translit": "",
+      "reconstructed": false
+    },
+    {
+      "form": "cube",
+      "lang": "Old French",
+      "gloss": "",
+      "translit": "",
+      "reconstructed": false
+    },
+    {
+      "form": "cube",
+      "lang": "English",
+      "gloss": "",
+      "translit": "",
+      "reconstructed": false
+    }
+  ],
+  "roots_source": "wikt-cube",
+  "roots_note": "The source gives the chain without meanings for the older forms.",
+  "timeline": [
+    {
+      "year": -360,
+      "when": "c. 360 BCE",
+      "text": "Plato gives the cube to earth.",
+      "source": "plato-bury"
+    },
+    {
+      "year": -300,
+      "when": "c. 300 BCE",
+      "text": "Euclid constructs it inside a sphere.",
+      "source": "euclid-13"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Earth is made of cubes, because it is the least mobile element and has the most stable bases.",
+      "sources": [
+        {
+          "id": "plato-bury",
+          "at": "55-56"
+        }
+      ],
+      "links": [
+        "square",
+        "platonic-solids"
+      ],
+      "against": []
+    },
+    {
+      "text": "The cube can be constructed inside a sphere.",
+      "sources": [
+        {
+          "id": "euclid-13",
+          "at": "Prop. 15"
+        }
+      ],
+      "links": [
+        "sphere"
+      ],
+      "against": []
+    },
+    {
+      "text": "Cutting the cube's side in extreme and mean ratio gives the side of the dodecahedron in the same sphere.",
+      "sources": [
+        {
+          "id": "euclid-13",
+          "at": "Prop. 17, corollary"
+        }
+      ],
+      "links": [
+        "golden-ratio",
+        "platonic-solids"
+      ],
+      "against": []
+    }
+  ]
+}
