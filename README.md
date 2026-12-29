@@ -2,7 +2,7 @@
 
 *Working title.* A free, open-source map of esoteric ideas: where a concept comes from, how its name travelled between languages, what it connects to, and who says so.
 
-It has five parts. The **decoder** reads a word, a name or a number the way different traditions do. The **frequencies** follow one key, Hertz, from galaxies through the human body to light. The **concepts** say where an idea comes from. The **timeline** says when. The **readings** list what to read, by period, concept, place, kind and reading state. This is a first prototype: 21 concepts, 106 claims, 134 sources. The thinking behind it is in `docs/FOUNDATION.md`.
+It has six parts. The **decoder** reads a word, a name or a number the way different traditions do. The **frequencies** follow one key, Hertz, from galaxies through the human body to light. The **monitor** plays a tone, draws its figure in sand and shows the same rhythm in other bodies. The **concepts** say where an idea comes from. The **timeline** says when. The **readings** list what to read, by period, concept, place, kind and reading state. This is a first prototype: 27 concepts, 141 claims, 164 sources. The thinking behind it is in `docs/FOUNDATION.md`.
 
 ## Principles
 
@@ -65,4 +65,12 @@ Code: AGPL-3.0-or-later (`LICENSE`). Content in `data/`: CC BY-SA 4.0 (`data/LIC
 
 ## Timeline
 
-The page also has a timeline: 12 periods and 117 dated events, from the first drawings to today, in two lanes (the wider world and esoteric currents). General events are in `data/timeline.json`; the history of every concept joins in by itself. Every period has a definition, an overview and up to four people, ideas and things made, from all parts of the world. The build refuses a fifth. The dates of the periods are ours.
+The page also has a timeline: 12 periods and 132 dated events, from the first drawings to today, in two lanes (the wider world and esoteric currents). General events are in `data/timeline.json`; the history of every concept joins in by itself. Every period has a definition, an overview and up to four people, ideas and things made, from all parts of the world. The build refuses a fifth. The dates of the periods are ours.
+
+## Monitor
+
+`src/monitor.js` is the live part, `tools/transduce.mjs` the arithmetic. A tone, a word, a sound file or the microphone draws a figure on a model plate. The table below it keeps three things apart: what physics carries, what octaves move, and what a tradition reads as meaning. The figures are a model of an ideal plate, and the round one is simplified. The microphone and the phone's motor need the page to have its own address. iPhones do not let any website use the motor.
+
+## For AIs
+
+`tools/almanac-mcp.mjs` answers questions from any AI that speaks MCP. `dist/almanac.json` and `dist/llms.txt` serve the others. See `docs/AI-CLIENTS.md`. `tools/patterns.mjs` looks for ideas that share rare numbers or sources and are not linked yet.

@@ -1,0 +1,153 @@
+{
+  "id": "homeopathy",
+  "name": "Homeopathy",
+  "also": [
+    "like cures like",
+    "potency",
+    "water memory",
+    "high dilution"
+  ],
+  "numbers": [],
+  "summary": "Hahnemann's medicine: like heals like, and less is meant to act more.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": 1833,
+      "when": "1833",
+      "text": "Hahnemann's Organon reaches its fifth edition.",
+      "source": "organon",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1988,
+      "when": "1988",
+      "text": "Benveniste reports in Nature that water can act without the substance. A second test under watch finds nothing.",
+      "source": "wiki-benveniste",
+      "lane": "wider"
+    },
+    {
+      "year": 2024,
+      "when": "2024",
+      "text": "An Australian review of 93 studies finds little to no benefit over placebo for most outcomes.",
+      "source": "nhmrc-2024",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Like is healed by like: a remedy is chosen by the signs it causes in the healthy.",
+      "sources": [
+        {
+          "id": "organon",
+          "at": ""
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": []
+    },
+    {
+      "text": "Shaking and diluting raise the power of a remedy.",
+      "sources": [
+        {
+          "id": "organon-potency",
+          "at": "on the Organon, section 16 and following"
+        }
+      ],
+      "links": [
+        "transduction"
+      ],
+      "against": [
+        {
+          "id": "wiki-homeopathy-evidence",
+          "at": ""
+        }
+      ]
+    },
+    {
+      "text": "Beyond the step called 12C it is unlikely that one molecule of the substance is left.",
+      "sources": [
+        {
+          "id": "wiki-homeopathy-evidence",
+          "at": ""
+        },
+        {
+          "id": "klein-homeopathy-physics",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "Water keeps an imprint of what was in it.",
+      "sources": [
+        {
+          "id": "montagnier-2015",
+          "at": ""
+        }
+      ],
+      "links": [
+        "resonance"
+      ],
+      "against": [
+        {
+          "id": "wiki-benveniste",
+          "at": ""
+        },
+        {
+          "id": "wiki-water-memory",
+          "at": ""
+        }
+      ]
+    },
+    {
+      "text": "Molecules speak to each other by low electromagnetic frequencies.",
+      "sources": [
+        {
+          "id": "ball-2004",
+          "at": "on Benveniste's later work"
+        }
+      ],
+      "links": [
+        "resonance"
+      ],
+      "against": [
+        {
+          "id": "wiki-benveniste",
+          "at": "independent groups could not repeat the results"
+        }
+      ]
+    },
+    {
+      "text": "Remedies differ physically from plain water in some measurements.",
+      "sources": [
+        {
+          "id": "klein-homeopathy-physics",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": [
+        {
+          "id": "wiki-homeopathy-evidence",
+          "at": ""
+        }
+      ]
+    },
+    {
+      "text": "It works better than placebo.",
+      "sources": [],
+      "links": [],
+      "against": [
+        {
+          "id": "nhmrc-2024",
+          "at": "little to no benefit for most outcomes; a possible effect in a few, with low certainty"
+        }
+      ]
+    }
+  ]
+}

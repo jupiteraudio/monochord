@@ -1,0 +1,123 @@
+{
+  "id": "flying-saucers",
+  "name": "Flying saucers",
+  "also": [
+    "ufo",
+    "uap",
+    "flying discs",
+    "electrogravitics"
+  ],
+  "numbers": [],
+  "summary": "Craft said to fly by vibration or fields, and what tests have found.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": 1893.2,
+      "when": "1893",
+      "text": "A book on Keely promises travel through the air by vibration.",
+      "source": "keely-1893",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1921,
+      "when": "1921",
+      "text": "Townsend Brown sees a high-voltage tube move and thinks of gravity.",
+      "source": "wiki-ttbrown",
+      "lane": "esoteric"
+    },
+    {
+      "year": 2022,
+      "when": "2022",
+      "text": "A resonant cavity said to push without fuel shows no thrust in Dresden.",
+      "source": "tajmar-emdrive",
+      "lane": "wider"
+    },
+    {
+      "year": 2024.5,
+      "when": "2024",
+      "text": "The Pentagon's office reports no evidence of technology from beyond the Earth. Some cases stay open.",
+      "source": "aaro-2024",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "A disc under high voltage loses weight. This is how saucers fly.",
+      "sources": [
+        {
+          "id": "wiki-electrogravitics",
+          "at": "on Brown's claim"
+        }
+      ],
+      "links": [
+        "levitation"
+      ],
+      "against": [
+        {
+          "id": "wiki-ttbrown",
+          "at": "charged air pushes the disc: an ionic wind"
+        }
+      ]
+    },
+    {
+      "text": "Ionic wind explains all of the push.",
+      "sources": [
+        {
+          "id": "wiki-electrogravitics",
+          "at": "tests found no push in a vacuum"
+        }
+      ],
+      "links": [],
+      "against": [
+        {
+          "id": "bahder-2003",
+          "at": "the US Army authors found their estimate of the wind too small, and left the cause open"
+        }
+      ]
+    },
+    {
+      "text": "A closed cavity in resonance can push itself forward.",
+      "sources": [],
+      "links": [
+        "resonance"
+      ],
+      "against": [
+        {
+          "id": "tajmar-emdrive",
+          "at": "tested across several resonance frequencies"
+        }
+      ]
+    },
+    {
+      "text": "Sympathetic vibration will carry ships through the air.",
+      "sources": [
+        {
+          "id": "keely-1893",
+          "at": ""
+        }
+      ],
+      "links": [
+        "resonance"
+      ],
+      "against": [
+        {
+          "id": "neh-keely",
+          "at": ""
+        }
+      ]
+    },
+    {
+      "text": "Some sightings are still unexplained. Unexplained does not say what they are.",
+      "sources": [
+        {
+          "id": "aaro-2024",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": []
+    }
+  ]
+}

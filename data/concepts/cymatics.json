@@ -1,0 +1,111 @@
+{
+  "id": "cymatics",
+  "name": "Cymatics",
+  "also": [
+    "chladni figures",
+    "sound shapes",
+    "cymascope",
+    "nodal patterns"
+  ],
+  "numbers": [],
+  "summary": "Sound made visible: matter gathers where a vibrating surface is still.",
+  "roots": [
+    {
+      "form": "κῦμα",
+      "lang": "Greek",
+      "gloss": "wave",
+      "translit": "kuma",
+      "reconstructed": false
+    },
+    {
+      "form": "cymatics",
+      "lang": "English",
+      "gloss": "",
+      "translit": "",
+      "reconstructed": false
+    }
+  ],
+  "roots_source": "wiki-cymatics",
+  "roots_note": "The word was made by Hans Jenny, a Swiss doctor, in the 20th century.",
+  "timeline": [
+    {
+      "year": 1680,
+      "when": "8 July 1680",
+      "text": "Robert Hooke draws a bow along a plate covered with powder and sees figures.",
+      "source": "aps-chladni",
+      "lane": "wider"
+    },
+    {
+      "year": 1787,
+      "when": "1787",
+      "text": "Ernst Chladni prints 166 sound figures and founds a science.",
+      "source": "aps-chladni",
+      "lane": "wider"
+    },
+    {
+      "year": 1967,
+      "when": "1960s",
+      "text": "Hans Jenny films powders, pastes and liquids in sound, and names the field.",
+      "source": "wiki-cymatics",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Sand on a sounding plate moves to the lines that stay still.",
+      "sources": [
+        {
+          "id": "whipple-chladni",
+          "at": ""
+        },
+        {
+          "id": "aps-chladni",
+          "at": ""
+        }
+      ],
+      "links": [
+        "resonance",
+        "transduction"
+      ],
+      "against": []
+    },
+    {
+      "text": "The shape of the plate decides which figures can appear. The tone only picks one of them.",
+      "sources": [
+        {
+          "id": "wiki-cymatics",
+          "at": "on Jenny's work"
+        }
+      ],
+      "links": [
+        "circle",
+        "square"
+      ],
+      "against": []
+    },
+    {
+      "text": "Chladni found a formula that foretells the figures of round plates.",
+      "sources": [
+        {
+          "id": "aps-chladni",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "Each sound has one figure of its own, a sign of a hidden order.",
+      "sources": [],
+      "links": [
+        "flower-of-life"
+      ],
+      "against": [
+        {
+          "id": "wiki-cymatics",
+          "at": "the figure depends on the plate and its edges, not on the sound alone"
+        }
+      ]
+    }
+  ]
+}

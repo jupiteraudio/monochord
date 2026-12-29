@@ -84,7 +84,7 @@ export function frequencyProblems(d, sources) {
 }
 // The reading list: books to read, plus every source the almanac already cites, placed by where it is used.
 export function library(R, T, concepts, sources) {
-  const theme = { tesla: "Tesla", alchemy: "Alchemy", crystals: "Crystals", gematria: "Kabbalah", "music-of-the-spheres": "Music and harmony", "western-esotericism": "Foundations", "macrocosm-and-microcosm": "Hermetism and gnosis", "cosmic-octave": "Frequency", "solfeggio-tones": "Frequency", "vortex-mathematics": "Frequency" };
+  const theme = { transduction: "Frequency", resonance: "Frequency", cymatics: "Frequency", levitation: "Frequency", homeopathy: "Frequency", "flying-saucers": "Frequency", tesla: "Tesla", alchemy: "Alchemy", crystals: "Crystals", gematria: "Kabbalah", "music-of-the-spheres": "Music and harmony", "western-esotericism": "Foundations", "macrocosm-and-microcosm": "Hermetism and gnosis", "cosmic-octave": "Frequency", "solfeggio-tones": "Frequency", "vortex-mathematics": "Frequency" };
   const kind = { primary: "Original text", scholarship: "Scholarship" }, out = R.list.map(x => ({ ...x }));
   for (const s of Object.values(sources)) {
     if (s.author === "Wikipedia" || s.kind === "etymology" || out.some(x => x.title === s.title)) continue;

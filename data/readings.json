@@ -4098,7 +4098,8 @@
         "South Asia"
       ],
       "concepts": [
-        "macrocosm-and-microcosm"
+        "macrocosm-and-microcosm",
+        "resonance"
       ],
       "url": "",
       "read": "search",
@@ -6486,6 +6487,108 @@
       "url": "",
       "read": "no",
       "note": "Published by the museum that keeps his papers. To buy or borrow."
+    },
+    {
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Americas",
+        "South Asia"
+      ],
+      "concepts": [
+        "resonance"
+      ],
+      "url": "",
+      "read": "search",
+      "note": "Healing by prana, thought and vibration.",
+      "kind": "Modern teaching",
+      "title": "The Science of Psychic Healing",
+      "author": "Yogi Ramacharaka",
+      "when": "1906",
+      "theme": "Modern occultism",
+      "pages": 188
+    },
+    {
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "alchemy"
+      ],
+      "url": "",
+      "read": "search",
+      "note": "With the essay on Paracelsus. By Jung, not by Paracelsus.",
+      "kind": "Scholarship",
+      "title": "Alchemical Studies (Collected Works 13)",
+      "author": "C. G. Jung",
+      "when": "1929-1954",
+      "theme": "Alchemy",
+      "pages": 729
+    },
+    {
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "alchemy"
+      ],
+      "url": "",
+      "read": "search",
+      "note": "Dreams and alchemical images side by side.",
+      "kind": "Scholarship",
+      "title": "Psychology and Alchemy (Collected Works 12)",
+      "author": "C. G. Jung",
+      "when": "1944",
+      "theme": "Alchemy",
+      "pages": 723
+    },
+    {
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "search",
+      "note": "A modern herb guide. Its health advice is not checked here.",
+      "kind": "Modern teaching",
+      "title": "The Herbal Healer",
+      "author": "J. Dilhan",
+      "when": "21st century",
+      "theme": "Foundations",
+      "pages": 127
+    },
+    {
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Africa",
+        "Americas"
+      ],
+      "concepts": [
+        "resonance",
+        "cymatics",
+        "flower-of-life"
+      ],
+      "url": "",
+      "read": "search",
+      "note": "Resonance, sound figures and temples. The full book behind the shorter Map of Consciousness.",
+      "kind": "Modern teaching",
+      "title": "Cryptex: Divergent Science of the Ancient World",
+      "author": "Tyler Engle",
+      "when": "2025",
+      "theme": "Frequency",
+      "pages": 251
     }
   ]
 }

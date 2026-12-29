@@ -1,0 +1,119 @@
+{
+  "id": "resonance",
+  "name": "Resonance",
+  "also": [
+    "sympathetic vibration",
+    "natural frequency",
+    "tuning"
+  ],
+  "numbers": [],
+  "summary": "A small push at the right moment makes a body answer.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": 1893.1,
+      "when": "1893",
+      "text": "Tesla calls resonance a leading part of all nature, and warns that a pure one cannot exist.",
+      "source": "tesla-1894",
+      "lane": "wider"
+    },
+    {
+      "year": 1940.8,
+      "when": "7 November 1940",
+      "text": "The Tacoma Narrows bridge twists itself apart in a steady wind.",
+      "source": "green-unruh",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Every body has a rhythm of its own and answers most to that one.",
+      "sources": [
+        {
+          "id": "tesla-1894",
+          "at": "ch. XXVIII, the lecture of 1893, on electrical resonance"
+        }
+      ],
+      "links": [
+        "tesla",
+        "cymatics"
+      ],
+      "against": []
+    },
+    {
+      "text": "A glass can be burst by singing its note.",
+      "sources": [
+        {
+          "id": "tesla-1894",
+          "at": "ch. XXVIII, the lecture of 1893"
+        }
+      ],
+      "links": [
+        "levitation"
+      ],
+      "against": []
+    },
+    {
+      "text": "Losses always hold resonance back. It cannot grow without end.",
+      "sources": [
+        {
+          "id": "tesla-1894",
+          "at": "ch. XXVIII, the lecture of 1893"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "Soldiers break step on a bridge, so that their rhythm does not bring it down.",
+      "sources": [
+        {
+          "id": "ramacharaka-1903",
+          "at": "ch. XIII, p. 47"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "The Tacoma Narrows bridge fell through resonance.",
+      "sources": [],
+      "links": [],
+      "against": [
+        {
+          "id": "green-unruh",
+          "at": "the wind had no matching rhythm: the movement of the bridge fed itself"
+        }
+      ]
+    },
+    {
+      "text": "The heartbeat is the measure for breathing: six beats in, three held, six out, three empty.",
+      "sources": [
+        {
+          "id": "ramacharaka-1903",
+          "at": "ch. XIII, p. 48"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": []
+    },
+    {
+      "text": "In a tuned cavity sound grows strong enough to hold a small object in the air.",
+      "sources": [
+        {
+          "id": "andrade-2017",
+          "at": ""
+        }
+      ],
+      "links": [
+        "levitation",
+        "transduction"
+      ],
+      "against": []
+    }
+  ]
+}

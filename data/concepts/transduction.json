@@ -1,0 +1,232 @@
+{
+  "id": "transduction",
+  "name": "Transduction",
+  "also": [
+    "transducer",
+    "translation of energy",
+    "conversion",
+    "same thing in another key"
+  ],
+  "numbers": [],
+  "summary": "One signal passes from one body to another and stays recognisable.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": 1892,
+      "when": "1892",
+      "text": "Tesla lists the forms one current can take: heat, light, movement, chemical action.",
+      "source": "tesla-1894",
+      "lane": "wider"
+    }
+  ],
+  "common": [
+    {
+      "name": "Movement and electricity",
+      "text": "A push becomes a voltage, and back.",
+      "cells": [
+        {
+          "field": "Crystal",
+          "text": "Quartz pressed gives a voltage. Given a voltage, it bends.",
+          "source": "wiki-quartz-clock"
+        },
+        {
+          "field": "Instrument",
+          "text": "A pickup turns the movement of a string into a current.",
+          "source": "wiki-transducer"
+        },
+        {
+          "field": "Body",
+          "text": "Hair cells of the ear turn vibration into an electrical signal.",
+          "source": "purves-hair-cells"
+        }
+      ]
+    },
+    {
+      "name": "Radio and electricity",
+      "text": "A wave in space becomes a current in a wire.",
+      "cells": [
+        {
+          "field": "Instrument",
+          "text": "An antenna does it in both directions.",
+          "source": "wiki-transducer"
+        },
+        {
+          "field": "Atom",
+          "text": "A hydrogen atom sends the wave by which we map the Galaxy.",
+          "source": "wiki-hydrogen"
+        }
+      ]
+    },
+    {
+      "name": "Light and signal",
+      "text": "Light arrives and something else goes on.",
+      "cells": [
+        {
+          "field": "Body",
+          "text": "Cells of the retina turn light into nerve signals.",
+          "source": "wiki-sensory"
+        },
+        {
+          "field": "Tesla",
+          "text": "He calls the eye the gateway of all knowledge.",
+          "source": "tesla-1894"
+        }
+      ]
+    },
+    {
+      "name": "Heat and chemistry",
+      "text": "Slow energies become a voltage.",
+      "cells": [
+        {
+          "field": "Instrument",
+          "text": "Thermoelectric parts turn a difference in heat into electricity.",
+          "source": "ieee-transducers"
+        },
+        {
+          "field": "Instrument",
+          "text": "Electrochemical sensors do the same with a substance.",
+          "source": "wiki-transducer"
+        }
+      ]
+    },
+    {
+      "name": "Sound and shape",
+      "text": "What the ear hears, the eye sees.",
+      "cells": [
+        {
+          "field": "Physics",
+          "text": "Sand on a sounding plate gathers where the plate is still.",
+          "source": "whipple-chladni"
+        },
+        {
+          "field": "Air",
+          "text": "A standing wave holds a drop at its quiet points.",
+          "source": "andrade-2017"
+        }
+      ]
+    },
+    {
+      "name": "Tone and time",
+      "text": "The same rhythm, moved by octaves.",
+      "cells": [
+        {
+          "field": "Cousto",
+          "text": "The day doubled 24 times becomes a note.",
+          "source": "gongs-cousto"
+        }
+      ]
+    },
+    {
+      "name": "Word and number",
+      "text": "No energy passes here. What is carried is meaning.",
+      "cells": [
+        {
+          "field": "Gematria",
+          "text": "Letters are read as numbers, and words with one sum belong together.",
+          "source": "wiki-gematria"
+        }
+      ]
+    },
+    {
+      "name": "Body and spirit",
+      "text": "No instrument has measured this one. It is told.",
+      "cells": [
+        {
+          "field": "Alchemy",
+          "text": "Fire frees what is hidden in matter and gives it a new form.",
+          "source": "wiki-alchemy"
+        },
+        {
+          "field": "Yoga",
+          "text": "Breath in rhythm draws in prana, as a battery takes a charge.",
+          "source": "ramacharaka-1903"
+        },
+        {
+          "field": "Homeopathy",
+          "text": "Shaking and diluting set free a power that is like spirit.",
+          "source": "organon-potency"
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "The energy of one alternating current can show itself as heat, light, movement or chemical change.",
+      "sources": [
+        {
+          "id": "tesla-1894",
+          "at": "ch. XXVII, the London lecture of 1892"
+        }
+      ],
+      "links": [
+        "tesla"
+      ],
+      "against": []
+    },
+    {
+      "text": "Many transducers work both ways. What listens can also speak.",
+      "sources": [
+        {
+          "id": "ieee-transducers",
+          "at": ""
+        },
+        {
+          "id": "wiki-transducer",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "The ear turns movement into an electrical signal and keeps the rhythm of the sound.",
+      "sources": [
+        {
+          "id": "purves-hair-cells",
+          "at": ""
+        }
+      ],
+      "links": [
+        "resonance"
+      ],
+      "against": []
+    },
+    {
+      "text": "Quartz turns pressure into voltage and voltage into pressure.",
+      "sources": [
+        {
+          "id": "wiki-quartz-clock",
+          "at": ""
+        },
+        {
+          "id": "ieee-transducers",
+          "at": ""
+        }
+      ],
+      "links": [
+        "crystals"
+      ],
+      "against": []
+    },
+    {
+      "text": "Living cells hand on information through water by electromagnetic signals.",
+      "sources": [
+        {
+          "id": "montagnier-2015",
+          "at": ""
+        }
+      ],
+      "links": [
+        "homeopathy"
+      ],
+      "against": [
+        {
+          "id": "wiki-water-memory",
+          "at": "on the lack of confirmed water memory"
+        }
+      ]
+    }
+  ]
+}

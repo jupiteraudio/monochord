@@ -1,0 +1,140 @@
+{
+  "id": "levitation",
+  "name": "Floating bodies",
+  "also": [
+    "levitation",
+    "acoustic levitation",
+    "sound levitation",
+    "antigravity"
+  ],
+  "numbers": [],
+  "summary": "Things held in the air, by sound, by fields, or by story.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": 1933,
+      "when": "1933",
+      "text": "Bücks and Müller hold drops of alcohol in the air with sound.",
+      "source": "wiki-acoustic-levitation",
+      "lane": "wider"
+    },
+    {
+      "year": 1961,
+      "when": "1961",
+      "text": "Kjellson prints the story of stones raised by drums and trumpets in Tibet.",
+      "source": "svahn-jarl",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Strong sound pushes. In a standing wave it holds small things at the quiet points.",
+      "sources": [
+        {
+          "id": "andrade-2017",
+          "at": ""
+        },
+        {
+          "id": "wiki-acoustic-levitation",
+          "at": ""
+        }
+      ],
+      "links": [
+        "resonance",
+        "cymatics"
+      ],
+      "against": []
+    },
+    {
+      "text": "The gap between source and mirror must be tuned to the wave. Then the force rises steeply.",
+      "sources": [
+        {
+          "id": "andrade-2017",
+          "at": ""
+        }
+      ],
+      "links": [
+        "resonance"
+      ],
+      "against": []
+    },
+    {
+      "text": "Usual tones for this lie between about 17,000 and 40,000 Hz, above hearing.",
+      "sources": [
+        {
+          "id": "andrade-2017",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "The reach is short: a few milligrams in a standing wave. Kilograms float only a hair above a vibrating plate.",
+      "sources": [
+        {
+          "id": "andrade-2017",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "The object need not vibrate at a note of its own. It is the space around it that is tuned.",
+      "sources": [
+        {
+          "id": "andrade-2017",
+          "at": ""
+        }
+      ],
+      "links": [
+        "resonance"
+      ],
+      "against": []
+    },
+    {
+      "text": "Tibetan monks raised stones with drums, trumpets and chant.",
+      "sources": [
+        {
+          "id": "cathie-kjellson",
+          "at": ""
+        }
+      ],
+      "links": [
+        "music-of-the-spheres"
+      ],
+      "against": [
+        {
+          "id": "svahn-jarl",
+          "at": "Clas Svahn asked the widow of the only witness, who described a man of lively imagination"
+        }
+      ]
+    },
+    {
+      "text": "Keely made weights rise by sympathetic vibration.",
+      "sources": [
+        {
+          "id": "keely-1893",
+          "at": ""
+        }
+      ],
+      "links": [
+        "resonance",
+        "flying-saucers"
+      ],
+      "against": [
+        {
+          "id": "neh-keely",
+          "at": ""
+        },
+        {
+          "id": "wiki-keely",
+          "at": "signs of fraud were found after his death"
+        }
+      ]
+    }
+  ]
+}
