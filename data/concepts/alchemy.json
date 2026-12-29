@@ -319,6 +319,21 @@
       "against": [],
       "note": "The worn words on the tablecloth begin with \"Musica sancta\", sacred music, and speak of driving out sadness and bad spirits. A Princeton course page reads the instruments as the harmony of numbers behind nature.",
       "sort": "past"
+    },
+    {
+      "text": "Whoever makes the stone may spend one tenth of its yield on the world. The other nine belong to God, through people in need.",
+      "sources": [
+        {
+          "id": "khunrath-amphitheatre",
+          "at": "introduction to the third figure, corollary 2, p. 207"
+        }
+      ],
+      "links": [
+        "ten"
+      ],
+      "against": [],
+      "note": "Khunrath turns the usual tithe round: other people give a tenth to good causes and keep nine.",
+      "sort": "taught"
     }
   ]
 }

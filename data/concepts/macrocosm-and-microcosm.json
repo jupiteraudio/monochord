@@ -346,6 +346,37 @@
       "against": [],
       "note": "This is a claim about freedom, not about a place in space.",
       "sort": "taught"
+    },
+    {
+      "text": "Three books teach the same thing: Scripture, nature and yourself. Each one explains the others.",
+      "sources": [
+        {
+          "id": "khunrath-amphitheatre",
+          "at": "introductions to the second and third figures, pp. 189 to 190; corollary 4, p. 207"
+        }
+      ],
+      "links": [
+        "triangle",
+        "alchemy"
+      ],
+      "against": [],
+      "note": "Khunrath asks the reader to check what one book says against the other two.",
+      "sort": "taught"
+    },
+    {
+      "text": "One soul fills the world. Its sparks lie scattered through all matter, each in its own place.",
+      "sources": [
+        {
+          "id": "khunrath-amphitheatre",
+          "at": "introduction to the third figure, question IV, pp. 195 to 196"
+        }
+      ],
+      "links": [
+        "alchemy"
+      ],
+      "against": [],
+      "note": "Khunrath reads the spirit over the waters in Genesis in this way.",
+      "sort": "taught"
     }
   ]
 }
