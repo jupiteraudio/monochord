@@ -1,0 +1,247 @@
+{
+  "id": "music-of-the-spheres",
+  "name": "Music of the spheres",
+  "also": [
+    "harmony of the spheres",
+    "musica universalis",
+    "musica mundana",
+    "cosmic harmony",
+    "world harmony",
+    "planets",
+    "scale",
+    "octave",
+    "fifth",
+    "fourth",
+    "siren"
+  ],
+  "numbers": [
+    7,
+    8
+  ],
+  "summary": "The idea that the turning heavens are tuned like an instrument.",
+  "roots": [
+    {
+      "form": "*ar-",
+      "lang": "Proto-Indo-European",
+      "gloss": "to fit together",
+      "translit": "",
+      "reconstructed": true
+    },
+    {
+      "form": "ἁρμονία",
+      "lang": "Greek",
+      "gloss": "a means of joining, used of ship planks; then concord of sounds",
+      "translit": "harmonia",
+      "reconstructed": false
+    },
+    {
+      "form": "harmonia",
+      "lang": "Latin",
+      "gloss": "",
+      "translit": "",
+      "reconstructed": false
+    },
+    {
+      "form": "harmonie",
+      "lang": "Old French",
+      "gloss": "",
+      "translit": "",
+      "reconstructed": false
+    },
+    {
+      "form": "harmony",
+      "lang": "English",
+      "gloss": "late 14th century",
+      "translit": "",
+      "reconstructed": false
+    }
+  ],
+  "roots_source": "etym-harmony",
+  "roots_note": "This is the root of 'harmony'. Before it was music it was carpentry: the joint that holds planks together. For 'sphere', see the page Sphere.",
+  "timeline": [
+    {
+      "year": -375,
+      "when": "c. 375 BCE",
+      "text": "Plato puts a singing Siren on each of the eight circles of heaven.",
+      "source": "plato-republic"
+    },
+    {
+      "year": -350,
+      "when": "c. 350 BCE",
+      "text": "Aristotle finds the theory beautiful and says it is false.",
+      "source": "aristotle-heavens"
+    },
+    {
+      "year": -51,
+      "when": "51 BCE",
+      "text": "Cicero lets Scipio hear the sound in a dream.",
+      "source": "cicero-scipio"
+    },
+    {
+      "year": 510,
+      "when": "early 6th century",
+      "text": "Boethius divides music into cosmic, human and instrumental.",
+      "source": "haar"
+    },
+    {
+      "year": 1503,
+      "when": "1503",
+      "text": "Reisch still teaches the three musics of Boethius to students.",
+      "source": "reisch"
+    },
+    {
+      "year": 1589,
+      "when": "1589",
+      "text": "'The harmony of the spheres' is staged in Florence.",
+      "source": "haar"
+    },
+    {
+      "year": 1619,
+      "when": "1619",
+      "text": "Kepler gives each planet a voice, and says the sky is silent.",
+      "source": "kepler-harmony"
+    }
+  ],
+  "claims": [
+    {
+      "text": "The heavens really sound as they turn.",
+      "sources": [
+        {
+          "id": "plato-republic",
+          "at": "myth of Er"
+        },
+        {
+          "id": "cicero-scipio",
+          "at": "10"
+        }
+      ],
+      "links": [
+        "sphere"
+      ],
+      "against": [
+        {
+          "id": "aristotle-heavens",
+          "at": "II.9: so great a sound would shatter things, and nothing is shattered"
+        },
+        {
+          "id": "kepler-harmony",
+          "at": "ch. 8: no voices or sounds exist in the heavens"
+        }
+      ]
+    },
+    {
+      "text": "On each of eight circles a Siren sings one note, and the eight make one harmony.",
+      "sources": [
+        {
+          "id": "plato-republic",
+          "at": "myth of Er"
+        },
+        {
+          "id": "haar",
+          "at": "on Republic X, 617",
+          "witness": "plato"
+        }
+      ],
+      "links": [
+        "circle"
+      ],
+      "against": []
+    },
+    {
+      "text": "Eight spheres move, but they give only seven notes.",
+      "sources": [
+        {
+          "id": "cicero-scipio",
+          "at": "10"
+        },
+        {
+          "id": "haar",
+          "at": "on Cicero",
+          "witness": "cicero"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "The outermost sphere has the highest note and the innermost the lowest.",
+      "sources": [
+        {
+          "id": "cicero-scipio",
+          "at": "10"
+        }
+      ],
+      "links": [],
+      "against": [
+        {
+          "id": "kepler-harmony",
+          "at": "ch. 8: the outer planets Saturn and Jupiter are the bass, the inner planet Mercury the soprano"
+        }
+      ]
+    },
+    {
+      "text": "We do not notice the sound because it has been in our ears since birth.",
+      "sources": [
+        {
+          "id": "aristotle-heavens",
+          "at": "II.9, reporting a view he rejects"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "We do not hear the sound because it is too great for our ears.",
+      "sources": [
+        {
+          "id": "cicero-scipio",
+          "at": "11"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "The numbers of the tetractys give the main consonances: octave 2:1, fifth 3:2, fourth 4:3.",
+      "sources": [
+        {
+          "id": "haar",
+          "at": "on Pythagoras, whose own part is unknown"
+        }
+      ],
+      "links": [
+        "tetractys"
+      ],
+      "against": []
+    },
+    {
+      "text": "Music is threefold: of the cosmos, of the human being, and of instruments.",
+      "sources": [
+        {
+          "id": "reisch",
+          "at": "p. 198"
+        },
+        {
+          "id": "haar",
+          "at": "on Boethius",
+          "witness": "boethius"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "Kepler tied the spacing of the planets to the five regular solids and their speeds to musical ratios.",
+      "sources": [
+        {
+          "id": "haar",
+          "at": "on Kepler"
+        }
+      ],
+      "links": [
+        "platonic-solids"
+      ],
+      "against": []
+    }
+  ]
+}

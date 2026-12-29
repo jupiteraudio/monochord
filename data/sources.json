@@ -273,5 +273,82 @@
     "url": "https://en.wikipedia.org/wiki/Western_esotericism",
     "id": "wiki-esotericism",
     "witness": "wiki-esotericism"
+  },
+  {
+    "author": "Plato",
+    "title": "Republic, book X (the myth of Er), tr. B. Jowett",
+    "year": -375,
+    "when": "c. 375 BCE",
+    "kind": "primary",
+    "rights": "Public domain translation",
+    "url": "https://www.ellopos.net/elpenor/greek-texts/ancient-greece/plato/plato-politeia-5.asp?pg=65",
+    "id": "plato-republic",
+    "witness": "plato"
+  },
+  {
+    "author": "Aristotle",
+    "title": "On the Heavens II.9, tr. J. L. Stocks (1922)",
+    "year": -350,
+    "when": "c. 350 BCE",
+    "kind": "primary",
+    "rights": "Ancient text; translation of 1922",
+    "url": "https://sacred-texts.com/cla/ari/oth/oth21.htm",
+    "id": "aristotle-heavens",
+    "witness": "aristotle"
+  },
+  {
+    "author": "Cicero",
+    "title": "The Dream of Scipio, tr. W. D. Pearman (1883)",
+    "year": -51,
+    "when": "51 BCE",
+    "kind": "primary",
+    "rights": "Public domain translation",
+    "url": "https://tertullian.org/fathers/cicero_dream_of_scipio_02_trans.htm",
+    "id": "cicero-scipio",
+    "witness": "cicero"
+  },
+  {
+    "author": "Gregor Reisch",
+    "title": "Margarita philosophica (1503), Source Library edition",
+    "year": 1503,
+    "when": "1503",
+    "kind": "primary",
+    "rights": "Original in the public domain; translation CC BY-NC-SA 4.0, cited only",
+    "url": "https://sourcelibrary.org/q/BgOejn8KUh44nKp2Txe",
+    "id": "reisch",
+    "witness": "boethius"
+  },
+  {
+    "author": "Johannes Kepler",
+    "title": "Harmonies of the World, book V, tr. C. G. Wallis (1939)",
+    "year": 1619,
+    "when": "1619",
+    "kind": "primary",
+    "rights": "Original in the public domain; the host calls the translation public domain",
+    "url": "https://sacred-texts.com/astro/how/how09.htm",
+    "id": "kepler-harmony",
+    "witness": "kepler"
+  },
+  {
+    "author": "James Haar",
+    "title": "Pythagorean Harmony of the Universe, in Dictionary of the History of Ideas, vol. 4",
+    "year": 1973,
+    "when": "1973",
+    "kind": "scholarship",
+    "rights": "In copyright; read on a university page",
+    "url": "https://faculty.umb.edu/gary_zabel/Courses/Phil%20281b/Philosophy%20of%20Magic/Arcana/Renaissance/dhi.htm",
+    "id": "haar",
+    "witness": "haar"
+  },
+  {
+    "author": "Online Etymology Dictionary",
+    "title": "harmony",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "etymology",
+    "rights": "In copyright, cited",
+    "url": "https://www.etymonline.com/word/harmony",
+    "id": "etym-harmony",
+    "witness": "etym-harmony"
   }
 ]
