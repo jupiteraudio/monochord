@@ -1428,5 +1428,49 @@
     "url": "https://libquotes.com/anonymous/quote/lbr3a3i",
     "id": "libquotes-tesla",
     "witness": "libquotes-tesla"
+  },
+  {
+    "author": "Anonymous (Johann Valentin Andreae)",
+    "title": "The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe",
+    "year": 1616,
+    "when": "1616",
+    "kind": "primary",
+    "rights": "No copyright, says the edition",
+    "url": "",
+    "id": "wedding-1616",
+    "witness": "wedding-1616"
+  },
+  {
+    "author": "Nikola Tesla",
+    "title": "The Transmission of Electrical Energy Without Wires",
+    "year": 1904,
+    "when": "March 1904",
+    "kind": "primary",
+    "rights": "Free to read online",
+    "url": "https://teslaresearch.jimdofree.com/articles-interviews/the-transmission-of-electrical-energy-without-wires-by-nikola-tesla-electrical-world-and-engineer-march-5-1904/",
+    "id": "tesla-1904",
+    "witness": "tesla"
+  },
+  {
+    "author": "Nikola Tesla",
+    "title": "How Cosmic Forces Shape Our Destinies",
+    "year": 1915,
+    "when": "February 1915",
+    "kind": "primary",
+    "rights": "Free to read online",
+    "url": "https://www.pbs.org/tesla/res/res_art10.html",
+    "id": "tesla-1915",
+    "witness": "tesla"
+  },
+  {
+    "author": "Nikola Tesla",
+    "title": "Prepared Statement",
+    "year": 1937,
+    "when": "July 1937",
+    "kind": "primary",
+    "rights": "Free to read online",
+    "url": "https://teslaresearch.jimdofree.com/articles-interviews/prepared-statement-by-nikola-tesla-july-10-1937/",
+    "id": "tesla-1937",
+    "witness": "tesla"
   }
 ]

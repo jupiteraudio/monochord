@@ -89,6 +89,20 @@
         "golden-ratio"
       ],
       "against": []
+    },
+    {
+      "text": "In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe.",
+      "sources": [
+        {
+          "id": "wedding-1616",
+          "at": "day 5, p. 62"
+        }
+      ],
+      "links": [
+        "alchemy",
+        "sphere"
+      ],
+      "against": []
     }
   ]
 }

@@ -120,12 +120,17 @@
     },
     {
       "text": "Tesla discovered the Earth's resonance that now bears Schumann's name.",
-      "sources": [],
+      "sources": [
+        {
+          "id": "tesla-1894",
+          "at": "ch. XXVIII, the lecture of 1893: he plans to look for the Earth's own period, and says the upper air conducts, so the period may be very low"
+        }
+      ],
       "links": [],
       "against": [
         {
           "id": "jackson-2007",
-          "at": "FitzGerald came first, in 1893. Tesla's Earth stood in empty space, without the upper layer of air that the resonance needs"
+          "at": "FitzGerald described the resonance in 1893. The paper finds no evidence that Tesla observed it"
         }
       ]
     },
@@ -159,6 +164,87 @@
         {
           "id": "tesla-1894",
           "at": "ch. XXXI"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "Resonance very likely plays a leading part in all of nature. Matter vibrates everywhere, from the lowest note to the highest rays, so each atom can find its match.",
+      "sources": [
+        {
+          "id": "tesla-1894",
+          "at": "ch. XXVIII, the lecture of 1893, on light"
+        }
+      ],
+      "against": [],
+      "links": [
+        "macrocosm-and-microcosm"
+      ]
+    },
+    {
+      "text": "Frequency alone means nothing, unless the wave is pure and undisturbed. What counts is how fast the force changes.",
+      "sources": [
+        {
+          "id": "tesla-1894",
+          "at": "ch. XXVIII, the lecture of 1893, on apparatus"
+        }
+      ],
+      "against": [],
+      "links": []
+    },
+    {
+      "text": "Perfect resonance cannot exist in nature. As a vibration grows, its losses grow too and hold it back.",
+      "sources": [
+        {
+          "id": "tesla-1894",
+          "at": "ch. XXVIII, the lecture of 1893, on electrical resonance"
+        }
+      ],
+      "against": [],
+      "links": []
+    },
+    {
+      "text": "Matter never dies, because all things must move and vibrate, and that is to live.",
+      "sources": [
+        {
+          "id": "tesla-1894",
+          "at": "ch. XXVIII, the lecture of 1893, on the eye"
+        }
+      ],
+      "against": [],
+      "links": []
+    },
+    {
+      "text": "Colorado, July 1899: as a storm moved away, its signals faded and came back at regular steps. He read this as a standing wave in the Earth.",
+      "sources": [
+        {
+          "id": "tesla-1904",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "Stars and planets act on every living being, by physical forces and not as astrology has it.",
+      "sources": [
+        {
+          "id": "tesla-1915",
+          "at": ""
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": []
+    },
+    {
+      "text": "Matter holds no energy except what it receives from around it. Here he disagrees with the physics of his day, and of ours.",
+      "sources": [
+        {
+          "id": "tesla-1937",
+          "at": ""
         }
       ],
       "links": [],

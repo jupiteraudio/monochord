@@ -3974,28 +3974,34 @@
         "crystals"
       ],
       "url": "",
-      "read": "search",
-      "note": "The three principles, salt, sulphur and mercury, and man as the little world.",
+      "read": "whole",
+      "note": "An anthology in his own words. Start with man as a small world, then the chapter on alchemy: bringing to completion what nature leaves unfinished.",
       "pages": 376,
       "find": {
         "crystals": [
-          93,
-          331,
-          363
+          93
         ],
         "alchemy": [
-          22,
+          92,
+          97,
+          138,
+          162,
           171,
+          219,
           221,
-          323,
-          342
+          222,
+          225,
+          226
         ],
         "macrocosm-and-microcosm": [
-          71,
           95,
+          97,
           99,
-          296,
-          336
+          116,
+          117,
+          118,
+          141,
+          230
         ],
         "sphere": [
           25,
@@ -4044,11 +4050,13 @@
         "Europe"
       ],
       "concepts": [
-        "alchemy"
+        "alchemy",
+        "gematria",
+        "platonic-solids"
       ],
       "url": "",
-      "read": "search",
-      "note": "A seven-day alchemical story. This English version is free of copyright.",
+      "read": "whole",
+      "note": "A seven-day alchemical story, free of copyright. Seven weights test the guests: 126 of them each match a different combination.",
       "pages": 90,
       "find": {
         "crystals": [
@@ -5366,7 +5374,7 @@
         "tesla",
         "macrocosm-and-microcosm"
       ],
-      "url": "",
+      "url": "https://teslaresearch.jimdofree.com/articles-interviews/talking-with-the-planets-by-nikola-tesla-collier-s-weekly-february-19-1901/",
       "read": "no",
       "note": ""
     },
@@ -5393,25 +5401,6 @@
       "title": "Tesla Thinks Wind Power Should Be Used More Now",
       "author": "Nikola Tesla",
       "when": "Philadelphia North American, 18 May 1902",
-      "theme": "Tesla",
-      "kind": "Original text",
-      "eras": [
-        "modern"
-      ],
-      "regions": [
-        "Americas"
-      ],
-      "concepts": [
-        "tesla"
-      ],
-      "url": "",
-      "read": "no",
-      "note": ""
-    },
-    {
-      "title": "The Transmission of Electrical Energy Without Wires",
-      "author": "Nikola Tesla",
-      "when": "Electrical World and Engineer, 5 March 1904",
       "theme": "Tesla",
       "kind": "Original text",
       "eras": [
@@ -5824,7 +5813,7 @@
       "concepts": [
         "tesla"
       ],
-      "url": "",
+      "url": "https://teslaresearch.jimdofree.com/articles-interviews/the-disturbing-influence-of-solar-radiation-on-the-wireless-transmission-of-energy-by-nikola-tesla-electrical-review-and-western-electrician-july-6-1912/",
       "read": "no",
       "note": ""
     },
@@ -5848,26 +5837,6 @@
       "note": ""
     },
     {
-      "title": "How Cosmic Forces Shape Our Destinies",
-      "author": "Nikola Tesla",
-      "when": "New York American, 7 February 1915",
-      "theme": "Tesla",
-      "kind": "Original text",
-      "eras": [
-        "modern"
-      ],
-      "regions": [
-        "Americas"
-      ],
-      "concepts": [
-        "tesla",
-        "macrocosm-and-microcosm"
-      ],
-      "url": "",
-      "read": "no",
-      "note": ""
-    },
-    {
       "title": "Some Personal Recollections",
       "author": "Nikola Tesla",
       "when": "Scientific American, 5 June 1915",
@@ -5882,7 +5851,7 @@
       "concepts": [
         "tesla"
       ],
-      "url": "",
+      "url": "https://www.pbs.org/tesla/res/res_art01.html",
       "read": "no",
       "note": ""
     },
@@ -5901,7 +5870,7 @@
       "concepts": [
         "tesla"
       ],
-      "url": "",
+      "url": "https://www.pbs.org/tesla/res/res_art03.html",
       "read": "no",
       "note": ""
     },
@@ -6092,7 +6061,7 @@
       "concepts": [
         "tesla"
       ],
-      "url": "",
+      "url": "https://www.pbs.org/tesla/res/res_art06.html",
       "read": "no",
       "note": ""
     },
@@ -6419,7 +6388,7 @@
       "concepts": [
         "tesla"
       ],
-      "url": "",
+      "url": "https://www.pbs.org/tesla/res/res_art11.html",
       "read": "no",
       "note": ""
     },
