@@ -66,6 +66,10 @@
           "id": "kalvesmaki",
           "at": "Excursus B",
           "witness": "lucian"
+        },
+        {
+          "id": "philo-creation",
+          "at": "§47"
         }
       ],
       "links": [
@@ -99,9 +103,27 @@
         {
           "id": "godwin",
           "at": "introduction to Nicomachus"
+        },
+        {
+          "id": "philo-creation",
+          "at": "§107, without the word tetractys"
         }
       ],
       "links": [],
+      "against": []
+    },
+    {
+      "text": "One is the point, two the line, three the surface, four the solid. Four nuts show it: three on the floor and one on top.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§49–50"
+        }
+      ],
+      "links": [
+        "platonic-solids",
+        "triangle"
+      ],
       "against": []
     }
   ]

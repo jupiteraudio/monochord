@@ -119,6 +119,45 @@
       ],
       "links": [],
       "against": []
+    },
+    {
+      "text": "A human being is a small heaven that lives a short time, and carries starlike natures within.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§82"
+        }
+      ],
+      "links": [
+        "seven"
+      ],
+      "against": []
+    },
+    {
+      "text": "The world was first a plan in the mind of God, as a city is first a plan in its architect.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§17–20"
+        }
+      ],
+      "links": [
+        "platonic-solids"
+      ],
+      "against": []
+    },
+    {
+      "text": "The stars give signs, but they are not the first cause of what happens.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§45–46 and 58–59"
+        }
+      ],
+      "links": [
+        "western-esotericism"
+      ],
+      "against": []
     }
   ]
 }

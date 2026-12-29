@@ -255,6 +255,19 @@
       ],
       "against": [],
       "note": "He gives no figures."
+    },
+    {
+      "text": "Iron rings hang from a magnet in a chain, and each holds more weakly than the one before. So every copy is fainter than its model.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§141"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": []
     }
   ]
 }

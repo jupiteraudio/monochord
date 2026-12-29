@@ -1813,5 +1813,60 @@
     "url": "",
     "id": "ramacharaka-1906",
     "witness": "ramacharaka-1903"
+  },
+  {
+    "author": "Philo of Alexandria, tr. C. D. Yonge",
+    "title": "On the Creation of the World (De opificio mundi)",
+    "year": 40,
+    "when": "first half of the 1st century; tr. 1854",
+    "kind": "primary",
+    "rights": "Public domain",
+    "url": "https://cts.perseids.org/read/greekLit/tlg0018/tlg001/1st1K-eng1/1-20",
+    "id": "philo-creation",
+    "witness": "philo"
+  },
+  {
+    "author": "anonymous",
+    "title": "Gospel of Thomas (Italian translation)",
+    "year": 150,
+    "when": "probably 2nd century; Coptic copy of the 4th",
+    "kind": "primary",
+    "rights": "Free to read online",
+    "url": "http://usderviese.it/varie/bibbia/05_07.htm",
+    "id": "thomas",
+    "witness": "thomas"
+  },
+  {
+    "author": "Usdervièse",
+    "title": "Vangelo secondo Tommaso, perché viene tenuto all'oscuro ai fedeli?",
+    "year": 2010,
+    "when": "undated web page",
+    "kind": "modern",
+    "rights": "Free to read online",
+    "url": "http://usderviese.it/varie/bibbia/05_06.htm",
+    "id": "usderviese",
+    "witness": "usderviese"
+  },
+  {
+    "author": "Wikipedia",
+    "title": "Gospel of Thomas",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "CC BY-SA",
+    "url": "https://en.wikipedia.org/wiki/Gospel_of_Thomas",
+    "id": "wiki-thomas",
+    "witness": "wiki-thomas"
+  },
+  {
+    "author": "Smithsonian, National Museum of Asian Art",
+    "title": "The Earliest Scriptures: Logia Jesou (Gospel of Thomas)",
+    "year": 2006,
+    "when": "exhibition page",
+    "kind": "scholarship",
+    "rights": "Free to read online",
+    "url": "https://asia-archive.si.edu/exhibition/logia-jesou-thomas",
+    "id": "smithsonian-thomas",
+    "witness": "smithsonian-thomas"
   }
 ]

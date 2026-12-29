@@ -1,0 +1,104 @@
+{
+  "id": "gospel-of-thomas",
+  "name": "Gospel of Thomas",
+  "also": [
+    "Thomas",
+    "sayings of Jesus",
+    "Nag Hammadi",
+    "gnosis"
+  ],
+  "numbers": [
+    114
+  ],
+  "summary": "One hundred and fourteen sayings of Jesus, found again in the sand of Egypt.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "The book calls its writer Didymos Judas Thomas. Etymology still to be read.",
+  "timeline": [
+    {
+      "year": 250,
+      "when": "3rd century",
+      "text": "A Greek leaf with sayings of Thomas is copied at Oxyrhynchus in Egypt.",
+      "source": "smithsonian-thomas",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "The Kingdom is within you and outside you.",
+      "sources": [
+        {
+          "id": "thomas",
+          "at": "saying 3"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": []
+    },
+    {
+      "text": "Make the two one: the inside like the outside, the above like the below.",
+      "sources": [
+        {
+          "id": "thomas",
+          "at": "saying 22"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "note": "The words stand close to 'as above, so below'. No link between the two texts has been shown here."
+    },
+    {
+      "text": "Light is in all things: in split wood and under a lifted stone.",
+      "sources": [
+        {
+          "id": "thomas",
+          "at": "saying 77"
+        },
+        {
+          "id": "smithsonian-thomas",
+          "at": "on the Greek leaf, which has the wood and the stone"
+        }
+      ],
+      "links": [
+        "transduction"
+      ],
+      "against": []
+    },
+    {
+      "text": "The sign of the Father in you is movement and rest.",
+      "sources": [
+        {
+          "id": "thomas",
+          "at": "saying 50"
+        }
+      ],
+      "links": [
+        "resonance",
+        "cymatics"
+      ],
+      "against": [],
+      "note": "Beside sand figures, where movement leaves still lines, this is a likeness and nothing more."
+    },
+    {
+      "text": "It was written down while Jesus was still speaking.",
+      "sources": [
+        {
+          "id": "usderviese",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": [
+        {
+          "id": "wiki-thomas",
+          "at": "on the date"
+        }
+      ],
+      "note": "Proposed dates run from about 60 to 250. Most scholars choose the 2nd century."
+    }
+  ]
+}

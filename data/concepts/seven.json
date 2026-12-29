@@ -1,0 +1,128 @@
+{
+  "id": "seven",
+  "name": "The number seven",
+  "also": [
+    "7",
+    "heptad",
+    "sabbath",
+    "week"
+  ],
+  "numbers": [
+    7,
+    28,
+    64
+  ],
+  "summary": "The number of the week, the wandering stars and the strings of the lyre.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": 40,
+      "when": "first half of the 1st century",
+      "text": "Philo of Alexandria writes a long praise of the number seven.",
+      "source": "philo-creation",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Seven is the birthday of the world: a feast for all the Earth, not for one city.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§89"
+        }
+      ],
+      "links": [
+        "western-esotericism"
+      ],
+      "against": []
+    },
+    {
+      "text": "Within ten, seven neither makes another number nor is made by one. So it was called motherless, and likened to the ruler of all.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§99–100"
+        }
+      ],
+      "links": [
+        "tetractys"
+      ],
+      "against": [],
+      "note": "He names the Pythagoreans and quotes Philolaus."
+    },
+    {
+      "text": "One to seven add up to 28, and the Moon runs its course in four times seven days.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§101"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "note": "He counts the days in which the Moon is seen. From new moon to new moon it takes about 29.5."
+    },
+    {
+      "text": "Human life moves in steps of seven years.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§103–105"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "note": "He gives two versions: Solon with ten steps, Hippocrates with seven ages."
+    },
+    {
+      "text": "Seven strings of the lyre answer to seven planets.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§126"
+        }
+      ],
+      "links": [
+        "music-of-the-spheres"
+      ],
+      "against": []
+    },
+    {
+      "text": "Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§91–94"
+        }
+      ],
+      "links": [
+        "cube",
+        "square",
+        "vortex-mathematics"
+      ],
+      "against": [],
+      "note": "This can be checked: 64 is 8 × 8 and 4 × 4 × 4."
+    },
+    {
+      "text": "The Latin word septem comes from the Greek for venerable.",
+      "sources": [
+        {
+          "id": "philo-creation",
+          "at": "§127"
+        }
+      ],
+      "links": [
+        "gematria"
+      ],
+      "against": [],
+      "note": "A wordplay by Philo. No dictionary has been read on it for this almanac."
+    }
+  ]
+}

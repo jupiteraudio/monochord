@@ -6630,6 +6630,87 @@
       "url": "https://www.gutenberg.org/ebooks/39272",
       "read": "part",
       "note": "The great lectures of 1891, 1892 and 1893 were read whole. The chapters on motors and the later parts are still to read."
+    },
+    {
+      "title": "On the Creation of the World (De opificio mundi)",
+      "author": "Philo of Alexandria, tr. C. D. Yonge",
+      "when": "1st century",
+      "theme": "Hermetism and gnosis",
+      "kind": "Original text",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "concepts": [
+        "seven",
+        "tetractys",
+        "macrocosm-and-microcosm",
+        "music-of-the-spheres"
+      ],
+      "url": "https://cts.perseids.org/read/greekLit/tlg0018/tlg001/1st1K-eng1/1-20",
+      "read": "whole",
+      "note": "All 172 sections. Genesis read with Plato and with number."
+    },
+    {
+      "title": "Gospel of Thomas (Italian translation)",
+      "author": "anonymous",
+      "when": "2nd century",
+      "theme": "Hermetism and gnosis",
+      "kind": "Original text",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "concepts": [
+        "gospel-of-thomas",
+        "macrocosm-and-microcosm"
+      ],
+      "url": "http://usderviese.it/varie/bibbia/05_07.htm",
+      "read": "whole",
+      "note": "All 114 sayings. The page beside it adds free modern retellings, which are not part of the ancient text."
+    },
+    {
+      "title": "Il ritorno dello gnosticismo",
+      "author": "not named in the opening pages",
+      "when": "PDF of 2015",
+      "theme": "Hermetism and gnosis",
+      "kind": "Modern teaching",
+      "eras": [
+        "now",
+        "gnosis"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "gospel-of-thomas",
+        "macrocosm-and-microcosm",
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "part",
+      "note": "From a lecture in Turin, 386 pages. It places Qumran in Egypt. Qumran lies by the Dead Sea, so check its facts elsewhere."
+    },
+    {
+      "title": "The Planetary System (video channel)",
+      "author": "The Planetary System",
+      "when": "read 2026",
+      "theme": "Modern occultism",
+      "kind": "Modern teaching",
+      "eras": [
+        "now"
+      ],
+      "regions": [],
+      "concepts": [
+        "macrocosm-and-microcosm"
+      ],
+      "url": "https://www.youtube.com/@theplanetarysystem",
+      "read": "no",
+      "note": "Takes the solar system as a model for thought and cooperation. Only its description has been read."
     }
   ]
 }
