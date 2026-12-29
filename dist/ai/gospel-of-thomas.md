@@ -15,6 +15,7 @@ The book calls its writer Didymos Judas Thomas. Etymology still to be read.
 - Light is in all things: in split wood and under a lifted stone. [Repeated] For: anonymous, Gospel of Thomas (Italian translation), saying 77; Smithsonian, National Museum of Asian Art, The Earliest Scriptures: Logia Jesou (Gospel of Thomas), on the Greek leaf, which has the wood and the stone.
 - The sign of the Father in you is movement and rest. Note: Beside sand figures, where movement leaves still lines, this is a likeness and nothing more. [Single witness] For: anonymous, Gospel of Thomas (Italian translation), saying 50.
 - It was written down while Jesus was still speaking. Note: Proposed dates run from about 60 to 250. Most scholars choose the 2nd century. [Disputed] For: Usdervièse, Vangelo secondo Tommaso, perché viene tenuto all'oscuro ai fedeli?. Against: Wikipedia, Gospel of Thomas, on the date.
+- The soul is a king's child sent to a far country for a pearl. It falls asleep there, and a letter from home wakes it. Note: From a different book under the name of Thomas. The child is met on the way home by its own robe, which looks back at it like a mirror. That the child stands for the soul is the usual reading, not a statement in the poem. [Single witness] For: Acts of Thomas, translated by M. R. James, The Hymn of the Soul, or of the Pearl, 108-113.
 
 ## History
 
@@ -30,4 +31,4 @@ Teachings > Western esotericism > Gospel of Thomas.
 - [Transduction](transduction.md): Light is in all things: in split wood and under a lifted stone.
 - [Resonance](resonance.md): The sign of the Father in you is movement and rest.
 - [Cymatics](cymatics.md): The sign of the Father in you is movement and rest.
-- [The number two](two.md): Make the two one.
+- [The number two](two.md): The soul is a king's child sent to a far country for a pearl. It falls asleep there, and a letter from home wakes it.

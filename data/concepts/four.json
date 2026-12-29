@@ -149,6 +149,35 @@
         "eight"
       ],
       "against": []
+    },
+    {
+      "text": "The world lasts because its four elements are equal: heavy balances light, hot balances cold, and none is stronger.",
+      "sources": [
+        {
+          "id": "de-mundo",
+          "at": "ch. 5, 396b-397a"
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": []
+    },
+    {
+      "text": "One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.",
+      "sources": [
+        {
+          "id": "jung-sermons",
+          "at": "Sermon IV"
+        }
+      ],
+      "links": [
+        "one",
+        "two",
+        "three"
+      ],
+      "against": [],
+      "note": "Jung signed the text with the name of Basilides, a Gnostic teacher of the 2nd century, but wrote it himself. Most other sources on this page see four as solid and just."
     }
   ]
 }

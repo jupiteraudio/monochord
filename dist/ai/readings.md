@@ -265,12 +265,12 @@
 - Alchemical Studies (Collected Works 13), C. G. Jung, 1929-1954. Searched, every page. With the essay on Paracelsus. By Jung, not by Paracelsus.
 - Psychology and Alchemy (Collected Works 12), C. G. Jung, 1944. Searched, every page. Dreams and alchemical images side by side.
 - The Herbal Healer, J. Dilhan, 21st century. Read whole. A popular guide without sources for its claims. Read as a sign of its time, not as medical advice.
-- Cryptex: Divergent Science of the Ancient World, Tyler Engle, 2025. Searched, every page. Resonance, sound figures and temples. The full book behind the shorter Map of Consciousness.
+- Cryptex: Divergent Science of the Ancient World, Tyler Engle, 2025. Read in part. Resonance, sound figures and temples. The full book behind the shorter Map of Consciousness; the first 49 of 251 pages read.
 - The Hindu-Yogi Science of Breath, Yogi Ramacharaka, 1903. Read whole. Breathing in the rhythm of the heart, told to Western readers.
 - The Inventions, Researches and Writings of Nikola Tesla, Nikola Tesla, ed. T. C. Martin, 1894. Read whole. All 43 chapters. The three great lectures hold most of what matters here. The rest describes motors and lamps. https://www.gutenberg.org/ebooks/39272
 - On the Creation of the World (De opificio mundi), Philo of Alexandria, tr. C. D. Yonge, 1st century. Read whole. All 172 sections. Genesis read with Plato and with number. https://cts.perseids.org/read/greekLit/tlg0018/tlg001/1st1K-eng1/1-20
 - Gospel of Thomas (Italian translation), anonymous, 2nd century. Read whole. All 114 sayings. The page beside it adds free modern retellings, which are not part of the ancient text. http://usderviese.it/varie/bibbia/05_07.htm
-- Il ritorno dello gnosticismo, not named in the opening pages, PDF of 2015. Read in part. From a lecture in Turin, 386 pages; the first 14 of 23 parts read. A wide survey stitched together from Jonas, Reale, Eliade, Saxl, Corbin, Volpi, Ehrman and others, mostly without marking whose words they are. Some slips: it places Qumran in Egypt, and it cites verses of Genesis as Exodus.
+- Il ritorno dello gnosticismo, not named in the opening pages, PDF of 2015. Read whole. From a lecture in Turin, 386 pages. A wide survey stitched together from Jonas, Reale, Eliade, Corbin, Introvigne, Ehrman and others, mostly without marking whose words they are. It ends with a glossary of ancient philosophy, a set of Gnostic hymns and Jung's Seven Sermons. Some slips: it places Qumran in Egypt, and it cites verses of Genesis as Exodus.
 - The Planetary System (video channel), The Planetary System, read 2026. Still to read. Takes the solar system as a model for thought and cooperation. Only its description has been read. https://www.youtube.com/@theplanetarysystem
 - Three Books of Occult Philosophy, book I: Natural Magic, Heinrich Cornelius Agrippa, 1533, English of 1651, edition of 1898. Read whole. How things below answer to the stars above. With a life of Agrippa and texts by the editor. http://www.archive.org/details/cu31924028928236
 - The Secret Teachings of All Ages, Manly P. Hall, 1928. Read whole. A wide tour through symbols, mysteries and secret orders. Often leans on older compilers, so check its sources. The chapters on Bacon and Shakespeare are the author's own theory.
@@ -469,3 +469,6 @@
 - On Alice and forty-two, Oxford University Press blog, read 2026. Cited in the almanac. https://blog.oup.com/?p=754
 - The Refutation of All Heresies, book VIII: Monoimus the Arabian, Hippolytus of Rome, tr. J. H. Macmahon, early 3rd century; tr. 19th century. Cited in the almanac. https://bkv.unifr.ch/en/works/cpg-1899/versions/the-refutation-of-all-heresies/divisions/196
 - Microcosm and macrocosm, Encyclopaedia Iranica, read 2026. Cited in the almanac. https://www.iranicaonline.org/?p=2009
+- On the Universe (De mundo), Pseudo-Aristotle, translated by E. S. Forster, date debated, about 300 BCE to 100 CE; translation 1914. Cited in the almanac. https://topostext.org/work/807
+- The Hymn of the Soul, or of the Pearl, Acts of Thomas, translated by M. R. James, about the 3rd century; translation 1924. Cited in the almanac. https://ccat.sas.upenn.edu/rak/courses/535/Texts/hymnsoul.html
+- Seven Sermons to the Dead, C. G. Jung, 1916, privately printed. Cited in the almanac. https://origin-production.wikiwand.com/en/The_Seven_Sermons_To_The_Dead

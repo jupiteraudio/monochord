@@ -2935,5 +2935,35 @@
     "url": "https://www.iranicaonline.org/?p=2009",
     "id": "iranica-microcosm",
     "witness": "bundahishn"
+  },
+  {
+    "id": "de-mundo",
+    "author": "Pseudo-Aristotle, translated by E. S. Forster",
+    "title": "On the Universe (De mundo)",
+    "year": -50,
+    "when": "date debated, about 300 BCE to 100 CE; translation 1914",
+    "kind": "primary",
+    "rights": "Public domain",
+    "url": "https://topostext.org/work/807"
+  },
+  {
+    "id": "acts-thomas",
+    "author": "Acts of Thomas, translated by M. R. James",
+    "title": "The Hymn of the Soul, or of the Pearl",
+    "year": 225,
+    "when": "about the 3rd century; translation 1924",
+    "kind": "primary",
+    "rights": "Free to read online",
+    "url": "https://ccat.sas.upenn.edu/rak/courses/535/Texts/hymnsoul.html"
+  },
+  {
+    "id": "jung-sermons",
+    "author": "C. G. Jung",
+    "title": "Seven Sermons to the Dead",
+    "year": 1916,
+    "when": "1916, privately printed",
+    "kind": "primary",
+    "rights": "In copyright; read, not copied here",
+    "url": "https://origin-production.wikiwand.com/en/The_Seven_Sermons_To_The_Dead"
   }
 ]

@@ -41,6 +41,8 @@ Etymology still to be read.
 - The holiest name of God has four letters. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. VII.
 - The teaching of the Buddha rests on four noble truths. [Single witness] For: Pali canon, tr. T. W. Rhys Davids (1881), Dhamma-kakka-ppavattana Sutta, the first sermon.
 - Two forms produced four symbols: the whole and the broken line, each set over both. [Single witness] For: Book of Changes, tr. J. Legge (1882), Yi King, the Great Appendix, section I, 70.
+- The world lasts because its four elements are equal: heavy balances light, hot balances cold, and none is stronger. [Single witness] For: Pseudo-Aristotle, translated by E. S. Forster, On the Universe (De mundo), ch. 5, 396b-397a.
+- One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed. Note: Jung signed the text with the name of Basilides, a Gnostic teacher of the 2nd century, but wrote it himself. Most other sources on this page see four as solid and just. [Single witness] For: C. G. Jung, Seven Sermons to the Dead, Sermon IV.
 
 ## History
 
@@ -61,5 +63,6 @@ Number > Numbers and their meanings > The number four.
 - [Music of the spheres](music-of-the-spheres.md): Four carries all the harmonies of music: the fourth, the fifth, the octave and the double octave.
 - [Gematria](gematria.md): The holiest name of God has four letters.
 - [The number two](two.md): Two forms produced four symbols: the whole and the broken line, each set over both.
+- [The number one](one.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
+- [The number three](three.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
 - [The number seven](seven.md): Seven joins soul and body, because it is three and four together.
-- [The number three](three.md): Three is a holy number: three persons in God, three virtues, rites said three times.

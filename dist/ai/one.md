@@ -48,6 +48,7 @@ Number > Numbers and their meanings > The number one.
 
 ## Connected to
 
+- [The number four](four.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
 - [Numbers and their meanings](numbers.md): Numbers have powers of their own, hidden in things and at work in nature.
 - [The number two](two.md): One is both odd and even. Added to an even number it makes it odd, and added to an odd one it makes it even.
 - [The number three](three.md): The Way produced one, one produced two, two produced three, and three produced all things.
