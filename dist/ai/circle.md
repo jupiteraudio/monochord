@@ -29,6 +29,10 @@ Whether Latin circus comes from Greek kirkos or is only related to it is left op
 - c. 1300: The word enters English as a geometric term. (Online Etymology Dictionary, circle)
 - 1640s: A 'circle' of people: the word turns social. (Online Etymology Dictionary, circle)
 
+## Its place
+
+Form > Circle. Holds: Vesica piscis.
+
 ## Connected to
 
 - [Equilateral triangle](triangle.md): Two circles, each centred on the end of the other's radius, give the equilateral triangle.
@@ -40,3 +44,4 @@ Whether Latin circus comes from Greek kirkos or is only related to it is left op
 - [Flower of life](flower-of-life.md): The pattern is built from circles whose radius equals the distance between their centres.
 - [Leaf spirals](leaf-spirals.md): New leaves often stand about 137.5 degrees from the last one: the circle cut in the golden ratio.
 - [Music of the spheres](music-of-the-spheres.md): On each of eight circles a Siren sings one note, and the eight make one harmony.
+- [Quadrivium](quadrivium.md): Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion.

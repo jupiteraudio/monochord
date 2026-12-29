@@ -29,6 +29,10 @@ Etymology still to be read.
 - 1893: Tesla calls resonance a leading part of all nature, and warns that a pure one cannot exist. (Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla)
 - 7 November 1940: The Tacoma Narrows bridge twists itself apart in a steady wind. (D. Green and W. G. Unruh, Tacoma Bridge Failure: a Physical Model)
 
+## Its place
+
+Sound > Resonance. Holds: Cymatics, Transduction.
+
 ## Connected to
 
 - [Circle](circle.md): Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this.
@@ -40,6 +44,7 @@ Etymology still to be read.
 - [As above, so below](macrocosm-and-microcosm.md): The world is one long string from the First Cause to the lowest thing. Touch one end and the whole of it trembles, like strings in a well tuned lute.
 - [Music of the spheres](music-of-the-spheres.md): The universe is a monochord: one string, fixed above to spirit and below to matter.
 - [Orbits in step](orbits-in-step.md): Six planets of TRAPPIST-1 have periods close to 8:5, 5:3, 3:2, 3:2 and 4:3. The last ones are fifths and a fourth.
+- [Quadrivium](quadrivium.md): In a shorter form: number alone, number in space, number in time, and number in space and time.
 - [Quantum](quantum.md): The whole numbers of the atom arise as they do on a vibrating string, from the number of still points.
 - [Nikola Tesla](tesla.md): Every body has a rhythm of its own and answers most to that one.
 - [Transduction](transduction.md): In a tuned cavity sound grows strong enough to hold a small object in the air.

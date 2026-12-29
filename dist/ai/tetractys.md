@@ -26,10 +26,15 @@ Where the k comes from is unexplained, says the source. Source: Wiktionary, τε
 - 2nd century CE: Lucian jokes about it: four is ten, a perfect triangle and an oath. (Lucian of Samosata, Philosophies for Sale 4, tr. A. M. Harmon (1915))
 - 2013: Kalvesmaki reviews the evidence and its dating. (Joel Kalvesmaki, The Theology of Arithmetic, Excursus B)
 
+## Its place
+
+Number > Tetractys.
+
 ## Connected to
 
 - [Gematria](gematria.md): Aristotle links the Greek practice with the Pythagoreans.
 - [Music of the spheres](music-of-the-spheres.md): The numbers of the tetractys give the main consonances: octave 2:1, fifth 3:2, fourth 4:3.
 - [Platonic solids](platonic-solids.md): The four elements stand in proportion: fire is twice as thin as air, three times as mobile and four times as bright, and so on down to earth.
+- [Quadrivium](quadrivium.md): Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion.
 - [The number seven](seven.md): Within ten, seven neither makes another number nor is made by one. So it was called motherless, and likened to the ruler of all.
 - [Equilateral triangle](triangle.md): One, two, three and four make ten, and ten is a perfect triangle.

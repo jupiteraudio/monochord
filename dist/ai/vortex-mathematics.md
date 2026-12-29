@@ -20,6 +20,10 @@ No etymology read yet.
 
 - 2007: Leonard Horowitz's book 'LOVE: The Real Da Vinci Code' brings Rodin's figure together with the Solfeggio tones. (Leonard G. Horowitz, LOVE: The Real Da Vinci Code)
 
+## Its place
+
+Number > Vortex mathematics.
+
 ## Connected to
 
 - [The number seven](seven.md): Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729.

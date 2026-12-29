@@ -25,6 +25,10 @@ No etymology read yet.
 - c. 1530: Paracelsus adds salt to the older pair of sulphur and mercury. (Cabinet, University of Oxford, Alchemy, the Four Elements, and the Tria Prima)
 - from about 1720: Alchemy and chemistry are now kept apart. (Wikipedia, Alchemy)
 
+## Its place
+
+Teachings > Western esotericism > Alchemy.
+
 ## Connected to
 
 - [Equilateral triangle](triangle.md): All things consist of three principles: sulphur burns, mercury flows, salt remains.

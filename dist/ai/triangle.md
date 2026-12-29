@@ -19,6 +19,10 @@ Not filled in yet: no etymology source has been read for this word. Contribution
 - c. 360 BCE: Plato builds matter from two kinds of right-angled triangle. (Plato, Timaeus 53-56, tr. R. G. Bury (1929))
 - c. 300 BCE: Euclid opens the Elements by constructing it. (Euclid, Elements, Book I)
 
+## Its place
+
+Form > Equilateral triangle.
+
 ## Connected to
 
 - [Alchemy](alchemy.md): All things consist of three principles: sulphur burns, mercury flows, salt remains.

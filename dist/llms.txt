@@ -13,7 +13,75 @@ This is an almanac of esoteric ideas, their history and their sources. How to an
 
 All data in one file: [almanac.json](almanac.json)
 
-One page for each idea: [Alchemy](ai/alchemy.md), [Circle](ai/circle.md), [Close packing](ai/close-packing.md), [Cosmic octave](ai/cosmic-octave.md), [Crystals](ai/crystals.md), [Cube](ai/cube.md), [Cymatics](ai/cymatics.md), [Flower of life](ai/flower-of-life.md), [Flying saucers](ai/flying-saucers.md), [Gematria](ai/gematria.md), [Golden ratio](ai/golden-ratio.md), [Gospel of Thomas](ai/gospel-of-thomas.md), [Homeopathy](ai/homeopathy.md), [Law of octaves](ai/law-of-octaves.md), [Leaf spirals](ai/leaf-spirals.md), [Floating bodies](ai/levitation.md), [As above, so below](ai/macrocosm-and-microcosm.md), [Music of the spheres](ai/music-of-the-spheres.md), [Orbits in step](ai/orbits-in-step.md), [Pentagram](ai/pentagram.md), [Platonic solids](ai/platonic-solids.md), [Quantum](ai/quantum.md), [Resonance](ai/resonance.md), [The number seven](ai/seven.md), [Solfeggio tones](ai/solfeggio-tones.md), [Sounding cosmos](ai/sounding-cosmos.md), [Sphere](ai/sphere.md), [Square](ai/square.md), [Nikola Tesla](ai/tesla.md), [Tetractys](ai/tetractys.md), [Transduction](ai/transduction.md), [Equilateral triangle](ai/triangle.md), [Vesica piscis](ai/vesica-piscis.md), [Vortex mathematics](ai/vortex-mathematics.md), [Western esotericism](ai/western-esotericism.md). Also [frequencies](ai/frequencies.md), [timeline](ai/timeline.md) and [readings](ai/readings.md).
+One page for each idea, by theme:
+
+### Number (Arithmetic)
+
+Quantity by itself: counting, sums and letters that count.
+
+- [Quadrivium](ai/quadrivium.md)
+- [Tetractys](ai/tetractys.md)
+- [The number seven](ai/seven.md)
+- [Gematria](ai/gematria.md)
+- [Vortex mathematics](ai/vortex-mathematics.md)
+
+### Form (Geometry)
+
+Size at rest: figures, solids and proportions.
+
+- [Circle](ai/circle.md)
+  - [Vesica piscis](ai/vesica-piscis.md)
+    - [Flower of life](ai/flower-of-life.md)
+- [Equilateral triangle](ai/triangle.md)
+- [Square](ai/square.md)
+  - [Cube](ai/cube.md)
+- [Golden ratio](ai/golden-ratio.md)
+  - [Pentagram](ai/pentagram.md)
+  - [Leaf spirals](ai/leaf-spirals.md)
+- [Sphere](ai/sphere.md)
+  - [Platonic solids](ai/platonic-solids.md)
+  - [Close packing](ai/close-packing.md)
+
+### Sound (Music)
+
+Quantity in relation: intervals, rhythm and what answers to them.
+
+- [Resonance](ai/resonance.md)
+  - [Cymatics](ai/cymatics.md)
+  - [Transduction](ai/transduction.md)
+- [Cosmic octave](ai/cosmic-octave.md)
+  - [Solfeggio tones](ai/solfeggio-tones.md)
+
+### Cosmos (Astronomy)
+
+Size in motion: the turning sky, and the human being as its image.
+
+- [As above, so below](ai/macrocosm-and-microcosm.md)
+- [Music of the spheres](ai/music-of-the-spheres.md)
+  - [Orbits in step](ai/orbits-in-step.md)
+  - [Sounding cosmos](ai/sounding-cosmos.md)
+
+### Matter (Physics and chemistry)
+
+What things are made of, and the forces that hold, lift and change them.
+
+- [Quantum](ai/quantum.md)
+  - [Law of octaves](ai/law-of-octaves.md)
+- [Crystals](ai/crystals.md)
+- [Floating bodies](ai/levitation.md)
+  - [Flying saucers](ai/flying-saucers.md)
+- [Nikola Tesla](ai/tesla.md)
+- [Homeopathy](ai/homeopathy.md)
+
+### Teachings (History of ideas)
+
+Currents that handed ideas like these on, and their texts.
+
+- [Western esotericism](ai/western-esotericism.md)
+  - [Alchemy](ai/alchemy.md)
+  - [Gospel of Thomas](ai/gospel-of-thomas.md)
+
+ Also [frequencies](ai/frequencies.md), [timeline](ai/timeline.md) and [readings](ai/readings.md).
 
 ## Status
 
@@ -271,6 +339,14 @@ The five regular bodies: four elements and the universe.
 - In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 5, p. 62.
 - The four elements stand in proportion: fire is twice as thin as air, three times as mobile and four times as bright, and so on down to earth. Note: Agrippa gives it as an opinion of Plato. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. III.
 - The four old elements became four new ones: water is hydrogen, air is oxygen, fire is nitrogen and earth is carbon. Note: Hall's own match. These four make up most of living matter, as he notes from Henry Drummond. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 319.
+
+## Quadrivium
+
+Four studies, one subject: number alone, at rest, in relation and in motion.
+
+- Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion. Note: Both call it the teaching of the Pythagoreans. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 206, after Thomas Taylor; Wikipedia, Quadrivium, quoting Proclus.
+- In a shorter form: number alone, number in space, number in time, and number in space and time. [Single witness] For: Wikipedia, Quadrivium.
+- Arithmetic comes first. Take it away and the other three fall. Take one of them away and it still stands. Note: Calcidius put geometry first instead, and Martianus Capella ranked music highest. [Disputed] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 205, after Thomas Taylor; Lesley-Anne Dyer Williams, University of Notre Dame, The Quadrivium and the Stakes for Ordering the Mathematical Arts, on Nicomachus and Boethius. Against: Lesley-Anne Dyer Williams, University of Notre Dame, The Quadrivium and the Stakes for Ordering the Mathematical Arts, on Calcidius and Martianus Capella.
 
 ## Quantum
 

@@ -4,7 +4,8 @@ What is still to do, in order inside each part. Move an item to the changelog of
 
 ## The harmoniser
 
-- The goal of the project, see `GOAL.md`. First version: sound in, purpose, sound out, and why. Wait for Tommy to choose the first kind of input.
+- The goal of the project, see `GOAL.md`. Done: measures, 3D models by outer size, rooms, a chosen tone, the four readings of the quadrivium. Next: the parts of a 3D model, then sound, page and text.
+- Test with a real model of Tommy's and on a real phone.
 - For every rule in the almanac that could steer it, note: what it acts on, for what purpose, and its kind (measured, arithmetic, tradition).
 
 ## Read

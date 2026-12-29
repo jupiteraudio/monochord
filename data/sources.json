@@ -2341,5 +2341,27 @@
     "url": "",
     "id": "hall-secret",
     "witness": "hall-secret"
+  },
+  {
+    "author": "Lesley-Anne Dyer Williams, University of Notre Dame",
+    "title": "The Quadrivium and the Stakes for Ordering the Mathematical Arts",
+    "year": 2023,
+    "when": "2023",
+    "kind": "scholarship",
+    "rights": "Free to read online",
+    "url": "https://sites.nd.edu/manuscript-studies/?p=9365",
+    "id": "williams-quadrivium",
+    "witness": "williams-quadrivium"
+  },
+  {
+    "author": "Wikipedia",
+    "title": "Quadrivium",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "scholarship",
+    "rights": "CC BY-SA",
+    "url": "https://en.wikipedia.org/wiki/Quadrivium",
+    "id": "wiki-quadrivium",
+    "witness": "wiki-quadrivium"
   }
 ]

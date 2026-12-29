@@ -61,6 +61,10 @@ A sound, a word or a state of mind. None of these has been measured lifting a st
 - 15 October 1971: Ashkin and Dziedzic report a glass ball held up by a laser. (A. Ashkin and J. M. Dziedzic, Optical Levitation by Radiation Pressure, Applied Physics Letters 19)
 - 1997: Berry and Geim explain the floating frog. (M. V. Berry and A. K. Geim, Of flying frogs and levitrons, European Journal of Physics 18)
 
+## Its place
+
+Matter > Floating bodies. Holds: Flying saucers.
+
 ## Connected to
 
 - [Flying saucers](flying-saucers.md): A disc under high voltage loses weight. This is how saucers fly.

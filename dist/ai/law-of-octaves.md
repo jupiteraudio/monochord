@@ -20,6 +20,10 @@ Newlands took the name from music. The word octave still has to be looked up her
 - 1865: Newlands calls the pattern of the elements the law of octaves. (Carmen Giunta, Le Moyne College, Elements and Atoms, chapter 11: Newlands' papers, with notes)
 - 1884: Newlands defends his claim in a booklet, On the Discovery of the Periodic Law. (Carmen Giunta, Le Moyne College, Elements and Atoms, chapter 11: Newlands' papers, with notes)
 
+## Its place
+
+Matter > Quantum > Law of octaves.
+
 ## Connected to
 
 - [The number seven](seven.md): Put the elements in order of weight, and every eighth one is like the first, as in a scale.

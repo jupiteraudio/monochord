@@ -23,6 +23,10 @@ The source gives the chain without meanings. The word pushed out Old English fē
 - c. 360 BCE: Plato calls the square face more stable than the triangular one. (Plato, Timaeus 53-56, tr. R. G. Bury (1929))
 - c. 300 BCE: Euclid defines it and constructs it. (Euclid, Elements, Book I)
 
+## Its place
+
+Form > Square. Holds: Cube.
+
 ## Connected to
 
 - [Circle](circle.md): Take the height of the Great Pyramid as a radius: the circle has the same length as the four sides of the base.

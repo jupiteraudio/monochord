@@ -2,11 +2,11 @@
 
 *Working title.* A free, open-source map of esoteric ideas: where a concept comes from, how its name travelled between languages, what it connects to, and who says so.
 
-It has six parts. The **decoder** reads a word, a name or a number the way different traditions do. The **frequencies** follow one key, Hertz, from galaxies through the human body to light. The **monitor** plays a tone, draws its figure in sand and shows the same rhythm in other bodies. The **concepts** say where an idea comes from. The **timeline** says when. The **readings** list what to read, by period, concept, place, kind and reading state. This is a first prototype: 35 concepts, 237 claims, 213 sources. The thinking behind it is in `docs/FOUNDATION.md`.
+It has seven parts. The **decoder** reads a word, a name or a number the way different traditions do. The **frequencies** follow one key, Hertz, from galaxies through the human body to light. The **monitor** plays a tone, draws its figure in sand and shows the same rhythm in other bodies. **Harmonise** takes measures of any kind, or a 3D model, and tunes them with the least change. The **concepts** say where an idea comes from, in six themes built on the quadrivium. The **timeline** says when. The **readings** list what to read, by period, concept, place, kind and reading state. This is a first prototype: 36 concepts, 240 claims, 215 sources. The thinking behind it is in `docs/FOUNDATION.md`.
 
 ## Where it is going
 
-The goal is to harmonise any input, so that it can resonate at the frequency it needs for its purpose. The almanac is the knowledge under that. The tool itself is not built yet, and the draft is in `docs/GOAL.md`.
+The goal is to harmonise any input, so that it can resonate at the frequency it needs for its purpose. The almanac is the knowledge under that. A first version for measures and 3D models works, on the page and with `node tools/harmonise.mjs 120 75 40`. What is still missing is in `docs/GOAL.md`.
 
 ## Principles
 
@@ -69,7 +69,7 @@ Code: AGPL-3.0-or-later (`LICENSE`). Content in `data/`: CC BY-SA 4.0 (`data/LIC
 
 ## Timeline
 
-The page also has a timeline: 12 periods and 152 dated events, from the first drawings to today, in two lanes (the wider world and esoteric currents). General events are in `data/timeline.json`; the history of every concept joins in by itself. Every period has a definition, an overview and up to four people, ideas and things made, from all parts of the world. The build refuses a fifth. The dates of the periods are ours.
+The page also has a timeline: 12 periods and 154 dated events, from the first drawings to today, in two lanes (the wider world and esoteric currents). General events are in `data/timeline.json`; the history of every concept joins in by itself. Every period has a definition, an overview and up to four people, ideas and things made, from all parts of the world. The build refuses a fifth. The dates of the periods are ours.
 
 ## The site
 

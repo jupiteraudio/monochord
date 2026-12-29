@@ -27,6 +27,7 @@ Claude Desktop and most other clients, in their MCP settings:
 | `almanac_decode` | A word, name or number the way traditions count it |
 | `almanac_frequency` | One tone, its neighbours, and what chance would give |
 | `almanac_transduce` | The same rhythm in air, water, light, touch and on a plate |
+| `almanac_harmonise` | Measures of any kind, tuned with the least change, and read four ways |
 | `almanac_patterns` | Ideas that share something and are not linked yet |
 | `almanac_readings` | What to read, and how far it was read here |
 

@@ -33,6 +33,10 @@ The order follows the first recorded uses. It does not show that each form was b
 - 1964: Frances Yates publishes her book on Giordano Bruno and the Hermetic tradition. (Marco Pasi, Esotericism Emergent)
 - 1992: Antoine Faivre gives the field its first systematic definition. (Marco Pasi, Esotericism Emergent)
 
+## Its place
+
+Teachings > Western esotericism. Holds: Alchemy, Gospel of Thomas.
+
 ## Connected to
 
 - [As above, so below](macrocosm-and-microcosm.md): The stars give signs, but they are not the first cause of what happens.

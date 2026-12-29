@@ -27,6 +27,10 @@ Origin unknown before Greek: no certain relatives outside it. The root stops her
 - late 14th century: The nested heavenly spheres and their music. (Online Etymology Dictionary, sphere)
 - 1885: 'Sphere of influence': the word turns political. (Online Etymology Dictionary, sphere)
 
+## Its place
+
+Form > Sphere. Holds: Platonic solids, Close packing.
+
 ## Connected to
 
 - [Close packing](close-packing.md): Equal balls fill at most about 74 percent of space, as in a pile of oranges.

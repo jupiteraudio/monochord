@@ -24,6 +24,10 @@ Commonly attributed to Drunvalo Melchizedek's book of 1999. Source: Wikipedia (v
 - early centuries CE: Most likely date of the red ochre drawings at Abydos. (Wikipedia (via Wikiwand), Overlapping circles grid)
 - 1999: The book that made the name famous. (Wikipedia (via Wikiwand), Overlapping circles grid)
 
+## Its place
+
+Form > Circle > Vesica piscis > Flower of life.
+
 ## Connected to
 
 - [Crystals](crystals.md): Snow has six corners because small spheres pack in sixes.

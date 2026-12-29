@@ -84,7 +84,7 @@ export function frequencyProblems(d, sources) {
 }
 // The reading list: books to read, plus every source the almanac already cites, placed by where it is used.
 export function library(R, T, concepts, sources) {
-  const theme = { quantum: "Physics and chemistry", "orbits-in-step": "Physics and chemistry", "sounding-cosmos": "Physics and chemistry", "law-of-octaves": "Physics and chemistry", "gospel-of-thomas": "Hermetism and gnosis", transduction: "Frequency", resonance: "Frequency", cymatics: "Frequency", levitation: "Frequency", homeopathy: "Frequency", "flying-saucers": "Frequency", tesla: "Tesla", alchemy: "Alchemy", crystals: "Crystals", gematria: "Kabbalah", "music-of-the-spheres": "Music and harmony", "western-esotericism": "Foundations", "macrocosm-and-microcosm": "Hermetism and gnosis", "cosmic-octave": "Frequency", "solfeggio-tones": "Frequency", "vortex-mathematics": "Frequency" };
+  const theme = { quadrivium: "Number and geometry", quantum: "Physics and chemistry", "orbits-in-step": "Physics and chemistry", "sounding-cosmos": "Physics and chemistry", "law-of-octaves": "Physics and chemistry", "gospel-of-thomas": "Hermetism and gnosis", transduction: "Frequency", resonance: "Frequency", cymatics: "Frequency", levitation: "Frequency", homeopathy: "Frequency", "flying-saucers": "Frequency", tesla: "Tesla", alchemy: "Alchemy", crystals: "Crystals", gematria: "Kabbalah", "music-of-the-spheres": "Music and harmony", "western-esotericism": "Foundations", "macrocosm-and-microcosm": "Hermetism and gnosis", "cosmic-octave": "Frequency", "solfeggio-tones": "Frequency", "vortex-mathematics": "Frequency" };
   const kind = { primary: "Original text", scholarship: "Scholarship" }, out = R.list.map(x => ({ ...x }));
   for (const s of Object.values(sources)) {
     if (s.author === "Wikipedia" || s.kind === "etymology" || out.some(x => x.title === s.title)) continue;
@@ -107,4 +107,13 @@ export function readingProblems(R, T, concepts) {
     for (const c of x.concepts) if (!ids.has(c)) at(`unknown concept ${c}`);
   }
   return out;
+}
+// The large themes and what they hold. A branch is an id, or [id, [branches]]. Every idea has exactly one place.
+export function branches(list, theme, up = null, depth = 0) { return list.flatMap(b => { const [id, kids] = Array.isArray(b) ? b : [b, []]; return [{ id, theme, up, depth, kids: kids.map(k => Array.isArray(k) ? k[0] : k) }, ...branches(kids, theme, id, depth + 1)]; }); }
+export function familyProblems(F, concepts, sources) {
+  const all = F.themes.flatMap(t => branches(t.holds, t.id)).map(b => b.id), ids = concepts.map(c => c.id), out = [];
+  for (const id of ids) { const n = all.filter(x => x === id).length; if (n !== 1) out.push(`families: ${id} stands in ${n} places`); }
+  for (const id of all) if (!ids.includes(id)) out.push(`families: unknown concept ${id}`);
+  for (const t of F.themes) if (!t.name || !t.summary || !t.study || !ids.includes(t.figure)) out.push(`families: ${t.id} is not complete`);
+  if (!sources[F.source]) out.push("families: unknown source"); return out;
 }

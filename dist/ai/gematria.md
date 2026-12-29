@@ -31,6 +31,10 @@ The path is debated: the same page also gives Greek grammatia and 'gamma tria', 
 - 1523: John Skelton uses an English letter code in a poem. (Wikipedia, Gematria)
 - 1976: James Lees makes the English Qaballa to read Crowley's Book of the Law. (Wikipedia, Gematria)
 
+## Its place
+
+Number > Gematria.
+
 ## Connected to
 
 - [Tetractys](tetractys.md): Aristotle links the Greek practice with the Pythagoreans.

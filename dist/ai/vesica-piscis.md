@@ -24,6 +24,10 @@ Not an ancient Latin term, according to this source: it translates Dürer's Germ
 - 1525: Dürer names the shape a fish bladder in his book on geometry. (Amelia Carolina Sparavigna, A discussion of a geometric shape ... mandorla or vesica piscis (working paper))
 - after 1850: The Latin name spreads through books. (Amelia Carolina Sparavigna, A discussion of a geometric shape ... mandorla or vesica piscis (working paper))
 
+## Its place
+
+Form > Circle > Vesica piscis. Holds: Flower of life.
+
 ## Connected to
 
 - [Circle](circle.md): Two circles, each centred on the end of the other's radius, give the equilateral triangle.

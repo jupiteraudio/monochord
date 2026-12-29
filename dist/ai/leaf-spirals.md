@@ -22,6 +22,10 @@ A new word made from two old Greek ones. Source: Merriam-Webster, phyllotaxis.
 
 - 1992: Magnetic drops in a dish settle into the spirals of plants. (S. Douady and Y. Couder, Phyllotaxis as a Physical Self-Organized Growth Process)
 
+## Its place
+
+Form > Golden ratio > Leaf spirals.
+
 ## Connected to
 
 - [Golden ratio](golden-ratio.md): Quite different things that avoid repeating themselves arrive at this ratio: leaves on a stem, atoms in a quasicrystal.

@@ -38,6 +38,10 @@ A name, not a concept. He stands here because so many later ideas about frequenc
 - 1905: His patent treats the Earth as a body that can be made to ring. (Nikola Tesla, US Patent 787,412: Art of Transmitting Electrical Energy Through the Natural Mediums)
 - 1919: He tells his life in six magazine articles. (Nikola Tesla, My Inventions, Electrical Experimenter)
 
+## Its place
+
+Matter > Nikola Tesla.
+
 ## Connected to
 
 - [Circle](circle.md): Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this.

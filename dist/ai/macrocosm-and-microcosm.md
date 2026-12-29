@@ -32,6 +32,10 @@ No etymology read yet.
 - 1510 to 1533: Agrippa writes, and later prints, his Occult Philosophy. (Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic)
 - early 17th century: Robert Fludd draws the Sun and the heart as a pair. (Wikipedia, Macrocosm and microcosm)
 
+## Its place
+
+Cosmos > As above, so below.
+
 ## Connected to
 
 - [Alchemy](alchemy.md): The same three make up the human being. Salt is the body.
