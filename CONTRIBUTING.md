@@ -21,5 +21,6 @@ Copy a file in `data/concepts/`. Every root chain, date and claim needs a source
 - Say it in your own words. Quotations are short and marked.
 - Give the original script, a transliteration and a gloss for old words.
 - Label AI translations and readings as drafts.
-- No links to pirated copies.
+- No links to pirated copies, and none to racist or antisemitic book collections. Cover that history through historians and critical editions.
+- Source Library translations are CC BY-NC-SA: cite and link them, do not copy them in.
 - Run `npm test` and `npm run build` before you open a pull request.

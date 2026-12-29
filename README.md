@@ -2,7 +2,7 @@
 
 *Working title.* A free, open-source map of esoteric ideas: where a concept comes from, how its name travelled between languages, what it connects to, and who says so.
 
-This is a first prototype: eleven concepts of sacred geometry, 32 claims, 22 sources.
+This is a first prototype: eleven concepts of sacred geometry and the frame they are read in, Western esotericism: 37 claims, 25 sources. The thinking behind it is in `docs/FOUNDATION.md`.
 
 ## Principles
 

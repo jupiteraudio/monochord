@@ -1,0 +1,171 @@
+{
+  "id": "western-esotericism",
+  "name": "Western esotericism",
+  "also": [
+    "esotericism",
+    "esoteric",
+    "occultism",
+    "hermeticism",
+    "gnosis",
+    "rejected knowledge"
+  ],
+  "numbers": [],
+  "summary": "The modern name for a family of old currents, and the frame of this almanac.",
+  "roots": [
+    {
+      "form": "ἐσωτερικός",
+      "lang": "Greek",
+      "gloss": "belonging to an inner circle",
+      "translit": "esōterikós",
+      "reconstructed": false
+    },
+    {
+      "form": "esotericus",
+      "lang": "Latin",
+      "gloss": "",
+      "translit": "",
+      "reconstructed": false
+    },
+    {
+      "form": "Esoterismus",
+      "lang": "German",
+      "gloss": "",
+      "translit": "",
+      "reconstructed": false
+    },
+    {
+      "form": "ésotérisme",
+      "lang": "French",
+      "gloss": "",
+      "translit": "",
+      "reconstructed": false
+    },
+    {
+      "form": "esotericism",
+      "lang": "English",
+      "gloss": "",
+      "translit": "",
+      "reconstructed": false
+    }
+  ],
+  "roots_source": "wiki-esotericism",
+  "roots_note": "The order follows the first recorded uses. It does not show that each form was borrowed from the one before.",
+  "timeline": [
+    {
+      "year": 170,
+      "when": "2nd century CE",
+      "text": "The Greek adjective appears in a satire by Lucian.",
+      "source": "wiki-esotericism"
+    },
+    {
+      "year": 1655,
+      "when": "1655–60",
+      "text": "Thomas Stanley uses the word in English, writing about the Pythagoreans.",
+      "source": "wiki-esotericism"
+    },
+    {
+      "year": 1690,
+      "when": "1690",
+      "text": "Colberg groups these currents together, to condemn them as heresy.",
+      "source": "pasi-2016"
+    },
+    {
+      "year": 1779,
+      "when": "1779",
+      "text": "Hamann uses the German noun Esoterismus.",
+      "source": "wiki-esotericism"
+    },
+    {
+      "year": 1828,
+      "when": "1828",
+      "text": "Jacques Matter uses ésotérisme in French.",
+      "source": "pasi-2016"
+    },
+    {
+      "year": 1964,
+      "when": "1964",
+      "text": "Frances Yates publishes her book on Giordano Bruno and the Hermetic tradition.",
+      "source": "pasi-2016"
+    },
+    {
+      "year": 1992,
+      "when": "1992",
+      "text": "Antoine Faivre gives the field its first systematic definition.",
+      "source": "pasi-2016"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Lucian, who reports the pentagram as a Pythagorean password, is also the first author known to use the word 'esoteric'.",
+      "sources": [
+        {
+          "id": "wiki-esotericism",
+          "at": "Etymology"
+        }
+      ],
+      "links": [
+        "pentagram"
+      ],
+      "against": []
+    },
+    {
+      "text": "The noun is young: it was coined in the late 18th century, long after most of the currents it describes.",
+      "sources": [
+        {
+          "id": "pasi-2016",
+          "at": "Origin of the term"
+        },
+        {
+          "id": "wiki-esotericism",
+          "at": "Etymology",
+          "witness": "pasi"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "Faivre asks for four traits: correspondences, living nature, imagination with mediations, and transmutation. Two more are optional: concordance and transmission.",
+      "sources": [
+        {
+          "id": "pasi-2016",
+          "at": "On Faivre"
+        },
+        {
+          "id": "wiki-esotericism",
+          "at": "Definitions",
+          "witness": "pasi"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "Esotericism is a practical label chosen by scholars, not a thing with an essence of its own.",
+      "sources": [
+        {
+          "id": "hanegraaff-2025",
+          "at": "p. 304"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "Esotericism is one hidden inner tradition behind all religions.",
+      "sources": [
+        {
+          "id": "wiki-esotericism",
+          "at": "Definitions, as the view of esotericists such as A. E. Waite"
+        }
+      ],
+      "links": [],
+      "against": [
+        {
+          "id": "hanegraaff-2025",
+          "at": "p. 304: no essence behind the label"
+        }
+      ]
+    }
+  ]
+}

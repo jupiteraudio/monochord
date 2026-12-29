@@ -240,5 +240,38 @@
     "url": "https://en.wiktionary.org/wiki/τετρακτύς",
     "id": "wikt-tetractys",
     "witness": "wikt-tetractys"
+  },
+  {
+    "author": "Marco Pasi",
+    "title": "Esotericism Emergent",
+    "year": 2016,
+    "when": "2016",
+    "kind": "scholarship",
+    "rights": "In copyright; open copy in the University of Amsterdam repository",
+    "url": "https://core.ac.uk/download/489754184.pdf",
+    "id": "pasi-2016",
+    "witness": "pasi"
+  },
+  {
+    "author": "Wouter J. Hanegraaff",
+    "title": "Here, There & Everywhere",
+    "year": 2025,
+    "when": "2025",
+    "kind": "scholarship",
+    "rights": "In copyright; open copy in the University of Amsterdam repository",
+    "url": "https://pure.uva.nl/ws/files/274199478/Here_There_Everywhere.pdf",
+    "id": "hanegraaff-2025",
+    "witness": "hanegraaff"
+  },
+  {
+    "author": "Wikipedia",
+    "title": "Western esotericism",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "CC BY-SA 4.0",
+    "url": "https://en.wikipedia.org/wiki/Western_esotericism",
+    "id": "wiki-esotericism",
+    "witness": "wiki-esotericism"
   }
 ]
