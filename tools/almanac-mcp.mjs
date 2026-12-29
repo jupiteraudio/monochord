@@ -11,7 +11,7 @@ import { ask } from "./ask.mjs";
 import { FAMILY, roomModes, harmonise, families, evenRoom, toTone, quadrivium } from "./harmonise.mjs";
 import { MATERIAL, USE, BANDS, ring, softWall } from "./room.mjs";
 const fold = s => String(s).normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
-export const GUIDE = `This is an almanac of esoteric ideas, their history and their sources. How to answer with it:
+export const GUIDE = `This is Monochord, an almanac of esoteric ideas, their history and their sources. How to answer with it:
 1. Say who claims a thing. Write "Horowitz says", not "it is so".
 2. Give the status of each claim. "several" means two sources that do not copy each other. "single" means one witness. "disputed" means sources contradict each other: tell both sides. "none" means no source was found. A status says how well a claim is documented, not whether it is true.
 3. Name the source and the place in it. If the almanac has nothing, say so, and keep your own knowledge apart from it.
@@ -48,14 +48,14 @@ export function tools(D) {
 export function handle(m, T) {
   const ok = result => ({ jsonrpc: "2.0", id: m.id, result }), no = (code, message) => ({ jsonrpc: "2.0", id: m.id ?? null, error: { code, message } });
   if (m.id === undefined || m.id === null) return null;
-  if (m.method === "initialize") return ok({ protocolVersion: m.params?.protocolVersion ?? "2024-11-05", capabilities: { tools: {} }, serverInfo: { name: "esoteric-almanac", version: "0.1.0" }, instructions: GUIDE });
+  if (m.method === "initialize") return ok({ protocolVersion: m.params?.protocolVersion ?? "2024-11-05", capabilities: { tools: {} }, serverInfo: { name: "monochord", version: "0.1.0" }, instructions: GUIDE });
   if (m.method === "ping") return ok({});
   if (m.method === "tools/list") return ok({ tools: T.map(({ run, ...t }) => ({ ...t, annotations: { readOnlyHint: true, openWorldHint: false } })) });
   if (m.method === "tools/call") { const t = T.find(x => x.name === m.params?.name); if (!t) return no(-32602, "Unknown tool " + m.params?.name); try { return ok({ content: [{ type: "text", text: JSON.stringify(t.run(m.params.arguments ?? {})) }] }); } catch (e) { return ok({ content: [{ type: "text", text: e.message }], isError: true }); } }
   return no(-32601, "Method not found: " + m.method);
 }
 // Plain web access on this computer: GET /openapi.json, GET /tools, POST /tools/<name> with a JSON body.
-export function openapi(T, url) { return { openapi: "3.1.0", info: { title: "Esoteric almanac", version: "0.1.0", description: GUIDE, license: { name: "Data CC BY-SA 4.0" } }, servers: [{ url }], paths: Object.fromEntries(T.map(t => ["/tools/" + t.name, { post: { operationId: t.name, summary: t.description, requestBody: { content: { "application/json": { schema: t.inputSchema } } }, responses: { 200: { description: "The answer", content: { "application/json": { schema: { type: "object" } } } }, 400: { description: "What was wrong with the question" } } } }])) }; }
+export function openapi(T, url) { return { openapi: "3.1.0", info: { title: "Monochord", version: "0.1.0", description: GUIDE, license: { name: "Data CC BY-SA 4.0" } }, servers: [{ url }], paths: Object.fromEntries(T.map(t => ["/tools/" + t.name, { post: { operationId: t.name, summary: t.description, requestBody: { content: { "application/json": { schema: t.inputSchema } } }, responses: { 200: { description: "The answer", content: { "application/json": { schema: { type: "object" } } } }, 400: { description: "What was wrong with the question" } } } }])) }; }
 function serve(T, port) {
   const url = `http://127.0.0.1:${port}`;
   createServer((q, a) => {

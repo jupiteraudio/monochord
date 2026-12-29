@@ -1,8 +1,14 @@
-# Esoteric almanac
+# Monochord
 
-*Working title.* A free, open-source map of esoteric ideas: where a concept comes from, how its name travelled between languages, what it connects to, and who says so.
+A free, open-source map of esoteric ideas: where a concept comes from, how its name travelled between languages, what it connects to, and who says so.
 
 It has seven parts. The **decoder** reads a word, a name or a number the way different traditions do. The **frequencies** follow one key, Hertz, from galaxies through the human body to light. The **monitor** plays a tone, draws its figure in sand and shows the same rhythm in other bodies. **Harmonise** takes measures of any kind, or a 3D model, and tunes them with the least change. It also works out a room: how sound runs through its plan, how long it rings and what its walls need. The **concepts** say where an idea comes from, in six themes built on the quadrivium. The **timeline** says when. The **readings** list what to read, by period, concept, place, kind and reading state. This is a first prototype: 37 concepts, 259 claims, 226 sources. The thinking behind it is in `docs/FOUNDATION.md`.
+
+## The name
+
+A monochord is one string over a movable bridge. With it the Greek theorists measured how length and tone belong together. Robert Fludd drew the whole universe as a monochord: one string, fixed above to spirit and below to matter. This project does the same work with any input: it measures, compares and tunes.
+
+It has nothing to do with the chord plugin of the same name by Orph Audio.
 
 ## Where it is going
 

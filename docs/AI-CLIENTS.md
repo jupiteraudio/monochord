@@ -9,13 +9,13 @@ Needs Node 20 or newer. Nothing to install, no key, no network. The server only 
 Claude Code:
 
 ```
-claude mcp add almanac -- node /path/to/esoteric-almanac/tools/almanac-mcp.mjs
+claude mcp add monochord -- node /path/to/monochord/tools/almanac-mcp.mjs
 ```
 
 Claude Desktop and most other clients, in their MCP settings:
 
 ```json
-{ "mcpServers": { "almanac": { "command": "node", "args": ["/path/to/esoteric-almanac/tools/almanac-mcp.mjs"] } } }
+{ "mcpServers": { "monochord": { "command": "node", "args": ["/path/to/monochord/tools/almanac-mcp.mjs"] } } }
 ```
 
 | Tool | What it answers |

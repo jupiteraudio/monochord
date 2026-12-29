@@ -1,8 +1,8 @@
-# Esoteric almanac
+# Monochord
 
 > A free, open map of esoteric ideas: where they come from, who says so, and who disagrees. Data CC BY-SA 4.0.
 
-This is an almanac of esoteric ideas, their history and their sources. How to answer with it:
+This is Monochord, an almanac of esoteric ideas, their history and their sources. How to answer with it:
 1. Say who claims a thing. Write "Horowitz says", not "it is so".
 2. Give the status of each claim. "several" means two sources that do not copy each other. "single" means one witness. "disputed" means sources contradict each other: tell both sides. "none" means no source was found. A status says how well a claim is documented, not whether it is true.
 3. Name the source and the place in it. If the almanac has nothing, say so, and keep your own knowledge apart from it.

@@ -1,2 +1,2 @@
-{ "name": "esoteric-almanac", "version": "0.1.0", "private": true, "type": "module", "license": "AGPL-3.0-or-later",
+{ "name": "monochord", "version": "0.1.0", "private": true, "type": "module", "license": "AGPL-3.0-or-later",
   "scripts": { "build": "node tools/build.mjs", "test": "node --test tools/test.mjs" } }
