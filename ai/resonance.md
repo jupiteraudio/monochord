@@ -21,6 +21,8 @@ Etymology still to be read.
 - A well made vibrator keeps its own time. A stronger push makes the swing longer, not faster. Note: As told by the editor. Tesla compares it with a stretched string and a heavy pendulum. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XLIII, on the oscillators, Chicago 1893.
 - Give a machine and its electric circuit the same period, and they fall into step. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XLIII, on the oscillators, Chicago 1893.
 - The ear could notice tones far above its usual limit, if they were strong enough. The eye could not do the same with light. Note: A conviction he drew from his own tests, not a measured limit. Loud sound can harm hearing, even where it is hard to hear. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXIX, from an article of February 1891.
+- At Dodona brass vases stood in a row. Strike one, and the sound passed on to all the others. Note: Hall gives this as what some writers say. Others describe a single vase, struck by small metal balls when the wind blew. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 183.
+- Touch one string and its neighbours answer without being touched. In the same way, a rite was thought to bring the mind into accord with the god. Note: Kircher on the Table of Isis, quoted by Hall. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 162.
 
 ## History
 
@@ -36,6 +38,7 @@ Etymology still to be read.
 - [Homeopathy](homeopathy.md): Water keeps an imprint of what was in it.
 - [Floating bodies](levitation.md): Strong sound pushes. In a standing wave it holds small things at the quiet points.
 - [As above, so below](macrocosm-and-microcosm.md): The world is one long string from the First Cause to the lowest thing. Touch one end and the whole of it trembles, like strings in a well tuned lute.
+- [Music of the spheres](music-of-the-spheres.md): The universe is a monochord: one string, fixed above to spirit and below to matter.
 - [Orbits in step](orbits-in-step.md): Six planets of TRAPPIST-1 have periods close to 8:5, 5:3, 3:2, 3:2 and 4:3. The last ones are fifths and a fourth.
 - [Quantum](quantum.md): The whole numbers of the atom arise as they do on a vibrating string, from the number of still points.
 - [Nikola Tesla](tesla.md): Every body has a rhythm of its own and answers most to that one.

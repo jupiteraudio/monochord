@@ -19,6 +19,9 @@ Etymology still to be read.
 - The Latin word septem comes from the Greek for venerable. Note: A wordplay by Philo. No dictionary has been read on it for this almanac. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §127.
 - Apollonius wore seven rings, one for each day and its planet. Note: Agrippa retells it from Philostratus. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XLVII.
 - Ishtar goes down through seven gates and gives up one piece of her dress at each. On the way back she gets them all again. Note: Hall sets it beside the soul in the Hermetic Poimandres, which hands back one power at each of seven planetary rings. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 87-88.
+- Each of the seven heavens sounds one of the seven Greek vowels, and together they make one harmony. Note: Hall cites Irenaeus, who wrote against the people who taught this. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 247.
+- Seven ages of life follow the planets: Moon, Mercury, Venus, Sun, Mars, Jupiter and, last, Saturn. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 159.
+- Twenty-eight is a perfect number: its parts 14, 7, 4, 2 and 1 add up to 28 again. The one before it is 6, the next is 496. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 208.
 
 ## History
 

@@ -122,6 +122,7 @@ Every letter is also a number, so every word has a sum.
 - A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 3, p. 41.
 - The Hebrew letters mirror the sky: twelve simple ones for the signs, seven double ones for the planets and three mothers for fire, water and earth. Note: Agrippa carries the scheme over to Greek and Latin: vowels for the planets, most consonants for the signs. He counts air as the glue between the elements. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. LXXIV.
 - The letters of Abraxas add up to 365, the days of the year, and so do those of Mithras. Note: Hall takes this from Godfrey Higgins. The sum for Mithras depends on the spelling chosen. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 58.
+- The table that gives English letters the values 1 to 9 is modern. Nothing old supports the claim that it comes from Pythagoras. Note: Pythagoras counted in tens, Hall argues, and this table counts in nines. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 204.
 
 ## Golden ratio
 
@@ -165,6 +166,7 @@ A chemist heard the scale in the elements, was laughed at, and was partly right.
 - Put the elements in order of weight, and every eighth one is like the first, as in a scale. [Several witnesses] For: Royal Society of Chemistry, Periodic Table: development of the table; Carmen Giunta, Le Moyne College, Elements and Atoms, chapter 11: Newlands' papers, with notes.
 - The Chemical Society did not print his paper, and one listener mocked it. [Several witnesses] For: Royal Society of Chemistry, Periodic Table: development of the table; Carmen Giunta, Le Moyne College, Elements and Atoms, chapter 11: Newlands' papers, with notes.
 - The octave holds for all elements. Note: The idea of a returning pattern was right. The fixed step of seven was not: the rows grow longer. [No source found] Against: Purdue University, John Newlands, he forced elements into the pattern; Royal Society of Chemistry, Periodic Table: development of the table, the noble gases were still unknown.
+- The repeating pattern of the chemical elements confirms the harmonic order that Pythagoras taught. Note: Hall writes this in 1928, of Newlands and his law of octaves. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 242.
 
 ## Leaf spirals
 
@@ -228,12 +230,15 @@ The idea that the turning heavens are tuned like an instrument.
 - We do not hear the sound because it is too great for our ears. [Single witness] For: Cicero, The Dream of Scipio, tr. W. D. Pearman (1883), 11.
 - The numbers of the tetractys give the main consonances: octave 2:1, fifth 3:2, fourth 4:3. [Several witnesses] For: James Haar, Pythagorean Harmony of the Universe, in Dictionary of the History of Ideas, vol. 4, on Pythagoras, whose own part is unknown; Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §48.
 - From the Earth to the stars is one octave. [Several witnesses] For: Pliny the Elder, Natural History, book II, in Godwin, The Harmony of the Spheres (Google Books preview), II.20: counts seven tones, and calls it playful; Theon of Smyrna, Mathematics Useful for Understanding Plato, in Godwin, The Harmony of the Spheres (Google Books preview), II.15, verses of an Alexander: Theon says of Aetolia, scholars say probably of Ephesus: counts six tones.
-- Pythagoras found the musical ratios by hanging weights of 12, 9, 8 and 6 on equal strings. [Disputed] For: Nicomachus of Gerasa, Handbook of Harmonics, in Godwin, The Harmony of the Spheres (Google Books preview), VI.26-31. Against: arXiv 2608.22572, The Birth of Number Theory from the Arithmetization of Pythagorean Music, the weight must be four times greater for an octave, not twice; credited to Vincenzo Galilei; Wikipedia, Pythagorean hammers, calls the hammer story demonstrably false.
+- Pythagoras found the musical ratios by hanging weights of 12, 9, 8 and 6 on equal strings. [Disputed] For: Nicomachus of Gerasa, Handbook of Harmonics, in Godwin, The Harmony of the Spheres (Google Books preview), VI.26-31. Against: arXiv 2608.22572, The Birth of Number Theory from the Arithmetization of Pythagorean Music, the weight must be four times greater for an octave, not twice; credited to Vincenzo Galilei; Wikipedia, Pythagorean hammers, calls the hammer story demonstrably false; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 241: hammers do not give these tones.
 - Music is threefold: of the cosmos, of the human being, and of instruments. [Repeated] For: Gregor Reisch, Margarita philosophica (1503), Source Library edition, p. 198; James Haar, Pythagorean Harmony of the Universe, in Dictionary of the History of Ideas, vol. 4, on Boethius.
 - Kepler tied the spacing of the planets to the five regular solids and their speeds to musical ratios. [Single witness] For: James Haar, Pythagorean Harmony of the Universe, in Dictionary of the History of Ideas, vol. 4, on Kepler.
 - The interval between two planets is not fixed: the Sun and Saturn can sound an octave, a fifth or a fourth, as their places change. [Single witness] For: John MacInnis, The Harmony of All Things: Music, Soul, and Cosmos in the Writings of John Scottus Eriugena, p. 69, on Eriugena, 9th century.
 - The four strings of the oud answer to the four elements: fire, air, water and earth. [Single witness] For: Yalçın Çetinkaya, Relationship of music and cosmos in the thought of the Ikhwan es-Safa, abstract, on the Brethren of Purity, 10th century.
 - Pythagoras already knew the law of gravity and hid it in the harmony of the spheres. [Disputed] For: J. E. McGuire and P. M. Rattansi, Newton y las 'Flautas de Pan' (Spanish version of the 1966 article), pp. 157-160, on Newton's drafts of the 1690s. Against: arXiv 2608.22572, The Birth of Number Theory from the Arithmetization of Pythagorean Music, credits the true rule for weights on strings to Vincenzo Galilei, not Pythagoras.
+- The universe is a monochord: one string, fixed above to spirit and below to matter. Note: Hall gives it as the view of Pythagoras. The drawings he shows are by Robert Fludd. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 245.
+- From the Earth to the highest heaven is two octaves, with the Sun in the middle. Note: Robert Fludd's world string, as Hall describes it. Another tradition in this list counts one octave from the Earth to the stars. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 246.
+- Hammers on metal do not give the tones of the old story. Pythagoras more likely worked with a single string and movable frets. Note: This weighs against the tale of the smithy and the weights. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 241.
 
 ## Orbits in step
 
@@ -250,6 +255,7 @@ The five-lined star the Pythagoreans called Health.
 
 - The Pythagoreans used the pentagram as a password among themselves and called it Health. [Single witness] For: Lucian of Samosata, A Slip of the Tongue in Greeting, tr. Fowler & Fowler (1905), 5.
 - The crossing diagonals of a regular pentagon, which draw the pentagram, cut each other in extreme and mean ratio. [Single witness] For: Euclid, Elements, Book XIII, Prop. 8.
+- A dying Pythagorean drew a sign on an inn door, and a year later a stranger of the same school saw it and paid his debt. Note: Hall quotes Edouard Schuré, who says that the sign was no doubt the pentagram. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 191.
 
 ## Platonic solids
 
@@ -285,6 +291,8 @@ A small push at the right moment makes a body answer.
 - A well made vibrator keeps its own time. A stronger push makes the swing longer, not faster. Note: As told by the editor. Tesla compares it with a stretched string and a heavy pendulum. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XLIII, on the oscillators, Chicago 1893.
 - Give a machine and its electric circuit the same period, and they fall into step. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XLIII, on the oscillators, Chicago 1893.
 - The ear could notice tones far above its usual limit, if they were strong enough. The eye could not do the same with light. Note: A conviction he drew from his own tests, not a measured limit. Loud sound can harm hearing, even where it is hard to hear. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXIX, from an article of February 1891.
+- At Dodona brass vases stood in a row. Strike one, and the sound passed on to all the others. Note: Hall gives this as what some writers say. Others describe a single vase, struck by small metal balls when the wind blew. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 183.
+- Touch one string and its neighbours answer without being touched. In the same way, a rite was thought to bring the mind into accord with the god. Note: Kircher on the Table of Isis, quoted by Hall. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 162.
 
 ## The number seven
 
@@ -299,6 +307,9 @@ The number of the week, the wandering stars and the strings of the lyre.
 - The Latin word septem comes from the Greek for venerable. Note: A wordplay by Philo. No dictionary has been read on it for this almanac. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §127.
 - Apollonius wore seven rings, one for each day and its planet. Note: Agrippa retells it from Philostratus. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XLVII.
 - Ishtar goes down through seven gates and gives up one piece of her dress at each. On the way back she gets them all again. Note: Hall sets it beside the soul in the Hermetic Poimandres, which hands back one power at each of seven planetary rings. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 87-88.
+- Each of the seven heavens sounds one of the seven Greek vowels, and together they make one harmony. Note: Hall cites Irenaeus, who wrote against the people who taught this. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 247.
+- Seven ages of life follow the planets: Moon, Mercury, Venus, Sun, Mars, Jupiter and, last, Saturn. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 159.
+- Twenty-eight is a perfect number: its parts 14, 7, 4, 2 and 1 add up to 28 again. The one before it is 6, the next is 496. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 208.
 
 ## Solfeggio tones
 
@@ -365,6 +376,7 @@ Ten points in four rows; the Pythagorean oath.
 - The Pythagoreans swore their oath by it. [Several witnesses] For: Lucian of Samosata, Philosophies for Sale 4, tr. A. M. Harmon (1915), 4; Joel Kalvesmaki, The Theology of Arithmetic, Excursus B, Excursus B, on the Golden Poem.
 - The numbers 6, 8, 9 and 12, the main musical intervals, are also called tetractys. [Several witnesses] For: Wiktionary, τετρακτύς, sense 2; Joscelyn Godwin, The Harmony of the Spheres, editor's introductions (Google Books preview), introduction to Nicomachus; Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §107, without the word tetractys.
 - One is the point, two the line, three the surface, four the solid. Four nuts show it: three on the floor and one on top. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §49–50.
+- There is a second tetractys, 36: the first four odd numbers plus the first four even ones. It was called the world. Note: Hall quotes Plutarch. 1+3+5+7 is 16, 2+4+6+8 is 20, and together they make 36. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 201 and 211.
 
 ## Transduction
 
