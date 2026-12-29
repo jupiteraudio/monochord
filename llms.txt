@@ -75,6 +75,7 @@ Sound made visible: matter gathers where a vibrating surface is still.
 - The shape of the plate decides which figures can appear. The tone only picks one of them. [Single witness] For: Wikipedia, Cymatics, on Jenny's work.
 - Chladni found a formula that foretells the figures of round plates. [Single witness] For: American Physical Society, This Month in Physics History: the first experiments that inspired Chladni figures.
 - Each sound has one figure of its own, a sign of a hidden order. [No source found] Against: Wikipedia, Cymatics, the figure depends on the plate and its edges, not on the sound alone.
+- A thread of light in thin gas can swing like a string, with points that stay still. Note: He saw one swing for eight minutes and drew no firm conclusion. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVII, the London lecture of 1892, on the thread of light.
 
 ## Flower of life
 
@@ -198,6 +199,7 @@ A small push at the right moment makes a body answer.
 - The Tacoma Narrows bridge fell through resonance. [No source found] Against: D. Green and W. G. Unruh, Tacoma Bridge Failure: a Physical Model, the wind had no matching rhythm: the movement of the bridge fed itself.
 - The heartbeat is the measure for breathing: six beats in, three held, six out, three empty. [Single witness] For: Yogi Ramacharaka, The Hindu-Yogi Science of Breath, ch. XIII, p. 48.
 - In a tuned cavity sound grows strong enough to hold a small object in the air. [Single witness] For: M. A. B. Andrade, N. Perez and J. C. Adamowski, Review of Progress in Acoustic Levitation.
+- Many light taps keep a bell sounding with less energy than a few heavy blows. Light should be made the same way. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVII, the London lecture of 1892, on lamps.
 
 ## Solfeggio tones
 
@@ -242,6 +244,9 @@ Inventor who looked for one rhythm behind electricity, light and matter.
 - Colorado, July 1899: as a storm moved away, its signals faded and came back at regular steps. He read this as a standing wave in the Earth. [Single witness] For: Nikola Tesla, The Transmission of Electrical Energy Without Wires.
 - Stars and planets act on every living being, by physical forces and not as astrology has it. [Single witness] For: Nikola Tesla, How Cosmic Forces Shape Our Destinies.
 - Matter holds no energy except what it receives from around it. Here he disagrees with the physics of his day, and of ours. [Single witness] For: Nikola Tesla, Prepared Statement.
+- Energy moves through all space. One day machines will run on it at any point of the universe. Note: He names his own condition: this works only if that energy moves. If it stands still, the hope is in vain. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVII, the London lecture of 1892.
+- Messages will run through the Earth like a pulse through a living body. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVII, the London lecture of 1892, near the end.
+- Gas that vibrates fast enough becomes stiff. Solid matter may have formed this way. Note: He calls it a possible way and asks for better experiments. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVII, the London lecture of 1892, on the thread of light.
 
 ## Tetractys
 
@@ -260,6 +265,8 @@ One signal passes from one body to another and stays recognisable.
 - The ear turns movement into an electrical signal and keeps the rhythm of the sound. [Single witness] For: D. Purves and others, Neuroscience, 2nd ed.: Hair cells and the mechanoelectrical transduction of sound waves.
 - Quartz turns pressure into voltage and voltage into pressure. [Several witnesses] For: Wikipedia, Crystal oscillator; IEEE, Transducers, topic page.
 - Living cells hand on information through water by electromagnetic signals. [Disputed] For: L. Montagnier and others, Transduction of DNA information through water and electromagnetic waves. Against: Wikipedia, Water memory, on the lack of confirmed water memory.
+- A healer's thought crosses space like Marconi's waves and reaches the person tuned to it. Note: A teaching of its time, told by one author. No test of it has been read for this almanac. [Single witness] For: Yogi Ramacharaka, The Science of Psychic Healing, ch. IX, p. 88.
+- All schools of mind healing cure about equally often, whatever they believe. So one common power must be at work. Note: He gives no figures. [Single witness] For: Yogi Ramacharaka, The Science of Psychic Healing, ch. XVI, p. 159, and ch. XVIII, p. 169.
 
 ## Equilateral triangle
 
