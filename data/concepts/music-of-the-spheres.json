@@ -82,6 +82,12 @@
       "source": "cicero-scipio"
     },
     {
+      "year": -50,
+      "when": "1st century BCE",
+      "text": "An Alexander, probably of Ephesus, gives each planet a note in verse. Theon quotes him.",
+      "source": "heath-2"
+    },
+    {
       "year": 77,
       "when": "before 79 CE",
       "text": "Pliny cannot say if the sky makes a sound: for us the world glides by in silence.",
@@ -192,8 +198,8 @@
         },
         {
           "id": "theon",
-          "at": "II.15, verses of Alexander of Aetolia: Earth low, stars high",
-          "witness": "alexander-of-aetolia"
+          "at": "II.15, verses of an Alexander: Theon says of Aetolia, scholars say probably of Ephesus: Earth low, stars high",
+          "witness": "alexander-of-ephesus"
         }
       ],
       "links": [],
@@ -252,8 +258,8 @@
         },
         {
           "id": "theon",
-          "at": "II.15, verses of Alexander of Aetolia: counts six tones",
-          "witness": "alexander-of-aetolia"
+          "at": "II.15, verses of an Alexander: Theon says of Aetolia, scholars say probably of Ephesus: counts six tones",
+          "witness": "alexander-of-ephesus"
         }
       ],
       "links": [],

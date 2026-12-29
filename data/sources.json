@@ -416,5 +416,16 @@
     "url": "https://en.wikipedia.org/wiki/Pythagorean_hammers",
     "id": "wiki-hammers",
     "witness": "wiki-hammers"
+  },
+  {
+    "author": "Thomas Heath",
+    "title": "A History of Greek Mathematics, vol. 2",
+    "year": 1921,
+    "when": "1921",
+    "kind": "scholarship",
+    "rights": "Read as a free scan at TIB Hannover",
+    "url": "https://goobi.tib.eu/viewer/!fulltext/1004724942/259",
+    "id": "heath-2",
+    "witness": "heath"
   }
 ]
