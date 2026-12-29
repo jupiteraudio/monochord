@@ -23,6 +23,7 @@ Etymology still to be read.
 - The ear could notice tones far above its usual limit, if they were strong enough. The eye could not do the same with light. Note: A conviction he drew from his own tests, not a measured limit. Loud sound can harm hearing, even where it is hard to hear. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXIX, from an article of February 1891.
 - At Dodona brass vases stood in a row. Strike one, and the sound passed on to all the others. Note: Hall gives this as what some writers say. Others describe a single vase, struck by small metal balls when the wind blew. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 183.
 - Touch one string and its neighbours answer without being touched. In the same way, a rite was thought to bring the mind into accord with the god. Note: Kircher on the Table of Isis, quoted by Hall. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 162.
+- Chanted names, songs and instruments were a way of healing: sound was to undo the discord of the body. Note: Hall reports this as the second of seven Hermetic ways. He names no ancient text for it, and it is not proof of an effect. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 341.
 
 ## History
 
@@ -38,6 +39,7 @@ Sound > Resonance. Holds: Cymatics, Transduction, The resonant room.
 - [Circle](circle.md): Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this.
 - [Cymatics](cymatics.md): Sand on a sounding plate moves to the lines that stay still.
 - [Flying saucers](flying-saucers.md): A closed cavity in resonance can push itself forward.
+- [Gematria](gematria.md): God made the world with numbers, letters and sounds, and in him the three are one.
 - [Gospel of Thomas](gospel-of-thomas.md): The sign of the Father in you is movement and rest.
 - [Homeopathy](homeopathy.md): Water keeps an imprint of what was in it.
 - [Floating bodies](levitation.md): Strong sound pushes. In a standing wave it holds small things at the quiet points.
@@ -48,5 +50,5 @@ Sound > Resonance. Holds: Cymatics, Transduction, The resonant room.
 - [Quantum](quantum.md): The whole numbers of the atom arise as they do on a vibrating string, from the number of still points.
 - [Nikola Tesla](tesla.md): Every body has a rhythm of its own and answers most to that one.
 - [Transduction](transduction.md): In a tuned cavity sound grows strong enough to hold a small object in the air.
-- [The resonant room](resonant-room.md): Ancient stone chambers were tuned near 110 Hz, to carry a chanting voice.
+- [The resonant room](resonant-room.md): Chanted names, songs and instruments were a way of healing: sound was to undo the discord of the body.
 - [Sounding cosmos](sounding-cosmos.md): The Sun rings like a bell, in millions of tones at once.
