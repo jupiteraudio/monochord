@@ -29,7 +29,7 @@
 - Access to Western Esotericism, Antoine Faivre, 1994. Still to read.
 - Esoterica (online journal), Michigan State University, 1999-. Still to read.
 - Der Esoteriker und die Esoterik (Aries 10:2), Monika Neugebauer-Wölk, 2010. Still to read.
-- Western Esotericism: A Guide for the Perplexed, Wouter J. Hanegraaff, 2013. Read in part. Calls esotericism the knowledge that the modern university threw out, and studies it without judging if it is true. Sets a Platonic model, a fixed harmony from above, beside an alchemical one, a process that rises from matter.
+- Western Esotericism: A Guide for the Perplexed, Wouter J. Hanegraaff, 2013. Read whole. Calls esotericism the knowledge that the modern university threw out, and studies it without judging if it is true. Sets a Platonic model, a fixed harmony from above, beside an alchemical one, a process that rises from matter.
 - Historia critica philosophiae, Johann Jacob Brucker, 1742-44. Still to read.
 - Das Platonisch-Hermetisches Christenthum, Ehregott Daniel Colberg, 1690-91. Still to read.
 - Theosophy, Imagination, Tradition, Antoine Faivre, 2000. Still to read.
@@ -46,7 +46,7 @@
 - Regius Manuscript and Cooke Manuscript, anonymous, c. 1390-1450. Still to read.
 - The Constitutions of the Free-Masons, James Anderson, 1723. Still to read.
 - Western Esotericism and Rituals of Initiation, Henrik Bogdan, 2007. Still to read.
-- Enneads, Plotinus, 3rd century. Still to read.
+- Enneads, Plotinus, 3rd century. Read in part. Only part of IV.4.41, on strings that answer each other, has been read. https://sacred-texts.com/cla/plotenn/enn360.htm
 - The Chaldean Oracles, ed. Ruth Majercik, 1989. Still to read.
 - De mysteriis (On the Mysteries), Iamblichus, c. 300. Still to read.
 - Gnostic Religion in Antiquity, Roelof van den Broek, 2013. Still to read.
@@ -136,7 +136,7 @@
 - John Dee's Conversations with Angels, Deborah Harkness, 1999. Still to read.
 - Monas hieroglyphica, John Dee, 1564. Still to read.
 - De occulta philosophia libri tres, Heinrich Cornelius Agrippa, 1533. Still to read.
-- 900 Theses; Oration on the Dignity of Man, Giovanni Pico della Mirandola, 1486. Still to read.
+- 900 Theses; Oration on the Dignity of Man, Giovanni Pico della Mirandola, 1486. Read in part. Only the passage on the middle of the world has been read, in an excerpt. https://home.ubalt.edu/NTYGFIT/ai_04_distinguishing_perspective/ai_04_tell/pico_dignity_man.htm
 - De rebus sacris et ecclesiasticis exercitationes XVI, Isaac Casaubon, 1614. Still to read.
 - The Rosicrucians, Christopher McIntosh, 1997. Still to read.
 - Paracelsus: Essential Theoretical Writings, ed. Andrew Weeks, 2008. Still to read.
@@ -490,3 +490,5 @@
 - Khunrath's Amphitheatrum sapientiae aeternae (1595), University of Wisconsin-Madison Libraries, read 2026. Cited in the almanac. https://www.library.wisc.edu/specialcollections/collections/history-of-science/khunraths-amphitheatrum-sapientiae-aeternae-1595/
 - Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), Heinrich Khunrath, first form 1595; this edition Hanau 1609. Cited in the almanac. https://archive.org/details/amphitheatrvmsap00khun
 - Alchemy: Khunrath's laboratory, Princeton University, course HIS 291, read 2026. Cited in the almanac. https://www.princeton.edu/~his291/Alchemy_1.html
+- Enneads IV.4.41, tr. Stephen MacKenna and B. S. Page, Plotinus, 3rd century. Cited in the almanac. https://sacred-texts.com/cla/plotenn/enn360.htm
+- Oration on the Dignity of Man (excerpt in English), Giovanni Pico della Mirandola, 1486. Cited in the almanac. https://home.ubalt.edu/NTYGFIT/ai_04_distinguishing_perspective/ai_04_tell/pico_dignity_man.htm

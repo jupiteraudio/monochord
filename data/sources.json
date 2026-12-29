@@ -3222,5 +3222,27 @@
     "rights": "Course page",
     "url": "https://www.princeton.edu/~his291/Alchemy_1.html",
     "witness": "princeton-khunrath"
+  },
+  {
+    "id": "plotinus-4-4-41",
+    "author": "Plotinus",
+    "title": "Enneads IV.4.41, tr. Stephen MacKenna and B. S. Page",
+    "year": 270,
+    "when": "3rd century",
+    "kind": "primary",
+    "rights": "Ancient text; translation hosted by Sacred Texts",
+    "url": "https://sacred-texts.com/cla/plotenn/enn360.htm",
+    "witness": "plotinus"
+  },
+  {
+    "id": "pico-oration",
+    "author": "Giovanni Pico della Mirandola",
+    "title": "Oration on the Dignity of Man (excerpt in English)",
+    "year": 1486,
+    "when": "1486",
+    "kind": "primary",
+    "rights": "Text of 1486; translation hosted by a university",
+    "url": "https://home.ubalt.edu/NTYGFIT/ai_04_distinguishing_perspective/ai_04_tell/pico_dignity_man.htm",
+    "witness": "pico"
   }
 ]

@@ -518,7 +518,7 @@
         "alchemy"
       ],
       "url": "",
-      "read": "part",
+      "read": "whole",
       "note": "Calls esotericism the knowledge that the modern university threw out, and studies it without judging if it is true. Sets a Platonic model, a fixed harmony from above, beside an alchemical one, a process that rises from matter."
     },
     {
@@ -833,10 +833,13 @@
         "Africa",
         "Europe"
       ],
-      "concepts": [],
-      "url": "",
-      "read": "no",
-      "note": ""
+      "concepts": [
+        "resonance",
+        "macrocosm-and-microcosm"
+      ],
+      "url": "https://sacred-texts.com/cla/plotenn/enn360.htm",
+      "read": "part",
+      "note": "Only part of IV.4.41, on strings that answer each other, has been read."
     },
     {
       "title": "The Chaldean Oracles",
@@ -2502,11 +2505,12 @@
         "Europe"
       ],
       "concepts": [
-        "gematria"
+        "gematria",
+        "macrocosm-and-microcosm"
       ],
-      "url": "",
-      "read": "no",
-      "note": ""
+      "url": "https://home.ubalt.edu/NTYGFIT/ai_04_distinguishing_perspective/ai_04_tell/pico_dignity_man.htm",
+      "read": "part",
+      "note": "Only the passage on the middle of the world has been read, in an excerpt."
     },
     {
       "title": "De rebus sacris et ecclesiasticis exercitationes XVI",

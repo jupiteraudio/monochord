@@ -301,6 +301,20 @@
       "links": [],
       "against": [],
       "note": "Khunrath finds these signs in the four elements, plants, animals, stones and metals, and most of all in the human face."
+    },
+    {
+      "text": "The human being stands in the middle of the world with no fixed nature, free to shape itself.",
+      "sources": [
+        {
+          "id": "pico-oration",
+          "at": "God speaks to Adam"
+        }
+      ],
+      "links": [
+        "western-esotericism"
+      ],
+      "against": [],
+      "note": "This is a claim about freedom, not about a place in space."
     }
   ]
 }
