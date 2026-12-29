@@ -117,6 +117,20 @@
       ],
       "against": [],
       "note": "Agrippa gives it as an opinion of Plato."
+    },
+    {
+      "text": "The four old elements became four new ones: water is hydrogen, air is oxygen, fire is nitrogen and earth is carbon.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 319"
+        }
+      ],
+      "links": [
+        "law-of-octaves"
+      ],
+      "against": [],
+      "note": "Hall's own match. These four make up most of living matter, as he notes from Henry Drummond."
     }
   ]
 }

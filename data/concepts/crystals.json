@@ -309,6 +309,20 @@
         "pentagram"
       ],
       "against": []
+    },
+    {
+      "text": "Each planet and each sign of the zodiac has its own stones, but the old lists do not agree. The emerald, for one, goes to Jupiter and also to Venus.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 304"
+        }
+      ],
+      "links": [
+        "seven"
+      ],
+      "against": [],
+      "note": "Hall put his list together from Paracelsus, Agrippa, Kircher, Lilly and others."
     }
   ]
 }
