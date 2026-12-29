@@ -114,6 +114,19 @@
         "transduction"
       ],
       "against": []
+    },
+    {
+      "text": "Many light taps keep a bell sounding with less energy than a few heavy blows. Light should be made the same way.",
+      "sources": [
+        {
+          "id": "tesla-1894",
+          "at": "ch. XXVII, the London lecture of 1892, on lamps"
+        }
+      ],
+      "links": [
+        "transduction"
+      ],
+      "against": []
     }
   ]
 }

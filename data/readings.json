@@ -6500,8 +6500,8 @@
         "resonance"
       ],
       "url": "",
-      "read": "search",
-      "note": "Healing by prana, thought and vibration.",
+      "read": "whole",
+      "note": "Three kinds of healing by breath, thought and spirit. Its core is suggestion: the mind orders the cells.",
       "kind": "Modern teaching",
       "title": "The Science of Psychic Healing",
       "author": "Yogi Ramacharaka",
@@ -6589,6 +6589,47 @@
       "when": "2025",
       "theme": "Frequency",
       "pages": 251
+    },
+    {
+      "title": "The Hindu-Yogi Science of Breath",
+      "when": "1903",
+      "author": "Yogi Ramacharaka",
+      "theme": "Healing and breath",
+      "kind": "Modern teaching",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Americas",
+        "South Asia"
+      ],
+      "url": "",
+      "read": "whole",
+      "concepts": [
+        "resonance"
+      ],
+      "pages": 71,
+      "note": "Breathing in the rhythm of the heart, told to Western readers."
+    },
+    {
+      "title": "The Inventions, Researches and Writings of Nikola Tesla",
+      "author": "Nikola Tesla, ed. T. C. Martin",
+      "when": "1894",
+      "theme": "Tesla",
+      "kind": "Original text",
+      "eras": [
+        "romantic"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "concepts": [
+        "tesla",
+        "resonance"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/39272",
+      "read": "part",
+      "note": "The great lectures of 1891, 1892 and 1893 were read whole. The chapters on motors and the later parts are still to read."
     }
   ]
 }

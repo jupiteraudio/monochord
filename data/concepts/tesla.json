@@ -249,6 +249,47 @@
       ],
       "links": [],
       "against": []
+    },
+    {
+      "text": "Energy moves through all space. One day machines will run on it at any point of the universe.",
+      "sources": [
+        {
+          "id": "tesla-1894",
+          "at": "ch. XXVII, the London lecture of 1892"
+        }
+      ],
+      "links": [
+        "transduction"
+      ],
+      "against": [],
+      "note": "He names his own condition: this works only if that energy moves. If it stands still, the hope is in vain."
+    },
+    {
+      "text": "Messages will run through the Earth like a pulse through a living body.",
+      "sources": [
+        {
+          "id": "tesla-1894",
+          "at": "ch. XXVII, the London lecture of 1892, near the end"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": []
+    },
+    {
+      "text": "Gas that vibrates fast enough becomes stiff. Solid matter may have formed this way.",
+      "sources": [
+        {
+          "id": "tesla-1894",
+          "at": "ch. XXVII, the London lecture of 1892, on the thread of light"
+        }
+      ],
+      "links": [
+        "cymatics"
+      ],
+      "against": [],
+      "note": "He calls it a possible way and asks for better experiments."
     }
   ]
 }
