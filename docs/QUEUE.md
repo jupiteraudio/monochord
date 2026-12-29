@@ -14,7 +14,7 @@ What is still to do, in order inside each part. Move an item to the changelog of
 
 ## Read
 
-1. Doczi, *The Power of Limits*; Michell, *The Dimensions of Paradise*; *The Geomatrix*. They come first, because the new design rests on them.
+1. Done: Doczi, Michell and *The Geomatrix*, whole. The new design rests on them.
 2. *Il ritorno dello gnosticismo*, *Cryptex* (full book), Jung, *Alchemical Studies* and *Psychology and Alchemy*.
 3. Crystal Bible, Winter, Ramacharaka's *Fourteen Lessons*, Tablets of Thoth, Angelic Lightwork, Nag Hammadi Library, Laitman (3), Zohar volumes 2, 3, 4, 6, 9 and 12.
 4. Tesla's articles that are online, word for word.
@@ -25,13 +25,16 @@ What is still to do, in order inside each part. Move an item to the changelog of
 - Rule from Vitruvius, by way of Ghyka: every part in proportion to every other part and to the whole.
 - Rule from Alberti and Hambidge, by way of Ghyka: do not mix root 2, root 3 and the golden ratio in one flat design. The square goes with all of them.
 - One theme for the page frame. The three families of Critchlow (root 3, root 2, golden) could mark three kinds of content instead.
+- Rules from Doczi: one family of ratios at every size, from the page to the smallest part. The set 1:2, 2:3, 3:4 and 0.618 is enough. Small is to large as large is to the sum. The parts must not all be alike.
+- Rules from Michell: build on twelve, because it divides by 2, 3, 4 and 6 (his reading of Plato's lasting city, pdf p. 141-144). Circle for the idea, square for the use (p. 121). Hold both sides of a question in one frame (p. 211).
+- Rule from *The Geomatrix*: always show the reader which level they are on.
 - Test: a new visitor finds an idea, its sources and its sound in three steps, on a phone.
 
 ## Monitor
 
 - Test on a real phone: sound, touch, tilt.
 - Waves on water and Faraday patterns. Sound figures on a ball, as on the Sun.
-- Light and colour: polarisation, prism, soap film.
+- Light and colour: three polarisers (0, 45 and 90 degrees), prism, soap film, the Talbot carpet behind a grating.
 - Tuning: compare Pythagorean, just and equal tuning by ear. Draw the scale on a circle.
 - The five solids, turning, with their duals. Twelve balls closing around one (Critchlow).
 - Rotating magnetic field with iron filings (Tesla, 1888). Two coupled circuits.
