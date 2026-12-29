@@ -1,0 +1,91 @@
+# Transduction
+
+One signal passes from one body to another and stays recognisable.
+
+Also called: transducer, translation of energy, conversion, same thing in another key.
+
+## The word
+
+Etymology still to be read.
+
+## What the sources say
+
+- The energy of one alternating current can show itself as heat, light, movement or chemical change. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVII, the London lecture of 1892.
+- Many transducers work both ways. What listens can also speak. [Several witnesses] For: IEEE, Transducers, topic page; Wikipedia, Transducer.
+- The ear turns movement into an electrical signal and keeps the rhythm of the sound. [Single witness] For: D. Purves and others, Neuroscience, 2nd ed.: Hair cells and the mechanoelectrical transduction of sound waves.
+- Quartz turns pressure into voltage and voltage into pressure. [Several witnesses] For: Wikipedia, Crystal oscillator; IEEE, Transducers, topic page.
+- Living cells hand on information through water by electromagnetic signals. [Disputed] For: L. Montagnier and others, Transduction of DNA information through water and electromagnetic waves. Against: Wikipedia, Water memory, on the lack of confirmed water memory.
+- A healer's thought crosses space like Marconi's waves and reaches the person tuned to it. Note: A teaching of its time, told by one author. No test of it has been read for this almanac. [Single witness] For: Yogi Ramacharaka, The Science of Psychic Healing, ch. IX, p. 88.
+- All schools of mind healing cure about equally often, whatever they believe. So one common power must be at work. Note: He gives no figures. [Single witness] For: Yogi Ramacharaka, The Science of Psychic Healing, ch. XVI, p. 159, and ch. XVIII, p. 169.
+- Iron rings hang from a magnet in a chain, and each holds more weakly than the one before. So every copy is fainter than its model. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §141.
+
+## Movement and electricity
+
+A push becomes a voltage, and back.
+
+- Crystal: Quartz pressed gives a voltage. Given a voltage, it bends. (Wikipedia, Crystal oscillator)
+- Instrument: A pickup turns the movement of a string into a current. (Wikipedia, Transducer)
+- Body: Hair cells of the ear turn vibration into an electrical signal. (D. Purves and others, Neuroscience, 2nd ed.: Hair cells and the mechanoelectrical transduction of sound waves)
+
+## Radio and electricity
+
+A wave in space becomes a current in a wire.
+
+- Instrument: An antenna does it in both directions. (Wikipedia, Transducer)
+- Atom: A hydrogen atom sends the wave by which we map the Galaxy. (Wikipedia, Hydrogen line)
+
+## Light and signal
+
+Light arrives and something else goes on.
+
+- Body: Cells of the retina turn light into nerve signals. (Wikipedia, Transduction (physiology))
+- Tesla: He calls the eye the gateway of all knowledge. (Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla)
+
+## Heat and chemistry
+
+Slow energies become a voltage.
+
+- Instrument: Thermoelectric parts turn a difference in heat into electricity. (IEEE, Transducers, topic page)
+- Instrument: Electrochemical sensors do the same with a substance. (Wikipedia, Transducer)
+
+## Sound and shape
+
+What the ear hears, the eye sees.
+
+- Physics: Sand on a sounding plate gathers where the plate is still. (Whipple Museum, Cambridge, Ernst Chladni: physicist, musician and musical instrument maker)
+- Air: A standing wave holds a drop at its quiet points. (M. A. B. Andrade, N. Perez and J. C. Adamowski, Review of Progress in Acoustic Levitation)
+
+## Tone and time
+
+The same rhythm, moved by octaves.
+
+- Cousto: The day doubled 24 times becomes a note. (Gongs Unlimited, The Cosmic Octave: Planets and their spiritual qualities)
+
+## Word and number
+
+No energy passes here. What is carried is meaning.
+
+- Gematria: Letters are read as numbers, and words with one sum belong together. (Wikipedia, Gematria)
+
+## Body and spirit
+
+No instrument has measured this one. It is told.
+
+- Alchemy: Fire frees what is hidden in matter and gives it a new form. (Wikipedia, Alchemy)
+- Yoga: Breath in rhythm draws in prana, as a battery takes a charge. (Yogi Ramacharaka, The Hindu-Yogi Science of Breath)
+- Homeopathy: Shaking and diluting set free a power that is like spirit. (PMC archive, Commentaries on the Organon: The Problem of Potentiation)
+
+## History
+
+- 1892: Tesla lists the forms one current can take: heat, light, movement, chemical action. (Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla)
+
+## Connected to
+
+- [Cymatics](cymatics.md): Sand on a sounding plate moves to the lines that stay still.
+- [Gospel of Thomas](gospel-of-thomas.md): Light is in all things: in split wood and under a lifted stone.
+- [Homeopathy](homeopathy.md): Shaking and diluting raise the power of a remedy.
+- [Floating bodies](levitation.md): A strong magnet lifts a living frog, drops of water and hazelnuts, because almost all matter is weakly pushed away by magnets.
+- [Resonance](resonance.md): In a tuned cavity sound grows strong enough to hold a small object in the air.
+- [Nikola Tesla](tesla.md): Energy moves through all space. One day machines will run on it at any point of the universe.
+- [Crystals](crystals.md): Quartz turns pressure into voltage and voltage into pressure.
+- [As above, so below](macrocosm-and-microcosm.md): Iron rings hang from a magnet in a chain, and each holds more weakly than the one before. So every copy is fainter than its model.

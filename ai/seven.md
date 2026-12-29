@@ -1,0 +1,34 @@
+# The number seven
+
+The number of the week, the wandering stars and the strings of the lyre.
+
+Also called: 7, heptad, sabbath, week. Numbers: 7, 28, 64.
+
+## The word
+
+Etymology still to be read.
+
+## What the sources say
+
+- Seven is the birthday of the world: a feast for all the Earth, not for one city. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §89.
+- Within ten, seven neither makes another number nor is made by one. So it was called motherless, and likened to the ruler of all. Note: He names the Pythagoreans and quotes Philolaus. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §99–100.
+- One to seven add up to 28, and the Moon runs its course in four times seven days. Note: He counts the days in which the Moon is seen. From new moon to new moon it takes about 29.5. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §101.
+- Human life moves in steps of seven years. Note: He gives two versions: Solon with ten steps, Hippocrates with seven ages. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §103–105.
+- Seven strings of the lyre answer to seven planets. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §126.
+- Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729. Note: This can be checked: 64 is 8 × 8 and 4 × 4 × 4. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §91–94.
+- The Latin word septem comes from the Greek for venerable. Note: A wordplay by Philo. No dictionary has been read on it for this almanac. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §127.
+
+## History
+
+- first half of the 1st century: Philo of Alexandria writes a long praise of the number seven. (Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi))
+
+## Connected to
+
+- [As above, so below](macrocosm-and-microcosm.md): A human being is a small heaven that lives a short time, and carries starlike natures within.
+- [Western esotericism](western-esotericism.md): Seven is the birthday of the world: a feast for all the Earth, not for one city.
+- [Tetractys](tetractys.md): Within ten, seven neither makes another number nor is made by one. So it was called motherless, and likened to the ruler of all.
+- [Music of the spheres](music-of-the-spheres.md): Seven strings of the lyre answer to seven planets.
+- [Cube](cube.md): Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729.
+- [Square](square.md): Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729.
+- [Vortex mathematics](vortex-mathematics.md): Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729.
+- [Gematria](gematria.md): The Latin word septem comes from the Greek for venerable.

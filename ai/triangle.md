@@ -1,0 +1,28 @@
+# Equilateral triangle
+
+The first figure Euclid builds, and Plato's brick for three elements.
+
+Also called: trigon, three, triad. Numbers: 3.
+
+## The word
+
+Not filled in yet: no etymology source has been read for this word. Contributions welcome.
+
+## What the sources say
+
+- An equilateral triangle can be constructed on any given straight line. [Single witness] For: Euclid, Elements, Book I, Prop. 1.
+- Two half-equilateral triangles joined give the equilateral triangle; the faces of the solids of fire, air and water are made from them. [Single witness] For: Plato, Timaeus 53-56, tr. R. G. Bury (1929), 53-55.
+- The numbers 1, 2, 3 and 4 laid out in rows form a perfect triangle. [Repeated] For: Lucian of Samosata, Philosophies for Sale 4, tr. A. M. Harmon (1915), 4; Joel Kalvesmaki, The Theology of Arithmetic, Excursus B, Excursus B.
+
+## History
+
+- c. 360 BCE: Plato builds matter from two kinds of right-angled triangle. (Plato, Timaeus 53-56, tr. R. G. Bury (1929))
+- c. 300 BCE: Euclid opens the Elements by constructing it. (Euclid, Elements, Book I)
+
+## Connected to
+
+- [Alchemy](alchemy.md): All things consist of three principles: sulphur burns, mercury flows, salt remains.
+- [Circle](circle.md): Two circles, each centred on the end of the other's radius, give the equilateral triangle.
+- [Tetractys](tetractys.md): One, two, three and four make ten, and ten is a perfect triangle.
+- [Vesica piscis](vesica-piscis.md): An equilateral triangle can be constructed on any given straight line.
+- [Platonic solids](platonic-solids.md): Two half-equilateral triangles joined give the equilateral triangle; the faces of the solids of fire, air and water are made from them.

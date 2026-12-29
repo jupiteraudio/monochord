@@ -1,0 +1,26 @@
+# Cosmic octave
+
+Double the rhythm of a planet until you can hear it.
+
+Also called: cousto, planetary tones, 136.1, octave, hertz, frequency. Numbers: 2, 136.1, 194.18.
+
+## The word
+
+No etymology read yet.
+
+## What the sources say
+
+- A tone doubled or halved stays the same note. So a day, doubled 24 times, is heard as a G at 194.18 Hz. [Repeated] For: Hans Cousto, The Cosmic Octave Tuning Forks; Gongs Unlimited, The Cosmic Octave: Planets and their spiritual qualities.
+- The year, doubled 32 times, is a C sharp at 136.10 Hz. [Repeated] For: Hans Cousto, The Cosmic Octave Tuning Forks; Gongs Unlimited, The Cosmic Octave: Planets and their spiritual qualities.
+- The tone of the day works on the body. [Single witness] For: Gongs Unlimited, The Cosmic Octave: Planets and their spiritual qualities.
+
+## History
+
+- 1978: Hans Cousto works out audible tones for the day, the year and the planets. (Gongs Unlimited, The Cosmic Octave: Planets and their spiritual qualities)
+
+## Connected to
+
+- [Music of the spheres](music-of-the-spheres.md): A tone doubled or halved stays the same note. So a day, doubled 24 times, is heard as a G at 194.18 Hz.
+- [As above, so below](macrocosm-and-microcosm.md): The year, doubled 32 times, is a C sharp at 136.10 Hz.
+- [Crystals](crystals.md): Quartz keeps time because pressure and electricity turn into each other in it.
+- [Nikola Tesla](tesla.md): All movement in nature is periodic, from planets and tides to living things and generations.

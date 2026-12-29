@@ -1,0 +1,397 @@
+# Readings
+
+- Atalanta fugiens, Michael Maier, 1617-18. Still to read.
+- Arcana sapienza, Michela Pereira, 2001. Still to read.
+- The Secrets of Alchemy, Lawrence M. Principe, 2012. Still to read.
+- Rosarium philosophorum, anonymous, 1550. Still to read.
+- Theatrum chemicum, Lazarus Zetzner (publisher), 1602-61. Still to read.
+- Psychology and Alchemy, C. G. Jung, 1944. Still to read.
+- Collection des anciens alchimistes grecs, Marcellin Berthelot (ed.), 1887-88. Still to read.
+- Alchemy vs. Chemistry (Early Science and Medicine 3), William Newman and Lawrence Principe, 1998. Still to read.
+- Ambix (journal), Society for the History of Alchemy and Chemistry, 1937-. Still to read.
+- Dictionnaire étymologique de la langue grecque, Pierre Chantraine, 1968-80. Still to read.
+- Deutsches Wörterbuch, Jacob and Wilhelm Grimm, 1854-1961. Still to read.
+- Oxford English Dictionary, Oxford University Press, current. Still to read.
+- Etymological Dictionary of Latin, Michiel de Vaan, 2008. Still to read.
+- An Arabic-English Lexicon, Edward William Lane, 1863-93. Still to read.
+- Thesaurus Linguae Aegyptiae, Berlin-Brandenburg Academy and others, online. Still to read.
+- A Hebrew and English Lexicon (BDB), Brown, Driver, Briggs, 1906. Still to read.
+- Etymological Dictionary of Greek, Robert Beekes, 2010. Still to read.
+- Trésor de la langue française informatisé, ATILF, CNRS, 1971-94. Still to read.
+- A Latin Dictionary, Lewis and Short, 1879. Still to read.
+- Electronic Pennsylvania Sumerian Dictionary (ePSD), University of Pennsylvania, online. Still to read.
+- A Sanskrit-English Dictionary, Monier Monier-Williams, 1899. Still to read.
+- A Greek-English Lexicon (LSJ), Liddell, Scott, Jones, 1940. Still to read.
+- Dictionnaire étymologique de la langue latine, Ernout and Meillet, 1932. Still to read.
+- Source Library, Embassy of the Free Mind, Amsterdam, online. Still to read. https://sourcelibrary.org
+- Warburg Institute digital collections, Warburg Institute, London, online. Still to read.
+- Esotericism and the Academy, Wouter J. Hanegraaff, 2012. Still to read.
+- Access to Western Esotericism, Antoine Faivre, 1994. Still to read.
+- Esoterica (online journal), Michigan State University, 1999-. Still to read.
+- Der Esoteriker und die Esoterik (Aries 10:2), Monika Neugebauer-Wölk, 2010. Still to read.
+- Western Esotericism: A Guide for the Perplexed, Wouter J. Hanegraaff, 2013. Still to read.
+- Historia critica philosophiae, Johann Jacob Brucker, 1742-44. Still to read.
+- Das Platonisch-Hermetisches Christenthum, Ehregott Daniel Colberg, 1690-91. Still to read.
+- Theosophy, Imagination, Tradition, Antoine Faivre, 2000. Still to read.
+- A History of Magic and Experimental Science, 8 vols, Lynn Thorndike, 1923-58. Still to read.
+- Western Esotericism: A Concise History, Antoine Faivre, 2010. Still to read.
+- Dictionary of Gnosis and Western Esotericism, Hanegraaff, Faivre, van den Broek, Brach (eds), 2005. Still to read.
+- The Western Esoteric Traditions, Nicholas Goodrick-Clarke, 2008. Still to read.
+- Aries: Journal for the Study of Western Esotericism, Brill, 2001-. Still to read.
+- Histoire critique du gnosticisme, Jacques Matter, 1828. Still to read.
+- Unparteyische Kirchen- und Ketzer-Historie, Gottfried Arnold, 1699-1700. Still to read.
+- Locations of Knowledge in Medieval and Early Modern Europe, Kocku von Stuckrad, 2010. Still to read.
+- Les sources occultes du Romantisme, 2 vols, Auguste Viatte, 1928. Still to read.
+- The Origins of Freemasonry, David Stevenson, 1988. Still to read.
+- Regius Manuscript and Cooke Manuscript, anonymous, c. 1390-1450. Still to read.
+- The Constitutions of the Free-Masons, James Anderson, 1723. Still to read.
+- Western Esotericism and Rituals of Initiation, Henrik Bogdan, 2007. Still to read.
+- Enneads, Plotinus, 3rd century. Still to read.
+- The Chaldean Oracles, ed. Ruth Majercik, 1989. Still to read.
+- De mysteriis (On the Mysteries), Iamblichus, c. 300. Still to read.
+- Gnostic Religion in Antiquity, Roelof van den Broek, 2013. Still to read.
+- La révélation d'Hermès Trismégiste, 4 vols, André-Jean Festugière, 1944-54. Still to read.
+- The Emerald Tablet (Tabula Smaragdina), early versions, attributed to Hermes, 8th-9th century, Arabic. Still to read.
+- The Egyptian Hermes, Garth Fowden, 1986. Still to read.
+- Against Heresies, Irenaeus of Lyon, c. 180. Still to read.
+- Hermetica (Corpus Hermeticum and Asclepius), tr. Brian P. Copenhaver, 1992. Still to read.
+- Corpus Hermeticum, 4 vols (Greek and French), Nock and Festugière (eds), 1945-54. Still to read.
+- Rethinking 'Gnosticism', Michael Allen Williams, 1996. Still to read.
+- The Nag Hammadi Scriptures, Marvin Meyer (ed.), 2008. Still to read.
+- What Is Gnosticism?, Karen L. King, 2003. Still to read.
+- The Topkapi Scroll: Geometry and Ornament, Gülru Necipoğlu, 1995. Still to read.
+- The Oriental Renaissance, Raymond Schwab, 1950; tr. 1984. Still to read.
+- The Sulbasutras, Baudhayana and others, c. 800-200 BCE. Still to read.
+- The Arabic Hermes, Kevin van Bladel, 2009. Still to read.
+- The Philosophy of Illumination, Suhrawardi, tr. Walbridge and Ziai, 1186; tr. 1999. Still to read.
+- Epistles of the Brethren of Purity (Rasa'il Ikhwan al-Safa'), Ikhwan al-Safa', 10th century. Still to read.
+- The Serpent Power, John Woodroffe (Arthur Avalon), 1919. Still to read.
+- I Ching (Yijing), anonymous; tr. James Legge 1882, 1st millennium BCE. Still to read.
+- Kabbala denudata, Christian Knorr von Rosenroth, 1677-84. Still to read.
+- Sefer Yetzirah, critical edition, ed. A. Peter Hayman, 2004. Still to read.
+- Major Trends in Jewish Mysticism, Gershom Scholem, 1941. Still to read.
+- Kabbalah: New Perspectives, Moshe Idel, 1988. Still to read.
+- Geschichte der christlichen Kabbala, 4 vols, Wilhelm Schmidt-Biggemann, 2012. Still to read.
+- De arte cabalistica, Johannes Reuchlin, 1517. Still to read.
+- Sefaria, Sefaria, online. Still to read. https://www.sefaria.org
+- Magie: Rezeptions- und diskursgeschichtliche Analysen, Bernd-Christian Otto, 2011. Still to read.
+- Magic in the Middle Ages, Richard Kieckhefer, 1989. Still to read.
+- Tetrabiblos, Ptolemy, 2nd century. Still to read.
+- The Greek Magical Papyri in Translation, Hans Dieter Betz (ed.), 1986. Still to read.
+- De radiis (On Rays), attributed to al-Kindi, 9th century. Still to read.
+- A History of Western Astrology, Jim Tester, 1987. Still to read.
+- Conjuring Spirits; Invoking Angels, Claire Fanger (ed.), 1998; 2012. Still to read.
+- Picatrix (Ghayat al-Hakim), anonymous, 10th-11th century, Arabic. Still to read.
+- Clavicula Salomonis (Key of Solomon), anonymous; ed. Mathers 1889, 15th century on. Still to read.
+- The Triumph of the Moon, Ronald Hutton, 1999. Still to read.
+- New Age Religion and Western Culture, Wouter J. Hanegraaff, 1996. Still to read.
+- Dogme et rituel de la haute magie, Éliphas Lévi, 1854-56. Still to read.
+- Thought-Forms, Annie Besant and C. W. Leadbeater, 1905. Still to read.
+- Claiming Knowledge, Olav Hammer, 2001. Still to read.
+- The Magicians of the Golden Dawn, Ellic Howe, 1972. Still to read.
+- A Wicked Pack of Cards, Decker, Depaulis and Dummett, 1996. Still to read.
+- Traité méthodique de science occulte, Papus, 1891. Still to read.
+- Against the Modern World, Mark Sedgwick, 2004. Still to read.
+- The Theosophical Enlightenment, Joscelyn Godwin, 1994. Still to read.
+- Isis Unveiled; The Secret Doctrine, H. P. Blavatsky, 1877; 1888. Still to read.
+- Music and Esotericism, Laurence Wuidar (ed.), 2010. Still to read.
+- Music in Renaissance Magic, Gary Tomlinson, 1993. Still to read.
+- Music and the Occult: French Musical Philosophies 1750-1950, Joscelyn Godwin, 1995. Still to read.
+- Utriusque cosmi historia, Robert Fludd, 1617-21. Still to read.
+- Musurgia universalis, Athanasius Kircher, 1650. Still to read.
+- De harmonia mundi, Francesco Giorgio da Veneto, 1525. Still to read.
+- Music, Mysticism and Magic: A Sourcebook, Joscelyn Godwin (ed.), 1986. Still to read.
+- Harmonics, Ptolemy, 2nd century. Still to read.
+- Mundum harmonicum, Christian Ernst Mussigk, 1696. Still to read. https://sourcelibrary.org
+- Hearing the Harmony of the Spheres in Late Antiquity, Dominic J. O'Meara, online 2025. Still to read. https://www.cambridge.org/core/product/B99883D5980E5F40EC450E85DBC9A73E/core-reader
+- Commentary on the Dream of Scipio, Macrobius, 5th century; ed. 1893. Still to read. https://sourcelibrary.org
+- The Music of the Spheres: Music, Science, and the Natural Order of the Universe, Jamie James, 1993. Still to read.
+- Underweysung der Messung, Albrecht Dürer, 1525. Still to read.
+- A Mathematical History of the Golden Number, Roger Herz-Fischler, 1987. Still to read.
+- The Golden Ratio, Mario Livio, 2002. Still to read.
+- Neue Lehre von den Proportionen des menschlichen Körpers, Adolf Zeising, 1854. Still to read.
+- The Ancient Secret of the Flower of Life, 2 vols, Drunvalo Melchizedek, 1999-2000. Still to read.
+- Lore and Science in Ancient Pythagoreanism, Walter Burkert, 1972. Still to read.
+- De divina proportione, Luca Pacioli, 1509. Still to read.
+- A Commentary on the First Book of Euclid's Elements, Proclus, 5th century. Still to read.
+- Die reine Elementar-Mathematik, 2nd ed., Martin Ohm, 1835. Still to read.
+- The Mystery of Numbers, Annemarie Schimmel, 1993. Still to read.
+- Introduction to Arithmetic, Nicomachus of Gerasa, c. 100. Still to read.
+- Mysterium cosmographicum, Johannes Kepler, 1596. Still to read. https://archive.org/details/ioanniskepplerih00kepl
+- Number Symbolism, Christopher Butler, 1970. Still to read.
+- Lives of Eminent Philosophers, book VIII, Diogenes Laertius, 3rd century. Still to read.
+- The Theology of Arithmetic, attributed to Iamblichus, 4th century. Still to read.
+- On the Pythagorean Life, Iamblichus, 4th century. Still to read.
+- Die Seherin von Prevorst, Justinus Kerner, 1829. Still to read.
+- Proceedings of the Society for Psychical Research, SPR, London, 1882-. Still to read.
+- The Discovery of the Unconscious, Henri F. Ellenberger, 1970. Still to read.
+- Mémoire sur la découverte du magnétisme animal, Franz Anton Mesmer, 1779. Still to read.
+- The Other World, Janet Oppenheim, 1985. Still to read.
+- From India to the Planet Mars, Théodore Flournoy, 1899. Still to read.
+- Hypnerotomachia Poliphili, attributed to Francesco Colonna, 1499. Still to read.
+- Spiritual and Demonic Magic from Ficino to Campanella, D. P. Walker, 1958. Still to read.
+- Giordano Bruno and the Hermetic Tradition, Frances A. Yates, 1964. Still to read.
+- Three Books on Life (De vita), Marsilio Ficino, ed. Kaske and Clark, 1489; ed. 1989. Still to read.
+- De monade, numero et figura, Giordano Bruno, 1591. Still to read.
+- John Dee's Conversations with Angels, Deborah Harkness, 1999. Still to read.
+- Monas hieroglyphica, John Dee, 1564. Still to read.
+- De occulta philosophia libri tres, Heinrich Cornelius Agrippa, 1533. Still to read.
+- 900 Theses; Oration on the Dignity of Man, Giovanni Pico della Mirandola, 1486. Still to read.
+- De rebus sacris et ecclesiasticis exercitationes XVI, Isaac Casaubon, 1614. Still to read.
+- The Rosicrucians, Christopher McIntosh, 1997. Still to read.
+- Paracelsus: Essential Theoretical Writings, ed. Andrew Weeks, 2008. Still to read.
+- Lehrtafel der Prinzessin Antonia, Friedrich Christoph Oetinger, 1763; ed. 1977. Still to read.
+- Heaven and Hell; Arcana Caelestia, Emanuel Swedenborg, 1758; 1749-56. Still to read.
+- Fama Fraternitatis; Confessio, anonymous (Andreae's circle), 1614-15. Still to read.
+- Rosenkreuz als europäisches Phänomen im 17. Jahrhundert, In de Pelikaan, Amsterdam, 2002. Still to read.
+- Aurora (Morgen-Röte im Aufgangk), Jacob Böhme, 1612. Still to read.
+- The Occult Roots of Nazism; Black Sun, Nicholas Goodrick-Clarke, 1985; 2002. Still to read.
+- The Power of Limits, György Doczi, 1981. Read in part. Proportion in plants, crafts, music and the human hand, East and West.
+- The Geometry of Art and Life, Matila Ghyka, 1946. Read in part. Proportion from Plato to crystals and living forms.
+- Order in Space, Keith Critchlow, 1969. Read in part. A design book on how solids and circles fill space.
+- The Dimensions of Paradise, John Michell, 1988; new ed. 2008. Read in part. Argues for one ancient canon of number behind temples and texts.
+- Implosion's Grand Attractor, Dan Winter, c. 2005. Read in part. Links golden ratio, waves and emotion. The author's own theory.
+- Sacred Geometry: Philosophy and Practice, Robert Lawlor, 1982. Read whole. Geometry as an exercise in contemplation, with drawings to follow.
+- LOVE: The Real Da Vinci Code, Leonard G. Horowitz, 2007. Read whole. Joins letter numbers, Rodin's circuit and the Solfeggio tones.
+- Angelic Lightwork: Magic and Manifestation with the Angels, Alana Fairchild, 2020. Searched, every page. Practices with angels, many of them paired with a stone.
+- The Nag Hammadi Library in English, 3rd ed., James M. Robinson (ed.), 1988. Searched, every page. The Coptic books found in 1945, with introductions.
+- Corpus Hermeticum, books I-XVIII (Italian), attributed to Hermes Trismegistus, 2nd-3rd century. Read whole. Read XII 15 on the number in every body, VIII 5 on man as image of the cosmos, XVIII on God as musician. https://archive.sacred-texts.com/chr/herm/index.htm
+- Cryptex: Map of Consciousness, Austinaut, Static in the Attic, 2020s. Read whole. A ladder of art, writing and temples through the ages.
+- The Crystal Bible, Judy Hall, 2003. Read in part. A directory of stones and what crystal healers use them for.
+- The Geomatrix, Tyler Engle, Static in the Attic, 2020s. Searched, every page. From the circle to four dimensions, with fractals and light.
+- The Emerald Tablets of Thoth the Atlantean (Italian), Maurice Doreal, tr. Elio Lupo, c. 1930. Searched, every page. Presented as very ancient. First known around 1930, from Doreal. Not the Arabic Emerald Tablet.
+- Selected Writings, Paracelsus, ed. Jolande Jacobi, 16th century; ed. 1951. Read whole. An anthology in his own words. Start with man as a small world, then the chapter on alchemy: bringing to completion what nature leaves unfinished.
+- The Chymical Wedding of Christian Rosenkreutz, anonymous (Johann Valentin Andreae), 1616; tr. 1690. Read whole. A seven-day alchemical story, free of copyright. Seven weights test the guests: 126 of them each match a different combination.
+- Fourteen Lessons in Yogi Philosophy and Oriental Occultism, Yogi Ramacharaka, 1903. Searched, every page. Seven principles of man, vibration and aura, as told to Western readers.
+- Attaining the Worlds Beyond, Michael Laitman, 2003. Searched, every page. Modern Kabbalah as a path of practice.
+- Introduction to the Book of Zohar, vol. 1, Yehuda Ashlag, with Michael Laitman, 20th century; ed. 2005. Searched, every page. Ashlag's Preface to the Wisdom of Kabbalah, Hebrew and English.
+- Introduction to the Book of Zohar, vol. 2, Yehuda Ashlag, with Michael Laitman, 20th century; ed. 2005. Searched, every page. More of Ashlag's introductions, with commentary.
+- The Zohar, Pritzker Edition, vol. 2, tr. Daniel C. Matt, 13th century; tr. 2004. Searched, every page. Genesis: Lekh Lekha to Toledot and beyond.
+- The Zohar, Pritzker Edition, vol. 3, tr. Daniel C. Matt, 13th century; tr. 2006. Searched, every page. The last part of Genesis.
+- The Zohar, Pritzker Edition, vol. 4, tr. Daniel C. Matt, 13th century; tr. 2007. Searched, every page. The first part of Exodus.
+- The Zohar, Pritzker Edition, vol. 6, tr. Daniel C. Matt, 13th century; tr. 2011. Searched, every page. The end of Exodus.
+- The Zohar, Pritzker Edition, vol. 9, tr. Daniel C. Matt, 13th century; tr. 2016. Searched, every page. From the middle of Numbers to the end of Deuteronomy, with the Idra Zuta.
+- The Zohar, Pritzker Edition, vol. 12, tr. Nathan Wolski and Joel Hecker, 13th century; tr. 2017. Searched, every page. Halls, commandments, secrets of the letters and the Line of Measure.
+- Mr. Nikola Tesla on Alternating Current Motors, Nikola Tesla, Electrical World, 25 May 1887. Still to read.
+- Tesla Replies to Dr. Duncan, Nikola Tesla, Electrical Review, 12 June 1888. Still to read.
+- Phenomena of Alternating Currents of Very High Frequency, Nikola Tesla, Electrical World, 21 February 1891. Still to read.
+- Alternate Current Electrostatic Induction Apparatus, Nikola Tesla, Electrical Engineer, 6 May 1891. Still to read. In the book of 1894, free at Project Gutenberg. https://www.gutenberg.org/ebooks/39272
+- An Electrolytic Clock, Nikola Tesla, Electrical Engineer, 6 May 1891. Still to read.
+- Electric Discharge in Vacuum Tubes, Nikola Tesla, Electrical Engineer, 1 July 1891. Still to read. In the book of 1894, free at Project Gutenberg. https://www.gutenberg.org/ebooks/39272
+- Notes on a Unipolar Dynamo, Nikola Tesla, Electrical Engineer, 1 September 1891. Still to read. In the book of 1894, free at Project Gutenberg. https://www.gutenberg.org/ebooks/39272
+- 'Massage' with Currents of High Frequency, Nikola Tesla, Electrical Engineer, 23 December 1891. Still to read. In the book of 1894, free at Project Gutenberg. https://www.gutenberg.org/ebooks/39272
+- On the Dissipation of the Electrical Energy of the Hertz Resonator, Nikola Tesla, Electrical Engineer, 21 December 1892. Still to read.
+- The Physiological and Other Effects of High Frequency Currents, Nikola Tesla, Electrical Engineer, 1 February 1893. Still to read.
+- Tesla's Oscillator and Other Inventions, Nikola Tesla, Century Magazine, April 1895. Still to read.
+- Earth Electricity to Kill Monopoly, Nikola Tesla, The World, 8 March 1896. Still to read.
+- Tesla on Roentgen Rays, Nikola Tesla, Electrical Review, 11 March 1896. Still to read.
+- Tesla's Latest Results: Radiographs at More Than Forty Feet, Nikola Tesla, Electrical Review, 18 March 1896. Still to read.
+- Tesla on Reflected Roentgen Rays, Nikola Tesla, Electrical Review, 1 April 1896. Still to read.
+- Tesla on Roentgen Radiations, Nikola Tesla, Electrical Review, 8 April 1896. Still to read.
+- Tesla's Latest Roentgen Ray Investigations, Nikola Tesla, Electrical Review, 22 April 1896. Still to read.
+- Roentgen Rays or Streams, Nikola Tesla, Electrical Review, 12 August 1896. Still to read.
+- Mr. Tesla on Thermo-Electricity, Nikola Tesla, Electrical Engineer, 23 December 1896. Still to read.
+- On the Hurtful Actions of Lenard and Roentgen Tubes, Nikola Tesla, Electrical Review, 5 May 1897. Still to read.
+- On the Source of Roentgen Rays, Nikola Tesla, Electrical Review, 11 August 1897. Still to read.
+- Tesla's Latest Advance in Vacuum Tube Lighting, Nikola Tesla, Electrical Review, 5 January 1898. Still to read.
+- Electricity to Tame Wild Beasts, Nikola Tesla, New York Journal, 6 February 1898. Still to read.
+- Tesla Perfecting a War Engine, Nikola Tesla, St. Louis Republican, 1 May 1898. Still to read.
+- My New Submarine Destroyer, Nikola Tesla, New York Journal, 13 September 1898. Still to read.
+- High Frequency Oscillators for Electro-Therapeutic and Other Purposes, Nikola Tesla, Electrical Engineer, 17 November 1898. Still to read.
+- Plans to Dispense with Artillery of the Present Type, Nikola Tesla, The Sun, 21 November 1898. Still to read.
+- Tesla Describes His Efforts in Various Fields of Work, Nikola Tesla, Electrical Review, 30 November 1898. Still to read.
+- On Current Interrupters, Nikola Tesla, Electrical Review, 15 March 1899. Still to read.
+- Tesla's New Discovery, Nikola Tesla, The Sun, 30 January 1901. Still to read.
+- Talking with the Planets, Nikola Tesla, Collier's Weekly, 9 February 1901. Still to read. https://teslaresearch.jimdofree.com/articles-interviews/talking-with-the-planets-by-nikola-tesla-collier-s-weekly-february-19-1901/
+- Inventor Tesla's Plant Nearing Completion, Nikola Tesla, Brooklyn Eagle, 8 February 1902. Still to read.
+- Tesla Thinks Wind Power Should Be Used More Now, Nikola Tesla, Philadelphia North American, 18 May 1902. Still to read.
+- Electric Autos, Nikola Tesla, Manufacturers' Record, 29 December 1904. Still to read.
+- The Transmission of Electrical Energy Without Wires as a Means for Furthering Peace, Nikola Tesla, Electrical World and Engineer, 7 January 1905. Still to read.
+- Subway Dangers, Nikola Tesla, New York Sun, 16 June 1905. Still to read.
+- Flying Machine in Exploration, Nikola Tesla, The Journal, Columbus, 16 July 1905. Still to read.
+- Tesla on the Peary North Pole Expedition, Nikola Tesla, New York Sun, 22 July 1905. Still to read.
+- Signaling to Mars: A Problem of Electrical Engineering, Nikola Tesla, Harvard Illustrated Magazine, March 1907. Still to read.
+- Tuned Lightning, Nikola Tesla, English Mechanic and World of Science, 8 March 1907. Still to read.
+- Tesla's Wireless Torpedo, Nikola Tesla, New York Times, 19 March 1907. Still to read.
+- Sleep from Electricity, Nikola Tesla, New York Times, 17 October 1907. Still to read.
+- Possibilities of Wireless, Nikola Tesla, New York Times, 22 October 1907. Still to read.
+- Deadly Wave, Nikola Tesla, Detroit News Tribune, 29 December 1907. Still to read.
+- The Future of the Wireless Art, Nikola Tesla, Wireless Telegraphy and Telephony, 1908. Still to read.
+- Mr. Tesla's Vision, Nikola Tesla, New York Times, 21 April 1908. Still to read.
+- Electrical Control of the Weather, Nikola Tesla, St. Louis Republic, 15 November 1908. Still to read.
+- How to Signal to Mars, Nikola Tesla, New York Times, 23 May 1909. Still to read.
+- Nikola Tesla's New Wireless, Nikola Tesla, The Electrical Engineer, London, 24 December 1909. Still to read.
+- What Science May Achieve This Year, Nikola Tesla, New York World, 9 January 1910. Still to read.
+- Dr. Tesla Talks of Gas Turbines, Nikola Tesla, Motor World, 18 September 1911. Still to read.
+- Tesla's New Monarch of Machines, Nikola Tesla, New York Herald, 15 October 1911. Still to read.
+- Mr. Tesla on the Future, Nikola Tesla, Modern Electrics, May 1912. Still to read.
+- The Disturbing Influence of Solar Radiation on the Wireless Transmission of Energy, Nikola Tesla, Electrical Review and Western Electrician, 6 July 1912. Still to read. https://teslaresearch.jimdofree.com/articles-interviews/the-disturbing-influence-of-solar-radiation-on-the-wireless-transmission-of-energy-by-nikola-tesla-electrical-review-and-western-electrician-july-6-1912/
+- Nikola Tesla Discusses the Possible Ending of the War, Nikola Tesla, New York Sun, 20 December 1914. Still to read.
+- Some Personal Recollections, Nikola Tesla, Scientific American, 5 June 1915. Still to read. https://www.pbs.org/tesla/res/res_art01.html
+- The Wonder World to Be Created by Electricity, Nikola Tesla, Manufacturer's Record, 9 September 1915. Still to read. https://www.pbs.org/tesla/res/res_art03.html
+- Nikola Tesla Sees a Wireless Vision, Nikola Tesla, New York Times, 3 October 1915. Still to read.
+- Tesla's New Device Like Bolts of Thor, Nikola Tesla, New York Times, 8 December 1915. Still to read.
+- Wonders of the Future, Nikola Tesla, Collier's Weekly, 2 December 1916. Still to read.
+- Electric Drive for Battle Ships, Nikola Tesla, New York Herald, 25 February 1917. Still to read.
+- Presentation of the Edison Medal to Nikola Tesla, Nikola Tesla, AIEE, 18 May 1917. Still to read.
+- Tesla's Views on Electricity and the War, Nikola Tesla, Electrical Experimenter, August 1917. Still to read.
+- The Effect of Statics on Wireless Transmission, Nikola Tesla, Electrical Experimenter, January 1919. Still to read.
+- Famous Scientific Illusions, Nikola Tesla, Electrical Experimenter, February 1919. Still to read.
+- The Moon's Rotation, Nikola Tesla, Electrical Experimenter, April and June 1919. Still to read.
+- The True Wireless, Nikola Tesla, Electrical Experimenter, May 1919. Still to read. https://www.pbs.org/tesla/res/res_art06.html
+- Electrical Oscillators, Nikola Tesla, Electrical Experimenter, July 1919. Still to read.
+- Rain Can Be Controlled and Hydraulic Force Provided, Nikola Tesla, Syracuse Herald, 29 February 1920. Still to read.
+- Developments in Practice and Art of Telephotography, Nikola Tesla, Electrical Review, 11 December 1920. Still to read.
+- Interplanetary Communication, Nikola Tesla, Electrical World, 24 November 1921. Still to read.
+- When Woman Is Boss, Nikola Tesla, Collier's, 30 January 1926. Still to read.
+- World System of Wireless Transmission of Energy, Nikola Tesla, Telegraph and Telegraph Age, 16 October 1927. Still to read.
+- Nikola Tesla Tells of New Radio Theories, Nikola Tesla, New York Herald Tribune, 22 September 1929. Still to read.
+- Our Future Motive Power, Nikola Tesla, Everyday Science and Mechanics, December 1931. Still to read.
+- Tesla Cosmic Ray Motor May Transmit Power 'Round Earth, Nikola Tesla, Brooklyn Eagle, 10 July 1932. Still to read.
+- Pioneer Radio Engineer Gives Views on Power, Nikola Tesla, New York Herald Tribune, 11 September 1932. Still to read.
+- The Eternal Source of Energy of the Universe, Origin and Intensity of Cosmic Rays, Nikola Tesla, New York, 13 October 1932. Still to read.
+- Tesla 'Harnesses' Cosmic Energy, Nikola Tesla, Philadelphia Public Ledger, 2 November 1933. Still to read.
+- Breaking Up Tornadoes, Nikola Tesla, Everyday Science and Mechanics, December 1933. Still to read.
+- Electro-Static Generators, Nikola Tesla, Scientific American, March 1934. Still to read.
+- Tesla Invents Peace Ray, Nikola Tesla, New York Sun, 10 July 1934. Still to read.
+- Tesla on Power Development and Future Marvels, Nikola Tesla, New York World Telegram, 24 July 1934. Still to read.
+- A Machine to End War, Nikola Tesla, Liberty, February 1935. Still to read. https://www.pbs.org/tesla/res/res_art11.html
+- Tesla Predicts Ships Powered by Shore Beam, Nikola Tesla, New York Herald Tribune, 5 May 1935. Still to read.
+- The New Art of Projecting Concentrated Non-dispersive Energy Through Natural Media, Nikola Tesla, circa 16 May 1935. Still to read.
+- Colorado Springs Notes, 1899-1900, Nikola Tesla, Nikola Tesla Museum and Nolit, Belgrade, 1978. Still to read. Published by the museum that keeps his papers. To buy or borrow.
+- Lectures, Patents, Articles, Nikola Tesla, Nikola Tesla Museum, Belgrade, 1956. Still to read. Published by the museum that keeps his papers. To buy or borrow.
+- Notebook from the Edison Machine Works, Nikola Tesla, Nikola Tesla Museum, Belgrade, 2003. Still to read. Published by the museum that keeps his papers. To buy or borrow.
+- The Science of Psychic Healing, Yogi Ramacharaka, 1906. Read whole. Three kinds of healing by breath, thought and spirit. Its core is suggestion: the mind orders the cells.
+- Alchemical Studies (Collected Works 13), C. G. Jung, 1929-1954. Searched, every page. With the essay on Paracelsus. By Jung, not by Paracelsus.
+- Psychology and Alchemy (Collected Works 12), C. G. Jung, 1944. Searched, every page. Dreams and alchemical images side by side.
+- The Herbal Healer, J. Dilhan, 21st century. Read whole. A popular guide without sources for its claims. Read as a sign of its time, not as medical advice.
+- Cryptex: Divergent Science of the Ancient World, Tyler Engle, 2025. Searched, every page. Resonance, sound figures and temples. The full book behind the shorter Map of Consciousness.
+- The Hindu-Yogi Science of Breath, Yogi Ramacharaka, 1903. Read whole. Breathing in the rhythm of the heart, told to Western readers.
+- The Inventions, Researches and Writings of Nikola Tesla, Nikola Tesla, ed. T. C. Martin, 1894. Read in part. The great lectures of 1891, 1892 and 1893 were read whole. The chapters on motors and the later parts are still to read. https://www.gutenberg.org/ebooks/39272
+- On the Creation of the World (De opificio mundi), Philo of Alexandria, tr. C. D. Yonge, 1st century. Read whole. All 172 sections. Genesis read with Plato and with number. https://cts.perseids.org/read/greekLit/tlg0018/tlg001/1st1K-eng1/1-20
+- Gospel of Thomas (Italian translation), anonymous, 2nd century. Read whole. All 114 sayings. The page beside it adds free modern retellings, which are not part of the ancient text. http://usderviese.it/varie/bibbia/05_07.htm
+- Il ritorno dello gnosticismo, not named in the opening pages, PDF of 2015. Read in part. From a lecture in Turin, 386 pages. It places Qumran in Egypt. Qumran lies by the Dead Sea, so check its facts elsewhere.
+- The Planetary System (video channel), The Planetary System, read 2026. Still to read. Takes the solar system as a model for thought and cooperation. Only its description has been read. https://www.youtube.com/@theplanetarysystem
+- Elements, Book I, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html
+- Elements, subject index (Books I-XIII), Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/subjindex.html
+- Elements, Book XIII, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookXIII/bookXIII.html
+- Timaeus 53-56, tr. R. G. Bury (1929), Plato, c. 360 BCE. Cited in the almanac. https://cts.perseids.org/read/greekLit/tlg0059/tlg031/perseus-eng2/53-56
+- Timaeus, tr. B. Jowett (excerpts), Plato, c. 360 BCE. Cited in the almanac. https://hti.osu.edu/sites/default/files/platotimaeus.pdf
+- A Slip of the Tongue in Greeting, tr. Fowler & Fowler (1905), Lucian of Samosata, 2nd century CE. Cited in the almanac. https://cts.perseids.org/read/greekLit/tlg0062/tlg058/perseus-eng4/1-19
+- Philosophies for Sale 4, tr. A. M. Harmon (1915), Lucian of Samosata, 2nd century CE. Cited in the almanac. https://cts.perseids.org/read/greekLit/tlg0062/tlg024/perseus-eng2/4-6
+- The Theology of Arithmetic, Excursus B, Joel Kalvesmaki, 2013. Cited in the almanac. https://www-current.chs.harvard.edu/?p=228922
+- A Generalization of the Golden Section, Fibonacci Quarterly 20, D. H. Fowler, 1982. Cited in the almanac. https://www.mathstat.dal.ca/FQ/Scanned/20-2/fowler.pdf
+- Paper on the term 'golden section', Schoot, undated here. Cited in the almanac. https://www.scribd.com/document/695308551/44-SCHOOT
+- The Golden ratio, MacTutor, University of St Andrews, web article. Cited in the almanac. https://mathshistory.st-andrews.ac.uk/HistTopics/Golden_ratio/
+- A discussion of a geometric shape ... mandorla or vesica piscis (working paper), Amelia Carolina Sparavigna, 2020. Cited in the almanac. https://zenodo.org/record/4298852
+- Overlapping circles grid, Wikipedia (via Wikiwand), web article. Cited in the almanac. https://www.wikiwand.com/en/Overlapping_circles_grid
+- Flower of Life, Wolfram MathWorld, web article. Cited in the almanac. https://mathworld.wolfram.com/FlowerofLife.html
+- Esotericism Emergent, Marco Pasi, 2016. Cited in the almanac. https://core.ac.uk/download/489754184.pdf
+- Here, There & Everywhere, Wouter J. Hanegraaff, 2025. Cited in the almanac. https://pure.uva.nl/ws/files/274199478/Here_There_Everywhere.pdf
+- Republic, book X (the myth of Er), tr. B. Jowett, Plato, c. 375 BCE. Cited in the almanac. https://www.ellopos.net/elpenor/greek-texts/ancient-greece/plato/plato-politeia-5.asp?pg=65
+- On the Heavens II.9, tr. J. L. Stocks (1922), Aristotle, c. 350 BCE. Cited in the almanac. https://sacred-texts.com/cla/ari/oth/oth21.htm
+- The Dream of Scipio, tr. W. D. Pearman (1883), Cicero, 51 BCE. Cited in the almanac. https://tertullian.org/fathers/cicero_dream_of_scipio_02_trans.htm
+- Margarita philosophica (1503), Source Library edition, Gregor Reisch, 1503. Cited in the almanac. https://sourcelibrary.org/q/BgOejn8KUh44nKp2Txe
+- Harmonies of the World, book V, tr. C. G. Wallis (1939), Johannes Kepler, 1619. Cited in the almanac. https://sacred-texts.com/astro/how/how09.htm
+- Pythagorean Harmony of the Universe, in Dictionary of the History of Ideas, vol. 4, James Haar, 1973. Cited in the almanac. https://faculty.umb.edu/gary_zabel/Courses/Phil%20281b/Philosophy%20of%20Magic/Arcana/Renaissance/dhi.htm
+- Natural History, book II, in Godwin, The Harmony of the Spheres (Google Books preview), Pliny the Elder, before 79 CE. Cited in the almanac. https://books.google.it/books?id=K18oDwAAQBAJ
+- Handbook of Harmonics, in Godwin, The Harmony of the Spheres (Google Books preview), Nicomachus of Gerasa, c. 50–150 CE. Cited in the almanac. https://books.google.it/books?id=K18oDwAAQBAJ
+- Mathematics Useful for Understanding Plato, in Godwin, The Harmony of the Spheres (Google Books preview), Theon of Smyrna, fl. 115–140 CE. Cited in the almanac. https://books.google.it/books?id=K18oDwAAQBAJ
+- The Harmony of the Spheres, editor's introductions (Google Books preview), Joscelyn Godwin, 1993. Cited in the almanac. https://books.google.it/books?id=K18oDwAAQBAJ
+- The Birth of Number Theory from the Arithmetization of Pythagorean Music, arXiv 2608.22572, 2026. Cited in the almanac. https://arxiv.org/pdf/2608.22572
+- A History of Greek Mathematics, vol. 2, Thomas Heath, 1921. Cited in the almanac. https://goobi.tib.eu/viewer/!fulltext/1004724942/259
+- De institutione musica, ed. and tr. Jurij Snoj (Latin and Slovene), Boethius, early 6th century. Cited in the almanac. https://doi.org/10.3986/9789612546595
+- The Harmony of All Things: Music, Soul, and Cosmos in the Writings of John Scottus Eriugena, John MacInnis, 2014. Cited in the almanac. https://digitalcollections.dordt.edu/faculty_work/70
+- Guide for the Perplexed, tr. M. Friedländer, Moses Maimonides, c. 1190. Cited in the almanac. https://ccel.org/ccel/maimonides/guide.vi.ix.html
+- Newton y las 'Flautas de Pan' (Spanish version of the 1966 article), J. E. McGuire and P. M. Rattansi, 1966, Spanish 2007. Cited in the almanac. https://www.redalyc.org/pdf/3798/379837159006.pdf
+- Relationship of music and cosmos in the thought of the Ikhwan es-Safa, Yalçın Çetinkaya, 2020. Cited in the almanac. https://dergipark.org.tr/en/pub/rastmd/article/813599
+- Western Culture and Counterculture, course outline, University of Amsterdam, Wouter J. Hanegraaff, 2017-2018. Cited in the almanac. https://westernculturecounterculture.blogspot.nl
+- An abstract drawing from the 73,000-year-old levels at Blombos Cave, South Africa, Nature 562, 115-118 (abstract at PubMed), 2018. Cited in the almanac. https://pubmed.ncbi.nlm.nih.gov/30209394/
+- Göbekli Tepe, UNESCO World Heritage Centre, listed 2018. Cited in the almanac. https://whc.unesco.org/en/list/1572/
+- A pyramid text, University College London, read 2026. Cited in the almanac. https://www.ucl.ac.uk/engage/pyramid-text
+- Cuneiform Scholarship and Wisdom (section of an online book), Cambridge University Press, read 2026. Cited in the almanac. https://www.cambridge.org/core/product/C48D6E70188ED938863F479B692D465B/core-reader
+- Neoplatonism, Stanford Encyclopedia of Philosophy, read 2026. Cited in the almanac. https://plato.stanford.edu/entries/neoplatonism/
+- The provenance controversy (introduction on the Nag Hammadi codices), Cambridge University Press, read 2026. Cited in the almanac. https://www.cambridge.org/core/product/333084781B98EFDB225C0C6EC60D1F84/core-reader
+- Cabala, Encyclopedia.com, read 2026. Cited in the almanac. https://www.encyclopedia.com/philosophy-and-religion/judaism/judaism/cabala
+- Marsilio Ficino's portrait of Hermes Trismegistus and its afterlife (abstract), Sapienza University of Rome, read 2026. Cited in the almanac. https://research.uniroma1.it/keywords/hermeticism
+- Paracelsus, Encyclopedia.com, read 2026. Cited in the almanac. https://www.encyclopedia.com/people/science-and-technology/chemistry-biographies/paracelsus
+- Giordano Bruno, Stanford Encyclopedia of Philosophy, read 2026. Cited in the almanac. https://plato.stanford.edu/entries/bruno/
+- Thomas Traherne and Hermes Trismegistus, Carol L. Marks, online 2018. Cited in the almanac. https://cambridge.org/core/journals/renaissance-news/article/thomas-traherne-and-hermes-trismegistus/C4EE6E8C71E09A3610E1DBD2231011E4
+- The Realm of Ends as a Community of Spirits: Kant and Swedenborg, Lucas Thorpe, read 2026. Cited in the almanac. https://philarchive.org/archive/THOTRO-12
+- Report of the Royal Commission to Investigate Animal Magnetism, Benjamin Franklin Papers, US National Archives, 1784. Cited in the almanac. https://founders.archives.gov/documents/Franklin/01-42-02-0304
+- Psychical Research before 1882, Psi Encyclopedia, Society for Psychical Research, read 2026. Cited in the almanac. https://psi-encyclopedia.spr.ac.uk/articles/psychical-research-before-1882/
+- The Hermetic Order of the Golden Dawn, 1888-1901, Dennis Denisoff, read 2026. Cited in the almanac. https://branchcollective.org/?p=1987
+- Kandinsky and Abstraction: The Role of the Hidden Image, Artforum, read 2026. Cited in the almanac. https://www.artforum.com/features/kandinsky-and-abstraction-the-role-of-the-hidden-image-210005/
+- Symposium on Jung's Red Book, Library of Congress, 2010. Cited in the almanac. https://www.loc.gov/item/prn-10-094/symposium-on-jungs-red-book/2010-04-27/
+- Borobudur Temple Compounds, UNESCO World Heritage Centre, listed 1991. Cited in the almanac. https://whc.unesco.org/en/list/592/
+- Chartres Cathedral, UNESCO World Heritage Centre, listed 1979. Cited in the almanac. https://whc.unesco.org/en/list/81/
+- Ifa divination system, UNESCO Intangible Cultural Heritage, listed 2008. Cited in the almanac. https://ich.unesco.org/en/RL/ifa-divination-system-00146
+- Popol Vuh, UNC Libraries, read 2026. Cited in the almanac. https://exhibits.lib.unc.edu/exhibits/show/maya/sacred-texts/popol-vuh
+- Is the Fuxi liushisi gua fangwei diagram attributed to Shao Yong binary?, Marie-Julie Maitre, 2025. Cited in the almanac. https://www.cambridge.org/core/journals/science-in-context/article/abs/is-the-fuxi-liushisi-gua-fangwei-diagram-attributed-to-shao-yong-binary-clarifying-a-consequence-of-its-analogy-with-the-binary-arithmetic-of-leibniz/9BA1DB9CFF13D5BEADCAF8FF954108AC
+- Swami Vivekananda and His 1893 Speech, Art Institute of Chicago, read 2026. Cited in the almanac. https://www.artic.edu/swami-vivekananda-and-his-1893-speech
+- Polynesian Navigation & Settlement of the Pacific, Kim Martins, World History Encyclopedia, read 2026. Cited in the almanac. https://www.worldhistory.org/article/1586/polynesian-navigation--settlement-of-the-pacific/
+- Nautilus Spirals and the Meta-Golden Ratio Chi, Nexus Network Journal, Christopher Bartlett, 2018. Cited in the almanac. https://link.springer.com/article/10.1007/s00004-018-0419-3
+- Spirals and the Golden Section, part 4, Nexus Network Journal, John Sharp, 2002. Cited in the almanac. https://emis.muni.cz/journals/NNJ/Sharp_v4n1-pt04.html
+- Vortex Based Mathematics, Rodin Aerodynamics, read 2026. Cited in the almanac. https://vortexbasedmathematics.sourceforge.net/app
+- The Rodin Number Map and Rodin Coil, Marko Rodin, read 2026. Cited in the almanac. https://www.academia.edu/130226587
+- Vortex-Based Mathematics is Modular Arithmetic, Paper on Academia.edu, author still to be noted, read 2026. Cited in the almanac. https://www.academia.edu/41037578/Vortex_Based_Mathematics_is_Modular_Arithmetic
+- Review of a claim about Solfeggio frequencies, Ian Le Guillou, Science Feedback, 30 September 2022. Cited in the almanac. https://science.feedback.org/review/no-evidence-support-claim-solfeggio-frequencies-remove-toxins-from-body/
+- The Mysterious Solfeggio Tones, Brendan Murphy, read 2026. Cited in the almanac. https://officialbrendanmurphy.substack.com/p/the-mysterious-solfeggio-tones
+- Solfeggio frequencies, Meer, read 2026. Cited in the almanac. https://meer.com/en/75006-solfeggio-frequencies
+- The Cosmic Octave Tuning Forks, Hans Cousto, 2009. Cited in the almanac. https://jini-site.s3.us-west-2.amazonaws.com/The_CoOc_Tuning.pdf
+- The Cosmic Octave: Planets and their spiritual qualities, Gongs Unlimited, read 2026. Cited in the almanac. https://gongs-unlimited.com/blogs/unlimited-blog/the-cosmic-octave-planets-and-their-spiritual-qualities-part-4
+- Dynamic Response of Standing and Seated Persons to Whole-Body Vibration, thesis, Southampton, Yasunao Matsumoto, 1999. Cited in the almanac. https://eprints.soton.ac.uk/164393/1/PhDthesis_ym_1999_unprotected1.pdf
+- Triggering or inducing resonance in a cardiovascular system, US Patent 10632040, 2020. Cited in the almanac. https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/10632040
+- The cosmic microwave background and inflation, European Space Agency, 2013. Cited in the almanac. https://www.esa.int/Science_Exploration/Space_Science/Planck/The_cosmic_microwave_background_and_inflation
+- Sounds of the Ancient Universe, NASA Jet Propulsion Laboratory, read 2026. Cited in the almanac. https://www.jpl.nasa.gov/images/sounds-of-the-ancient-universe
+- Book XII, About the Common Mind, tr. G. R. S. Mead (1906), Corpus Hermeticum, 2nd-3rd century CE. Cited in the almanac. https://archive.sacred-texts.com/chr/herm/hermes12.htm
+- Book VIII, That No One of Existing Things Doth Perish, tr. G. R. S. Mead (1906), Corpus Hermeticum, 2nd-3rd century CE. Cited in the almanac. https://archive.sacred-texts.com/chr/herm/hermes8.htm
+- Alchemy, the Four Elements, and the Tria Prima, Cabinet, University of Oxford, read 2026. Cited in the almanac. https://www.cabinet.ox.ac.uk/node/3388
+- The Chymistry of Isaac Newton: Chymical Products, Indiana University, read 2026. Cited in the almanac. https://webapp1.dlib.indiana.edu/newton/reference/chemProd.do
+- On the Six-Cornered Snowflake, Philip Ball, Nature 480, 2011. Cited in the almanac. https://doi.org/10.1038/480455a
+- Johannes Kepler: the first scientific crystallographer, International Union of Crystallography, read 2026. Cited in the almanac. https://www.iucr.org/news/newsletter/volume-32/number-1/johannes-kepler-the-first-scientific-crystallographer
+- The Problem of Increasing Human Energy, Century Magazine, Nikola Tesla, June 1900. Cited in the almanac. https://teslaresearch.jimdofree.com/articles-interviews/the-problem-of-increasing-human-energy-with-special-reference-to-the-harnessing-of-the-sun-s-energy-by-nikola-tesla-century-illustrated-magazine-june-1900/
+- US Patent 787,412: Art of Transmitting Electrical Energy Through the Natural Mediums, Nikola Tesla, filed 1900, granted 1905. Cited in the almanac. https://patents.google.com/patent/US787412A/en
+- My Inventions, Electrical Experimenter, Nikola Tesla, 1919. Cited in the almanac. https://ubnt.ni.ac.rs/legacy/images/pdf/Tesla/pdf/1_Autobiografije/1_1_Autobiografije/1919_My_Inventions.pdf
+- Examples of the Zeroth Theorem of the History of Physics, J. D. Jackson, 2007. Cited in the almanac. https://arxiv.org/abs/0708.4249
+- Entry on 'energy, frequency and vibration', LibQuotes, read 2026. Cited in the almanac. https://libquotes.com/anonymous/quote/lbr3a3i
+- The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, Anonymous (Johann Valentin Andreae), 1616. Cited in the almanac.
+- The Transmission of Electrical Energy Without Wires, Nikola Tesla, March 1904. Cited in the almanac. https://teslaresearch.jimdofree.com/articles-interviews/the-transmission-of-electrical-energy-without-wires-by-nikola-tesla-electrical-world-and-engineer-march-5-1904/
+- How Cosmic Forces Shape Our Destinies, Nikola Tesla, February 1915. Cited in the almanac. https://www.pbs.org/tesla/res/res_art10.html
+- Prepared Statement, Nikola Tesla, July 1937. Cited in the almanac. https://teslaresearch.jimdofree.com/articles-interviews/prepared-statement-by-nikola-tesla-july-10-1937/
+- This Month in Physics History: the first experiments that inspired Chladni figures, American Physical Society, 2017. Cited in the almanac. https://www.aps.org/apsnews/2017/07/first-experiments-chladni-figures
+- Ernst Chladni: physicist, musician and musical instrument maker, Whipple Museum, Cambridge, read 2026. Cited in the almanac. https://www.whipplemuseum.cam.ac.uk/explore-whipple-collections/acoustics/ernst-chladni-physicist-musician-and-musical-instrument-maker
+- Transducers, topic page, IEEE, read 2026. Cited in the almanac. https://technav.ieee.org/topic/transducers/
+- Neuroscience, 2nd ed.: Hair cells and the mechanoelectrical transduction of sound waves, D. Purves and others, 2001. Cited in the almanac. https://www.ncbi.nlm.nih.gov/books/NBK10867
+- Review of Progress in Acoustic Levitation, M. A. B. Andrade, N. Perez and J. C. Adamowski, 2017. Cited in the almanac. https://repositorio.usp.br/bitstreams/f6cc95eb-3381-4d2b-b9e3-53a4c6fc88b1
+- Tacoma Bridge Failure: a Physical Model, D. Green and W. G. Unruh, 2004. Cited in the almanac. https://arxiv.org/abs/physics/0408101
+- Organon of Medicine, 5th ed., Samuel Hahnemann, tr. R. E. Dudgeon, 1833; tr. 1916 ed.. Cited in the almanac. https://collections.nlm.nih.gov/ocr/nlm:nlmuid-34030950R-bk
+- Commentaries on the Organon: The Problem of Potentiation, PMC archive, older journal. Cited in the almanac. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9726070/
+- Homeopathy for preventing and treating health conditions: evidence evaluation, HTAnalysts for NHMRC, Australia, August 2024. Cited in the almanac. https://www.health.gov.au/sites/default/files/2025-03/natural-therapies-review-2024-homeopathy-evidence-evaluation.pdf
+- Physicochemical investigations of homeopathic preparations: a systematic review, S. D. Klein and others, 2018. Cited in the almanac. https://core.ac.uk/download/227727722.pdf
+- Transduction of DNA information through water and electromagnetic waves, L. Montagnier and others, 2015. Cited in the almanac. https://arxiv.org/abs/1501.01620
+- The memory of water, Philip Ball, Nature, 2004. Cited in the almanac. https://www.nature.com/news/2004/041004/full/news041004-19.html
+- Acoustic levitation of stones, Bruce Cathie, after Henry Kjellson, 20th century. Cited in the almanac. https://nexusilluminati.blogspot.com/2014/06/acoustic-levitation-of-stones.html
+- Notes on Kjellson, Jarl and Linauer, with Clas Svahn's enquiry, UFO Archives, 2013. Cited in the almanac. https://ufoarchives.blogspot.com/2013/07/
+- Keely and His Discoveries: Aerial Navigation, Clara Bloomfield-Moore, 1893. Cited in the almanac. https://www.gutenberg.org/ebooks/56332
+- The Etheric Force Machine, National Endowment for the Humanities, 2010. Cited in the almanac. https://www.neh.gov/humanities/2010/mayjune/curio/the-etheric-force-machine
+- Force on an Asymmetric Capacitor, T. B. Bahder and C. Fazi, US Army Research Laboratory, 2003. Cited in the almanac. https://www.govinfo.gov/content/pkg/GOVPUB-D101-PURL-LPS125022/pdf/GOVPUB-D101-PURL-LPS125022.pdf
+- High-accuracy thrust measurements of the EMDrive, M. Tajmar, O. Neunzig and M. Weikert, 2022. Cited in the almanac. https://d-nb.info/1244138614/34
+- Consolidated Annual Report on Unidentified Anomalous Phenomena, FY 2024, US Department of Defense, AARO, 2024. Cited in the almanac. https://odni.gov/files/ODNI/documents/assessments/DOD-AARO-Consolidated-Annual-Report-on-UAP-Nov2024.pdf
+- Vangelo secondo Tommaso, perché viene tenuto all'oscuro ai fedeli?, Usdervièse, undated web page. Cited in the almanac. http://usderviese.it/varie/bibbia/05_06.htm
+- The Earliest Scriptures: Logia Jesou (Gospel of Thomas), Smithsonian, National Museum of Asian Art, exhibition page. Cited in the almanac. https://asia-archive.si.edu/exhibition/logia-jesou-thomas
+- Of flying frogs and levitrons, European Journal of Physics 18, M. V. Berry and A. K. Geim, 1997. Cited in the almanac. https://obelix.physik.uni-bielefeld.de/~schnack/Herbstakademie/CD-2008/frog-ejp.pdf
+- Is Magnetic Levitation Possible?, Philip Gibbs and Andre Geim, 1997. Cited in the almanac. https://math.ucr.edu/home/baez/physics/General/Levitation/levitation.html
+- No levity when we levitate our frog, Michael Berry, Times Higher Education, 13 October 2000. Cited in the almanac. https://www.timeshighereducation.com/node/28832
+- Optical Levitation by Radiation Pressure, Applied Physics Letters 19, A. Ashkin and J. M. Dziedzic, 15 October 1971. Cited in the almanac. https://doi.org/10.1063/1.1653919
+- Meissner Effect, Harvard Natural Sciences Lecture Demonstrations, read 2026. Cited in the almanac. https://sciencedemonstrations.fas.harvard.edu/presentations/meissner-effect
+- The Library, book III, Apollodorus, tr. J. G. Frazer, 1st or 2nd century; tr. 1921. Cited in the almanac. https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.5.5-3.5.8/xml
+- Description of Greece, book IX, Pausanias, tr. Jones and Ormerod, 2nd century; tr. 1918–35. Cited in the almanac. https://cts.perseids.org/read/greekLit/tlg0525/tlg001/perseus-eng2/9.5.5-9.5.8
+- Following Up on the Westford Knight and Levitating Pyramid Stones, Jason Colavito, blog post. Cited in the almanac. https://www.jasoncolavito.com/blog/following-up-on-the-westford-knight-and-levitating-pyramid-stones
+- Yoga-sutras, book III, Patanjali, with Vyasa and Vachaspati Mishra, tr. Rama Prasada, commentary of the 7th century; tr. 1924. Cited in the almanac. https://www.wisdomlib.org/hinduism/book/yoga-sutras-with-commentaries/d/doc1216748.html
+- Religious Levitation, Psi Encyclopedia, Society for Psychical Research, read 2026. Cited in the almanac. https://psi-encyclopedia.spr.ac.uk/articles/religious-levitation/
+- They Flew: A History of the Impossible, excerpt, Carlos Eire, 2023. Cited in the almanac. https://yalebooks.yale.edu/?p=105729
+- Updating the theoretical analysis of the weak gravitational shielding experiment, G. Modanese, 1996. Cited in the almanac. https://arxiv.org/pdf/supr-con/9601001
+- Interaction between macroscopic quantum systems and gravity, arXiv 2206.07574, 2022. Cited in the almanac. https://arxiv.org/pdf/2206.07574
+- Coral Castle, episode 149, Brian Dunning, Skeptoid, podcast. Cited in the almanac. https://skeptoid.com/episodes/149
+- Mystery of the Coral Castle Explained, Live Science, 2013. Cited in the almanac. https://www.livescience.com/41075-coral-castle.html

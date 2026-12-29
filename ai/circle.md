@@ -1,0 +1,36 @@
+# Circle
+
+One line, every point equally far from a centre.
+
+Also called: cercle, circulus, ring, round. Numbers: 1.
+
+## The word
+
+- *sker-, Proto-Indo-European: to turn, bend (root suggested with 'perhaps'), reconstructed
+- κίρκος (kirkos), Greek: circle, ring
+- circus, Latin: ring
+- circulus, Latin: small ring; circular figure
+- cercle, Old French: circle, ring, hoop
+- circle, English: from c. 1300
+
+Whether Latin circus comes from Greek kirkos or is only related to it is left open by the source. Old English used other words: trendel and hring. Source: Online Etymology Dictionary, circle.
+
+## What the sources say
+
+- A circle is a plane figure bounded by one line, with all straight lines from one inner point to that line equal. [Single witness] For: Euclid, Elements, Book I, Def. 15.
+- Two circles, each centred on the end of the other's radius, give the equilateral triangle. [Single witness] For: Euclid, Elements, Book I, Prop. 1.
+
+## History
+
+- c. 300 BCE: Euclid defines the circle by its equal distances from one point. (Euclid, Elements, Book I)
+- 12th century: Old French cercle: circle, ring, hoop. (Online Etymology Dictionary, circle)
+- c. 1300: The word enters English as a geometric term. (Online Etymology Dictionary, circle)
+- 1640s: A 'circle' of people: the word turns social. (Online Etymology Dictionary, circle)
+
+## Connected to
+
+- [Equilateral triangle](triangle.md): Two circles, each centred on the end of the other's radius, give the equilateral triangle.
+- [Vesica piscis](vesica-piscis.md): Two circles, each centred on the end of the other's radius, give the equilateral triangle.
+- [Cymatics](cymatics.md): The shape of the plate decides which figures can appear. The tone only picks one of them.
+- [Flower of life](flower-of-life.md): The pattern is built from circles whose radius equals the distance between their centres.
+- [Music of the spheres](music-of-the-spheres.md): On each of eight circles a Siren sings one note, and the eight make one harmony.

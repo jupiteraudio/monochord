@@ -1,0 +1,29 @@
+# Pentagram
+
+The five-lined star the Pythagoreans called Health.
+
+Also called: pentacle, five-pointed star, health, hygieia. Numbers: 5.
+
+## The word
+
+- πεντάγραμμος (pentagrammos), Greek: five-lined
+- πεντάγραμμον (pentagrammon), Greek: the figure
+- pentagram, English
+
+The gloss 'five-lined' is given by the source for the variant pentegrammos. Source: Wiktionary, pentagram.
+
+## What the sources say
+
+- The Pythagoreans used the pentagram as a password among themselves and called it Health. [Single witness] For: Lucian of Samosata, A Slip of the Tongue in Greeting, tr. Fowler & Fowler (1905), 5.
+- The crossing diagonals of a regular pentagon, which draw the pentagram, cut each other in extreme and mean ratio. [Single witness] For: Euclid, Elements, Book XIII, Prop. 8.
+
+## History
+
+- c. 300 BCE: Euclid shows the ratio hidden in the pentagon's diagonals. (Euclid, Elements, Book XIII)
+- 2nd century CE: Lucian reports it as a Pythagorean password. (Lucian of Samosata, A Slip of the Tongue in Greeting, tr. Fowler & Fowler (1905))
+
+## Connected to
+
+- [Crystals](crystals.md): No crystal can have fivefold symmetry.
+- [Golden ratio](golden-ratio.md): The pentagon's diagonals cut each other in this ratio.
+- [Western esotericism](western-esotericism.md): Lucian, who reports the pentagram as a Pythagorean password, is also the first author known to use the word 'esoteric'.

@@ -1,0 +1,34 @@
+# Alchemy
+
+The art of changing matter, and with it the one who works on it.
+
+Also called: philosopher's stone, transmutation, sulphur, mercury, salt, chymistry, tria prima. Numbers: 3, 4, 7.
+
+## The word
+
+No etymology read yet.
+
+## What the sources say
+
+- All things consist of three principles: sulphur burns, mercury flows, salt remains. [Single witness] For: Cabinet, University of Oxford, Alchemy, the Four Elements, and the Tria Prima, on Paracelsus.
+- The same three make up the human being. Salt is the body. [Single witness] For: Cabinet, University of Oxford, Alchemy, the Four Elements, and the Tria Prima.
+- The Work has four colours: black, white, yellow, red. [Single witness] For: Wikipedia, Alchemy.
+- Alchemy and chemistry were one field until the 18th century. [Several witnesses] For: Wikipedia, Alchemy; Indiana University, The Chymistry of Isaac Newton: Chymical Products, uses the word chymistry for both.
+- The Work told as a wedding: king and queen die, are dissolved, become an egg, a bird and ash, and wake again. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, days 4 to 6.
+- The bird that hatches is black, then white, then of many colours. The stages of the Work are its feathers. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 6, p. 72.
+- Making gold is part of the art, but not the best or most needed part. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 6, p. 77.
+
+## History
+
+- c. 300: Zosimos of Panopolis writes in Egypt, the first alchemist we know as a person. (Wikipedia, Alchemy)
+- 317: Ge Hong writes on alchemy and medicine in China. (Wikipedia, Alchemy)
+- c. 1530: Paracelsus adds salt to the older pair of sulphur and mercury. (Cabinet, University of Oxford, Alchemy, the Four Elements, and the Tria Prima)
+- from about 1720: Alchemy and chemistry are now kept apart. (Wikipedia, Alchemy)
+
+## Connected to
+
+- [Equilateral triangle](triangle.md): All things consist of three principles: sulphur burns, mercury flows, salt remains.
+- [As above, so below](macrocosm-and-microcosm.md): The same three make up the human being. Salt is the body.
+- [Crystals](crystals.md): The same three make up the human being. Salt is the body.
+- [Gematria](gematria.md): A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55.
+- [Platonic solids](platonic-solids.md): In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe.

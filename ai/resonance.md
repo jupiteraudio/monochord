@@ -1,0 +1,36 @@
+# Resonance
+
+A small push at the right moment makes a body answer.
+
+Also called: sympathetic vibration, natural frequency, tuning.
+
+## The word
+
+Etymology still to be read.
+
+## What the sources say
+
+- Every body has a rhythm of its own and answers most to that one. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVIII, the lecture of 1893, on electrical resonance.
+- A glass can be burst by singing its note. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVIII, the lecture of 1893.
+- Losses always hold resonance back. It cannot grow without end. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVIII, the lecture of 1893.
+- Soldiers break step on a bridge, so that their rhythm does not bring it down. [Single witness] For: Yogi Ramacharaka, The Hindu-Yogi Science of Breath, ch. XIII, p. 47.
+- The Tacoma Narrows bridge fell through resonance. [No source found] Against: D. Green and W. G. Unruh, Tacoma Bridge Failure: a Physical Model, the wind had no matching rhythm: the movement of the bridge fed itself.
+- The heartbeat is the measure for breathing: six beats in, three held, six out, three empty. [Single witness] For: Yogi Ramacharaka, The Hindu-Yogi Science of Breath, ch. XIII, p. 48.
+- In a tuned cavity sound grows strong enough to hold a small object in the air. [Single witness] For: M. A. B. Andrade, N. Perez and J. C. Adamowski, Review of Progress in Acoustic Levitation.
+- Many light taps keep a bell sounding with less energy than a few heavy blows. Light should be made the same way. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVII, the London lecture of 1892, on lamps.
+
+## History
+
+- 1893: Tesla calls resonance a leading part of all nature, and warns that a pure one cannot exist. (Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla)
+- 7 November 1940: The Tacoma Narrows bridge twists itself apart in a steady wind. (D. Green and W. G. Unruh, Tacoma Bridge Failure: a Physical Model)
+
+## Connected to
+
+- [Cymatics](cymatics.md): Sand on a sounding plate moves to the lines that stay still.
+- [Flying saucers](flying-saucers.md): A closed cavity in resonance can push itself forward.
+- [Gospel of Thomas](gospel-of-thomas.md): The sign of the Father in you is movement and rest.
+- [Homeopathy](homeopathy.md): Water keeps an imprint of what was in it.
+- [Floating bodies](levitation.md): Strong sound pushes. In a standing wave it holds small things at the quiet points.
+- [Nikola Tesla](tesla.md): Every body has a rhythm of its own and answers most to that one.
+- [As above, so below](macrocosm-and-microcosm.md): The heartbeat is the measure for breathing: six beats in, three held, six out, three empty.
+- [Transduction](transduction.md): In a tuned cavity sound grows strong enough to hold a small object in the air.

@@ -1,0 +1,54 @@
+# Frequencies
+
+- Age of the universe, 2.2978e-18 Hz: One swing since the beginning, 13.8 billion years ago. (Wikipedia, Orders of magnitude (frequency))
+- The Galaxy turns, 1.378e-16 Hz: Our Sun goes round once in about 230 million years. (Wikipedia, Orders of magnitude (frequency))
+- Mars, 1.685e-8 Hz: One orbit of the Sun. (Gongs Unlimited, The Cosmic Octave: Planets and their spiritual qualities)
+- Year, 3.168877e-8 Hz: One orbit of the Earth. (Gongs Unlimited, The Cosmic Octave: Planets and their spiritual qualities)
+- Venus, 5.151e-8 Hz: One orbit of the Sun. (Gongs Unlimited, The Cosmic Octave: Planets and their spiritual qualities)
+- Mercury, 1.3157e-7 Hz: One orbit of the Sun. (Gongs Unlimited, The Cosmic Octave: Planets and their spiritual qualities)
+- Moon, 3.9193e-7 Hz: From new moon to new moon. (Gongs Unlimited, The Cosmic Octave: Planets and their spiritual qualities)
+- Day, 0.00001157407 Hz: One turn of the Earth. (Gongs Unlimited, The Cosmic Octave: Planets and their spiritual qualities)
+- Inner day, 0.000011486331265793706 Hz: Left to itself, the human clock runs about 24 hours and 11 minutes. (Wikipedia, Circadian rhythm)
+- Breath and heart together, 0.1 Hz: Slow breathing near this pace makes the heart rhythm swing most widely. (US Patent 10632040, Triggering or inducing resonance in a cardiovascular system)
+- Heart at rest, 1 to 1.66 Hz: 60 to 100 beats a minute. (Wikipedia, Orders of magnitude (frequency))
+- Delta, 1 to 4 Hz: Brain rhythm of deep sleep. (Wikipedia, Neural oscillation)
+- Theta, 4 to 8 Hz: Between waking and sleep. (Wikipedia, Neural oscillation)
+- Alpha, 8 to 12 Hz: Awake and relaxed, eyes closed. (Wikipedia, Neural oscillation)
+- Beta, 13 to 30 Hz: Drops when we make a movement. (Wikipedia, Neural oscillation)
+- Body frame, 4 to 6 Hz: A standing person shaken up and down sways most here. (Yasunao Matsumoto, Dynamic Response of Standing and Seated Persons to Whole-Body Vibration, thesis, Southampton)
+- Schumann resonance, 7.83 Hz: Lightning makes the space between Earth and upper air ring. An electromagnetic wave, not a sound. (Wikipedia, Schumann resonances)
+- Tesla's slowest wave, 6 Hz: The lowest rate he gives for making the whole Earth ring, in a patent filed in 1900. (Nikola Tesla, US Patent 787,412: Art of Transmitting Electrical Energy Through the Natural Mediums)
+- Gamma, 30 to 150 Hz: Often rises when the mind works on an object. (Wikipedia, Neural oscillation)
+- Hearing, 12 to 14000 Hz: The lowest audible tone, up to the usual limit for adults. (Wikipedia, Orders of magnitude (frequency))
+- Tone of the year, 136.1 Hz: The Earth's orbit, doubled 32 times. (Hans Cousto, The Cosmic Octave Tuning Forks)
+- Tone of the day, 194.18 Hz: The Earth's turn, doubled 24 times. (Hans Cousto, The Cosmic Octave Tuning Forks)
+- Solfeggio 174, 174 Hz: One of the nine Solfeggio tones. (Meer, Solfeggio frequencies)
+- Solfeggio 285, 285 Hz: One of the nine Solfeggio tones. (Meer, Solfeggio frequencies)
+- Solfeggio 396, 396 Hz: One of the nine Solfeggio tones. (Meer, Solfeggio frequencies)
+- Solfeggio 417, 417 Hz: One of the nine Solfeggio tones. (Meer, Solfeggio frequencies)
+- Solfeggio 528, 528 Hz: Called the tone of love and miracles. (Brendan Murphy, The Mysterious Solfeggio Tones)
+- Solfeggio 639, 639 Hz: One of the nine Solfeggio tones. (Meer, Solfeggio frequencies)
+- Solfeggio 741, 741 Hz: One of the nine Solfeggio tones. (Meer, Solfeggio frequencies)
+- Solfeggio 852, 852 Hz: One of the nine Solfeggio tones. (Meer, Solfeggio frequencies)
+- Solfeggio 963, 963 Hz: One of the nine Solfeggio tones. (Meer, Solfeggio frequencies)
+- FM radio, 88000000 to 108000000 Hz: The band on the dial. (Wikipedia, Orders of magnitude (frequency))
+- Hydrogen line, 1420405751.768 Hz: The electron in a hydrogen atom flips over. Seen all over the Milky Way. (Wikipedia, Hydrogen line)
+- Sight, 400000000000000 to 790000000000000 Hz: Everything the eye can see, red to violet. (Wikipedia, Orders of magnitude (frequency))
+- Visible light, 400000000000000 to 790000000000000 Hz: The same band. Our eyes fit it. (Wikipedia, Orders of magnitude (frequency))
+- X-rays, 30000000000000000 Hz: Used to look inside the body. (Wikipedia, Orders of magnitude (frequency))
+- Gamma rays, 300000000000000000000 Hz: From here upward. (Wikipedia, Orders of magnitude (frequency))
+- Quartz in a watch, 32768 Hz: A tiny fork of crystal. One second, doubled 15 times. (Wikipedia, Crystal oscillator)
+- Sound that holds a drop in the air, 40000 Hz: A common tone for small acoustic levitators. (M. A. B. Andrade, N. Perez and J. C. Adamowski, Review of Progress in Acoustic Levitation)
+- Yogic breath, 18 heartbeats, 0.06481481481481483 Hz: Six beats in, three held, six out, three empty, at 70 beats a minute. (Yogi Ramacharaka, The Hindu-Yogi Science of Breath)
+
+## As above, so below
+
+- The map of the Milky Way / One electron flipping in a hydrogen atom (One causes the other): The flip sends out radio waves at 1420 MHz. Astronomers use them to draw the arms of the Galaxy. Where it ends: One atom does it by the rules of quantum physics. The Galaxy as a whole does not.
+- Galaxies and clusters / Quantum fluctuations (One causes the other): Tiny random differences were stretched at the very beginning. Matter gathered where they were. Where it ends: This is the leading account. Its details are still being tested.
+- The turning Earth / Sleep and waking (One causes the other): Light at the eye resets the inner clock each day. Where it ends: The clock also runs without light, a little slower than the Earth.
+- Sound waves in the early universe / A ringing space, or a string (Same mathematics): Waves in a bounded space favour certain sizes. They leave a pattern of overtones. Where it ends: The universe's waves had to be sped up enormously to become a sound we can hear.
+- Colour of the stars' light / Steps of energy in the atom (Same mathematics): Energy and frequency always go together: twice the frequency, twice the energy. Where it ends: This holds for each portion of light. A loud low tone can still carry more energy than a soft high one.
+- The six corners of a snowflake / The packing of its smallest parts (Same mathematics): Kepler saw that equal spheres, packed tightly, fall into sixes. The large shape shows the small order. Where it ends: Kepler himself was not sure he had found the cause. Every arm still grows its own way.
+- Planets round the Sun / Electrons round the nucleus (Told as a likeness): Bohr's model of 1913 pictured the atom as a small solar system. Tesla had used the image in a lecture of 1891. Where it ends: In the 1920s fixed orbits were given up. The electron is now drawn as a cloud of probability.
+- The seven planets / The organs of the body (Told as a likeness): The Sun is the heart. Paracelsus built a medicine on such pairs. Where it ends: The pairs are read as meaning. No rhythm is measured.
+- The Earth's resonance, 7.83 Hz / Brain rhythms, 4 to 12 Hz (Told as a likeness): The numbers lie close together. Where it ends: One is a field round the planet, the other comes from nerve cells. We have not yet read a source that joins them.

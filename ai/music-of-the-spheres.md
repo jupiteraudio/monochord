@@ -1,0 +1,60 @@
+# Music of the spheres
+
+The idea that the turning heavens are tuned like an instrument.
+
+Also called: harmony of the spheres, musica universalis, musica mundana, cosmic harmony, world harmony, planets, scale, octave, fifth, fourth, siren, hammers, blacksmith, monochord, tone, Boethius, Eriugena, Newton, Maimonides, oud, Brethren of Purity. Numbers: 7, 8.
+
+## The word
+
+- *ar-, Proto-Indo-European: to fit together, reconstructed
+- ἁρμονία (harmonia), Greek: a means of joining, used of ship planks; then concord of sounds
+- harmonia, Latin
+- harmonie, Old French
+- harmony, English: late 14th century
+
+This is the root of 'harmony'. Before it was music it was carpentry: the joint that holds planks together. For 'sphere', see the page Sphere. Source: Online Etymology Dictionary, harmony.
+
+## What the sources say
+
+- The heavens really sound as they turn. [Disputed] For: Plato, Republic, book X (the myth of Er), tr. B. Jowett, myth of Er; Cicero, The Dream of Scipio, tr. W. D. Pearman (1883), 10; Nicomachus of Gerasa, Handbook of Harmonics, in Godwin, The Harmony of the Spheres (Google Books preview), III.10, as something 'they say'. Against: Aristotle, On the Heavens II.9, tr. J. L. Stocks (1922), II.9: so great a sound would shatter things, and nothing is shattered; Johannes Kepler, Harmonies of the World, book V, tr. C. G. Wallis (1939), ch. 8: no voices or sounds exist in the heavens; Moses Maimonides, Guide for the Perplexed, tr. M. Friedländer, II.8: reports Aristotle's denial, and approves the Sages for giving up their own view.
+- On each of eight circles a Siren sings one note, and the eight make one harmony. [Repeated] For: Plato, Republic, book X (the myth of Er), tr. B. Jowett, myth of Er; James Haar, Pythagorean Harmony of the Universe, in Dictionary of the History of Ideas, vol. 4, on Republic X, 617.
+- Eight spheres move, but they give only seven notes. [Repeated] For: Cicero, The Dream of Scipio, tr. W. D. Pearman (1883), 10; James Haar, Pythagorean Harmony of the Universe, in Dictionary of the History of Ideas, vol. 4, on Cicero.
+- The outermost sphere has the highest note and the innermost the lowest. [Disputed] For: Cicero, The Dream of Scipio, tr. W. D. Pearman (1883), 10; Theon of Smyrna, Mathematics Useful for Understanding Plato, in Godwin, The Harmony of the Spheres (Google Books preview), II.15, verses of an Alexander: Theon says of Aetolia, scholars say probably of Ephesus: Earth low, stars high; Boethius, De institutione musica, ed. and tr. Jurij Snoj (Latin and Slovene), I.27, p. 70, reporting Cicero. Against: Nicomachus of Gerasa, Handbook of Harmonics, in Godwin, The Harmony of the Spheres (Google Books preview), III.13-14: Saturn has the lowest note, the Moon the string at the other end; Johannes Kepler, Harmonies of the World, book V, tr. C. G. Wallis (1939), ch. 8: the outer planets Saturn and Jupiter are the bass, the inner planet Mercury the soprano; Boethius, De institutione musica, ed. and tr. Jurij Snoj (Latin and Slovene), I.27, p. 70: first gives the other order, Saturn on the lowest string and the Moon on the highest; John MacInnis, The Harmony of All Things: Music, Soul, and Cosmos in the Writings of John Scottus Eriugena, p. 68, on Eriugena: the stars are highest, but Saturn is the lowest and the Sun is in the middle.
+- We do not notice the sound because it has been in our ears since birth. [Single witness] For: Aristotle, On the Heavens II.9, tr. J. L. Stocks (1922), II.9, reporting a view he rejects.
+- We do not hear the sound because it is too great for our ears. [Single witness] For: Cicero, The Dream of Scipio, tr. W. D. Pearman (1883), 11.
+- The numbers of the tetractys give the main consonances: octave 2:1, fifth 3:2, fourth 4:3. [Several witnesses] For: James Haar, Pythagorean Harmony of the Universe, in Dictionary of the History of Ideas, vol. 4, on Pythagoras, whose own part is unknown; Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §48.
+- From the Earth to the stars is one octave. [Several witnesses] For: Pliny the Elder, Natural History, book II, in Godwin, The Harmony of the Spheres (Google Books preview), II.20: counts seven tones, and calls it playful; Theon of Smyrna, Mathematics Useful for Understanding Plato, in Godwin, The Harmony of the Spheres (Google Books preview), II.15, verses of an Alexander: Theon says of Aetolia, scholars say probably of Ephesus: counts six tones.
+- Pythagoras found the musical ratios by hanging weights of 12, 9, 8 and 6 on equal strings. [Disputed] For: Nicomachus of Gerasa, Handbook of Harmonics, in Godwin, The Harmony of the Spheres (Google Books preview), VI.26-31. Against: arXiv 2608.22572, The Birth of Number Theory from the Arithmetization of Pythagorean Music, the weight must be four times greater for an octave, not twice; credited to Vincenzo Galilei; Wikipedia, Pythagorean hammers, calls the hammer story demonstrably false.
+- Music is threefold: of the cosmos, of the human being, and of instruments. [Repeated] For: Gregor Reisch, Margarita philosophica (1503), Source Library edition, p. 198; James Haar, Pythagorean Harmony of the Universe, in Dictionary of the History of Ideas, vol. 4, on Boethius.
+- Kepler tied the spacing of the planets to the five regular solids and their speeds to musical ratios. [Single witness] For: James Haar, Pythagorean Harmony of the Universe, in Dictionary of the History of Ideas, vol. 4, on Kepler.
+- The interval between two planets is not fixed: the Sun and Saturn can sound an octave, a fifth or a fourth, as their places change. [Single witness] For: John MacInnis, The Harmony of All Things: Music, Soul, and Cosmos in the Writings of John Scottus Eriugena, p. 69, on Eriugena, 9th century.
+- The four strings of the oud answer to the four elements: fire, air, water and earth. [Single witness] For: Yalçın Çetinkaya, Relationship of music and cosmos in the thought of the Ikhwan es-Safa, abstract, on the Brethren of Purity, 10th century.
+- Pythagoras already knew the law of gravity and hid it in the harmony of the spheres. [Disputed] For: J. E. McGuire and P. M. Rattansi, Newton y las 'Flautas de Pan' (Spanish version of the 1966 article), pp. 157-160, on Newton's drafts of the 1690s. Against: arXiv 2608.22572, The Birth of Number Theory from the Arithmetization of Pythagorean Music, credits the true rule for weights on strings to Vincenzo Galilei, not Pythagoras.
+
+## History
+
+- c. 375 BCE: Plato puts a singing Siren on each of the eight circles of heaven. (Plato, Republic, book X (the myth of Er), tr. B. Jowett)
+- c. 350 BCE: Aristotle finds the theory beautiful and says it is false. (Aristotle, On the Heavens II.9, tr. J. L. Stocks (1922))
+- 51 BCE: Cicero lets Scipio hear the sound in a dream. (Cicero, The Dream of Scipio, tr. W. D. Pearman (1883))
+- 1st century BCE: An Alexander, probably of Ephesus, gives each planet a note in verse. Theon quotes him. (Thomas Heath, A History of Greek Mathematics, vol. 2)
+- before 79 CE: Pliny cannot say if the sky makes a sound: for us the world glides by in silence. (Pliny the Elder, Natural History, book II, in Godwin, The Harmony of the Spheres (Google Books preview))
+- c. 50–150 CE: Nicomachus names the strings of the lyre after the planets. (Nicomachus of Gerasa, Handbook of Harmonics, in Godwin, The Harmony of the Spheres (Google Books preview))
+- early 6th century: Boethius divides music into cosmic, human and instrumental. (James Haar, Pythagorean Harmony of the Universe, in Dictionary of the History of Ideas, vol. 4)
+- 9th century: Eriugena lets the intervals between the planets change. (John MacInnis, The Harmony of All Things: Music, Soul, and Cosmos in the Writings of John Scottus Eriugena)
+- 10th century: The Brethren of Purity in Basra link the strings of the oud with the elements. (Yalçın Çetinkaya, Relationship of music and cosmos in the thought of the Ikhwan es-Safa)
+- c. 1190: Maimonides says the idea was common among his people, and that proof should decide. (Moses Maimonides, Guide for the Perplexed, tr. M. Friedländer)
+- 1503: Reisch still teaches the three musics of Boethius to students. (Gregor Reisch, Margarita philosophica (1503), Source Library edition)
+- 1589: 'The harmony of the spheres' is staged in Florence. (James Haar, Pythagorean Harmony of the Universe, in Dictionary of the History of Ideas, vol. 4)
+- 1619: Kepler gives each planet a voice, and says the sky is silent. (Johannes Kepler, Harmonies of the World, book V, tr. C. G. Wallis (1939))
+- 1690s: Newton drafts notes saying Pythagoras knew the law of gravity. He does not print them. (J. E. McGuire and P. M. Rattansi, Newton y las 'Flautas de Pan' (Spanish version of the 1966 article))
+
+## Connected to
+
+- [Cosmic octave](cosmic-octave.md): A tone doubled or halved stays the same note. So a day, doubled 24 times, is heard as a G at 194.18 Hz.
+- [Floating bodies](levitation.md): Tibetan monks raised stones with drums, trumpets and chant.
+- [As above, so below](macrocosm-and-microcosm.md): Each of the seven planets has its organ in the body: the Sun, for one, is the heart.
+- [Sphere](sphere.md): The heavens really sound as they turn.
+- [Circle](circle.md): On each of eight circles a Siren sings one note, and the eight make one harmony.
+- [Tetractys](tetractys.md): The numbers of the tetractys give the main consonances: octave 2:1, fifth 3:2, fourth 4:3.
+- [Platonic solids](platonic-solids.md): Kepler tied the spacing of the planets to the five regular solids and their speeds to musical ratios.
+- [The number seven](seven.md): Seven strings of the lyre answer to seven planets.
