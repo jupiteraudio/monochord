@@ -1,0 +1,4784 @@
+{
+  "note": "Page numbers count the pages of the digital copy that was searched. No text from the books is stored here.",
+  "reads": {
+    "whole": "Read whole",
+    "part": "Read in part",
+    "search": "Searched, every page",
+    "used": "Cited in the almanac",
+    "no": "Still to read"
+  },
+  "list": [
+    {
+      "title": "Atalanta fugiens",
+      "author": "Michael Maier",
+      "when": "1617-18",
+      "theme": "Alchemy",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "alchemy",
+        "music-of-the-spheres"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Arcana sapienza",
+      "author": "Michela Pereira",
+      "when": "2001",
+      "theme": "Alchemy",
+      "kind": "Scholarship",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "alchemy"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Secrets of Alchemy",
+      "author": "Lawrence M. Principe",
+      "when": "2012",
+      "theme": "Alchemy",
+      "kind": "Scholarship",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "alchemy"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Rosarium philosophorum",
+      "author": "anonymous",
+      "when": "1550",
+      "theme": "Alchemy",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "alchemy"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Theatrum chemicum",
+      "author": "Lazarus Zetzner (publisher)",
+      "when": "1602-61",
+      "theme": "Alchemy",
+      "kind": "Collection",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "alchemy"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Psychology and Alchemy",
+      "author": "C. G. Jung",
+      "when": "1944",
+      "theme": "Alchemy",
+      "kind": "Original text",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "alchemy"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Collection des anciens alchimistes grecs",
+      "author": "Marcellin Berthelot (ed.)",
+      "when": "1887-88",
+      "theme": "Alchemy",
+      "kind": "Original text",
+      "eras": [
+        "gnosis",
+        "passage"
+      ],
+      "regions": [
+        "Africa",
+        "Europe"
+      ],
+      "concepts": [
+        "alchemy"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Alchemy vs. Chemistry (Early Science and Medicine 3)",
+      "author": "William Newman and Lawrence Principe",
+      "when": "1998",
+      "theme": "Alchemy",
+      "kind": "Scholarship",
+      "eras": [
+        "reformations",
+        "reason"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "alchemy"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Ambix (journal)",
+      "author": "Society for the History of Alchemy and Chemistry",
+      "when": "1937-",
+      "theme": "Alchemy",
+      "kind": "Journal",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "alchemy"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Dictionnaire étymologique de la langue grecque",
+      "author": "Pierre Chantraine",
+      "when": "1968-80",
+      "theme": "Word roots",
+      "kind": "Dictionary",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Deutsches Wörterbuch",
+      "author": "Jacob and Wilhelm Grimm",
+      "when": "1854-1961",
+      "theme": "Word roots",
+      "kind": "Dictionary",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Oxford English Dictionary",
+      "author": "Oxford University Press",
+      "when": "current",
+      "theme": "Word roots",
+      "kind": "Dictionary",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Etymological Dictionary of Latin",
+      "author": "Michiel de Vaan",
+      "when": "2008",
+      "theme": "Word roots",
+      "kind": "Dictionary",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "An Arabic-English Lexicon",
+      "author": "Edward William Lane",
+      "when": "1863-93",
+      "theme": "Word roots",
+      "kind": "Dictionary",
+      "eras": [],
+      "regions": [
+        "West Asia"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Thesaurus Linguae Aegyptiae",
+      "author": "Berlin-Brandenburg Academy and others",
+      "when": "online",
+      "theme": "Word roots",
+      "kind": "Dictionary",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "A Hebrew and English Lexicon (BDB)",
+      "author": "Brown, Driver, Briggs",
+      "when": "1906",
+      "theme": "Word roots",
+      "kind": "Dictionary",
+      "eras": [],
+      "regions": [
+        "West Asia"
+      ],
+      "concepts": [
+        "gematria"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Etymological Dictionary of Greek",
+      "author": "Robert Beekes",
+      "when": "2010",
+      "theme": "Word roots",
+      "kind": "Dictionary",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Trésor de la langue française informatisé",
+      "author": "ATILF, CNRS",
+      "when": "1971-94",
+      "theme": "Word roots",
+      "kind": "Dictionary",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "A Latin Dictionary",
+      "author": "Lewis and Short",
+      "when": "1879",
+      "theme": "Word roots",
+      "kind": "Dictionary",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Electronic Pennsylvania Sumerian Dictionary (ePSD)",
+      "author": "University of Pennsylvania",
+      "when": "online",
+      "theme": "Word roots",
+      "kind": "Dictionary",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "West Asia"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "A Sanskrit-English Dictionary",
+      "author": "Monier Monier-Williams",
+      "when": "1899",
+      "theme": "Word roots",
+      "kind": "Dictionary",
+      "eras": [],
+      "regions": [
+        "South Asia"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "A Greek-English Lexicon (LSJ)",
+      "author": "Liddell, Scott, Jones",
+      "when": "1940",
+      "theme": "Word roots",
+      "kind": "Dictionary",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Dictionnaire étymologique de la langue latine",
+      "author": "Ernout and Meillet",
+      "when": "1932",
+      "theme": "Word roots",
+      "kind": "Dictionary",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Source Library",
+      "author": "Embassy of the Free Mind, Amsterdam",
+      "when": "online",
+      "theme": "Foundations",
+      "kind": "Collection",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism",
+        "alchemy"
+      ],
+      "url": "https://sourcelibrary.org",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Warburg Institute digital collections",
+      "author": "Warburg Institute, London",
+      "when": "online",
+      "theme": "Foundations",
+      "kind": "Collection",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Esotericism and the Academy",
+      "author": "Wouter J. Hanegraaff",
+      "when": "2012",
+      "theme": "Foundations",
+      "kind": "Scholarship",
+      "eras": [
+        "renaissance",
+        "reformations",
+        "reason",
+        "now"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Access to Western Esotericism",
+      "author": "Antoine Faivre",
+      "when": "1994",
+      "theme": "Foundations",
+      "kind": "Scholarship",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Esoterica (online journal)",
+      "author": "Michigan State University",
+      "when": "1999-",
+      "theme": "Foundations",
+      "kind": "Journal",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Der Esoteriker und die Esoterik (Aries 10:2)",
+      "author": "Monika Neugebauer-Wölk",
+      "when": "2010",
+      "theme": "Foundations",
+      "kind": "Scholarship",
+      "eras": [
+        "reason"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Western Esotericism: A Guide for the Perplexed",
+      "author": "Wouter J. Hanegraaff",
+      "when": "2013",
+      "theme": "Foundations",
+      "kind": "Scholarship",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Historia critica philosophiae",
+      "author": "Johann Jacob Brucker",
+      "when": "1742-44",
+      "theme": "Foundations",
+      "kind": "Original text",
+      "eras": [
+        "reason"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Das Platonisch-Hermetisches Christenthum",
+      "author": "Ehregott Daniel Colberg",
+      "when": "1690-91",
+      "theme": "Foundations",
+      "kind": "Original text",
+      "eras": [
+        "reason"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Theosophy, Imagination, Tradition",
+      "author": "Antoine Faivre",
+      "when": "2000",
+      "theme": "Foundations",
+      "kind": "Scholarship",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "A History of Magic and Experimental Science, 8 vols",
+      "author": "Lynn Thorndike",
+      "when": "1923-58",
+      "theme": "Foundations",
+      "kind": "Scholarship",
+      "eras": [
+        "gnosis",
+        "passage",
+        "hidden",
+        "renaissance",
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Western Esotericism: A Concise History",
+      "author": "Antoine Faivre",
+      "when": "2010",
+      "theme": "Foundations",
+      "kind": "Scholarship",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Dictionary of Gnosis and Western Esotericism",
+      "author": "Hanegraaff, Faivre, van den Broek, Brach (eds)",
+      "when": "2005",
+      "theme": "Foundations",
+      "kind": "Dictionary",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Western Esoteric Traditions",
+      "author": "Nicholas Goodrick-Clarke",
+      "when": "2008",
+      "theme": "Foundations",
+      "kind": "Scholarship",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Aries: Journal for the Study of Western Esotericism",
+      "author": "Brill",
+      "when": "2001-",
+      "theme": "Foundations",
+      "kind": "Journal",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Histoire critique du gnosticisme",
+      "author": "Jacques Matter",
+      "when": "1828",
+      "theme": "Foundations",
+      "kind": "Original text",
+      "eras": [
+        "gnosis",
+        "romantic"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Unparteyische Kirchen- und Ketzer-Historie",
+      "author": "Gottfried Arnold",
+      "when": "1699-1700",
+      "theme": "Foundations",
+      "kind": "Original text",
+      "eras": [
+        "reason"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Locations of Knowledge in Medieval and Early Modern Europe",
+      "author": "Kocku von Stuckrad",
+      "when": "2010",
+      "theme": "Foundations",
+      "kind": "Scholarship",
+      "eras": [
+        "hidden",
+        "renaissance",
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Les sources occultes du Romantisme, 2 vols",
+      "author": "Auguste Viatte",
+      "when": "1928",
+      "theme": "Freemasonry",
+      "kind": "Scholarship",
+      "eras": [
+        "reason",
+        "romantic"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Origins of Freemasonry",
+      "author": "David Stevenson",
+      "when": "1988",
+      "theme": "Freemasonry",
+      "kind": "Scholarship",
+      "eras": [
+        "reformations",
+        "reason"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Regius Manuscript and Cooke Manuscript",
+      "author": "anonymous",
+      "when": "c. 1390-1450",
+      "theme": "Freemasonry",
+      "kind": "Original text",
+      "eras": [
+        "hidden"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Constitutions of the Free-Masons",
+      "author": "James Anderson",
+      "when": "1723",
+      "theme": "Freemasonry",
+      "kind": "Original text",
+      "eras": [
+        "reason"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Western Esotericism and Rituals of Initiation",
+      "author": "Henrik Bogdan",
+      "when": "2007",
+      "theme": "Freemasonry",
+      "kind": "Scholarship",
+      "eras": [
+        "reason",
+        "romantic",
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Enneads",
+      "author": "Plotinus",
+      "when": "3rd century",
+      "theme": "Hermetism and gnosis",
+      "kind": "Original text",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "Africa",
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Chaldean Oracles",
+      "author": "ed. Ruth Majercik",
+      "when": "1989",
+      "theme": "Hermetism and gnosis",
+      "kind": "Original text",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "West Asia"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "De mysteriis (On the Mysteries)",
+      "author": "Iamblichus",
+      "when": "c. 300",
+      "theme": "Hermetism and gnosis",
+      "kind": "Original text",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "West Asia"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Gnostic Religion in Antiquity",
+      "author": "Roelof van den Broek",
+      "when": "2013",
+      "theme": "Hermetism and gnosis",
+      "kind": "Scholarship",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "La révélation d'Hermès Trismégiste, 4 vols",
+      "author": "André-Jean Festugière",
+      "when": "1944-54",
+      "theme": "Hermetism and gnosis",
+      "kind": "Scholarship",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "concepts": [
+        "macrocosm-and-microcosm"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Emerald Tablet (Tabula Smaragdina), early versions",
+      "author": "attributed to Hermes",
+      "when": "8th-9th century, Arabic",
+      "theme": "Hermetism and gnosis",
+      "kind": "Original text",
+      "eras": [
+        "passage"
+      ],
+      "regions": [
+        "West Asia"
+      ],
+      "concepts": [
+        "macrocosm-and-microcosm",
+        "alchemy"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Egyptian Hermes",
+      "author": "Garth Fowden",
+      "when": "1986",
+      "theme": "Hermetism and gnosis",
+      "kind": "Scholarship",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "concepts": [
+        "macrocosm-and-microcosm"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Against Heresies",
+      "author": "Irenaeus of Lyon",
+      "when": "c. 180",
+      "theme": "Hermetism and gnosis",
+      "kind": "Original text",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Hermetica (Corpus Hermeticum and Asclepius)",
+      "author": "tr. Brian P. Copenhaver",
+      "when": "1992",
+      "theme": "Hermetism and gnosis",
+      "kind": "Original text",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "concepts": [
+        "macrocosm-and-microcosm"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Corpus Hermeticum, 4 vols (Greek and French)",
+      "author": "Nock and Festugière (eds)",
+      "when": "1945-54",
+      "theme": "Hermetism and gnosis",
+      "kind": "Original text",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "concepts": [
+        "macrocosm-and-microcosm"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Rethinking 'Gnosticism'",
+      "author": "Michael Allen Williams",
+      "when": "1996",
+      "theme": "Hermetism and gnosis",
+      "kind": "Scholarship",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Nag Hammadi Scriptures",
+      "author": "Marvin Meyer (ed.)",
+      "when": "2008",
+      "theme": "Hermetism and gnosis",
+      "kind": "Original text",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "What Is Gnosticism?",
+      "author": "Karen L. King",
+      "when": "2003",
+      "theme": "Hermetism and gnosis",
+      "kind": "Scholarship",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Topkapi Scroll: Geometry and Ornament",
+      "author": "Gülru Necipoğlu",
+      "when": "1995",
+      "theme": "World traditions",
+      "kind": "Scholarship",
+      "eras": [
+        "hidden",
+        "renaissance"
+      ],
+      "regions": [
+        "West Asia"
+      ],
+      "concepts": [
+        "circle",
+        "crystals"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Oriental Renaissance",
+      "author": "Raymond Schwab",
+      "when": "1950; tr. 1984",
+      "theme": "World traditions",
+      "kind": "Scholarship",
+      "eras": [
+        "reason",
+        "romantic"
+      ],
+      "regions": [
+        "South Asia",
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Sulbasutras",
+      "author": "Baudhayana and others",
+      "when": "c. 800-200 BCE",
+      "theme": "World traditions",
+      "kind": "Original text",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "South Asia"
+      ],
+      "concepts": [
+        "square",
+        "circle"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Arabic Hermes",
+      "author": "Kevin van Bladel",
+      "when": "2009",
+      "theme": "World traditions",
+      "kind": "Scholarship",
+      "eras": [
+        "passage"
+      ],
+      "regions": [
+        "West Asia"
+      ],
+      "concepts": [
+        "macrocosm-and-microcosm"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Philosophy of Illumination",
+      "author": "Suhrawardi, tr. Walbridge and Ziai",
+      "when": "1186; tr. 1999",
+      "theme": "World traditions",
+      "kind": "Original text",
+      "eras": [
+        "hidden"
+      ],
+      "regions": [
+        "West Asia"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Epistles of the Brethren of Purity (Rasa'il Ikhwan al-Safa')",
+      "author": "Ikhwan al-Safa'",
+      "when": "10th century",
+      "theme": "World traditions",
+      "kind": "Original text",
+      "eras": [
+        "passage"
+      ],
+      "regions": [
+        "West Asia"
+      ],
+      "concepts": [
+        "macrocosm-and-microcosm",
+        "music-of-the-spheres"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Serpent Power",
+      "author": "John Woodroffe (Arthur Avalon)",
+      "when": "1919",
+      "theme": "World traditions",
+      "kind": "Original text",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "South Asia"
+      ],
+      "concepts": [
+        "macrocosm-and-microcosm"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "I Ching (Yijing)",
+      "author": "anonymous; tr. James Legge 1882",
+      "when": "1st millennium BCE",
+      "theme": "World traditions",
+      "kind": "Original text",
+      "eras": [
+        "temples",
+        "paganism"
+      ],
+      "regions": [
+        "East Asia"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Kabbala denudata",
+      "author": "Christian Knorr von Rosenroth",
+      "when": "1677-84",
+      "theme": "Kabbalah",
+      "kind": "Original text",
+      "eras": [
+        "reason"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "gematria"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Sefer Yetzirah, critical edition",
+      "author": "ed. A. Peter Hayman",
+      "when": "2004",
+      "theme": "Kabbalah",
+      "kind": "Original text",
+      "eras": [
+        "gnosis",
+        "passage"
+      ],
+      "regions": [
+        "West Asia"
+      ],
+      "concepts": [
+        "gematria"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Major Trends in Jewish Mysticism",
+      "author": "Gershom Scholem",
+      "when": "1941",
+      "theme": "Kabbalah",
+      "kind": "Scholarship",
+      "eras": [],
+      "regions": [
+        "Europe",
+        "West Asia"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Kabbalah: New Perspectives",
+      "author": "Moshe Idel",
+      "when": "1988",
+      "theme": "Kabbalah",
+      "kind": "Scholarship",
+      "eras": [],
+      "regions": [
+        "Europe",
+        "West Asia"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Geschichte der christlichen Kabbala, 4 vols",
+      "author": "Wilhelm Schmidt-Biggemann",
+      "when": "2012",
+      "theme": "Kabbalah",
+      "kind": "Scholarship",
+      "eras": [
+        "renaissance",
+        "reformations",
+        "reason"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "gematria"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "De arte cabalistica",
+      "author": "Johannes Reuchlin",
+      "when": "1517",
+      "theme": "Kabbalah",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "gematria"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Sefaria",
+      "author": "Sefaria",
+      "when": "online",
+      "theme": "Kabbalah",
+      "kind": "Collection",
+      "eras": [],
+      "regions": [
+        "West Asia"
+      ],
+      "concepts": [
+        "gematria"
+      ],
+      "url": "https://www.sefaria.org",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Magie: Rezeptions- und diskursgeschichtliche Analysen",
+      "author": "Bernd-Christian Otto",
+      "when": "2011",
+      "theme": "Magic and astrology",
+      "kind": "Scholarship",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Magic in the Middle Ages",
+      "author": "Richard Kieckhefer",
+      "when": "1989",
+      "theme": "Magic and astrology",
+      "kind": "Scholarship",
+      "eras": [
+        "hidden"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Tetrabiblos",
+      "author": "Ptolemy",
+      "when": "2nd century",
+      "theme": "Magic and astrology",
+      "kind": "Original text",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "concepts": [
+        "macrocosm-and-microcosm"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Greek Magical Papyri in Translation",
+      "author": "Hans Dieter Betz (ed.)",
+      "when": "1986",
+      "theme": "Magic and astrology",
+      "kind": "Original text",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "De radiis (On Rays)",
+      "author": "attributed to al-Kindi",
+      "when": "9th century",
+      "theme": "Magic and astrology",
+      "kind": "Original text",
+      "eras": [
+        "passage"
+      ],
+      "regions": [
+        "West Asia"
+      ],
+      "concepts": [
+        "macrocosm-and-microcosm"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "A History of Western Astrology",
+      "author": "Jim Tester",
+      "when": "1987",
+      "theme": "Magic and astrology",
+      "kind": "Scholarship",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Conjuring Spirits; Invoking Angels",
+      "author": "Claire Fanger (ed.)",
+      "when": "1998; 2012",
+      "theme": "Magic and astrology",
+      "kind": "Scholarship",
+      "eras": [
+        "hidden"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Picatrix (Ghayat al-Hakim)",
+      "author": "anonymous",
+      "when": "10th-11th century, Arabic",
+      "theme": "Magic and astrology",
+      "kind": "Original text",
+      "eras": [
+        "passage"
+      ],
+      "regions": [
+        "West Asia"
+      ],
+      "concepts": [
+        "crystals"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Clavicula Salomonis (Key of Solomon)",
+      "author": "anonymous; ed. Mathers 1889",
+      "when": "15th century on",
+      "theme": "Magic and astrology",
+      "kind": "Original text",
+      "eras": [
+        "renaissance"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Triumph of the Moon",
+      "author": "Ronald Hutton",
+      "when": "1999",
+      "theme": "Modern occultism",
+      "kind": "Scholarship",
+      "eras": [
+        "modern",
+        "now"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "New Age Religion and Western Culture",
+      "author": "Wouter J. Hanegraaff",
+      "when": "1996",
+      "theme": "Modern occultism",
+      "kind": "Scholarship",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Europe",
+        "Americas"
+      ],
+      "concepts": [
+        "western-esotericism",
+        "crystals"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Dogme et rituel de la haute magie",
+      "author": "Éliphas Lévi",
+      "when": "1854-56",
+      "theme": "Modern occultism",
+      "kind": "Original text",
+      "eras": [
+        "romantic"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "pentagram"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Thought-Forms",
+      "author": "Annie Besant and C. W. Leadbeater",
+      "when": "1905",
+      "theme": "Modern occultism",
+      "kind": "Original text",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Claiming Knowledge",
+      "author": "Olav Hammer",
+      "when": "2001",
+      "theme": "Modern occultism",
+      "kind": "Scholarship",
+      "eras": [
+        "romantic",
+        "modern",
+        "now"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Magicians of the Golden Dawn",
+      "author": "Ellic Howe",
+      "when": "1972",
+      "theme": "Modern occultism",
+      "kind": "Scholarship",
+      "eras": [
+        "romantic"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "A Wicked Pack of Cards",
+      "author": "Decker, Depaulis and Dummett",
+      "when": "1996",
+      "theme": "Modern occultism",
+      "kind": "Scholarship",
+      "eras": [
+        "reason",
+        "romantic"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Traité méthodique de science occulte",
+      "author": "Papus",
+      "when": "1891",
+      "theme": "Modern occultism",
+      "kind": "Original text",
+      "eras": [
+        "romantic"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Against the Modern World",
+      "author": "Mark Sedgwick",
+      "when": "2004",
+      "theme": "Modern occultism",
+      "kind": "Scholarship",
+      "eras": [
+        "modern",
+        "now"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Theosophical Enlightenment",
+      "author": "Joscelyn Godwin",
+      "when": "1994",
+      "theme": "Modern occultism",
+      "kind": "Scholarship",
+      "eras": [
+        "reason",
+        "romantic"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Isis Unveiled; The Secret Doctrine",
+      "author": "H. P. Blavatsky",
+      "when": "1877; 1888",
+      "theme": "Modern occultism",
+      "kind": "Original text",
+      "eras": [
+        "romantic"
+      ],
+      "regions": [
+        "Europe",
+        "South Asia"
+      ],
+      "concepts": [
+        "macrocosm-and-microcosm"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Music and Esotericism",
+      "author": "Laurence Wuidar (ed.)",
+      "when": "2010",
+      "theme": "Music and harmony",
+      "kind": "Scholarship",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "music-of-the-spheres"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Music in Renaissance Magic",
+      "author": "Gary Tomlinson",
+      "when": "1993",
+      "theme": "Music and harmony",
+      "kind": "Scholarship",
+      "eras": [
+        "renaissance",
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "music-of-the-spheres"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Music and the Occult: French Musical Philosophies 1750-1950",
+      "author": "Joscelyn Godwin",
+      "when": "1995",
+      "theme": "Music and harmony",
+      "kind": "Scholarship",
+      "eras": [
+        "reason",
+        "romantic",
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "music-of-the-spheres"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Utriusque cosmi historia",
+      "author": "Robert Fludd",
+      "when": "1617-21",
+      "theme": "Music and harmony",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "music-of-the-spheres",
+        "macrocosm-and-microcosm"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Musurgia universalis",
+      "author": "Athanasius Kircher",
+      "when": "1650",
+      "theme": "Music and harmony",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "music-of-the-spheres"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "De harmonia mundi",
+      "author": "Francesco Giorgio da Veneto",
+      "when": "1525",
+      "theme": "Music and harmony",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "music-of-the-spheres"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Music, Mysticism and Magic: A Sourcebook",
+      "author": "Joscelyn Godwin (ed.)",
+      "when": "1986",
+      "theme": "Music and harmony",
+      "kind": "Collection",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "music-of-the-spheres"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Harmonics",
+      "author": "Ptolemy",
+      "when": "2nd century",
+      "theme": "Music and harmony",
+      "kind": "Original text",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "concepts": [
+        "music-of-the-spheres"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Mundum harmonicum",
+      "author": "Christian Ernst Mussigk",
+      "when": "1696",
+      "theme": "Music and harmony",
+      "kind": "Original text",
+      "eras": [
+        "reason"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "music-of-the-spheres"
+      ],
+      "url": "https://sourcelibrary.org",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Hearing the Harmony of the Spheres in Late Antiquity",
+      "author": "Dominic J. O'Meara",
+      "when": "online 2025",
+      "theme": "Music and harmony",
+      "kind": "Scholarship",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "music-of-the-spheres"
+      ],
+      "url": "https://www.cambridge.org/core/product/B99883D5980E5F40EC450E85DBC9A73E/core-reader",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Commentary on the Dream of Scipio",
+      "author": "Macrobius",
+      "when": "5th century; ed. 1893",
+      "theme": "Music and harmony",
+      "kind": "Original text",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "music-of-the-spheres"
+      ],
+      "url": "https://sourcelibrary.org",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Music of the Spheres: Music, Science, and the Natural Order of the Universe",
+      "author": "Jamie James",
+      "when": "1993",
+      "theme": "Music and harmony",
+      "kind": "Scholarship",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "music-of-the-spheres"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Underweysung der Messung",
+      "author": "Albrecht Dürer",
+      "when": "1525",
+      "theme": "Number and geometry",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "vesica-piscis",
+        "platonic-solids"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "A Mathematical History of the Golden Number",
+      "author": "Roger Herz-Fischler",
+      "when": "1987",
+      "theme": "Number and geometry",
+      "kind": "Scholarship",
+      "eras": [
+        "paganism"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "golden-ratio"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Golden Ratio",
+      "author": "Mario Livio",
+      "when": "2002",
+      "theme": "Number and geometry",
+      "kind": "Scholarship",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "golden-ratio"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Neue Lehre von den Proportionen des menschlichen Körpers",
+      "author": "Adolf Zeising",
+      "when": "1854",
+      "theme": "Number and geometry",
+      "kind": "Original text",
+      "eras": [
+        "romantic"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "golden-ratio",
+        "macrocosm-and-microcosm"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Ancient Secret of the Flower of Life, 2 vols",
+      "author": "Drunvalo Melchizedek",
+      "when": "1999-2000",
+      "theme": "Number and geometry",
+      "kind": "Modern teaching",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "concepts": [
+        "flower-of-life"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Lore and Science in Ancient Pythagoreanism",
+      "author": "Walter Burkert",
+      "when": "1972",
+      "theme": "Number and geometry",
+      "kind": "Scholarship",
+      "eras": [
+        "paganism"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "tetractys",
+        "music-of-the-spheres"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "De divina proportione",
+      "author": "Luca Pacioli",
+      "when": "1509",
+      "theme": "Number and geometry",
+      "kind": "Original text",
+      "eras": [
+        "renaissance"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "golden-ratio",
+        "platonic-solids"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "A Commentary on the First Book of Euclid's Elements",
+      "author": "Proclus",
+      "when": "5th century",
+      "theme": "Number and geometry",
+      "kind": "Original text",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "circle",
+        "triangle"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Die reine Elementar-Mathematik, 2nd ed.",
+      "author": "Martin Ohm",
+      "when": "1835",
+      "theme": "Number and geometry",
+      "kind": "Original text",
+      "eras": [
+        "romantic"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "golden-ratio"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Mystery of Numbers",
+      "author": "Annemarie Schimmel",
+      "when": "1993",
+      "theme": "Number and geometry",
+      "kind": "Scholarship",
+      "eras": [],
+      "regions": [
+        "Europe",
+        "West Asia"
+      ],
+      "concepts": [
+        "gematria"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Introduction to Arithmetic",
+      "author": "Nicomachus of Gerasa",
+      "when": "c. 100",
+      "theme": "Number and geometry",
+      "kind": "Original text",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "West Asia"
+      ],
+      "concepts": [
+        "tetractys"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Mysterium cosmographicum",
+      "author": "Johannes Kepler",
+      "when": "1596",
+      "theme": "Number and geometry",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "platonic-solids"
+      ],
+      "url": "https://archive.org/details/ioanniskepplerih00kepl",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Number Symbolism",
+      "author": "Christopher Butler",
+      "when": "1970",
+      "theme": "Number and geometry",
+      "kind": "Scholarship",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "gematria"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Lives of Eminent Philosophers, book VIII",
+      "author": "Diogenes Laertius",
+      "when": "3rd century",
+      "theme": "Number and geometry",
+      "kind": "Original text",
+      "eras": [
+        "paganism",
+        "gnosis"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "tetractys"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Theology of Arithmetic",
+      "author": "attributed to Iamblichus",
+      "when": "4th century",
+      "theme": "Number and geometry",
+      "kind": "Original text",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "West Asia"
+      ],
+      "concepts": [
+        "tetractys",
+        "gematria"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "On the Pythagorean Life",
+      "author": "Iamblichus",
+      "when": "4th century",
+      "theme": "Number and geometry",
+      "kind": "Original text",
+      "eras": [
+        "paganism",
+        "gnosis"
+      ],
+      "regions": [
+        "West Asia"
+      ],
+      "concepts": [
+        "pentagram",
+        "tetractys"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Die Seherin von Prevorst",
+      "author": "Justinus Kerner",
+      "when": "1829",
+      "theme": "Psychical research",
+      "kind": "Original text",
+      "eras": [
+        "romantic"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Proceedings of the Society for Psychical Research",
+      "author": "SPR, London",
+      "when": "1882-",
+      "theme": "Psychical research",
+      "kind": "Journal",
+      "eras": [
+        "romantic",
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Discovery of the Unconscious",
+      "author": "Henri F. Ellenberger",
+      "when": "1970",
+      "theme": "Psychical research",
+      "kind": "Scholarship",
+      "eras": [
+        "reason",
+        "romantic",
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Mémoire sur la découverte du magnétisme animal",
+      "author": "Franz Anton Mesmer",
+      "when": "1779",
+      "theme": "Psychical research",
+      "kind": "Original text",
+      "eras": [
+        "reason"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Other World",
+      "author": "Janet Oppenheim",
+      "when": "1985",
+      "theme": "Psychical research",
+      "kind": "Scholarship",
+      "eras": [
+        "romantic"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "From India to the Planet Mars",
+      "author": "Théodore Flournoy",
+      "when": "1899",
+      "theme": "Psychical research",
+      "kind": "Original text",
+      "eras": [
+        "romantic"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Hypnerotomachia Poliphili",
+      "author": "attributed to Francesco Colonna",
+      "when": "1499",
+      "theme": "Renaissance magic",
+      "kind": "Original text",
+      "eras": [
+        "renaissance"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Spiritual and Demonic Magic from Ficino to Campanella",
+      "author": "D. P. Walker",
+      "when": "1958",
+      "theme": "Renaissance magic",
+      "kind": "Scholarship",
+      "eras": [
+        "renaissance",
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "music-of-the-spheres"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Giordano Bruno and the Hermetic Tradition",
+      "author": "Frances A. Yates",
+      "when": "1964",
+      "theme": "Renaissance magic",
+      "kind": "Scholarship",
+      "eras": [
+        "renaissance",
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Three Books on Life (De vita)",
+      "author": "Marsilio Ficino, ed. Kaske and Clark",
+      "when": "1489; ed. 1989",
+      "theme": "Renaissance magic",
+      "kind": "Original text",
+      "eras": [
+        "renaissance"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "macrocosm-and-microcosm",
+        "crystals"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "De monade, numero et figura",
+      "author": "Giordano Bruno",
+      "when": "1591",
+      "theme": "Renaissance magic",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "circle",
+        "gematria"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "John Dee's Conversations with Angels",
+      "author": "Deborah Harkness",
+      "when": "1999",
+      "theme": "Renaissance magic",
+      "kind": "Scholarship",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Monas hieroglyphica",
+      "author": "John Dee",
+      "when": "1564",
+      "theme": "Renaissance magic",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "gematria",
+        "alchemy"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "De occulta philosophia libri tres",
+      "author": "Heinrich Cornelius Agrippa",
+      "when": "1533",
+      "theme": "Renaissance magic",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "gematria",
+        "macrocosm-and-microcosm",
+        "crystals"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "900 Theses; Oration on the Dignity of Man",
+      "author": "Giovanni Pico della Mirandola",
+      "when": "1486",
+      "theme": "Renaissance magic",
+      "kind": "Original text",
+      "eras": [
+        "renaissance"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "gematria"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "De rebus sacris et ecclesiasticis exercitationes XVI",
+      "author": "Isaac Casaubon",
+      "when": "1614",
+      "theme": "Renaissance magic",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Rosicrucians",
+      "author": "Christopher McIntosh",
+      "when": "1997",
+      "theme": "Rosicrucians and theosophy",
+      "kind": "Scholarship",
+      "eras": [
+        "reformations",
+        "reason"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Paracelsus: Essential Theoretical Writings",
+      "author": "ed. Andrew Weeks",
+      "when": "2008",
+      "theme": "Rosicrucians and theosophy",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "alchemy",
+        "macrocosm-and-microcosm"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Lehrtafel der Prinzessin Antonia",
+      "author": "Friedrich Christoph Oetinger",
+      "when": "1763; ed. 1977",
+      "theme": "Rosicrucians and theosophy",
+      "kind": "Original text",
+      "eras": [
+        "reason"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "gematria"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Heaven and Hell; Arcana Caelestia",
+      "author": "Emanuel Swedenborg",
+      "when": "1758; 1749-56",
+      "theme": "Rosicrucians and theosophy",
+      "kind": "Original text",
+      "eras": [
+        "reason"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "macrocosm-and-microcosm"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Fama Fraternitatis; Confessio",
+      "author": "anonymous (Andreae's circle)",
+      "when": "1614-15",
+      "theme": "Rosicrucians and theosophy",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "alchemy"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Rosenkreuz als europäisches Phänomen im 17. Jahrhundert",
+      "author": "In de Pelikaan, Amsterdam",
+      "when": "2002",
+      "theme": "Rosicrucians and theosophy",
+      "kind": "Scholarship",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Aurora (Morgen-Röte im Aufgangk)",
+      "author": "Jacob Böhme",
+      "when": "1612",
+      "theme": "Rosicrucians and theosophy",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "alchemy"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Occult Roots of Nazism; Black Sun",
+      "author": "Nicholas Goodrick-Clarke",
+      "when": "1985; 2002",
+      "theme": "Modern occultism",
+      "kind": "Scholarship",
+      "eras": [
+        "romantic",
+        "modern",
+        "now"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Power of Limits",
+      "author": "György Doczi",
+      "when": "1981",
+      "theme": "Number and geometry",
+      "kind": "Modern teaching",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Europe",
+        "East Asia",
+        "Americas"
+      ],
+      "concepts": [
+        "golden-ratio"
+      ],
+      "url": "",
+      "read": "part",
+      "note": "Proportion in plants, crafts, music and the human hand, East and West.",
+      "pages": 164,
+      "find": {
+        "alchemy": [
+          38,
+          161
+        ],
+        "macrocosm-and-microcosm": [
+          15,
+          35,
+          108,
+          113,
+          123
+        ],
+        "golden-ratio": [
+          15,
+          22,
+          28,
+          33,
+          122
+        ],
+        "sphere": [
+          52,
+          150
+        ],
+        "circle": [
+          25,
+          67,
+          105,
+          111,
+          151
+        ],
+        "triangle": [
+          18,
+          19,
+          28,
+          53,
+          76
+        ],
+        "square": [
+          15,
+          16,
+          19,
+          65,
+          105
+        ],
+        "pentagram": [
+          18,
+          19,
+          28,
+          156,
+          161
+        ],
+        "frequency": [
+          20,
+          22,
+          26,
+          63,
+          145
+        ],
+        "kabbalah": [
+          108,
+          161
+        ],
+        "hermes": [
+          38,
+          39,
+          161
+        ]
+      }
+    },
+    {
+      "title": "The Geometry of Art and Life",
+      "author": "Matila Ghyka",
+      "when": "1946",
+      "theme": "Number and geometry",
+      "kind": "Scholarship",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "golden-ratio",
+        "pentagram",
+        "crystals"
+      ],
+      "url": "",
+      "read": "part",
+      "note": "Proportion from Plato to crystals and living forms.",
+      "pages": 206,
+      "find": {
+        "crystals": [
+          9,
+          68,
+          101,
+          104,
+          105
+        ],
+        "macrocosm-and-microcosm": [
+          32,
+          128,
+          130,
+          131,
+          158
+        ],
+        "golden-ratio": [
+          11,
+          19,
+          26,
+          28,
+          172
+        ],
+        "platonic-solids": [
+          57,
+          60,
+          66,
+          98,
+          100
+        ],
+        "cube": [
+          57,
+          69,
+          70,
+          75,
+          84
+        ],
+        "sphere": [
+          67,
+          68,
+          79,
+          98,
+          100
+        ],
+        "circle": [
+          53,
+          135,
+          158,
+          159,
+          169
+        ],
+        "triangle": [
+          38,
+          40,
+          44,
+          67,
+          79
+        ],
+        "square": [
+          26,
+          40,
+          46,
+          67,
+          143
+        ],
+        "pentagram": [
+          13,
+          33,
+          51,
+          130,
+          135
+        ],
+        "tetractys": [
+          12,
+          131,
+          132
+        ],
+        "kabbalah": [
+          12,
+          32,
+          129,
+          131,
+          133
+        ],
+        "hermes": [
+          37,
+          131,
+          134
+        ]
+      }
+    },
+    {
+      "title": "Order in Space",
+      "author": "Keith Critchlow",
+      "when": "1969",
+      "theme": "Number and geometry",
+      "kind": "Scholarship",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "platonic-solids",
+        "crystals"
+      ],
+      "url": "",
+      "read": "part",
+      "note": "A design book on how solids and circles fill space.",
+      "pages": 117,
+      "find": {
+        "macrocosm-and-microcosm": [
+          6,
+          41,
+          43,
+          53,
+          89
+        ],
+        "gematria": [
+          41,
+          67,
+          87
+        ],
+        "golden-ratio": [
+          33,
+          61,
+          87,
+          89,
+          91
+        ],
+        "platonic-solids": [
+          55,
+          57,
+          95,
+          97,
+          99
+        ],
+        "cube": [
+          25,
+          33,
+          49,
+          59,
+          100
+        ],
+        "sphere": [
+          11,
+          12,
+          13,
+          41,
+          97
+        ],
+        "circle": [
+          35,
+          37,
+          61,
+          77,
+          97
+        ],
+        "triangle": [
+          35,
+          61,
+          87,
+          95,
+          97
+        ],
+        "square": [
+          53,
+          59,
+          61,
+          87,
+          91
+        ],
+        "pentagram": [
+          35,
+          51,
+          53,
+          61,
+          79
+        ],
+        "tetractys": [
+          25,
+          26
+        ]
+      }
+    },
+    {
+      "title": "The Dimensions of Paradise",
+      "author": "John Michell",
+      "when": "1988; new ed. 2008",
+      "theme": "Number and geometry",
+      "kind": "Modern teaching",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "gematria",
+        "vesica-piscis"
+      ],
+      "url": "",
+      "read": "part",
+      "note": "Argues for one ancient canon of number behind temples and texts.",
+      "pages": 227,
+      "find": {
+        "crystals": [
+          21,
+          24,
+          78,
+          201,
+          208
+        ],
+        "alchemy": [
+          6,
+          15,
+          16,
+          18,
+          218
+        ],
+        "macrocosm-and-microcosm": [
+          11,
+          23,
+          90,
+          109,
+          210
+        ],
+        "gematria": [
+          23,
+          58,
+          60,
+          62,
+          178
+        ],
+        "golden-ratio": [
+          75,
+          76
+        ],
+        "platonic-solids": [
+          42,
+          160,
+          161
+        ],
+        "cube": [
+          22,
+          53,
+          54,
+          160,
+          179
+        ],
+        "sphere": [
+          74,
+          84,
+          86,
+          146,
+          161
+        ],
+        "circle": [
+          38,
+          67,
+          69,
+          153,
+          176
+        ],
+        "triangle": [
+          36,
+          70,
+          71,
+          75,
+          160
+        ],
+        "square": [
+          41,
+          43,
+          68,
+          69,
+          70
+        ],
+        "pentagram": [
+          75,
+          78,
+          86,
+          87,
+          88
+        ],
+        "vesica-piscis": [
+          40,
+          41,
+          63,
+          73,
+          80
+        ],
+        "tetractys": [
+          50,
+          51,
+          92,
+          143,
+          187
+        ],
+        "kabbalah": [
+          52,
+          58,
+          60,
+          183,
+          199
+        ],
+        "gnosis": [
+          59,
+          60,
+          63,
+          64,
+          200
+        ],
+        "hermes": [
+          54,
+          59,
+          62,
+          63,
+          76
+        ]
+      }
+    },
+    {
+      "title": "Implosion's Grand Attractor",
+      "author": "Dan Winter",
+      "when": "c. 2005",
+      "theme": "Frequency",
+      "kind": "Modern teaching",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "concepts": [
+        "golden-ratio"
+      ],
+      "url": "",
+      "read": "part",
+      "note": "Links golden ratio, waves and emotion. The author's own theory.",
+      "pages": 208,
+      "find": {
+        "crystals": [
+          5,
+          56,
+          81,
+          124,
+          187
+        ],
+        "alchemy": [
+          177,
+          178,
+          179,
+          180,
+          181
+        ],
+        "macrocosm-and-microcosm": [
+          135,
+          142,
+          159
+        ],
+        "golden-ratio": [
+          148,
+          155,
+          201,
+          202,
+          203
+        ],
+        "platonic-solids": [
+          31,
+          59,
+          60,
+          117,
+          207
+        ],
+        "cube": [
+          36,
+          59,
+          69,
+          111,
+          189
+        ],
+        "sphere": [
+          55,
+          58,
+          59,
+          189
+        ],
+        "circle": [
+          51,
+          125,
+          126,
+          154,
+          171
+        ],
+        "square": [
+          37,
+          97,
+          145,
+          148,
+          150
+        ],
+        "pentagram": [
+          37,
+          66,
+          74,
+          111,
+          207
+        ],
+        "frequency": [
+          119,
+          135,
+          137,
+          140,
+          201
+        ],
+        "hermes": [
+          188,
+          190,
+          191
+        ],
+        "torus": [
+          3,
+          5,
+          28,
+          123,
+          208
+        ]
+      }
+    },
+    {
+      "title": "Sacred Geometry: Philosophy and Practice",
+      "author": "Robert Lawlor",
+      "when": "1982",
+      "theme": "Number and geometry",
+      "kind": "Modern teaching",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Europe",
+        "South Asia"
+      ],
+      "concepts": [
+        "golden-ratio",
+        "platonic-solids",
+        "circle",
+        "square"
+      ],
+      "url": "",
+      "read": "whole",
+      "note": "Geometry as an exercise in contemplation, with drawings to follow.",
+      "pages": 114,
+      "find": {
+        "crystals": [
+          5,
+          18,
+          58,
+          105,
+          106
+        ],
+        "alchemy": [
+          29,
+          32,
+          44,
+          77,
+          93
+        ],
+        "macrocosm-and-microcosm": [
+          21,
+          35,
+          41,
+          44,
+          75
+        ],
+        "golden-ratio": [
+          39,
+          47,
+          48,
+          52,
+          55
+        ],
+        "platonic-solids": [
+          98,
+          99,
+          103,
+          105,
+          108
+        ],
+        "cube": [
+          34,
+          37,
+          58,
+          103,
+          105
+        ],
+        "sphere": [
+          11,
+          12,
+          94,
+          102,
+          108
+        ],
+        "circle": [
+          35,
+          44,
+          76,
+          77,
+          78
+        ],
+        "triangle": [
+          10,
+          13,
+          35,
+          40,
+          90
+        ],
+        "square": [
+          27,
+          28,
+          30,
+          41,
+          42
+        ],
+        "pentagram": [
+          38,
+          53,
+          60,
+          77,
+          78
+        ],
+        "vesica-piscis": [
+          33,
+          34,
+          35,
+          36,
+          37
+        ],
+        "music-of-the-spheres": [
+          23,
+          85
+        ],
+        "frequency": [
+          6,
+          14,
+          23,
+          84,
+          91
+        ],
+        "gnosis": [
+          19,
+          23
+        ],
+        "hermes": [
+          55,
+          56,
+          58,
+          113
+        ]
+      }
+    },
+    {
+      "title": "LOVE: The Real Da Vinci Code",
+      "author": "Leonard G. Horowitz",
+      "when": "2007",
+      "theme": "Frequency",
+      "kind": "Modern teaching",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "concepts": [
+        "vortex-mathematics",
+        "solfeggio-tones"
+      ],
+      "url": "",
+      "read": "whole",
+      "note": "Joins letter numbers, Rodin's circuit and the Solfeggio tones.",
+      "pages": 223,
+      "find": {
+        "crystals": [
+          80,
+          85,
+          93,
+          186,
+          190
+        ],
+        "macrocosm-and-microcosm": [
+          2,
+          3,
+          111,
+          136,
+          142
+        ],
+        "golden-ratio": [
+          179,
+          180,
+          186,
+          219,
+          220
+        ],
+        "platonic-solids": [
+          2,
+          11,
+          44,
+          186,
+          204
+        ],
+        "cube": [
+          108,
+          185,
+          187
+        ],
+        "sphere": [
+          66,
+          77,
+          111,
+          210,
+          218
+        ],
+        "circle": [
+          3,
+          86,
+          95,
+          100,
+          101
+        ],
+        "triangle": [
+          89,
+          127,
+          172,
+          173
+        ],
+        "square": [
+          103,
+          105,
+          171,
+          172,
+          214
+        ],
+        "pentagram": [
+          107,
+          108,
+          109,
+          177,
+          219
+        ],
+        "music-of-the-spheres": [
+          210,
+          218
+        ],
+        "frequency": [
+          32,
+          47,
+          70,
+          85,
+          162
+        ],
+        "torus": [
+          14,
+          126,
+          128,
+          129,
+          137
+        ]
+      }
+    },
+    {
+      "title": "Angelic Lightwork: Magic and Manifestation with the Angels",
+      "author": "Alana Fairchild",
+      "when": "2020",
+      "theme": "Consciousness",
+      "kind": "Modern teaching",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Oceania"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "search",
+      "note": "Practices with angels, many of them paired with a stone.",
+      "pages": 173,
+      "find": {
+        "crystals": [
+          86,
+          87,
+          88,
+          89,
+          92
+        ],
+        "cube": [
+          59,
+          60
+        ],
+        "sphere": [
+          125,
+          140,
+          156,
+          164
+        ],
+        "circle": [
+          108,
+          124,
+          137,
+          140,
+          156
+        ],
+        "frequency": [
+          17,
+          22,
+          33,
+          69,
+          94
+        ]
+      }
+    },
+    {
+      "title": "The Nag Hammadi Library in English, 3rd ed.",
+      "author": "James M. Robinson (ed.)",
+      "when": "1988",
+      "theme": "Hermetism and gnosis",
+      "kind": "Original text",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "search",
+      "note": "The Coptic books found in 1945, with introductions.",
+      "pages": 581,
+      "find": {
+        "crystals": [
+          313,
+          357
+        ],
+        "alchemy": [
+          302,
+          560,
+          565
+        ],
+        "macrocosm-and-microcosm": [
+          188,
+          362,
+          567
+        ],
+        "sphere": [
+          73,
+          240,
+          281,
+          341,
+          558
+        ],
+        "circle": [
+          23,
+          38,
+          41,
+          226,
+          238
+        ],
+        "square": [
+          19,
+          346,
+          554
+        ],
+        "kabbalah": [
+          553,
+          563
+        ],
+        "gnosis": [
+          26,
+          27,
+          392,
+          558,
+          562
+        ],
+        "hermes": [
+          29,
+          341,
+          342,
+          348,
+          350
+        ]
+      }
+    },
+    {
+      "title": "Corpus Hermeticum, books I-XVIII (Italian)",
+      "author": "attributed to Hermes Trismegistus",
+      "when": "2nd-3rd century",
+      "theme": "Hermetism and gnosis",
+      "kind": "Original text",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "concepts": [
+        "macrocosm-and-microcosm",
+        "gematria"
+      ],
+      "url": "https://archive.sacred-texts.com/chr/herm/index.htm",
+      "read": "whole",
+      "note": "Read XII 15 on the number in every body, VIII 5 on man as image of the cosmos, XVIII on God as musician.",
+      "pages": 49,
+      "find": {
+        "sphere": [
+          3,
+          4,
+          5,
+          7,
+          43
+        ],
+        "circle": [
+          3,
+          10,
+          35,
+          36
+        ],
+        "hermes": [
+          1,
+          7,
+          8,
+          26,
+          34
+        ]
+      }
+    },
+    {
+      "title": "Cryptex: Map of Consciousness",
+      "author": "Austinaut, Static in the Attic",
+      "when": "2020s",
+      "theme": "Consciousness",
+      "kind": "Modern teaching",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "concepts": [
+        "golden-ratio"
+      ],
+      "url": "",
+      "read": "whole",
+      "note": "A ladder of art, writing and temples through the ages.",
+      "pages": 25,
+      "find": {
+        "crystals": [
+          2,
+          19
+        ],
+        "macrocosm-and-microcosm": [
+          9,
+          11,
+          14
+        ],
+        "golden-ratio": [
+          2,
+          15
+        ],
+        "circle": [
+          3,
+          16
+        ],
+        "frequency": [
+          2,
+          3,
+          10,
+          19,
+          22
+        ]
+      }
+    },
+    {
+      "title": "The Crystal Bible",
+      "author": "Judy Hall",
+      "when": "2003",
+      "theme": "Crystals",
+      "kind": "Modern teaching",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "crystals",
+        "macrocosm-and-microcosm"
+      ],
+      "url": "",
+      "read": "part",
+      "note": "A directory of stones and what crystal healers use them for.",
+      "pages": 401,
+      "find": {
+        "crystals": [
+          16,
+          18,
+          226,
+          327,
+          328
+        ],
+        "alchemy": [
+          56,
+          108,
+          231,
+          282,
+          283
+        ],
+        "cube": [
+          16,
+          65,
+          129,
+          150,
+          151
+        ],
+        "sphere": [
+          73,
+          120,
+          328
+        ],
+        "triangle": [
+          16,
+          17,
+          339,
+          353
+        ],
+        "square": [
+          10,
+          16,
+          17,
+          87,
+          332
+        ],
+        "frequency": [
+          76,
+          77,
+          168,
+          217,
+          260
+        ],
+        "gnosis": [
+          300,
+          389
+        ]
+      }
+    },
+    {
+      "title": "The Geomatrix",
+      "author": "Tyler Engle, Static in the Attic",
+      "when": "2020s",
+      "theme": "Number and geometry",
+      "kind": "Modern teaching",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "concepts": [
+        "platonic-solids",
+        "circle",
+        "crystals"
+      ],
+      "url": "",
+      "read": "search",
+      "note": "From the circle to four dimensions, with fractals and light.",
+      "pages": 184,
+      "find": {
+        "crystals": [
+          61,
+          89,
+          92,
+          122,
+          179
+        ],
+        "alchemy": [
+          9,
+          17,
+          67,
+          84,
+          89
+        ],
+        "macrocosm-and-microcosm": [
+          37,
+          67,
+          73,
+          84,
+          143
+        ],
+        "golden-ratio": [
+          51,
+          65,
+          81,
+          112,
+          114
+        ],
+        "platonic-solids": [
+          96,
+          107,
+          109,
+          111,
+          123
+        ],
+        "cube": [
+          34,
+          103,
+          104,
+          105,
+          107
+        ],
+        "sphere": [
+          30,
+          31,
+          32,
+          33,
+          105
+        ],
+        "circle": [
+          33,
+          35,
+          63,
+          100,
+          105
+        ],
+        "triangle": [
+          54,
+          96,
+          99,
+          145,
+          159
+        ],
+        "square": [
+          50,
+          51,
+          60,
+          61,
+          63
+        ],
+        "pentagram": [
+          64,
+          65,
+          66,
+          67,
+          124
+        ],
+        "flower-of-life": [
+          36,
+          37,
+          100
+        ],
+        "vesica-piscis": [
+          47,
+          48,
+          49,
+          50,
+          51
+        ],
+        "music-of-the-spheres": [
+          31,
+          45
+        ],
+        "frequency": [
+          28,
+          56,
+          172,
+          175,
+          177
+        ],
+        "kabbalah": [
+          69,
+          77,
+          78,
+          84
+        ],
+        "hermes": [
+          9,
+          43,
+          67,
+          80,
+          84
+        ],
+        "torus": [
+          30,
+          39,
+          40,
+          41,
+          43
+        ]
+      }
+    },
+    {
+      "title": "The Emerald Tablets of Thoth the Atlantean (Italian)",
+      "author": "Maurice Doreal, tr. Elio Lupo",
+      "when": "c. 1930",
+      "theme": "Modern occultism",
+      "kind": "Modern teaching",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "concepts": [
+        "flower-of-life"
+      ],
+      "url": "",
+      "read": "search",
+      "note": "Presented as very ancient. First known around 1930, from Doreal. Not the Arabic Emerald Tablet.",
+      "pages": 69,
+      "find": {
+        "crystals": [
+          8,
+          11
+        ],
+        "alchemy": [
+          4,
+          15
+        ],
+        "macrocosm-and-microcosm": [
+          2,
+          56
+        ],
+        "sphere": [
+          55,
+          64,
+          66,
+          68
+        ],
+        "circle": [
+          34,
+          35,
+          43,
+          44,
+          65
+        ],
+        "triangle": [
+          41,
+          62
+        ],
+        "flower-of-life": [
+          9,
+          10,
+          15,
+          16,
+          61
+        ],
+        "frequency": [
+          4,
+          10,
+          16,
+          34,
+          35
+        ],
+        "hermes": [
+          9,
+          11,
+          16,
+          30,
+          52
+        ]
+      }
+    },
+    {
+      "title": "Selected Writings",
+      "author": "Paracelsus, ed. Jolande Jacobi",
+      "when": "16th century; ed. 1951",
+      "theme": "Alchemy",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "alchemy",
+        "macrocosm-and-microcosm",
+        "crystals"
+      ],
+      "url": "",
+      "read": "search",
+      "note": "The three principles, salt, sulphur and mercury, and man as the little world.",
+      "pages": 376,
+      "find": {
+        "crystals": [
+          93,
+          331,
+          363
+        ],
+        "alchemy": [
+          22,
+          171,
+          221,
+          323,
+          342
+        ],
+        "macrocosm-and-microcosm": [
+          71,
+          95,
+          99,
+          296,
+          336
+        ],
+        "sphere": [
+          25,
+          139,
+          293,
+          331,
+          340
+        ],
+        "circle": [
+          25,
+          116,
+          120,
+          192,
+          254
+        ],
+        "kabbalah": [
+          211,
+          212
+        ],
+        "gnosis": [
+          20,
+          21,
+          23,
+          24,
+          337
+        ],
+        "hermes": [
+          15,
+          21,
+          88,
+          215,
+          364
+        ]
+      }
+    },
+    {
+      "title": "The Chymical Wedding of Christian Rosenkreutz",
+      "author": "anonymous (Johann Valentin Andreae)",
+      "when": "1616; tr. 1690",
+      "theme": "Rosicrucians and theosophy",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "alchemy"
+      ],
+      "url": "",
+      "read": "search",
+      "note": "A seven-day alchemical story. This English version is free of copyright.",
+      "pages": 90,
+      "find": {
+        "crystals": [
+          47,
+          48,
+          50,
+          57,
+          61
+        ],
+        "sphere": [
+          50,
+          75
+        ],
+        "circle": [
+          38,
+          49,
+          50,
+          87
+        ],
+        "square": [
+          39,
+          49,
+          67,
+          73
+        ]
+      }
+    },
+    {
+      "title": "Fourteen Lessons in Yogi Philosophy and Oriental Occultism",
+      "author": "Yogi Ramacharaka",
+      "when": "1903",
+      "theme": "Modern occultism",
+      "kind": "Modern teaching",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Americas",
+        "South Asia"
+      ],
+      "concepts": [
+        "macrocosm-and-microcosm"
+      ],
+      "url": "",
+      "read": "search",
+      "note": "Seven principles of man, vibration and aura, as told to Western readers.",
+      "pages": 291,
+      "find": {
+        "crystals": [
+          24,
+          106,
+          117,
+          175
+        ],
+        "macrocosm-and-microcosm": [
+          119,
+          155,
+          222,
+          262
+        ],
+        "sphere": [
+          200,
+          207,
+          208,
+          229,
+          234
+        ],
+        "circle": [
+          136,
+          158,
+          215,
+          218,
+          245
+        ],
+        "frequency": [
+          62,
+          70,
+          97,
+          99,
+          105
+        ]
+      }
+    },
+    {
+      "title": "Attaining the Worlds Beyond",
+      "author": "Michael Laitman",
+      "when": "2003",
+      "theme": "Kabbalah",
+      "kind": "Modern teaching",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Americas",
+        "West Asia"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "search",
+      "note": "Modern Kabbalah as a path of practice.",
+      "pages": 456,
+      "find": {
+        "sphere": [
+          17,
+          324,
+          341
+        ],
+        "kabbalah": [
+          69,
+          72,
+          143,
+          394,
+          414
+        ]
+      }
+    },
+    {
+      "title": "Introduction to the Book of Zohar, vol. 1",
+      "author": "Yehuda Ashlag, with Michael Laitman",
+      "when": "20th century; ed. 2005",
+      "theme": "Kabbalah",
+      "kind": "Modern teaching",
+      "eras": [
+        "modern",
+        "now"
+      ],
+      "regions": [
+        "West Asia"
+      ],
+      "concepts": [
+        "gematria"
+      ],
+      "url": "",
+      "read": "search",
+      "note": "Ashlag's Preface to the Wisdom of Kabbalah, Hebrew and English.",
+      "pages": 612,
+      "find": {
+        "macrocosm-and-microcosm": [
+          334,
+          451
+        ],
+        "gematria": [
+          182,
+          183,
+          568,
+          586,
+          587
+        ],
+        "sphere": [
+          148,
+          187,
+          201,
+          292,
+          489
+        ],
+        "circle": [
+          19,
+          148,
+          489,
+          571
+        ],
+        "kabbalah": [
+          11,
+          237,
+          420,
+          422,
+          607
+        ]
+      }
+    },
+    {
+      "title": "Introduction to the Book of Zohar, vol. 2",
+      "author": "Yehuda Ashlag, with Michael Laitman",
+      "when": "20th century; ed. 2005",
+      "theme": "Kabbalah",
+      "kind": "Modern teaching",
+      "eras": [
+        "modern",
+        "now"
+      ],
+      "regions": [
+        "West Asia"
+      ],
+      "concepts": [],
+      "url": "",
+      "read": "search",
+      "note": "More of Ashlag's introductions, with commentary.",
+      "pages": 304,
+      "find": {
+        "circle": [
+          149,
+          156,
+          205
+        ],
+        "frequency": [
+          157,
+          173
+        ],
+        "kabbalah": [
+          9,
+          86,
+          264,
+          299,
+          300
+        ]
+      }
+    },
+    {
+      "title": "The Zohar, Pritzker Edition, vol. 2",
+      "author": "tr. Daniel C. Matt",
+      "when": "13th century; tr. 2004",
+      "theme": "Kabbalah",
+      "kind": "Original text",
+      "eras": [
+        "hidden"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "macrocosm-and-microcosm"
+      ],
+      "url": "",
+      "read": "search",
+      "note": "Genesis: Lekh Lekha to Toledot and beyond.",
+      "pages": 848,
+      "find": {
+        "crystals": [
+          239,
+          298,
+          475,
+          493,
+          733
+        ],
+        "macrocosm-and-microcosm": [
+          52,
+          102,
+          117,
+          171,
+          230
+        ],
+        "gematria": [
+          159,
+          398,
+          489,
+          502,
+          574
+        ],
+        "sphere": [
+          237,
+          551,
+          730
+        ],
+        "circle": [
+          165,
+          337,
+          451,
+          452,
+          463
+        ],
+        "square": [
+          116,
+          337,
+          451,
+          452,
+          463
+        ],
+        "kabbalah": [
+          415,
+          420,
+          462,
+          530,
+          804
+        ],
+        "gnosis": [
+          331,
+          619,
+          700,
+          701
+        ]
+      }
+    },
+    {
+      "title": "The Zohar, Pritzker Edition, vol. 3",
+      "author": "tr. Daniel C. Matt",
+      "when": "13th century; tr. 2006",
+      "theme": "Kabbalah",
+      "kind": "Original text",
+      "eras": [
+        "hidden"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "macrocosm-and-microcosm"
+      ],
+      "url": "",
+      "read": "search",
+      "note": "The last part of Genesis.",
+      "pages": 1056,
+      "find": {
+        "crystals": [
+          289,
+          365,
+          846,
+          890,
+          896
+        ],
+        "alchemy": [
+          413,
+          551,
+          628,
+          659
+        ],
+        "macrocosm-and-microcosm": [
+          97,
+          190,
+          199,
+          287,
+          351
+        ],
+        "gematria": [
+          158,
+          392,
+          479,
+          638,
+          902
+        ],
+        "sphere": [
+          119,
+          300,
+          301,
+          503,
+          909
+        ],
+        "circle": [
+          98,
+          278,
+          415,
+          762,
+          874
+        ],
+        "square": [
+          415,
+          708,
+          762,
+          820,
+          990
+        ],
+        "kabbalah": [
+          392,
+          395,
+          410,
+          586,
+          704
+        ],
+        "gnosis": [
+          733,
+          836
+        ]
+      }
+    },
+    {
+      "title": "The Zohar, Pritzker Edition, vol. 4",
+      "author": "tr. Daniel C. Matt",
+      "when": "13th century; tr. 2007",
+      "theme": "Kabbalah",
+      "kind": "Original text",
+      "eras": [
+        "hidden"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "macrocosm-and-microcosm"
+      ],
+      "url": "",
+      "read": "search",
+      "note": "The first part of Exodus.",
+      "pages": 1048,
+      "find": {
+        "crystals": [
+          69,
+          74,
+          200,
+          327,
+          541
+        ],
+        "alchemy": [
+          98,
+          404,
+          536,
+          540,
+          877
+        ],
+        "macrocosm-and-microcosm": [
+          71,
+          97,
+          168,
+          261,
+          709
+        ],
+        "gematria": [
+          375,
+          473,
+          486,
+          791,
+          1026
+        ],
+        "sphere": [
+          189,
+          536,
+          583,
+          921,
+          1039
+        ],
+        "circle": [
+          281,
+          406,
+          455,
+          564,
+          627
+        ],
+        "square": [
+          406,
+          455,
+          557,
+          627,
+          802
+        ],
+        "frequency": [
+          115,
+          119,
+          295
+        ],
+        "kabbalah": [
+          404,
+          445,
+          511,
+          531,
+          1023
+        ],
+        "gnosis": [
+          522,
+          616
+        ],
+        "hermes": [
+          710,
+          951
+        ]
+      }
+    },
+    {
+      "title": "The Zohar, Pritzker Edition, vol. 6",
+      "author": "tr. Daniel C. Matt",
+      "when": "13th century; tr. 2011",
+      "theme": "Kabbalah",
+      "kind": "Original text",
+      "eras": [
+        "hidden"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "macrocosm-and-microcosm"
+      ],
+      "url": "",
+      "read": "search",
+      "note": "The end of Exodus.",
+      "pages": 820,
+      "find": {
+        "crystals": [
+          36,
+          203,
+          408,
+          466,
+          712
+        ],
+        "alchemy": [
+          334,
+          542,
+          580,
+          678,
+          763
+        ],
+        "macrocosm-and-microcosm": [
+          117,
+          124,
+          126,
+          128,
+          153
+        ],
+        "gematria": [
+          307,
+          374,
+          379,
+          394,
+          469
+        ],
+        "sphere": [
+          89,
+          497,
+          580,
+          647
+        ],
+        "circle": [
+          16,
+          123,
+          142,
+          152,
+          336
+        ],
+        "square": [
+          16,
+          17,
+          18,
+          336,
+          373
+        ],
+        "kabbalah": [
+          317,
+          383,
+          426,
+          731,
+          789
+        ],
+        "gnosis": [
+          334,
+          335,
+          456,
+          576,
+          789
+        ],
+        "hermes": [
+          426,
+          701
+        ]
+      }
+    },
+    {
+      "title": "The Zohar, Pritzker Edition, vol. 9",
+      "author": "tr. Daniel C. Matt",
+      "when": "13th century; tr. 2016",
+      "theme": "Kabbalah",
+      "kind": "Original text",
+      "eras": [
+        "hidden"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "macrocosm-and-microcosm"
+      ],
+      "url": "",
+      "read": "search",
+      "note": "From the middle of Numbers to the end of Deuteronomy, with the Idra Zuta.",
+      "pages": 1690,
+      "find": {
+        "crystals": [
+          61,
+          91,
+          95,
+          304,
+          1406
+        ],
+        "alchemy": [
+          484,
+          587,
+          596,
+          1089,
+          1090
+        ],
+        "macrocosm-and-microcosm": [
+          35,
+          100,
+          117,
+          127,
+          531
+        ],
+        "gematria": [
+          405,
+          864,
+          942,
+          1300,
+          1599
+        ],
+        "cube": [
+          1087,
+          1213,
+          1650
+        ],
+        "sphere": [
+          776,
+          1299
+        ],
+        "circle": [
+          95,
+          558,
+          598,
+          791,
+          994
+        ],
+        "square": [
+          477,
+          598,
+          764,
+          779,
+          781
+        ],
+        "kabbalah": [
+          596,
+          1022,
+          1170,
+          1417,
+          1670
+        ],
+        "gnosis": [
+          596,
+          597,
+          703,
+          835,
+          1459
+        ]
+      }
+    },
+    {
+      "title": "The Zohar, Pritzker Edition, vol. 12",
+      "author": "tr. Nathan Wolski and Joel Hecker",
+      "when": "13th century; tr. 2017",
+      "theme": "Kabbalah",
+      "kind": "Original text",
+      "eras": [
+        "hidden"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "gematria",
+        "macrocosm-and-microcosm"
+      ],
+      "url": "",
+      "read": "search",
+      "note": "Halls, commandments, secrets of the letters and the Line of Measure.",
+      "pages": 1418,
+      "find": {
+        "crystals": [
+          316,
+          323,
+          1120,
+          1135,
+          1333
+        ],
+        "alchemy": [
+          263,
+          751,
+          1010,
+          1084,
+          1292
+        ],
+        "macrocosm-and-microcosm": [
+          33,
+          64,
+          215,
+          216,
+          277
+        ],
+        "gematria": [
+          752,
+          764,
+          827,
+          860,
+          1021
+        ],
+        "cube": [
+          1017,
+          1136,
+          1384
+        ],
+        "sphere": [
+          46,
+          49,
+          75,
+          613,
+          618
+        ],
+        "circle": [
+          292,
+          295,
+          296,
+          302,
+          1085
+        ],
+        "square": [
+          293,
+          1064,
+          1072,
+          1081,
+          1086
+        ],
+        "frequency": [
+          1359,
+          1378
+        ],
+        "kabbalah": [
+          1008,
+          1053,
+          1062,
+          1183,
+          1356
+        ],
+        "gnosis": [
+          22,
+          519,
+          522,
+          947,
+          958
+        ],
+        "hermes": [
+          582,
+          583,
+          685,
+          931,
+          1187
+        ]
+      }
+    }
+  ]
+}

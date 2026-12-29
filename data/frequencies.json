@@ -345,6 +345,14 @@
       "text": "From here upward.",
       "source": "wiki-frequency",
       "rough": true
+    },
+    {
+      "lane": "world",
+      "name": "Quartz in a watch",
+      "hz": 32768,
+      "text": "A tiny fork of crystal. One second, doubled 15 times.",
+      "source": "wiki-quartz-clock",
+      "same": "One second"
     }
   ],
   "kinds": {
@@ -411,6 +419,17 @@
       "limit": "This holds for each portion of light. A loud low tone can still carry more energy than a soft high one.",
       "sources": [
         "wiki-planck"
+      ]
+    },
+    {
+      "kind": "law",
+      "above": "The six corners of a snowflake",
+      "below": "The packing of its smallest parts",
+      "share": "Kepler saw that equal spheres, packed tightly, fall into sixes. The large shape shows the small order.",
+      "limit": "Kepler himself was not sure he had found the cause. Every arm still grows its own way.",
+      "sources": [
+        "ball-snowflake",
+        "iucr-kepler"
       ]
     },
     {

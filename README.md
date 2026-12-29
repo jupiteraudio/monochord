@@ -2,7 +2,7 @@
 
 *Working title.* A free, open-source map of esoteric ideas: where a concept comes from, how its name travelled between languages, what it connects to, and who says so.
 
-It has four parts. The **decoder** reads a word, a name or a number the way different traditions do. The **frequencies** follow one key, Hertz, from galaxies through the human body to light. The **concepts** say where an idea comes from. The **timeline** says when. This is a first prototype: 18 concepts, 73 claims, 113 sources. The thinking behind it is in `docs/FOUNDATION.md`.
+It has five parts. The **decoder** reads a word, a name or a number the way different traditions do. The **frequencies** follow one key, Hertz, from galaxies through the human body to light. The **concepts** say where an idea comes from. The **timeline** says when. The **readings** list what to read, by period, concept, place, kind and reading state. This is a first prototype: 20 concepts, 85 claims, 124 sources. The thinking behind it is in `docs/FOUNDATION.md`.
 
 ## Principles
 
@@ -65,4 +65,4 @@ Code: AGPL-3.0-or-later (`LICENSE`). Content in `data/`: CC BY-SA 4.0 (`data/LIC
 
 ## Timeline
 
-The page also has a timeline: 12 periods and 104 dated events, from the first drawings to today, in two lanes (the wider world and esoteric currents). General events are in `data/timeline.json`; the history of every concept joins in by itself. Every period has a definition, an overview and up to four people, ideas and things made, from all parts of the world. The build refuses a fifth. The dates of the periods are ours.
+The page also has a timeline: 12 periods and 112 dated events, from the first drawings to today, in two lanes (the wider world and esoteric currents). General events are in `data/timeline.json`; the history of every concept joins in by itself. Every period has a definition, an overview and up to four people, ideas and things made, from all parts of the world. The build refuses a fifth. The dates of the periods are ours.

@@ -28,6 +28,7 @@ export function problems(concepts, sources) {
     for (const f of ["name", "summary", "roots", "timeline", "claims"]) if (!c[f]) at(`missing ${f}`);
     if (c.roots?.length && !sources[c.roots_source]) at("roots have no known source");
     for (const t of c.timeline || []) if (!sources[t.source]) at(`timeline ${t.when}: unknown source ${t.source}`);
+    for (const row of c.common || []) for (const x of row.cells) if (!sources[x.source]) at(`common ground, ${row.name}: unknown source ${x.source}`);
     for (const k of c.claims || []) {
       for (const s of [...k.sources, ...k.against]) if (!sources[s.id]) at(`unknown source ${s.id}`);
       if (!k.sources.length && !k.against.length) at(`claim with no source at all: ${k.text}`);
@@ -79,5 +80,31 @@ export function frequencyProblems(d, sources) {
   d.regions.forEach((p, i) => { if (i && p.from !== d.regions[i - 1].to) out.push(`region ${p.id}: gap or overlap`); });
   for (const x of d.items) { if (!sources[x.source]) out.push(`${x.name}: unknown source ${x.source}`); if (!["world", "body", "idea"].includes(x.lane)) out.push(`${x.name}: unknown lane`); if (!(x.hz > 0 || x.to > x.from)) out.push(`${x.name}: no frequency`); }
   for (const p of d.pairs) { if (!d.kinds[p.kind]) out.push(`${p.above}: unknown kind`); if (!p.limit) out.push(`${p.above}: say where the likeness ends`); for (const s of p.sources) if (!sources[s]) out.push(`${p.above}: unknown source ${s}`); }
+  return out;
+}
+// The reading list: books to read, plus every source the almanac already cites, placed by where it is used.
+export function library(R, T, concepts, sources) {
+  const theme = { alchemy: "Alchemy", crystals: "Crystals", gematria: "Kabbalah", "music-of-the-spheres": "Music and harmony", "western-esotericism": "Foundations", "macrocosm-and-microcosm": "Hermetism and gnosis", "cosmic-octave": "Frequency", "solfeggio-tones": "Frequency", "vortex-mathematics": "Frequency" };
+  const kind = { primary: "Original text", scholarship: "Scholarship" }, out = R.list.map(x => ({ ...x }));
+  for (const s of Object.values(sources)) {
+    if (s.author === "Wikipedia" || s.kind === "etymology" || out.some(x => x.title === s.title)) continue;
+    const cs = concepts.filter(c => JSON.stringify([c.claims, c.timeline, c.common || []]).includes(`"${s.id}"`)).map(c => c.id), eras = new Set(), regions = new Set();
+    for (const p of T.eras) for (const x of [...p.people, ...p.ideas, ...p.things]) if (x.source === s.id) { eras.add(p.id); regions.add(x.region); }
+    for (const e of [...T.events, ...concepts.flatMap(c => c.timeline)]) if (e.source === s.id) eras.add(T.eras.find(p => e.year >= p.from && e.year < p.to).id);
+    if (s.kind === "primary") { const p = T.eras.find(p => s.year >= p.from && s.year < p.to); if (p) eras.add(p.id); }
+    out.push({ title: s.title, author: s.author, when: s.when || "", theme: theme[cs[0]] || (cs.length ? "Number and geometry" : regions.size && !regions.has("Europe") ? "World traditions" : "Foundations"), kind: kind[s.kind] || "Reference", eras: T.eras.map(p => p.id).filter(i => eras.has(i)), regions: [...regions], concepts: cs, url: s.url, read: "used", note: "" });
+  }
+  return out;
+}
+export function readingProblems(R, T, concepts) {
+  const eras = new Set(T.eras.map(p => p.id)), ids = new Set(concepts.map(c => c.id)), out = [], seen = new Set();
+  for (const x of R.list) {
+    const at = m => out.push(`reading "${x.title}": ${m}`);
+    if (seen.has(x.title)) at("listed twice"); seen.add(x.title);
+    if (!R.reads[x.read]) at("unknown reading state");
+    for (const e of x.eras) if (!eras.has(e)) at(`unknown period ${e}`);
+    for (const g of x.regions) if (!T.regions.includes(g)) at(`unknown region ${g}`);
+    for (const c of x.concepts) if (!ids.has(c)) at(`unknown concept ${c}`);
+  }
   return out;
 }

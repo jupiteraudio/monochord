@@ -1241,5 +1241,126 @@
     "url": "https://www.jpl.nasa.gov/images/sounds-of-the-ancient-universe",
     "id": "jpl-sounds",
     "witness": "jpl-sounds"
+  },
+  {
+    "author": "Wikipedia",
+    "title": "Crystal",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "CC BY-SA 4.0",
+    "url": "https://en.wikipedia.org/wiki/Crystal",
+    "id": "wiki-crystal",
+    "witness": "wiki-crystal"
+  },
+  {
+    "author": "Wikipedia",
+    "title": "Quasicrystal",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "CC BY-SA 4.0",
+    "url": "https://en.wikipedia.org/wiki/Quasicrystal",
+    "id": "wiki-quasicrystal",
+    "witness": "wiki-quasicrystal"
+  },
+  {
+    "author": "Wikipedia",
+    "title": "Crystal oscillator",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "CC BY-SA 4.0",
+    "url": "https://en.wikipedia.org/wiki/Crystal_oscillator",
+    "id": "wiki-quartz-clock",
+    "witness": "wiki-quartz-clock"
+  },
+  {
+    "author": "Wikipedia",
+    "title": "Crystal healing",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "CC BY-SA 4.0",
+    "url": "https://en.wikipedia.org/wiki/Crystal_healing",
+    "id": "wiki-crystal-healing",
+    "witness": "wiki-crystal-healing"
+  },
+  {
+    "author": "Wikipedia",
+    "title": "Alchemy",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "CC BY-SA 4.0",
+    "url": "https://en.wikipedia.org/wiki/Alchemy",
+    "id": "wiki-alchemy",
+    "witness": "wiki-alchemy"
+  },
+  {
+    "author": "Corpus Hermeticum",
+    "title": "Book XII, About the Common Mind, tr. G. R. S. Mead (1906)",
+    "year": 200,
+    "when": "2nd-3rd century CE",
+    "kind": "primary",
+    "rights": "Free to read online",
+    "url": "https://archive.sacred-texts.com/chr/herm/hermes12.htm",
+    "id": "hermetica-12",
+    "witness": "corpus-hermeticum"
+  },
+  {
+    "author": "Corpus Hermeticum",
+    "title": "Book VIII, That No One of Existing Things Doth Perish, tr. G. R. S. Mead (1906)",
+    "year": 200,
+    "when": "2nd-3rd century CE",
+    "kind": "primary",
+    "rights": "Free to read online",
+    "url": "https://archive.sacred-texts.com/chr/herm/hermes8.htm",
+    "id": "hermetica-8",
+    "witness": "corpus-hermeticum"
+  },
+  {
+    "author": "Cabinet, University of Oxford",
+    "title": "Alchemy, the Four Elements, and the Tria Prima",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "scholarship",
+    "rights": "Free to read online",
+    "url": "https://www.cabinet.ox.ac.uk/node/3388",
+    "id": "oxford-tria-prima",
+    "witness": "oxford-tria-prima"
+  },
+  {
+    "author": "Indiana University",
+    "title": "The Chymistry of Isaac Newton: Chymical Products",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "scholarship",
+    "rights": "Free to read online",
+    "url": "https://webapp1.dlib.indiana.edu/newton/reference/chemProd.do",
+    "id": "newton-chymistry",
+    "witness": "newton-chymistry"
+  },
+  {
+    "author": "Philip Ball, Nature 480",
+    "title": "On the Six-Cornered Snowflake",
+    "year": 2011,
+    "when": "2011",
+    "kind": "scholarship",
+    "rights": "Opening read, free",
+    "url": "https://doi.org/10.1038/480455a",
+    "id": "ball-snowflake",
+    "witness": "ball-snowflake"
+  },
+  {
+    "author": "International Union of Crystallography",
+    "title": "Johannes Kepler: the first scientific crystallographer",
+    "year": 2024,
+    "when": "read 2026",
+    "kind": "scholarship",
+    "rights": "Free to read online",
+    "url": "https://www.iucr.org/news/newsletter/volume-32/number-1/johannes-kepler-the-first-scientific-crystallographer",
+    "id": "iucr-kepler",
+    "witness": "iucr-kepler"
   }
 ]

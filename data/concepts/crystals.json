@@ -1,0 +1,300 @@
+{
+  "id": "crystals",
+  "name": "Crystals",
+  "also": [
+    "quartz",
+    "crystal healing",
+    "snowflake",
+    "salt",
+    "ice",
+    "gemstone",
+    "mineral"
+  ],
+  "numbers": [
+    2,
+    3,
+    4,
+    6,
+    7,
+    230
+  ],
+  "summary": "Matter in which one small pattern repeats without end.",
+  "roots": [
+    {
+      "form": "κρύος",
+      "lang": "Greek",
+      "gloss": "icy cold, frost",
+      "translit": "kruos",
+      "reconstructed": false
+    },
+    {
+      "form": "κρύσταλλος",
+      "lang": "Greek",
+      "gloss": "ice, rock crystal",
+      "translit": "krustallos",
+      "reconstructed": false
+    },
+    {
+      "form": "crystal",
+      "lang": "English",
+      "gloss": "",
+      "translit": "",
+      "reconstructed": false
+    }
+  ],
+  "roots_source": "wiki-crystal",
+  "roots_note": "The Greeks took clear quartz for water frozen for good.",
+  "timeline": [
+    {
+      "year": 1611,
+      "when": "1611",
+      "text": "Kepler asks why snowflakes always have six corners, and answers with packed spheres.",
+      "source": "ball-snowflake",
+      "lane": "wider"
+    },
+    {
+      "year": 1880,
+      "when": "1880",
+      "text": "Jacques and Pierre Curie find that pressing some crystals makes electricity.",
+      "source": "wiki-quartz-clock",
+      "lane": "wider"
+    },
+    {
+      "year": 1928,
+      "when": "1928",
+      "text": "Warren Marrison builds the first quartz clock.",
+      "source": "wiki-quartz-clock",
+      "lane": "wider"
+    },
+    {
+      "year": 1982,
+      "when": "1982",
+      "text": "Dan Shechtman sees a crystal with a symmetry that was thought impossible.",
+      "source": "wiki-quasicrystal",
+      "lane": "wider"
+    }
+  ],
+  "common": [
+    {
+      "name": "Number makes the body",
+      "text": "Every kind of crystal has its own count and its own angles.",
+      "cells": [
+        {
+          "field": "Hermetic text",
+          "text": "Every compound body has a number of its own. Without number nothing is put together or taken apart.",
+          "source": "hermetica-12"
+        },
+        {
+          "field": "Chemistry",
+          "text": "Atoms sit in an order that repeats in every direction.",
+          "source": "wiki-crystal"
+        },
+        {
+          "field": "Physics",
+          "text": "All possible orders fall into seven families.",
+          "source": "wiki-crystal"
+        },
+        {
+          "field": "Geometry",
+          "text": "Plato gives earth, water, air and fire each a regular solid.",
+          "source": "plato-bury"
+        }
+      ]
+    },
+    {
+      "name": "Salt, the body",
+      "text": "What stays when the rest has gone up in fire and smoke.",
+      "cells": [
+        {
+          "field": "Alchemy",
+          "text": "Paracelsus: salt is what is solid and lasts. Burn wood, and the ash is its salt.",
+          "source": "oxford-tria-prima"
+        },
+        {
+          "field": "Human being",
+          "text": "In the same scheme salt answers to the body.",
+          "source": "oxford-tria-prima"
+        },
+        {
+          "field": "Chemistry",
+          "text": "Kitchen salt grows as cubes.",
+          "source": "wiki-crystal"
+        },
+        {
+          "field": "Geometry",
+          "text": "The cube is Plato's figure for earth, the most stable.",
+          "source": "plato-bury"
+        }
+      ]
+    },
+    {
+      "name": "One substance, another order",
+      "text": "The matter stays the same and everything else changes.",
+      "cells": [
+        {
+          "field": "Alchemy",
+          "text": "A metal becomes another when its qualities are put in a new order. So taught Jabir's school.",
+          "source": "wiki-alchemy"
+        },
+        {
+          "field": "Chemistry",
+          "text": "Diamond and graphite are both carbon. Only the order differs.",
+          "source": "wiki-crystal"
+        }
+      ]
+    },
+    {
+      "name": "Slow growth",
+      "text": "Good crystals need time and calm.",
+      "cells": [
+        {
+          "field": "Alchemy",
+          "text": "Newton's star of antimony: metal cooled slowly under slag shows a star.",
+          "source": "newton-chymistry"
+        },
+        {
+          "field": "Alchemy",
+          "text": "The Work goes through black, white, yellow and red.",
+          "source": "wiki-alchemy"
+        }
+      ]
+    },
+    {
+      "name": "Crystal and frequency",
+      "text": "A crystal answers a push with a steady rhythm.",
+      "cells": [
+        {
+          "field": "Physics",
+          "text": "A voltage bends quartz. When it springs back it gives a voltage. Watches count this 32,768 times a second.",
+          "source": "wiki-quartz-clock"
+        },
+        {
+          "field": "Healing tradition",
+          "text": "Practitioners place stones on the body to move blocked energy. Colour and quality decide which stone.",
+          "source": "wiki-crystal-healing"
+        }
+      ]
+    },
+    {
+      "name": "Six, and the forbidden five",
+      "text": "Six fills the plane. Five does not, and that made it special.",
+      "cells": [
+        {
+          "field": "Physics",
+          "text": "Kepler: equal spheres packed tightly fall into sixes.",
+          "source": "iucr-kepler"
+        },
+        {
+          "field": "Physics",
+          "text": "Repeating crystals allow turns of two, three, four and six. In 1982 five appears, in a crystal that never repeats.",
+          "source": "wiki-quasicrystal"
+        },
+        {
+          "field": "Sacred art",
+          "text": "Tiles in several Islamic buildings come close to the same patterns, centuries earlier.",
+          "source": "wiki-quasicrystal"
+        },
+        {
+          "field": "Geometry",
+          "text": "The five-sided faces of the dodecahedron carry the golden ratio.",
+          "source": "euclid-13"
+        }
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "text": "The clear quartz of the Greeks was thought to be ice that no longer melts.",
+      "sources": [
+        {
+          "id": "wiki-crystal",
+          "at": ""
+        },
+        {
+          "id": "wiki-crystal-healing",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "The regular solids of Plato and the shapes of crystals share a principle: order fixes the form.",
+      "sources": [
+        {
+          "id": "wiki-crystal",
+          "at": "salt and galena as cubes and octahedra"
+        }
+      ],
+      "links": [
+        "platonic-solids",
+        "cube"
+      ],
+      "against": []
+    },
+    {
+      "text": "Snow has six corners because small spheres pack in sixes.",
+      "sources": [
+        {
+          "id": "ball-snowflake",
+          "at": ""
+        },
+        {
+          "id": "iucr-kepler",
+          "at": ""
+        }
+      ],
+      "links": [
+        "flower-of-life"
+      ],
+      "against": []
+    },
+    {
+      "text": "No crystal can have fivefold symmetry.",
+      "sources": [
+        {
+          "id": "wiki-quasicrystal",
+          "at": "the classical rule"
+        }
+      ],
+      "links": [
+        "pentagram"
+      ],
+      "against": [
+        {
+          "id": "wiki-quasicrystal",
+          "at": "Shechtman's find of 1982 and the natural icosahedrite"
+        }
+      ]
+    },
+    {
+      "text": "Quartz keeps time because pressure and electricity turn into each other in it.",
+      "sources": [
+        {
+          "id": "wiki-quartz-clock",
+          "at": ""
+        }
+      ],
+      "links": [
+        "cosmic-octave"
+      ],
+      "against": []
+    },
+    {
+      "text": "Crystals heal.",
+      "sources": [
+        {
+          "id": "wiki-crystal-healing",
+          "at": "what practitioners say"
+        }
+      ],
+      "links": [],
+      "against": [
+        {
+          "id": "wiki-crystal-healing",
+          "at": "in a test of 1999 real and false stones were felt alike"
+        }
+      ]
+    }
+  ]
+}

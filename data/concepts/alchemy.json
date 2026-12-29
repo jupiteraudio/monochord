@@ -1,0 +1,107 @@
+{
+  "id": "alchemy",
+  "name": "Alchemy",
+  "also": [
+    "philosopher's stone",
+    "transmutation",
+    "sulphur",
+    "mercury",
+    "salt",
+    "chymistry",
+    "tria prima"
+  ],
+  "numbers": [
+    3,
+    4,
+    7
+  ],
+  "summary": "The art of changing matter, and with it the one who works on it.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "No etymology read yet.",
+  "timeline": [
+    {
+      "year": 300,
+      "when": "c. 300",
+      "text": "Zosimos of Panopolis writes in Egypt, the first alchemist we know as a person.",
+      "source": "wiki-alchemy",
+      "lane": "esoteric"
+    },
+    {
+      "year": 317,
+      "when": "317",
+      "text": "Ge Hong writes on alchemy and medicine in China.",
+      "source": "wiki-alchemy",
+      "lane": "wider"
+    },
+    {
+      "year": 1530,
+      "when": "c. 1530",
+      "text": "Paracelsus adds salt to the older pair of sulphur and mercury.",
+      "source": "oxford-tria-prima",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1720,
+      "when": "from about 1720",
+      "text": "Alchemy and chemistry are now kept apart.",
+      "source": "wiki-alchemy",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "All things consist of three principles: sulphur burns, mercury flows, salt remains.",
+      "sources": [
+        {
+          "id": "oxford-tria-prima",
+          "at": "on Paracelsus"
+        }
+      ],
+      "links": [
+        "triangle"
+      ],
+      "against": []
+    },
+    {
+      "text": "The same three make up the human being. Salt is the body.",
+      "sources": [
+        {
+          "id": "oxford-tria-prima",
+          "at": ""
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm",
+        "crystals"
+      ],
+      "against": []
+    },
+    {
+      "text": "The Work has four colours: black, white, yellow, red.",
+      "sources": [
+        {
+          "id": "wiki-alchemy",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "Alchemy and chemistry were one field until the 18th century.",
+      "sources": [
+        {
+          "id": "wiki-alchemy",
+          "at": ""
+        },
+        {
+          "id": "newton-chymistry",
+          "at": "uses the word chymistry for both"
+        }
+      ],
+      "links": [],
+      "against": []
+    }
+  ]
+}
