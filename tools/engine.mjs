@@ -36,3 +36,21 @@ export function problems(concepts, sources) {
   }
   return out;
 }
+// One list of dated events: the general ones plus the history of every concept, sorted, each in its period.
+export function chronicle(T, concepts) {
+  const wide = new Set(T.wider_sources), all = T.events.map(e => ({ ...e }));
+  for (const c of concepts) for (const t of c.timeline) all.push({ lane: wide.has(t.source) ? "wider" : "esoteric", ...t, concept: c.id });
+  for (const e of all) e.era = T.eras.findIndex(p => e.year >= p.from && e.year < p.to);
+  return all.sort((a, b) => a.year - b.year);
+}
+export function timeProblems(T, concepts, sources) {
+  const out = [];
+  T.eras.forEach((p, i) => { if (i && p.from !== T.eras[i - 1].to) out.push(`period ${p.id}: gap or overlap`); });
+  if (!sources[T.note_source]) out.push("timeline note: unknown source");
+  for (const e of chronicle(T, concepts)) {
+    if (e.era < 0) out.push(`event ${e.when}: outside every period`);
+    if (!sources[e.source]) out.push(`event ${e.when}: unknown source ${e.source}`);
+    if (!["esoteric", "wider"].includes(e.lane)) out.push(`event ${e.when}: unknown lane ${e.lane}`);
+  }
+  return out;
+}

@@ -16,8 +16,13 @@ Add your source to the claim's `against` list and say in `at` what it states ins
 
 Copy a file in `data/concepts/`. Every root chain, date and claim needs a source. If you do not know, write that in `roots_note`.
 
+## Add an event to the timeline
+
+Add it to `events` in `data/timeline.json`: `year` (negative before year 1), `when` as readers see it, `lane` (`wider` or `esoteric`), one plain sentence, and a `source`. If it belongs to a concept, add it to that concept's `timeline` instead.
+
 ## Rules
 
+- Only cite copies you may lawfully read: bought, borrowed, open access or public domain. A scan passed on or found online can point you to a source, but is not one.
 - Say it in your own words. Quotations are short and marked.
 - Give the original script, a transliteration and a gloss for old words.
 - Label AI translations and readings as drafts.

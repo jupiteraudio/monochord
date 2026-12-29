@@ -1,5 +1,5 @@
 import test from "node:test"; import assert from "node:assert/strict";
-import { status, edges, problems } from "./engine.mjs";
+import { status, edges, problems, chronicle, timeProblems } from "./engine.mjs";
 const S = { a: { witness: "x" }, b: { witness: "x" }, c: { witness: "y" } };
 const k = (s, g = []) => ({ text: "t", links: [], sources: s.map(id => ({ id })), against: g.map(id => ({ id })) });
 test("two books with one witness are only repeated", () => assert.equal(status(k(["a", "b"]), S), "repeated"));
@@ -10,3 +10,6 @@ test("no support is none, even when disputed", () => assert.equal(status(k([], [
 test("a citation can name its own witness", () => assert.equal(status({ ...k([]), sources: [{ id: "a" }, { id: "b", witness: "z" }] }, S), "several"));
 test("edges are not doubled", () => assert.equal(edges([{ id: "p", claims: [{ links: ["q"] }] }, { id: "q", claims: [{ links: ["p"] }] }]).length, 1));
 test("unknown sources and links are refused", () => assert.equal(problems([{ id: "p", name: "P", summary: "s", roots: [], timeline: [], claims: [{ text: "t", sources: [{ id: "no" }], against: [], links: ["no"] }] }], S).length, 2));
+const T = { wider_sources: ["a"], note_source: "a", eras: [{ id: "x", from: 0, to: 10 }, { id: "y", from: 10, to: 20 }], events: [{ year: 10, lane: "esoteric", source: "b" }] };
+test("a boundary year belongs to the later period, and concept dates join in", () => { const c = chronicle(T, [{ id: "p", timeline: [{ year: 3, source: "a" }] }]); assert.deepEqual(c.map(e => [e.era, e.lane]), [[0, "wider"], [1, "esoteric"]]); });
+test("gaps, lost events and unknown sources are refused", () => assert.equal(timeProblems({ ...T, eras: [T.eras[0], { id: "y", from: 11, to: 20 }], events: [{ year: 10, lane: "esoteric", source: "no" }] }, [], S).length, 3));

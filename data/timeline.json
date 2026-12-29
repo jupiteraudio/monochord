@@ -1,0 +1,397 @@
+{
+  "note": "The dates of the periods and the first two periods are ours. The order of the themes from Paganism on follows the course outline.",
+  "note_source": "hanegraaff-course",
+  "wider_sources": [
+    "euclid-1",
+    "euclid-6",
+    "euclid-13",
+    "mathworld",
+    "wiki-circles",
+    "etym-circle",
+    "etym-sphere",
+    "fowler",
+    "sparavigna",
+    "aristotle-heavens",
+    "pliny",
+    "reisch",
+    "kalvesmaki",
+    "lucian-sale",
+    "lucian-slip",
+    "pasi-2016"
+  ],
+  "eras": [
+    {
+      "id": "signs",
+      "name": "Signs without words",
+      "from": -100000,
+      "to": -3200,
+      "when": "before c. 3200 BCE",
+      "about": "People draw patterns and raise stones long before they write. We can date the marks. Nobody can read them, so any esoteric meaning is a later guess."
+    },
+    {
+      "id": "temples",
+      "name": "Temples and stars",
+      "from": -3200,
+      "to": -600,
+      "when": "c. 3200–600 BCE",
+      "about": "Writing arrives, and with it the first religious texts and the first knowledge marked as secret."
+    },
+    {
+      "id": "paganism",
+      "name": "Philosophers and mysteries",
+      "from": -600,
+      "to": 1,
+      "when": "c. 600–1 BCE",
+      "about": "Greek thinkers ask what the world is made of: number, shape, harmony. Later esoteric writers keep coming back here."
+    },
+    {
+      "id": "gnosis",
+      "name": "Gnosis",
+      "from": 1,
+      "to": 529,
+      "when": "1st century–529 CE",
+      "about": "In Roman Egypt and beyond, Hermetic, Gnostic and Neoplatonic writers look for knowledge that saves the soul."
+    },
+    {
+      "id": "passage",
+      "name": "The passage",
+      "from": 529,
+      "to": 1100,
+      "when": "529–c. 1100",
+      "about": "The schools of Athens close. The books travel on through Byzantium and the Islamic world."
+    },
+    {
+      "id": "hidden",
+      "name": "Hidden books",
+      "from": 1100,
+      "to": 1438,
+      "when": "c. 1100–1438",
+      "about": "Kabbalah takes shape in France and Spain. Arabic learning, with alchemy, is put into Latin."
+    },
+    {
+      "id": "renaissance",
+      "name": "Renaissance",
+      "from": 1438,
+      "to": 1517,
+      "when": "1438–1517",
+      "about": "Florence reads Plato and Hermes. Scholars believe in one ancient wisdom shared by all peoples."
+    },
+    {
+      "id": "reformations",
+      "name": "Reformations",
+      "from": 1517,
+      "to": 1660,
+      "when": "1517–1660",
+      "about": "Churches split. Magic, alchemy and new science share the same desks, and Hermes loses his great age."
+    },
+    {
+      "id": "reason",
+      "name": "Science and Enlightenment",
+      "from": 1660,
+      "to": 1789,
+      "when": "1660–1789",
+      "about": "Reason becomes the judge. What fails its test is put aside, and people start to collect what was put aside.",
+      "short": "Science and reason"
+    },
+    {
+      "id": "romantic",
+      "name": "Romanticism and disenchantment",
+      "from": 1789,
+      "to": 1900,
+      "when": "1789–1900",
+      "about": "Spirits knock on tables, societies are founded, and the word 'esotericism' comes into use.",
+      "short": "Romanticism"
+    },
+    {
+      "id": "modern",
+      "name": "Modernity",
+      "from": 1900,
+      "to": 1960,
+      "when": "1900–1960",
+      "about": "Esoteric ideas move into painting and psychology."
+    },
+    {
+      "id": "now",
+      "name": "Now",
+      "from": 1960,
+      "to": 2100,
+      "when": "since 1960",
+      "about": "The New Age makes these ideas popular, and universities begin to study their history."
+    }
+  ],
+  "events": [
+    {
+      "year": -71000,
+      "when": "c. 73,000 years ago",
+      "lane": "wider",
+      "text": "Someone draws a cross-hatched pattern in red ochre on a stone at Blombos Cave, South Africa.",
+      "source": "blombos"
+    },
+    {
+      "year": -9600,
+      "when": "c. 9600–8200 BCE",
+      "lane": "wider",
+      "text": "Hunter-gatherers raise carved T-shaped pillars at Göbekli Tepe.",
+      "source": "unesco-gobekli"
+    },
+    {
+      "year": -2350,
+      "when": "c. 2350 BCE",
+      "lane": "wider",
+      "text": "Spells for the king's rise to heaven are carved inside the pyramid of Unas, the earliest example.",
+      "source": "ucl-pyramid"
+    },
+    {
+      "year": -1000,
+      "when": "2nd–1st millennium BCE",
+      "lane": "esoteric",
+      "text": "Babylonian scholars mark texts on omens, rites and medicine as secret knowledge.",
+      "source": "cuneiform"
+    },
+    {
+      "year": 150,
+      "when": "2nd–3rd century",
+      "lane": "esoteric",
+      "text": "The writings under the name of Hermes Trismegistus appear.",
+      "source": "wiki-esotericism"
+    },
+    {
+      "year": 245,
+      "when": "c. 245",
+      "lane": "esoteric",
+      "text": "Plotinus moves from Alexandria to Rome and opens a school. Neoplatonism begins.",
+      "source": "sep-neoplatonism"
+    },
+    {
+      "year": 350,
+      "when": "4th century",
+      "lane": "esoteric",
+      "text": "Gnostic, Christian and Hermetic texts are copied in Coptic, in the books later found near Nag Hammadi.",
+      "source": "nag-hammadi"
+    },
+    {
+      "year": 529,
+      "when": "529",
+      "lane": "wider",
+      "text": "Justinian's laws lead to the closing of the Platonic school in Athens.",
+      "source": "sep-neoplatonism"
+    },
+    {
+      "year": 800,
+      "when": "late 8th or early 9th century",
+      "lane": "esoteric",
+      "text": "The Emerald Tablet of Hermes is known in its earliest Arabic form.",
+      "source": "wiki-emerald"
+    },
+    {
+      "year": 1150,
+      "when": "12th century",
+      "lane": "esoteric",
+      "text": "The Emerald Tablet is put into Latin.",
+      "source": "wiki-emerald"
+    },
+    {
+      "year": 1180,
+      "when": "late 12th century",
+      "lane": "esoteric",
+      "text": "The Bahir, an early book of Kabbalah, is composed.",
+      "source": "ency-cabala"
+    },
+    {
+      "year": 1283,
+      "when": "c. 1280–1286",
+      "lane": "esoteric",
+      "text": "Most of the Zohar is written in Spain. It names a rabbi of the 2nd century as its author.",
+      "source": "ency-cabala"
+    },
+    {
+      "year": 1445,
+      "when": "1440s",
+      "lane": "wider",
+      "text": "Gutenberg brings the printing press to Europe.",
+      "source": "wiki-scirev"
+    },
+    {
+      "year": 1463,
+      "when": "1463",
+      "lane": "esoteric",
+      "text": "Ficino puts the Hermetic books into Latin for Cosimo de' Medici.",
+      "source": "roma-ficino"
+    },
+    {
+      "year": 1471,
+      "when": "1471",
+      "lane": "esoteric",
+      "text": "Ficino's Hermes is printed in Treviso, without his consent.",
+      "source": "roma-ficino"
+    },
+    {
+      "year": 1486,
+      "when": "1486",
+      "lane": "esoteric",
+      "text": "Pico della Mirandola offers 900 theses for debate.",
+      "source": "wiki-esotericism"
+    },
+    {
+      "year": 1527,
+      "when": "1527",
+      "lane": "esoteric",
+      "text": "Paracelsus burns Avicenna's Canon in Basel and lectures in German.",
+      "source": "ency-paracelsus"
+    },
+    {
+      "year": 1543,
+      "when": "1543",
+      "lane": "wider",
+      "text": "Copernicus publishes his book on the heavenly spheres, with the Sun at the centre.",
+      "source": "wiki-scirev"
+    },
+    {
+      "year": 1600,
+      "when": "17 February 1600",
+      "lane": "esoteric",
+      "text": "Giordano Bruno is burned alive in Rome as a heretic. He taught an infinite, living universe.",
+      "source": "sep-bruno"
+    },
+    {
+      "year": 1614,
+      "when": "1614",
+      "lane": "wider",
+      "text": "Isaac Casaubon argues that the Hermetic books are not ancient Egyptian.",
+      "source": "marks-hermes"
+    },
+    {
+      "year": 1614,
+      "when": "1614–1616",
+      "lane": "esoteric",
+      "text": "Three Rosicrucian texts announce a hidden brotherhood.",
+      "source": "wiki-esotericism"
+    },
+    {
+      "year": 1687,
+      "when": "1687",
+      "lane": "wider",
+      "text": "Newton publishes the Principia, with the laws of motion and gravity.",
+      "source": "wiki-scirev"
+    },
+    {
+      "year": 1758,
+      "when": "1758",
+      "lane": "esoteric",
+      "text": "Swedenborg publishes Heaven and Hell.",
+      "source": "wiki-swedenborg"
+    },
+    {
+      "year": 1766,
+      "when": "1766",
+      "lane": "wider",
+      "text": "Kant answers Swedenborg with Dreams of a Spirit-Seer.",
+      "source": "thorpe-kant"
+    },
+    {
+      "year": 1784,
+      "when": "11 August 1784",
+      "lane": "wider",
+      "text": "A royal commission with Benjamin Franklin reports on Mesmer's animal magnetism and rejects it.",
+      "source": "franklin-1784"
+    },
+    {
+      "year": 1848,
+      "when": "31 March 1848",
+      "lane": "esoteric",
+      "text": "Knocking sounds at the Fox family's house in Hydesville start modern Spiritualism.",
+      "source": "spr-before"
+    },
+    {
+      "year": 1875,
+      "when": "1875",
+      "lane": "esoteric",
+      "text": "Helena Blavatsky and others found the Theosophical Society.",
+      "source": "wiki-esotericism"
+    },
+    {
+      "year": 1882,
+      "when": "1882",
+      "lane": "wider",
+      "text": "The Society for Psychical Research is founded in England to test such claims.",
+      "source": "spr-before"
+    },
+    {
+      "year": 1888,
+      "when": "12 February 1888",
+      "lane": "esoteric",
+      "text": "Three Freemasons found the Hermetic Order of the Golden Dawn.",
+      "source": "denisoff"
+    },
+    {
+      "year": 1888,
+      "when": "1888",
+      "lane": "esoteric",
+      "text": "Blavatsky publishes The Secret Doctrine.",
+      "source": "wiki-esotericism"
+    },
+    {
+      "year": 1888,
+      "when": "1888",
+      "lane": "wider",
+      "text": "The Fox sisters say they made the knocking with their joints. The confession is later taken back.",
+      "source": "wiki-fox"
+    },
+    {
+      "year": 1912,
+      "when": "1912",
+      "lane": "wider",
+      "text": "Kandinsky's Concerning the Spiritual in Art praises Theosophy.",
+      "source": "artforum-kandinsky"
+    },
+    {
+      "year": 1914,
+      "when": "1914–1930",
+      "lane": "esoteric",
+      "text": "Carl Jung writes and paints his Red Book.",
+      "source": "loc-jung"
+    },
+    {
+      "year": 1936,
+      "when": "1936",
+      "lane": "wider",
+      "text": "The Nazi regime bans the Fraternitas Saturni, a German magical order.",
+      "source": "wiki-esotericism"
+    },
+    {
+      "year": 1945,
+      "when": "1945",
+      "lane": "wider",
+      "text": "A farmer finds the Nag Hammadi books in Upper Egypt.",
+      "source": "nag-hammadi"
+    },
+    {
+      "year": 1965,
+      "when": "1965",
+      "lane": "wider",
+      "text": "Paris gets the first university chair for the history of esoteric currents.",
+      "source": "wiki-esotericism"
+    },
+    {
+      "year": 1975,
+      "when": "1970s",
+      "lane": "esoteric",
+      "text": "The New Age takes shape.",
+      "source": "wiki-esotericism"
+    },
+    {
+      "year": 1999,
+      "when": "1999",
+      "lane": "wider",
+      "text": "Amsterdam opens a university chair in the subject.",
+      "source": "wiki-esotericism"
+    },
+    {
+      "year": 2009,
+      "when": "2009",
+      "lane": "wider",
+      "text": "Jung's Red Book is published for the first time.",
+      "source": "loc-jung"
+    }
+  ]
+}

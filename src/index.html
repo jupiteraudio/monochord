@@ -33,7 +33,30 @@ label{display:block;font-size:15px;margin-bottom:6px}
 <div><h1>Esoteric almanac</h1><p>Where ideas come from, what they connect to, and who says so. Prototype: sacred geometry, read through the history of Western esotericism.</p></div>
 <div><label for="q">Search a concept, a number or an old word</label><input id="q" type="search" autocomplete="off" placeholder="Try 5, earth, almond, κύβος"><div id="hits" role="status"></div></div>
 </div></header>
-<div class="band" style="padding-top:0"><div class="in" id="map" aria-label="Map of connections"></div></div>
+<style>
+nav{border-top:2px solid var(--line);border-bottom:2px solid var(--line);margin-top:18px;padding:0 max(5vw,16px)}nav .in{display:flex;gap:30px}
+nav a{padding:12px 0 9px;min-height:48px;text-decoration:none;border-bottom:5px solid transparent;font-size:19px}nav a[aria-current=page]{border-color:var(--red)}
+body.t #mapband,body.t #page,body.t #sure,body:not(.t) #time{display:none}
+.lead{max-width:62ch;margin:12px 0 26px;font-size:19px}
+#strip{display:grid;grid-template-columns:repeat(12,minmax(88px,1fr));overflow-x:auto;padding:4px}
+#strip button{border:0;border-right:2px solid var(--bg);background:none;padding:0;text-align:left;display:grid;grid-template-rows:86px auto;min-width:0}
+#strip .box{position:relative;background:color-mix(in srgb,var(--ink) 9%,var(--bg));display:block}#strip [aria-current=true] .box{background:var(--yel)}
+#strip .box::after{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:var(--ink)}#strip [aria-current=true] .box::after{background:#141210}
+#strip i{position:absolute;width:9px;height:9px;border-radius:50%;transform:translate(-50%,-50%);z-index:1}#strip .no i{opacity:.15}
+#strip span.n{font-size:14px;line-height:1.25;padding:8px 6px 8px 0;overflow-wrap:break-word}#strip [aria-current=true] .n{font-weight:700}
+#era{margin-top:34px}#era .head{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:14px 48px;align-items:end}#era .head p{margin:0;max-width:52ch}
+#era .when{font-size:21px;margin-top:8px}
+.lanes{display:grid;grid-template-columns:minmax(0,1fr) 150px minmax(0,1fr);margin:30px 0 0;padding:0;list-style:none}
+.lanes li{display:contents}.lanes .lh{font-size:21px;padding-bottom:12px;border-bottom:3px solid}.lanes .l{border-color:var(--blue)}.lanes .r{border-color:var(--red);grid-column:3}.lanes .m{border-bottom:3px solid transparent}
+.ev{padding:16px 0}.ev p{margin:0 0 6px;max-width:46ch}.ev a{font-size:15px;color:var(--soft)}.ev button{background:none;border:0;border-bottom:2px solid var(--blue);padding:4px 0;min-height:32px;font-size:15px;margin-right:12px}
+.date{padding:18px 10px;text-align:center;font-weight:700;font-size:16px;line-height:1.3;position:relative}
+.date::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:var(--line);z-index:-1}.date span{background:var(--bg);display:inline-block;padding:2px 4px}#time{position:relative;z-index:0}
+.step{display:flex;justify-content:space-between;gap:16px;margin-top:26px;border-top:2px solid var(--line);padding-top:8px}.step button{background:none;border:0;padding:12px 0;min-height:48px;text-decoration:underline;text-underline-offset:4px;font-size:18px}
+@media(max-width:760px){#era .head{grid-template-columns:minmax(0,1fr)}.lanes{grid-template-columns:minmax(0,1fr)}.lanes .lh,.date::before{display:none}.lanes .r{grid-column:1}.date{text-align:left;padding:16px 0 0}.date span{padding:0}.ev{padding:4px 0 16px 14px;border-left:5px solid var(--blue)}.ev.x{border-color:var(--red)}}
+</style>
+<nav aria-label="Views"><div class="in"><a href="#pentagram" id="vc">Concepts</a><a href="#time" id="vt">Timeline</a></div></nav>
+<section class="band" id="time" tabindex="-1"><div class="in"><h2>Timeline</h2><p class="lead" id="tlead"></p><div id="strip" role="group" aria-label="Periods"></div><div id="era" aria-live="polite"></div><p class="note" id="tnote" style="margin-top:30px"></p></div></section>
+<div class="band" id="mapband" style="padding-top:18px"><div class="in" id="map" aria-label="Map of connections"></div></div>
 <style>
 #page .top{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px 56px;align-items:center}
 #page .fig{background:var(--band);padding:clamp(18px,3vw,36px);display:grid;place-items:center}
@@ -56,7 +79,7 @@ label{display:block;font-size:15px;margin-bottom:6px}
 @media(max-width:760px){#page .top{grid-template-columns:minmax(0,1fr)}.fig svg{max-width:240px}.time li{grid-template-columns:18px minmax(0,1fr);gap:0 12px}.time b{text-align:left;grid-column:2;grid-row:1}.time i{grid-column:1;grid-row:1}.time span{grid-column:2}.time li:not(:last-child)::before{left:8px}.cl{grid-template-columns:minmax(0,1fr)}.cl .src{grid-column:1}}
 </style>
 <main class="band" id="page" tabindex="-1"></main>
-<section class="band" style="background:var(--band)"><div class="in"><h3 style="margin-bottom:18px">How sure is a claim?</h3><div id="key"></div><p style="max-width:70ch;margin:22px 0 0">Books are not counted, witnesses are: ten books that copy one author are one witness. A status says how well a statement is documented, not whether it is true.</p></div></section>
+<section class="band" id="sure" style="background:var(--band)"><div class="in"><h3 style="margin-bottom:18px">How sure is a claim?</h3><div id="key"></div><p style="max-width:70ch;margin:22px 0 0">Books are not counted, witnesses are: ten books that copy one author are one witness. A status says how well a statement is documented, not whether it is true.</p></div></section>
 <section class="band" id="src"><div class="in"><h3>Sources read for this prototype</h3><p class="note" style="margin-bottom:18px">First pass by an AI (Claude), December 2026. Not yet checked by a person: follow the links before relying on anything here.</p><ul></ul></div></section>
 <footer class="band" style="border-top:2px solid var(--line);font-size:15px"><div class="in">Free and open source. No books are hosted here, only what they say and where they say it.</div></footer>
 <script>
@@ -104,14 +127,28 @@ const norm=s=>String(s).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerC
 const idx=D.concepts.map(c=>({id:c.id,n:c.numbers.map(String),a:norm([c.name,...c.also].join(" ")),t:norm([c.summary,c.roots_note,...c.roots.flatMap(r=>[r.form,r.translit,r.gloss]),...c.timeline.map(t=>t.text),...c.claims.map(k=>k.text)].join(" "))}));
 function search(q){q=norm(q.trim());if(!q)return null;const num=/^[\d.]+$/.test(q);
  return idx.map(x=>({id:x.id,s:num?(x.n.includes(q)?3:0):x.a.split(" ").some(w=>w.startsWith(q))||x.a.includes(q)?3:x.t.includes(q)?1:0})).filter(x=>x.s).sort((a,b)=>b.s-a.s).map(x=>x.id)}
-function find(){const r=search($("#q").value);found=r&&new Set(r);$("#hits").innerHTML=r?(r.length?go(r):"Nothing yet. That may be a gap in the almanac, not in the tradition."):"";map()}
+function find(){
+ if(document.body.classList.contains("t")){const q=norm($("#q").value.trim());hit=q?new Set(T.events.filter(x=>norm([x.text,x.when,D.sources[x.source].author,x.concept?by[x.concept].name:""].join(" ")).includes(q))):null;
+  if(hit?.size&&!groups(era).length)era=[...hit][0].era;const es=hit&&[...new Set([...hit].map(x=>x.era))];$("#hits").innerHTML=!hit?"":hit.size?`${hit.size} found: `+es.map(i=>`<button data-era="${i}">${e(T.eras[i].name)}</button>`).join(""):"Nothing yet. That may be a gap in the almanac, not in history.";setEra(era);return}const r=search($("#q").value);found=r&&new Set(r);$("#hits").innerHTML=r?(r.length?go(r):"Nothing yet. That may be a gap in the almanac, not in the tradition."):"";map()}
+const T=D.time,N=T.eras.length;let era=6,hit=null;
+const groups=i=>{const g=[];for(const x of T.events)if(x.era==i&&(!hit||hit.has(x))){const p=g.find(q=>q.when==x.when&&q.lane==x.lane&&D.sources[q.source].author==D.sources[x.source].author);p?p.items.push(x):g.push({...x,items:[x]})}return g};
+function strip(){$("#strip").innerHTML=T.eras.map((p,i)=>{const v=T.events.filter(x=>x.era==i),a=i?p.from:-75000,z=i==N-1?2030:p.to;return`<button data-era="${i}" aria-current="${i==era}" aria-label="${e(p.name)}, ${e(p.when)}"><span class="box">${v.map((x,k)=>`<i style="left:${8+84*(x.year-a)/(z-a)}%;top:${x.lane=="wider"?14+k%3*10:66+k%3*10}%;background:${x.lane=="wider"?i==era?"#0f5e9c":B:i==era?"#d3281e":R};${hit&&!hit.has(x)?"opacity:.15":""}"></i>`).join("")}</span><span class="n">${e(p.short||p.name)}</span></button>`}).join("")}
+function eraPage(){const p=T.eras[era],g=groups(era);
+ $("#era").innerHTML=`<div class="head"><div><h2>${e(p.name)}</h2><div class="when">${e(p.when)}</div></div><p>${e(p.about)}</p></div>${g.length?`<ol class="lanes"><li aria-hidden="true"><div class="lh l">The wider world</div><div class="m"></div><div class="lh r">Esoteric currents</div></li>${g.map(x=>{const s=D.sources[x.source],w=x.lane=="wider",c=[...new Set(x.items.map(y=>y.concept).filter(Boolean))],ev=`<div class="ev ${w?"":"x"}">${x.items.map(y=>`<p>${e(y.text)}</p>`).join("")}${c.map(k=>`<button data-go="${e(k)}">${e(by[k].name)}</button>`).join("")}<a href="${e(s.url)}" target="_blank" rel="noopener">${e(s.author)}, <cite>${e(s.title)}</cite></a></div>`,d=`<div class="date"><span>${e(x.when)}</span></div>`;const wide=innerWidth>760;return`<li>${wide?(w?ev+d+"<div></div>":"<div></div>"+d+ev):d+ev}</li>`}).join("")}</ol>`:`<p class="lead">No event in this period matches your search.</p>`}<div class="step">${era?`<button data-era="${era-1}">Back to ${e(T.eras[era-1].name)}</button>`:"<span></span>"}${era<N-1?`<button data-era="${era+1}">On to ${e(T.eras[era+1].name)}</button>`:""}</div>`}
+function setEra(i,top){era=i;strip();eraPage();const b=$("#strip").children[i];$("#strip").scrollLeft=b.offsetLeft-$("#strip").offsetLeft-40;if(top)$("#strip").scrollIntoView({block:"start"})}
+function view(){const t=/^#time(-.+)?$/.test(location.hash);document.body.classList.toggle("t",t);t?($("#vt").setAttribute("aria-current","page"),$("#vc").removeAttribute("aria-current")):($("#vc").setAttribute("aria-current","page"),$("#vt").removeAttribute("aria-current"));$("#q").placeholder=t?"Try Hermes, 1888, Newton":"Try 5, earth, almond, κύβος";
+ if(t){const i=T.eras.findIndex(p=>"#time-"+p.id==location.hash);setEra(i<0?era:i)}$("#vc").href="#"+cur;find();return t}
+$("#tlead").textContent=`${T.events.length} dated events in ${N} periods, each with its source. Choose a period to open it. Every dot is an event: blue for the wider world, red for esoteric currents.`;
+$("#tnote").innerHTML=`${e(T.note)} Source: <a href="${e(D.sources[T.note_source].url)}" target="_blank" rel="noopener">${e(D.sources[T.note_source].author)}, ${e(D.sources[T.note_source].title)}</a>. This is a first selection, centred on Europe and the Mediterranean because the field is. A gap here is not a gap in history.`;
+document.addEventListener("click",v=>{const b=v.target.closest("[data-era]");if(!b)return;const i=+b.dataset.era;history.replaceState(null,"","#time-"+T.eras[i].id);setEra(i,!b.closest("#strip"))});
+let wasWide=innerWidth>760;addEventListener("resize",()=>{if(innerWidth>760!=wasWide){wasWide=!wasWide;eraPage()}});
 function open(id,move){if(!by[id])return;cur=id;map();page();if(move){$("#page").scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});$("#page").focus({preventScroll:true})}}
 document.addEventListener("click",v=>{const b=v.target.closest("[data-go]");if(!b)return;const id=b.dataset.go;if(location.hash=="#"+id)open(id,1);else location.hash=id});
-addEventListener("hashchange",()=>open(location.hash.slice(1),1));
-$("#q").addEventListener("input",find);$("#q").addEventListener("keydown",v=>{if(v.key=="Enter"&&found?.size)location.hash=[...found][0]});
+addEventListener("hashchange",()=>{if(!view())open(location.hash.slice(1),1)});
+$("#q").addEventListener("input",find);$("#q").addEventListener("keydown",v=>{if(v.key=="Enter"&&found?.size&&!document.body.classList.contains("t"))location.hash=[...found][0]});
 $("#key").innerHTML=Object.entries(D.STATUS).map(([k,[n,t]])=>`<div><div class="st ${k}">${e(n)}</div><p>${e(t)}</p></div>`).join("");
 $("#src ul").innerHTML=Object.values(D.sources).map(s=>`<li>${e(s.author)}, <a href="${e(s.url)}" target="_blank" rel="noopener"><cite>${e(s.title)}</cite></a>. ${e(s.when)}. ${e(s.rights)}.</li>`).join("");
-open(by[location.hash.slice(1)]?location.hash.slice(1):cur);
+open(by[location.hash.slice(1)]?location.hash.slice(1):cur);view();
 let last=0;const ro=new ResizeObserver(()=>{const w=$("#map").clientWidth;if(w!=last){last=w;map()}});ro.observe($("#map"));
 }
 </script></body></html>
