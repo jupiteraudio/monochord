@@ -34,6 +34,7 @@ This is the root of 'harmony'. Before it was music it was carpentry: the joint t
 - From the Earth to the highest heaven is two octaves, with the Sun in the middle. Note: Robert Fludd's world string, as Hall describes it. Another tradition in this list counts one octave from the Earth to the stars. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 246.
 - Hammers on metal do not give the tones of the old story. Pythagoras more likely worked with a single string and movable frets. Note: This weighs against the tale of the smithy and the weights. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 241.
 - The turning dance of the Mevlevi dervishes follows the movements of the heavens. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 588.
+- Hidden groups of the Middle Ages matched each grade of their teaching to one of the spheres, and spoke in signs taken from that harmony. Note: The author gives no source for this. The Manichaeans themselves are well attested; this use of the harmony is his reading. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 164, on the Manichaeans.
 
 ## History
 
@@ -67,6 +68,7 @@ Cosmos > Music of the spheres. Holds: Orbits in step, Sounding cosmos.
 - [Tetractys](tetractys.md): The numbers of the tetractys give the main consonances: octave 2:1, fifth 3:2, fourth 4:3.
 - [Platonic solids](platonic-solids.md): Kepler tied the spacing of the planets to the five regular solids and their speeds to musical ratios.
 - [Resonance](resonance.md): The universe is a monochord: one string, fixed above to spirit and below to matter.
+- [Western esotericism](western-esotericism.md): Hidden groups of the Middle Ages matched each grade of their teaching to one of the spheres, and spoke in signs taken from that harmony.
 - [Orbits in step](orbits-in-step.md): Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves.
 - [Quadrivium](quadrivium.md): Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion.
 - [Quantum](quantum.md): The colours of glowing hydrogen follow a simple rule of whole numbers.

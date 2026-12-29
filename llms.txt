@@ -105,6 +105,8 @@ The art of changing matter, and with it the one who works on it.
 - Making gold is part of the art, but not the best or most needed part. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 6, p. 77.
 - The art makes nothing out of nothing. It helps along what already grows, and does quickly what nature does slowly. Note: He quotes a text by A. Dee: art should not ask for what nature refuses. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 484 and 486.
 - The elements must first die and turn black. Without that the Work cannot be done. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 491.
+- The metals did not always have the same planets. An older list gives tin to Venus, iron to Mercury and copper to Jupiter. The later one gives copper to Venus, iron to Mars and tin to Jupiter. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 242-243.
+- The metals form a rising scale of purity that ends in gold. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 242-243.
 
 ## Circle
 
@@ -114,7 +116,8 @@ One line, every point equally far from a centre.
 - Two circles, each centred on the end of the other's radius, give the equilateral triangle. [Single witness] For: Euclid, Elements, Book I, Prop. 1.
 - Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this. Note: This can be checked: the squares of a sine and a cosine always add up to one. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. III, his paper of May 1888.
 - Take the height of the Great Pyramid as a radius: the circle has the same length as the four sides of the base. Note: With Hall's round figures, 486 and 764 feet, the ratio comes to 3.144. Pi is 3.142. The match says nothing on whether the builders intended it. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 111.
-- Arthur gave his knights a round table, so that no seat stood above another. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 597, after Hargrave Jennings.
+- Arthur gave his knights a round table, so that no seat stood above another. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 597, after Hargrave Jennings; Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 179: a perfect figure, with no first and no last.
+- The stone temples of the Druids are round because the circle stands for the universe. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 128.
 
 ## Close packing
 
@@ -325,6 +328,7 @@ The idea that the turning heavens are tuned like an instrument.
 - From the Earth to the highest heaven is two octaves, with the Sun in the middle. Note: Robert Fludd's world string, as Hall describes it. Another tradition in this list counts one octave from the Earth to the stars. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 246.
 - Hammers on metal do not give the tones of the old story. Pythagoras more likely worked with a single string and movable frets. Note: This weighs against the tale of the smithy and the weights. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 241.
 - The turning dance of the Mevlevi dervishes follows the movements of the heavens. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 588.
+- Hidden groups of the Middle Ages matched each grade of their teaching to one of the spheres, and spoke in signs taken from that harmony. Note: The author gives no source for this. The Manichaeans themselves are well attested; this use of the harmony is his reading. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 164, on the Manichaeans.
 
 ## Orbits in step
 
@@ -334,6 +338,7 @@ Some moons and planets go round in the ratios of music.
 - Six planets of TRAPPIST-1 have periods close to 8:5, 5:3, 3:2, 3:2 and 4:3. The last ones are fifths and a fourth. [Single witness] For: M. Gillon and others, Seven temperate terrestrial planets around the nearby ultracool dwarf star TRAPPIST-1, abstract and text.
 - In eight years Venus and Earth meet five times and draw a five-petalled figure. [Several witnesses] For: Guy Ottewell, EarthSky, The 5 petals of Venus and its 8-year cycle; David Shortt, The Planetary Society, Some Details About Transits of Venus.
 - Venus and Earth are locked in the exact ratio 13 to 8. Note: The figure of the five petals turns slowly for this reason. [No source found] Against: David Shortt, The Planetary Society, Some Details About Transits of Venus, very close, but not a true resonance.
+- The Egyptian year of 365 days slips against the star Sirius by one day in four years. In the 1,461st year the two meet again, and that return is the phoenix. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 93.
 
 ## Pentagram
 
@@ -406,6 +411,7 @@ A room is an instrument, and the people in it stand inside.
 - Bronze vases, set around a room in the right places, change the tone of the voice. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 582, after Vitruvius.
 - By size, material, line and curve a builder can call up a chosen feeling in the person who looks. Note: Hall describes a guild of ancient temple builders. He gives no ancient text for this rule. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 582, on the builders of Dionysos.
 - A building should suit the one it is for: strong plain columns for Mars, slender ones with leaves for Venus. Note: An old rule for fitting form to purpose. It rests on custom and meaning, not on measurement. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 582-583, quoting Vitruvius.
+- A lodge is built as a small world: it lies from east to west, with a ceiling of stars above and a floor of many colours for the Earth. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 284-286, on lodges of the 18th and 19th centuries.
 
 ## The number seven
 
@@ -424,6 +430,8 @@ The number of the week, the wandering stars and the strings of the lyre.
 - Seven ages of life follow the planets: Moon, Mercury, Venus, Sun, Mars, Jupiter and, last, Saturn. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 159.
 - Twenty-eight is a perfect number: its parts 14, 7, 4, 2 and 1 add up to 28 again. The one before it is 6, the next is 496. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 208.
 - The tomb of Christian Rosenkreutz had seven sides, each five feet wide and eight feet high. Note: Five and eight also follow each other in the row of Fibonacci. The text itself does not say so. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 427, retelling the Fama of 1614.
+- In the rites of Mithras a ladder of seven steps leads up from the cave to the place of joy. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 73.
+- Nature works through seven properties: drawing in, pushing back, circling, fire, light, sound and body. Fire stands in the middle, and body holds the other six at rest. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 39-40.
 
 ## Solfeggio tones
 
