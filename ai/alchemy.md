@@ -23,12 +23,18 @@ No etymology read yet.
 - The metals form a rising scale of purity that ends in gold. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 242-243.
 - An alchemist dreams of an altar shaped like a bowl of boiling water. A priest tells him that he was cut apart by the rule of harmony, burned, and became spirit. Note: Zosimos of Panopolis, about 300. On waking he takes the dream to be about the mixing of the waters in his craft. C. G. Jung read it in 1937 as a picture of inner change; other scholars read it through Egyptian temple rites. [Single witness] For: Wikipedia, Zosimos of Panopolis, on the Visions.
 - Nature delights in nature, nature conquers nature, nature rules nature. Note: In the story a pupil finds this one sentence in a temple column that split open, and takes it as his master's whole teaching. The text is from the 1st century and only borrows the name of Democritus. [Single witness] For: Wikipedia, Pseudo-Democritus, on the saying of Ostanes.
+- The Work can be sung. Fifty pictures each carry a verse and a fugue for three voices. Note: Michael Maier's Atalanta fugiens. The title and story come from Ovid's runner Atalanta. Modern recordings of the fugues are free to hear at the source. [Single witness] For: Tara Nummedal and Donna Bilak (eds), Furnace and Fugue: a digital edition of Michael Maier's Atalanta fugiens, overview.
+- The human mind holds the signature of all things, like a well made instrument. It only needs the master who can play it. Note: By signature Boehme means the outer form that shows what a thing is within. [Single witness] For: Jacob Boehme, The Signature of All Things, chapter I.
 
 ## History
 
 - c. 300: Zosimos of Panopolis writes in Egypt, the first alchemist we know as a person. (Wikipedia, Alchemy)
 - 317: Ge Hong writes on alchemy and medicine in China. (Wikipedia, Alchemy)
 - c. 1530: Paracelsus adds salt to the older pair of sulphur and mercury. (Cabinet, University of Oxford, Alchemy, the Four Elements, and the Tria Prima)
+- 1564: John Dee prints a book on one sign that is meant to hold the whole of nature. (Wikipedia, Monas Hieroglyphica)
+- 1595: Heinrich Khunrath's Amphitheatre of Eternal Wisdom joins alchemy, Christian faith and magic in large engraved plates. (University of Wisconsin-Madison Libraries, Khunrath's Amphitheatrum sapientiae aeternae (1595))
+- 1617: Michael Maier sets alchemy to music in Atalanta fugiens. (Tara Nummedal and Donna Bilak (eds), Furnace and Fugue: a digital edition of Michael Maier's Atalanta fugiens)
+- 1622: Jacob Boehme writes The Signature of All Things. (Jacob Boehme, The Signature of All Things)
 - 1689: England lifts its old ban on multiplying gold. All gold so made must go to the mint in the Tower. (Manly P. Hall, The Secret Teachings of All Ages)
 - from about 1720: Alchemy and chemistry are now kept apart. (Wikipedia, Alchemy)
 
@@ -44,7 +50,9 @@ Teachings > Western esotericism > Alchemy.
 - [The number seven](seven.md): The metals did not always have the same planets. An older list gives tin to Venus, iron to Mercury and copper to Jupiter. The later one gives copper to Venus, iron to Mars and tin to Jupiter.
 - [The number four](four.md): An alchemist dreams of an altar shaped like a bowl of boiling water. A priest tells him that he was cut apart by the rule of harmony, burned, and became spirit.
 - [The number two](two.md): Nature delights in nature, nature conquers nature, nature rules nature.
+- [Music of the spheres](music-of-the-spheres.md): The Work can be sung. Fifty pictures each carry a verse and a fugue for three voices.
+- [The number three](three.md): The Work can be sung. Fifty pictures each carry a verse and a fugue for three voices.
+- [Resonance](resonance.md): The human mind holds the signature of all things, like a well made instrument. It only needs the master who can play it.
 - [Gematria](gematria.md): A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55.
 - [The number one](one.md): In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements.
 - [Platonic solids](platonic-solids.md): In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe.
-- [The number three](three.md): Salt, sulphur and mercury: three principles make up all bodies.
