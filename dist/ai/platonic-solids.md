@@ -1,0 +1,34 @@
+# Platonic solids
+
+The five regular bodies: four elements and the universe.
+
+Also called: regular solids, tetrahedron, octahedron, icosahedron, dodecahedron, five elements, fire, air, water, earth. Numbers: 4, 5, 6, 8, 12, 20.
+
+## The word
+
+Named after Plato, whose Timaeus matches them to the elements. Etymologies of the five separate names are still to be added.
+
+## What the sources say
+
+- Fire is the tetrahedron, air the octahedron, water the icosahedron, earth the cube. [Single witness] For: Plato, Timaeus 53-56, tr. R. G. Bury (1929), 55-56.
+- A fifth figure was used by the god for the universe. The translator's note calls the passage obscure and suggests the twelve signs of the zodiac. [Single witness] For: Plato, Timaeus 53-56, tr. R. G. Bury (1929), 55.
+- There are constructions for all five: pyramid, octahedron, cube, icosahedron and dodecahedron. [Single witness] For: Euclid, Elements, Book XIII, Prop. 13-18.
+- The dodecahedron and the golden ratio belong together. [Single witness] For: Euclid, Elements, Book XIII, Prop. 17, corollary.
+- In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 5, p. 62.
+
+## History
+
+- c. 360 BCE: Plato pairs four solids with fire, air, water and earth. (Plato, Timaeus 53-56, tr. R. G. Bury (1929))
+- c. 300 BCE: Euclid constructs all five and compares their sides. (Euclid, Elements, Book XIII)
+
+## Connected to
+
+- [Crystals](crystals.md): The regular solids of Plato and the shapes of crystals share a principle: order fixes the form.
+- [Cube](cube.md): Earth is made of cubes, because it is the least mobile element and has the most stable bases.
+- [As above, so below](macrocosm-and-microcosm.md): The world was first a plan in the mind of God, as a city is first a plan in its architect.
+- [Music of the spheres](music-of-the-spheres.md): Kepler tied the spacing of the planets to the five regular solids and their speeds to musical ratios.
+- [Sphere](sphere.md): There are constructions for all five: pyramid, octahedron, cube, icosahedron and dodecahedron.
+- [Golden ratio](golden-ratio.md): The dodecahedron and the golden ratio belong together.
+- [Alchemy](alchemy.md): In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe.
+- [Tetractys](tetractys.md): One is the point, two the line, three the surface, four the solid. Four nuts show it: three on the floor and one on top.
+- [Equilateral triangle](triangle.md): Two half-equilateral triangles joined give the equilateral triangle; the faces of the solids of fire, air and water are made from them.

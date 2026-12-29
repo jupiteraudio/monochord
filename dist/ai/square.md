@@ -1,0 +1,30 @@
+# Square
+
+Four equal sides, four right angles; the face of the most stable solid.
+
+Also called: quadratus, four, tetragon. Numbers: 4.
+
+## The word
+
+- quadrus, Latin
+- *exquadra, Vulgar Latin, reconstructed
+- esquarre, Old French
+- square, Middle English
+
+The source gives the chain without meanings. The word pushed out Old English fēowerecge, 'four-edged'. English squad comes from the same family. Source: Wiktionary, square.
+
+## What the sources say
+
+- A square is both equilateral and right-angled. [Single witness] For: Euclid, Elements, Book I, Def. 22.
+- The square is the more stable face, which is why the cube is given to earth. [Single witness] For: Plato, Timaeus 53-56, tr. R. G. Bury (1929), 55-56.
+
+## History
+
+- c. 360 BCE: Plato calls the square face more stable than the triangular one. (Plato, Timaeus 53-56, tr. R. G. Bury (1929))
+- c. 300 BCE: Euclid defines it and constructs it. (Euclid, Elements, Book I)
+
+## Connected to
+
+- [Cube](cube.md): Earth is made of cubes, because it is the least mobile element and has the most stable bases.
+- [Cymatics](cymatics.md): The shape of the plate decides which figures can appear. The tone only picks one of them.
+- [The number seven](seven.md): Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729.

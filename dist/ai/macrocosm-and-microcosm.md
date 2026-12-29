@@ -1,0 +1,46 @@
+# As above, so below
+
+The human being as a small world, the world as a great human being.
+
+Also called: macrocosm, microcosm, human body, correspondence, hermes, emerald tablet. Numbers: 2.
+
+## The word
+
+No etymology read yet.
+
+## What the sources say
+
+- The motto comes from the Emerald Tablet, first known in Arabic from about 800. It is a Hermetic text, but not part of the Corpus Hermeticum. [Single witness] For: Wikipedia, Emerald Tablet.
+- The human being is the third living being, made in the image of the cosmos, which is made in the image of God. [Single witness] For: Corpus Hermeticum, Book VIII, That No One of Existing Things Doth Perish, tr. G. R. S. Mead (1906), 5.
+- Every compound body has a number, and without number nothing can be put together or dissolved. [Single witness] For: Corpus Hermeticum, Book XII, About the Common Mind, tr. G. R. S. Mead (1906), 15.
+- The wider idea is older and found in many places: Mesopotamia, Iran, China and Greece. [Single witness] For: Wikipedia, Macrocosm and microcosm.
+- Each of the seven planets has its organ in the body: the Sun, for one, is the heart. [Single witness] For: Wikipedia, Macrocosm and microcosm, on Fludd.
+- The heavens and the world below the Moon follow different rules. [Single witness] For: Wikipedia, Macrocosm and microcosm, on Aristotle.
+- A human being is a small heaven that lives a short time, and carries starlike natures within. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §82.
+- The world was first a plan in the mind of God, as a city is first a plan in its architect. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §17–20.
+- The stars give signs, but they are not the first cause of what happens. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §45–46 and 58–59.
+
+## History
+
+- 4th century BCE: Plato's Timaeus calls the cosmos alive, with a soul of its own. (Wikipedia, Macrocosm and microcosm)
+- 10th century: The Brethren of Purity take up the human being as a small world. (Wikipedia, Macrocosm and microcosm)
+- 12th century: The Emerald Tablet is put into Latin. (Wikipedia, Emerald Tablet)
+- early 17th century: Robert Fludd draws the Sun and the heart as a pair. (Wikipedia, Macrocosm and microcosm)
+
+## Connected to
+
+- [Alchemy](alchemy.md): The same three make up the human being. Salt is the body.
+- [Cosmic octave](cosmic-octave.md): The year, doubled 32 times, is a C sharp at 136.10 Hz.
+- [Gospel of Thomas](gospel-of-thomas.md): The Kingdom is within you and outside you.
+- [Homeopathy](homeopathy.md): Like is healed by like: a remedy is chosen by the signs it causes in the healthy.
+- [Floating bodies](levitation.md): Whoever holds the mind on the bond of body and space, or on the lightness of cotton, passes through space.
+- [Sphere](sphere.md): The human being is the third living being, made in the image of the cosmos, which is made in the image of God.
+- [Gematria](gematria.md): Every compound body has a number, and without number nothing can be put together or dissolved.
+- [Crystals](crystals.md): Every compound body has a number, and without number nothing can be put together or dissolved.
+- [Music of the spheres](music-of-the-spheres.md): Each of the seven planets has its organ in the body: the Sun, for one, is the heart.
+- [The number seven](seven.md): A human being is a small heaven that lives a short time, and carries starlike natures within.
+- [Platonic solids](platonic-solids.md): The world was first a plan in the mind of God, as a city is first a plan in its architect.
+- [Western esotericism](western-esotericism.md): The stars give signs, but they are not the first cause of what happens.
+- [Resonance](resonance.md): The heartbeat is the measure for breathing: six beats in, three held, six out, three empty.
+- [Nikola Tesla](tesla.md): Atoms and molecules spin and move in orbits, much as the heavenly bodies do. He said this in 1891, 22 years before Bohr's model.
+- [Transduction](transduction.md): Iron rings hang from a magnet in a chain, and each holds more weakly than the one before. So every copy is fainter than its model.

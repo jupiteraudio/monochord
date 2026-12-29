@@ -5,7 +5,10 @@
     "levitation",
     "acoustic levitation",
     "sound levitation",
-    "antigravity"
+    "antigravity",
+    "floating stones",
+    "diamagnetic levitation",
+    "laghima"
   ],
   "numbers": [],
   "summary": "Things held in the air, by sound, by fields, or by story.",
@@ -26,9 +29,49 @@
       "text": "Kjellson prints the story of stones raised by drums and trumpets in Tibet.",
       "source": "svahn-jarl",
       "lane": "esoteric"
+    },
+    {
+      "year": 170,
+      "when": "2nd century",
+      "text": "Pausanias retells how Amphion's songs drew stones after him.",
+      "source": "pausanias-9",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1630,
+      "when": "1630s to 1663",
+      "text": "People report that the friar Joseph of Cupertino rises into the air.",
+      "source": "psi-levitation",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1971.8,
+      "when": "15 October 1971",
+      "text": "Ashkin and Dziedzic report a glass ball held up by a laser.",
+      "source": "ashkin-1971",
+      "lane": "wider"
+    },
+    {
+      "year": 1997.1,
+      "when": "1997",
+      "text": "Berry and Geim explain the floating frog.",
+      "source": "berry-geim-1997",
+      "lane": "wider"
     }
   ],
   "claims": [
+    {
+      "text": "Nothing here cancels weight. A push from below balances it.",
+      "sources": [
+        {
+          "id": "berry-the-2000",
+          "at": "on the frog"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "note": "Berry says this of magnets. It holds for every tested way on this page."
+    },
     {
       "text": "Strong sound pushes. In a standing wave it holds small things at the quiet points.",
       "sources": [
@@ -133,6 +176,248 @@
         {
           "id": "wiki-keely",
           "at": "signs of fraud were found after his death"
+        }
+      ]
+    },
+    {
+      "text": "No fixed set of magnets or charges can hold a still body in the air.",
+      "sources": [
+        {
+          "id": "gibbs-geim-1997",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": [],
+      "note": "This is Earnshaw's theorem. Every real method finds a way around it: motion, control, cold, or matter that magnets repel."
+    },
+    {
+      "text": "A strong magnet lifts a living frog, drops of water and hazelnuts, because almost all matter is weakly pushed away by magnets.",
+      "sources": [
+        {
+          "id": "berry-geim-1997",
+          "at": ""
+        },
+        {
+          "id": "berry-the-2000",
+          "at": ""
+        }
+      ],
+      "links": [
+        "transduction"
+      ],
+      "against": [],
+      "note": "The field was about 16 tesla."
+    },
+    {
+      "text": "A magnet floats above a very cold superconductor, which pushes its field out.",
+      "sources": [
+        {
+          "id": "harvard-meissner",
+          "at": ""
+        }
+      ],
+      "links": [
+        "crystals"
+      ],
+      "against": []
+    },
+    {
+      "text": "Light pushes too. A beam of a quarter of a watt held up a glass ball 20 thousandths of a millimetre wide.",
+      "sources": [
+        {
+          "id": "ashkin-1971",
+          "at": ""
+        }
+      ],
+      "links": [
+        "transduction"
+      ],
+      "against": []
+    },
+    {
+      "text": "Amphion played the lyre, and the stones followed the music and became the walls of Thebes.",
+      "sources": [
+        {
+          "id": "apollodorus",
+          "at": "3.5.5"
+        },
+        {
+          "id": "pausanias-9",
+          "at": "9.5.8, citing an older poem"
+        }
+      ],
+      "links": [
+        "music-of-the-spheres",
+        "resonance"
+      ],
+      "against": [],
+      "note": "Pausanias also notes that Homer says nothing of the song."
+    },
+    {
+      "text": "In Egypt a stone with a written sheet on it was struck, and moved off out of sight.",
+      "sources": [
+        {
+          "id": "colavito-stones",
+          "at": "on the Arabic Akhbar al-zaman"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "note": "The text says the stones moved. It does not say they floated."
+    },
+    {
+      "text": "The Egyptian story is as old as the pyramids.",
+      "sources": [],
+      "links": [],
+      "against": [
+        {
+          "id": "colavito-stones",
+          "at": ""
+        }
+      ],
+      "note": "The version written before 871 tells of the building without moving stones. They appear only in the later one."
+    },
+    {
+      "text": "Whoever holds the mind on the bond of body and space, or on the lightness of cotton, passes through space.",
+      "sources": [
+        {
+          "id": "yoga-sutra",
+          "at": "III.41, in other editions III.42"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": []
+    },
+    {
+      "text": "Joseph of Cupertino rose into the air in prayer, before many witnesses.",
+      "sources": [
+        {
+          "id": "psi-levitation",
+          "at": ""
+        },
+        {
+          "id": "eire-yale",
+          "at": "who asks historians to take the testimony seriously"
+        }
+      ],
+      "links": [],
+      "against": [
+        {
+          "id": "wiki-levitation",
+          "at": "which reports that such claims are disputed"
+        }
+      ],
+      "note": "There is much testimony and no measurement. Judge the witnesses, and remember that they expected a miracle."
+    },
+    {
+      "text": "Leedskalnin moved the stones of Coral Castle by magnetism or by singing.",
+      "sources": [
+        {
+          "id": "livescience-coral",
+          "at": "reports the stories"
+        }
+      ],
+      "links": [],
+      "against": [
+        {
+          "id": "skeptoid-149",
+          "at": "photographs of a tripod and block and tackle"
+        },
+        {
+          "id": "wiki-coral-castle",
+          "at": "photographs and eyewitnesses"
+        }
+      ],
+      "note": "He said only that he knew the secret of the pyramids."
+    },
+    {
+      "text": "A spinning superconductor makes things above it a little lighter.",
+      "sources": [
+        {
+          "id": "modanese-1996",
+          "at": "on Podkletnov's experiments"
+        }
+      ],
+      "links": [
+        "flying-saucers"
+      ],
+      "against": [
+        {
+          "id": "arxiv-2206",
+          "at": "an attempt of 2001 did not find it"
+        }
+      ],
+      "note": "The teams could not rebuild his disc exactly, so the question was never fully closed."
+    }
+  ],
+  "common": [
+    {
+      "name": "What holds it up",
+      "text": "Six ways that work, each with its limit.",
+      "cells": [
+        {
+          "field": "Sound",
+          "text": "Quiet points of a standing wave. A few milligrams.",
+          "source": "andrade-2017"
+        },
+        {
+          "field": "Sound, very near",
+          "text": "A hair of air above a vibrating plate. Kilograms.",
+          "source": "andrade-2017"
+        },
+        {
+          "field": "Magnets and matter",
+          "text": "A field of 16 tesla. A frog.",
+          "source": "berry-geim-1997"
+        },
+        {
+          "field": "Magnets and cold",
+          "text": "A superconductor below its critical cold. A small magnet, a few millimetres up.",
+          "source": "harvard-meissner"
+        },
+        {
+          "field": "Magnets and control",
+          "text": "A field that is steered all the time. A train.",
+          "source": "gibbs-geim-1997"
+        },
+        {
+          "field": "Light",
+          "text": "A laser beam. A grain of glass.",
+          "source": "ashkin-1971"
+        }
+      ]
+    },
+    {
+      "name": "What moves the stone in the story",
+      "text": "A sound, a word or a state of mind. None of these has been measured lifting a stone.",
+      "cells": [
+        {
+          "field": "Greece",
+          "text": "A lyre.",
+          "source": "apollodorus"
+        },
+        {
+          "field": "Egypt, in Arabic books",
+          "text": "A written sheet and a blow.",
+          "source": "colavito-stones"
+        },
+        {
+          "field": "Tibet, in a modern book",
+          "text": "Drums, trumpets and chant.",
+          "source": "cathie-kjellson"
+        },
+        {
+          "field": "India",
+          "text": "Attention, and the lightness of cotton. It moves the body, not a stone.",
+          "source": "yoga-sutra"
+        },
+        {
+          "field": "Philadelphia",
+          "text": "Sympathetic vibration, says Keely.",
+          "source": "keely-1893"
         }
       ]
     }

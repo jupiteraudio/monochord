@@ -2,7 +2,7 @@
 
 *Working title.* A free, open-source map of esoteric ideas: where a concept comes from, how its name travelled between languages, what it connects to, and who says so.
 
-It has six parts. The **decoder** reads a word, a name or a number the way different traditions do. The **frequencies** follow one key, Hertz, from galaxies through the human body to light. The **monitor** plays a tone, draws its figure in sand and shows the same rhythm in other bodies. The **concepts** say where an idea comes from. The **timeline** says when. The **readings** list what to read, by period, concept, place, kind and reading state. This is a first prototype: 29 concepts, 165 claims, 170 sources. The thinking behind it is in `docs/FOUNDATION.md`.
+It has six parts. The **decoder** reads a word, a name or a number the way different traditions do. The **frequencies** follow one key, Hertz, from galaxies through the human body to light. The **monitor** plays a tone, draws its figure in sand and shows the same rhythm in other bodies. The **concepts** say where an idea comes from. The **timeline** says when. The **readings** list what to read, by period, concept, place, kind and reading state. This is a first prototype: 29 concepts, 177 claims, 187 sources. The thinking behind it is in `docs/FOUNDATION.md`.
 
 ## Principles
 
@@ -65,7 +65,7 @@ Code: AGPL-3.0-or-later (`LICENSE`). Content in `data/`: CC BY-SA 4.0 (`data/LIC
 
 ## Timeline
 
-The page also has a timeline: 12 periods and 134 dated events, from the first drawings to today, in two lanes (the wider world and esoteric currents). General events are in `data/timeline.json`; the history of every concept joins in by itself. Every period has a definition, an overview and up to four people, ideas and things made, from all parts of the world. The build refuses a fifth. The dates of the periods are ours.
+The page also has a timeline: 12 periods and 138 dated events, from the first drawings to today, in two lanes (the wider world and esoteric currents). General events are in `data/timeline.json`; the history of every concept joins in by itself. Every period has a definition, an overview and up to four people, ideas and things made, from all parts of the world. The build refuses a fifth. The dates of the periods are ours.
 
 ## Monitor
 

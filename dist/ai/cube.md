@@ -1,0 +1,34 @@
+# Cube
+
+Six squares; in Plato, the shape of earth.
+
+Also called: hexahedron, die, earth. Numbers: 4, 6.
+
+## The word
+
+- κύβος (kubos), Greek
+- cubus, Latin
+- cube, Old French
+- cube, English
+
+The source gives the chain without meanings for the older forms. Source: Wiktionary, cube.
+
+## What the sources say
+
+- Earth is made of cubes, because it is the least mobile element and has the most stable bases. [Single witness] For: Plato, Timaeus 53-56, tr. R. G. Bury (1929), 55-56.
+- The cube can be constructed inside a sphere. [Single witness] For: Euclid, Elements, Book XIII, Prop. 15.
+- Cutting the cube's side in extreme and mean ratio gives the side of the dodecahedron in the same sphere. [Single witness] For: Euclid, Elements, Book XIII, Prop. 17, corollary.
+
+## History
+
+- c. 360 BCE: Plato gives the cube to earth. (Plato, Timaeus 53-56, tr. R. G. Bury (1929))
+- c. 300 BCE: Euclid constructs it inside a sphere. (Euclid, Elements, Book XIII)
+
+## Connected to
+
+- [Crystals](crystals.md): The regular solids of Plato and the shapes of crystals share a principle: order fixes the form.
+- [Square](square.md): Earth is made of cubes, because it is the least mobile element and has the most stable bases.
+- [Platonic solids](platonic-solids.md): Earth is made of cubes, because it is the least mobile element and has the most stable bases.
+- [Sphere](sphere.md): The cube can be constructed inside a sphere.
+- [Golden ratio](golden-ratio.md): Cutting the cube's side in extreme and mean ratio gives the side of the dodecahedron in the same sphere.
+- [The number seven](seven.md): Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729.

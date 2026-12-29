@@ -1,11 +1,13 @@
 #!/usr/bin/env node
 // Lets any AI that speaks MCP ask the almanac. Runs on your computer, reads files only, needs no key and no network.
 import { readFileSync } from "node:fs";
+import { createServer } from "node:http";
 import { pathToFileURL } from "node:url";
 import { decode } from "./decode.mjs";
 import { hertz, every, apart } from "./tones.mjs";
 import { transduce, answer } from "./transduce.mjs";
 import { patterns } from "./patterns.mjs";
+import { ask } from "./ask.mjs";
 const fold = s => String(s).normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 export const GUIDE = `This is an almanac of esoteric ideas, their history and their sources. How to answer with it:
 1. Say who claims a thing. Write "Horowitz says", not "it is so".
@@ -22,6 +24,9 @@ export function tools(D) {
   const str = d => ({ type: "string", description: d }), num = d => ({ type: "number", description: d }), sch = (properties, required = []) => ({ type: "object", properties, required });
   return [
     { name: "almanac_guide", description: "Read first. How to answer with the almanac, what each status means, and the list of concepts.", inputSchema: sch({}), run: () => ({ guide: GUIDE, status: D.STATUS, concepts: D.concepts.map(c => ({ id: c.id, name: c.name, summary: c.summary })) }) },
+    { name: "almanac_ask", description: "Start here for a real question, in English. Returns the best passages with status and sources for and against. It finds, it does not judge: read both sides before you answer, and translate the answer into the person's language.", inputSchema: sch({ question: str("For example: can sound lift a stone?"), limit: num("How many passages, 8 if left out") }, ["question"]), run: ({ question, limit = 8 }) => {
+      const x = ask(D, question ?? "", limit); if (!x.words.length) throw Error("Ask with at least one word that carries meaning");
+      return { ...x, answers: x.answers.map(({ index, extra, source, sources, score, ...a }) => ({ ...a, match: +score.toFixed(2), ...(a.kind === "claim" ? claim(by[a.concept].claims[index]) : { sources: [...(source ? [source] : []), ...(sources ?? [])].map(id => cite({ id })) }) })), note: x.answers.length ? "A low match means the almanac may not cover this. Say so." : "The almanac holds nothing on this. Say so." }; } },
     { name: "almanac_search", description: "Search concepts, claims, tones, dated events and readings for words. All words must occur.", inputSchema: sch({ query: str("One or more words, in English"), limit: num("Results per group, 8 if left out") }, ["query"]), run: ({ query, limit = 8 }) => {
       const w = fold(query ?? "").split(/\s+/).filter(Boolean); if (!w.length) throw Error("Give at least one word");
       const hit = (...t) => { const s = fold(t.join(" ")); return w.every(x => s.includes(x)); };
@@ -45,7 +50,21 @@ export function handle(m, T) {
   if (m.method === "tools/call") { const t = T.find(x => x.name === m.params?.name); if (!t) return no(-32602, "Unknown tool " + m.params?.name); try { return ok({ content: [{ type: "text", text: JSON.stringify(t.run(m.params.arguments ?? {})) }] }); } catch (e) { return ok({ content: [{ type: "text", text: e.message }], isError: true }); } }
   return no(-32601, "Method not found: " + m.method);
 }
+// Plain web access on this computer: GET /openapi.json, GET /tools, POST /tools/<name> with a JSON body.
+export function openapi(T, url) { return { openapi: "3.1.0", info: { title: "Esoteric almanac", version: "0.1.0", description: GUIDE, license: { name: "Data CC BY-SA 4.0" } }, servers: [{ url }], paths: Object.fromEntries(T.map(t => ["/tools/" + t.name, { post: { operationId: t.name, summary: t.description, requestBody: { content: { "application/json": { schema: t.inputSchema } } }, responses: { 200: { description: "The answer", content: { "application/json": { schema: { type: "object" } } } }, 400: { description: "What was wrong with the question" } } } }])) }; }
+function serve(T, port) {
+  const url = `http://127.0.0.1:${port}`;
+  createServer((q, a) => {
+    const send = (code, o) => { a.writeHead(code, { "content-type": "application/json; charset=utf-8" }); a.end(JSON.stringify(o)); }, host = (q.headers.host ?? "").replace(/:\d+$/, "");
+    if (host !== "127.0.0.1" && host !== "localhost") return send(403, { error: "Only from this computer" });
+    const path = q.url.split("?")[0]; if (path === "/openapi.json") return send(200, openapi(T, url)); if (path === "/tools") return send(200, T.map(({ run, ...t }) => t));
+    const t = T.find(x => path === "/tools/" + x.name); if (!t) return send(404, { error: "Unknown address", try: ["/openapi.json", "/tools"] }); if (q.method !== "POST") return send(405, { error: "Use POST with a JSON body" });
+    let b = ""; q.on("data", d => { b += d; if (b.length > 1e5) q.destroy(); }); q.on("end", () => { try { send(200, t.run(b ? JSON.parse(b) : {})); } catch (e) { send(400, { error: e.message }); } });
+  }).listen(port, "127.0.0.1", () => console.error(`Almanac at ${url}/openapi.json`));
+}
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const T = tools(JSON.parse(readFileSync(new URL("../dist/almanac.json", import.meta.url), "utf8"))); let buf = "";
-  process.stdin.setEncoding("utf8"); process.stdin.on("data", d => { buf += d; let i; while ((i = buf.indexOf("\n")) >= 0) { const l = buf.slice(0, i).trim(); buf = buf.slice(i + 1); if (!l) continue; let r; try { r = handle(JSON.parse(l), T); } catch { r = { jsonrpc: "2.0", id: null, error: { code: -32700, message: "Parse error" } }; } if (r) process.stdout.write(JSON.stringify(r) + "\n"); } });
+  const T = tools(JSON.parse(readFileSync(new URL("../dist/almanac.json", import.meta.url), "utf8"))), [cmd, ...rest] = process.argv.slice(2);
+  if (cmd === "--http") serve(T, +rest[0] || 8787);
+  else if (cmd) { const t = T.find(x => x.name === "almanac_" + cmd); if (!t) { console.error("Try: " + T.map(x => x.name.slice(8)).join(", ")); process.exit(1); } const key = Object.keys(t.inputSchema.properties)[0], v = rest.join(" "); try { console.log(JSON.stringify(t.run(v.startsWith("{") ? JSON.parse(v) : v ? { [key]: t.inputSchema.properties[key].type === "number" ? +v : v } : {}), null, 2)); } catch (e) { console.error(e.message); process.exit(1); } }
+  else { let buf = ""; process.stdin.setEncoding("utf8"); process.stdin.on("data", d => { buf += d; let i; while ((i = buf.indexOf("\n")) >= 0) { const l = buf.slice(0, i).trim(); buf = buf.slice(i + 1); if (!l) continue; let r; try { r = handle(JSON.parse(l), T); } catch { r = { jsonrpc: "2.0", id: null, error: { code: -32700, message: "Parse error" } }; } if (r) process.stdout.write(JSON.stringify(r) + "\n"); } }); }
 }

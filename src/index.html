@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><title>Esoteric almanac</title>
+<link rel="alternate" type="text/plain" href="llms.txt" title="The whole almanac as text, for AIs"><link rel="alternate" type="application/json" href="almanac.json" title="All data">
 <meta name="claude:search" content="A decoder that reads any word, name or number through gematria, Greek isopsephy and vortex mathematics, on top of a searchable map of esoteric concepts and a timeline. Search a word, number or ancient root, open a concept, and see its etymology, timeline, connections and every claim with its sources and how well it is attested. Bold red, yellow and blue figures on white, like an old illustrated Euclid. An encyclopedia or wiki prototype.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Noto+Serif:ital@0;1&display=swap">
@@ -90,6 +91,7 @@ nav .in{overflow-x:auto}nav a{white-space:nowrap}
 .step{display:flex;justify-content:space-between;gap:16px;margin-top:26px;border-top:2px solid var(--line);padding-top:8px}.step button{background:none;border:0;padding:12px 0;min-height:48px;text-decoration:underline;text-underline-offset:4px;font-size:18px}
 @media(max-width:760px){#era .head{grid-template-columns:minmax(0,1fr)}.lanes{grid-template-columns:minmax(0,1fr)}.lanes .lh,.date::before{display:none}.lanes .r{grid-column:1}.date{text-align:left;padding:16px 0 0}.date span{padding:0}.ev{padding:4px 0 16px 14px;border-left:5px solid var(--blue)}.ev.x{border-color:var(--red)}}
 </style>
+<noscript><p style="padding:0 max(5vw,16px)">This page needs JavaScript. The same content is in <a href="llms.txt">llms.txt</a> as text and in <a href="almanac.json">almanac.json</a> as data.</p></noscript>
 <nav aria-label="Views"><div class="in"><a href="#decode" id="vd">Decoder</a><a href="#pentagram" id="vc">Concepts</a><a href="#hz" id="vf">Frequencies</a><a href="#monitor" id="vm">Monitor</a><a href="#time" id="vt">Timeline</a><a href="#read" id="vr">Readings</a></div></nav>
 <section class="band" id="dec" tabindex="-1"><div class="in"><div class="try" id="try"></div><div id="out" aria-live="polite"></div><div class="sec"><h3>How each reading works</h3><div class="meth" id="meth"></div></div></div></section>
 <section class="band" id="read" tabindex="-1"><div class="in"><h2>Readings</h2><p class="lead" id="rlead"></p><div class="filters" id="fil"></div><div class="count" id="rcount" role="status"></div><div id="rout"></div><p class="note" id="rnote"></p></div></section>

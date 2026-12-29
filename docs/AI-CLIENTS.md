@@ -21,6 +21,7 @@ Claude Desktop and most other clients, in their MCP settings:
 | Tool | What it answers |
 |---|---|
 | `almanac_guide` | How to answer with the almanac, and the list of concepts |
+| `almanac_ask` | A plain question in English, for example "can sound lift a stone?" |
 | `almanac_search` | Where a word occurs, in claims, tones, events and readings |
 | `almanac_concept` | Everything about one idea, with both sides |
 | `almanac_decode` | A word, name or number the way traditions count it |
@@ -29,9 +30,33 @@ Claude Desktop and most other clients, in their MCP settings:
 | `almanac_patterns` | Ideas that share something and are not linked yet |
 | `almanac_readings` | What to read, and how far it was read here |
 
+## From a terminal
+
+The same tools work without any AI:
+
+```
+node tools/almanac-mcp.mjs ask can sound lift a stone
+node tools/almanac-mcp.mjs concept levitation
+node tools/almanac-mcp.mjs transduce '{"word":"love"}'
+```
+
+## Over HTTP on your own computer
+
+```
+node tools/almanac-mcp.mjs --http 8787
+```
+
+`http://127.0.0.1:8787/openapi.json` describes every tool. Ask with `POST /tools/almanac_ask` and `{"question":"..."}`. The server answers only this computer.
+
 ## Any other AI
 
-`npm run build` writes two plain files next to the page. `dist/llms.txt` is the whole almanac as text: attach it to a chat with any AI. `dist/almanac.json` is the full data, for programs. Once the site has a public address, an AI that can open web pages can read both there.
+`npm run build` writes plain files next to the page:
+
+- `dist/llms.txt`: the whole almanac as text. Attach it to a chat with any AI.
+- `dist/ai/<concept>.md`: one short page for each idea, with sources and connections. Also `frequencies.md`, `timeline.md` and `readings.md`.
+- `dist/almanac.json`: all data, for programs.
+
+Once the site has a public address, an AI that can open web pages can read all of this there. The page itself points to it.
 
 ## What it will not do
 

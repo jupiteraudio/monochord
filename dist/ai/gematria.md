@@ -1,0 +1,38 @@
+# Gematria
+
+Every letter is also a number, so every word has a sum.
+
+Also called: isopsephy, numerology, letters as numbers, abjad, kabbalah. Numbers: 22, 27.
+
+## The word
+
+- γεωμετρία (geometria), Greek: geometry
+- גימטריה (gimatriyya), Hebrew: letters read as numbers
+- gematria, English
+
+The path is debated: the same page also gives Greek grammatia and 'gamma tria', gamma as three. The Greek practice has its own name, isopsephy: isos, equal, and psephos, pebble, because people counted with pebbles. Source: Wikipedia, Gematria.
+
+## What the sources say
+
+- The first known use is an Assyrian inscription: a wall of 16,283 cubits, to match the king's name. [Single witness] For: Wikipedia, Gematria.
+- Aristotle links the Greek practice with the Pythagoreans. [Single witness] For: Wikipedia, Gematria.
+- The Hebrew word for 'alive', chai, adds up to 18, and 18 became a lucky number. [Single witness] For: Wikipedia, Gematria.
+- The 318 servants of Abraham stand for one man, Eliezer, whose name has the number 318. [Disputed] For: Wikipedia, Gematria, on the Pesikta. Against: Wikipedia, Gematria, the Epistle of Barnabas reads 318 as the name of Jesus and the cross.
+- 666 is the emperor Nero, written in Hebrew letters. [Single witness] For: Wikipedia, Gematria, view of some historians.
+- A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 3, p. 41.
+
+## History
+
+- 8th century BCE: An inscription of Sargon II gives a wall the length of the number of his name. (Wikipedia, Gematria)
+- by 79 CE: A wall in Pompeii says: I love her whose number is 545. (Wikipedia, Isopsephy)
+- 1523: John Skelton uses an English letter code in a poem. (Wikipedia, Gematria)
+- 1976: James Lees makes the English Qaballa to read Crowley's Book of the Law. (Wikipedia, Gematria)
+
+## Connected to
+
+- [Tetractys](tetractys.md): Aristotle links the Greek practice with the Pythagoreans.
+- [Alchemy](alchemy.md): A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55.
+- [As above, so below](macrocosm-and-microcosm.md): Every compound body has a number, and without number nothing can be put together or dissolved.
+- [The number seven](seven.md): The Latin word septem comes from the Greek for venerable.
+- [Solfeggio tones](solfeggio-tones.md): Six of the tones come from the verse numbers of Numbers 7, reduced to one digit.
+- [Vortex mathematics](vortex-mathematics.md): Rodin's search began with a name: Abha, a holy name of the Bahá'í Faith, whose Arabic letters add up to nine.

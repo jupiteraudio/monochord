@@ -1867,6 +1867,193 @@
     "rights": "Free to read online",
     "url": "https://asia-archive.si.edu/exhibition/logia-jesou-thomas",
     "id": "smithsonian-thomas",
-    "witness": "smithsonian-thomas"
+    "witness": "thomas"
+  },
+  {
+    "author": "M. V. Berry and A. K. Geim",
+    "title": "Of flying frogs and levitrons, European Journal of Physics 18",
+    "year": 1997,
+    "when": "1997",
+    "kind": "scholarship",
+    "rights": "Free to read online",
+    "url": "https://obelix.physik.uni-bielefeld.de/~schnack/Herbstakademie/CD-2008/frog-ejp.pdf",
+    "id": "berry-geim-1997",
+    "witness": "berry-geim-1997"
+  },
+  {
+    "author": "Philip Gibbs and Andre Geim",
+    "title": "Is Magnetic Levitation Possible?",
+    "year": 1997,
+    "when": "1997",
+    "kind": "scholarship",
+    "rights": "Free to read online",
+    "url": "https://math.ucr.edu/home/baez/physics/General/Levitation/levitation.html",
+    "id": "gibbs-geim-1997",
+    "witness": "berry-geim-1997"
+  },
+  {
+    "author": "Michael Berry, Times Higher Education",
+    "title": "No levity when we levitate our frog",
+    "year": 2000,
+    "when": "13 October 2000",
+    "kind": "scholarship",
+    "rights": "Free to read online",
+    "url": "https://www.timeshighereducation.com/node/28832",
+    "id": "berry-the-2000",
+    "witness": "berry-geim-1997"
+  },
+  {
+    "author": "A. Ashkin and J. M. Dziedzic",
+    "title": "Optical Levitation by Radiation Pressure, Applied Physics Letters 19",
+    "year": 1971,
+    "when": "15 October 1971",
+    "kind": "primary",
+    "rights": "Abstract free to read",
+    "url": "https://doi.org/10.1063/1.1653919",
+    "id": "ashkin-1971",
+    "witness": "ashkin-1971"
+  },
+  {
+    "author": "Harvard Natural Sciences Lecture Demonstrations",
+    "title": "Meissner Effect",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "Free to read online",
+    "url": "https://sciencedemonstrations.fas.harvard.edu/presentations/meissner-effect",
+    "id": "harvard-meissner",
+    "witness": "harvard-meissner"
+  },
+  {
+    "author": "Apollodorus, tr. J. G. Frazer",
+    "title": "The Library, book III",
+    "year": 150,
+    "when": "1st or 2nd century; tr. 1921",
+    "kind": "primary",
+    "rights": "Free to read online",
+    "url": "https://atlas.perseus.tufts.edu/library/passage/urn:cts:greekLit:tlg0548.tlg001.perseus-eng2:3.5.5-3.5.8/xml",
+    "id": "apollodorus",
+    "witness": "apollodorus"
+  },
+  {
+    "author": "Pausanias, tr. Jones and Ormerod",
+    "title": "Description of Greece, book IX",
+    "year": 170,
+    "when": "2nd century; tr. 1918–35",
+    "kind": "primary",
+    "rights": "Free to read online",
+    "url": "https://cts.perseids.org/read/greekLit/tlg0525/tlg001/perseus-eng2/9.5.5-9.5.8",
+    "id": "pausanias-9",
+    "witness": "pausanias-9"
+  },
+  {
+    "author": "Jason Colavito",
+    "title": "Following Up on the Westford Knight and Levitating Pyramid Stones",
+    "year": 2012,
+    "when": "blog post",
+    "kind": "scholarship",
+    "rights": "Free to read online",
+    "url": "https://www.jasoncolavito.com/blog/following-up-on-the-westford-knight-and-levitating-pyramid-stones",
+    "id": "colavito-stones",
+    "witness": "colavito-stones"
+  },
+  {
+    "author": "Patanjali, with Vyasa and Vachaspati Mishra, tr. Rama Prasada",
+    "title": "Yoga-sutras, book III",
+    "year": 400,
+    "when": "commentary of the 7th century; tr. 1924",
+    "kind": "primary",
+    "rights": "Free to read online",
+    "url": "https://www.wisdomlib.org/hinduism/book/yoga-sutras-with-commentaries/d/doc1216748.html",
+    "id": "yoga-sutra",
+    "witness": "yoga-sutra"
+  },
+  {
+    "author": "Psi Encyclopedia, Society for Psychical Research",
+    "title": "Religious Levitation",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "modern",
+    "rights": "Free to read online",
+    "url": "https://psi-encyclopedia.spr.ac.uk/articles/religious-levitation/",
+    "id": "psi-levitation",
+    "witness": "psi-levitation"
+  },
+  {
+    "author": "Carlos Eire",
+    "title": "They Flew: A History of the Impossible, excerpt",
+    "year": 2023,
+    "when": "2023",
+    "kind": "scholarship",
+    "rights": "Free to read online",
+    "url": "https://yalebooks.yale.edu/?p=105729",
+    "id": "eire-yale",
+    "witness": "eire-yale"
+  },
+  {
+    "author": "Wikipedia",
+    "title": "Levitation (paranormal)",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "CC BY-SA",
+    "url": "https://en.wikipedia.org/wiki/Levitation_(paranormal)",
+    "id": "wiki-levitation",
+    "witness": "wiki-levitation"
+  },
+  {
+    "author": "G. Modanese",
+    "title": "Updating the theoretical analysis of the weak gravitational shielding experiment",
+    "year": 1996,
+    "when": "1996",
+    "kind": "scholarship",
+    "rights": "Free to read online",
+    "url": "https://arxiv.org/pdf/supr-con/9601001",
+    "id": "modanese-1996",
+    "witness": "modanese-1996"
+  },
+  {
+    "author": "arXiv 2206.07574",
+    "title": "Interaction between macroscopic quantum systems and gravity",
+    "year": 2022,
+    "when": "2022",
+    "kind": "scholarship",
+    "rights": "Free to read online",
+    "url": "https://arxiv.org/pdf/2206.07574",
+    "id": "arxiv-2206",
+    "witness": "arxiv-2206"
+  },
+  {
+    "author": "Wikipedia",
+    "title": "Coral Castle",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "CC BY-SA",
+    "url": "https://en.wikipedia.org/wiki/Coral_Castle",
+    "id": "wiki-coral-castle",
+    "witness": "wiki-coral-castle"
+  },
+  {
+    "author": "Brian Dunning, Skeptoid",
+    "title": "Coral Castle, episode 149",
+    "year": 2009,
+    "when": "podcast",
+    "kind": "modern",
+    "rights": "Free to read online",
+    "url": "https://skeptoid.com/episodes/149",
+    "id": "skeptoid-149",
+    "witness": "skeptoid-149"
+  },
+  {
+    "author": "Live Science",
+    "title": "Mystery of the Coral Castle Explained",
+    "year": 2013,
+    "when": "2013",
+    "kind": "modern",
+    "rights": "Free to read online",
+    "url": "https://www.livescience.com/41075-coral-castle.html",
+    "id": "livescience-coral",
+    "witness": "livescience-coral"
   }
 ]

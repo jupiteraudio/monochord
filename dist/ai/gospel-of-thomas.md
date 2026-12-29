@@ -1,0 +1,28 @@
+# Gospel of Thomas
+
+One hundred and fourteen sayings of Jesus, found again in the sand of Egypt.
+
+Also called: Thomas, sayings of Jesus, Nag Hammadi, gnosis. Numbers: 114.
+
+## The word
+
+The book calls its writer Didymos Judas Thomas. Etymology still to be read.
+
+## What the sources say
+
+- The Kingdom is within you and outside you. [Single witness] For: anonymous, Gospel of Thomas (Italian translation), saying 3.
+- Make the two one: the inside like the outside, the above like the below. Note: The words stand close to 'as above, so below'. No link between the two texts has been shown here. [Single witness] For: anonymous, Gospel of Thomas (Italian translation), saying 22.
+- Light is in all things: in split wood and under a lifted stone. [Repeated] For: anonymous, Gospel of Thomas (Italian translation), saying 77; Smithsonian, National Museum of Asian Art, The Earliest Scriptures: Logia Jesou (Gospel of Thomas), on the Greek leaf, which has the wood and the stone.
+- The sign of the Father in you is movement and rest. Note: Beside sand figures, where movement leaves still lines, this is a likeness and nothing more. [Single witness] For: anonymous, Gospel of Thomas (Italian translation), saying 50.
+- It was written down while Jesus was still speaking. Note: Proposed dates run from about 60 to 250. Most scholars choose the 2nd century. [Disputed] For: Usdervièse, Vangelo secondo Tommaso, perché viene tenuto all'oscuro ai fedeli?. Against: Wikipedia, Gospel of Thomas, on the date.
+
+## History
+
+- 3rd century: A Greek leaf with sayings of Thomas is copied at Oxyrhynchus in Egypt. (Smithsonian, National Museum of Asian Art, The Earliest Scriptures: Logia Jesou (Gospel of Thomas))
+
+## Connected to
+
+- [As above, so below](macrocosm-and-microcosm.md): The Kingdom is within you and outside you.
+- [Transduction](transduction.md): Light is in all things: in split wood and under a lifted stone.
+- [Resonance](resonance.md): The sign of the Father in you is movement and rest.
+- [Cymatics](cymatics.md): The sign of the Father in you is movement and rest.

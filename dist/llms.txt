@@ -13,6 +13,8 @@ This is an almanac of esoteric ideas, their history and their sources. How to an
 
 All data in one file: [almanac.json](almanac.json)
 
+One page for each idea: [Alchemy](ai/alchemy.md), [Circle](ai/circle.md), [Cosmic octave](ai/cosmic-octave.md), [Crystals](ai/crystals.md), [Cube](ai/cube.md), [Cymatics](ai/cymatics.md), [Flower of life](ai/flower-of-life.md), [Flying saucers](ai/flying-saucers.md), [Gematria](ai/gematria.md), [Golden ratio](ai/golden-ratio.md), [Gospel of Thomas](ai/gospel-of-thomas.md), [Homeopathy](ai/homeopathy.md), [Floating bodies](ai/levitation.md), [As above, so below](ai/macrocosm-and-microcosm.md), [Music of the spheres](ai/music-of-the-spheres.md), [Pentagram](ai/pentagram.md), [Platonic solids](ai/platonic-solids.md), [Resonance](ai/resonance.md), [The number seven](ai/seven.md), [Solfeggio tones](ai/solfeggio-tones.md), [Sphere](ai/sphere.md), [Square](ai/square.md), [Nikola Tesla](ai/tesla.md), [Tetractys](ai/tetractys.md), [Transduction](ai/transduction.md), [Equilateral triangle](ai/triangle.md), [Vesica piscis](ai/vesica-piscis.md), [Vortex mathematics](ai/vortex-mathematics.md), [Western esotericism](ai/western-esotericism.md). Also [frequencies](ai/frequencies.md), [timeline](ai/timeline.md) and [readings](ai/readings.md).
+
 ## Status
 
 - Several witnesses: At least two sources that do not copy each other say it.
@@ -123,7 +125,7 @@ One hundred and fourteen sayings of Jesus, found again in the sand of Egypt.
 
 - The Kingdom is within you and outside you. [Single witness] For: anonymous, Gospel of Thomas (Italian translation), saying 3.
 - Make the two one: the inside like the outside, the above like the below. Note: The words stand close to 'as above, so below'. No link between the two texts has been shown here. [Single witness] For: anonymous, Gospel of Thomas (Italian translation), saying 22.
-- Light is in all things: in split wood and under a lifted stone. [Several witnesses] For: anonymous, Gospel of Thomas (Italian translation), saying 77; Smithsonian, National Museum of Asian Art, The Earliest Scriptures: Logia Jesou (Gospel of Thomas), on the Greek leaf, which has the wood and the stone.
+- Light is in all things: in split wood and under a lifted stone. [Repeated] For: anonymous, Gospel of Thomas (Italian translation), saying 77; Smithsonian, National Museum of Asian Art, The Earliest Scriptures: Logia Jesou (Gospel of Thomas), on the Greek leaf, which has the wood and the stone.
 - The sign of the Father in you is movement and rest. Note: Beside sand figures, where movement leaves still lines, this is a likeness and nothing more. [Single witness] For: anonymous, Gospel of Thomas (Italian translation), saying 50.
 - It was written down while Jesus was still speaking. Note: Proposed dates run from about 60 to 250. Most scholars choose the 2nd century. [Disputed] For: Usdervièse, Vangelo secondo Tommaso, perché viene tenuto all'oscuro ai fedeli?. Against: Wikipedia, Gospel of Thomas, on the date.
 
@@ -143,6 +145,7 @@ Hahnemann's medicine: like heals like, and less is meant to act more.
 
 Things held in the air, by sound, by fields, or by story.
 
+- Nothing here cancels weight. A push from below balances it. Note: Berry says this of magnets. It holds for every tested way on this page. [Single witness] For: Michael Berry, Times Higher Education, No levity when we levitate our frog, on the frog.
 - Strong sound pushes. In a standing wave it holds small things at the quiet points. [Several witnesses] For: M. A. B. Andrade, N. Perez and J. C. Adamowski, Review of Progress in Acoustic Levitation; Wikipedia, Acoustic levitation.
 - The gap between source and mirror must be tuned to the wave. Then the force rises steeply. [Single witness] For: M. A. B. Andrade, N. Perez and J. C. Adamowski, Review of Progress in Acoustic Levitation.
 - Usual tones for this lie between about 17,000 and 40,000 Hz, above hearing. [Single witness] For: M. A. B. Andrade, N. Perez and J. C. Adamowski, Review of Progress in Acoustic Levitation.
@@ -150,6 +153,17 @@ Things held in the air, by sound, by fields, or by story.
 - The object need not vibrate at a note of its own. It is the space around it that is tuned. [Single witness] For: M. A. B. Andrade, N. Perez and J. C. Adamowski, Review of Progress in Acoustic Levitation.
 - Tibetan monks raised stones with drums, trumpets and chant. [Disputed] For: Bruce Cathie, after Henry Kjellson, Acoustic levitation of stones. Against: UFO Archives, Notes on Kjellson, Jarl and Linauer, with Clas Svahn's enquiry, Clas Svahn asked the widow of the only witness, who described a man of lively imagination.
 - Keely made weights rise by sympathetic vibration. [Disputed] For: Clara Bloomfield-Moore, Keely and His Discoveries: Aerial Navigation. Against: National Endowment for the Humanities, The Etheric Force Machine; Wikipedia, John Ernst Worrell Keely, signs of fraud were found after his death.
+- No fixed set of magnets or charges can hold a still body in the air. Note: This is Earnshaw's theorem. Every real method finds a way around it: motion, control, cold, or matter that magnets repel. [Single witness] For: Philip Gibbs and Andre Geim, Is Magnetic Levitation Possible?.
+- A strong magnet lifts a living frog, drops of water and hazelnuts, because almost all matter is weakly pushed away by magnets. Note: The field was about 16 tesla. [Repeated] For: M. V. Berry and A. K. Geim, Of flying frogs and levitrons, European Journal of Physics 18; Michael Berry, Times Higher Education, No levity when we levitate our frog.
+- A magnet floats above a very cold superconductor, which pushes its field out. [Single witness] For: Harvard Natural Sciences Lecture Demonstrations, Meissner Effect.
+- Light pushes too. A beam of a quarter of a watt held up a glass ball 20 thousandths of a millimetre wide. [Single witness] For: A. Ashkin and J. M. Dziedzic, Optical Levitation by Radiation Pressure, Applied Physics Letters 19.
+- Amphion played the lyre, and the stones followed the music and became the walls of Thebes. Note: Pausanias also notes that Homer says nothing of the song. [Several witnesses] For: Apollodorus, tr. J. G. Frazer, The Library, book III, 3.5.5; Pausanias, tr. Jones and Ormerod, Description of Greece, book IX, 9.5.8, citing an older poem.
+- In Egypt a stone with a written sheet on it was struck, and moved off out of sight. Note: The text says the stones moved. It does not say they floated. [Single witness] For: Jason Colavito, Following Up on the Westford Knight and Levitating Pyramid Stones, on the Arabic Akhbar al-zaman.
+- The Egyptian story is as old as the pyramids. Note: The version written before 871 tells of the building without moving stones. They appear only in the later one. [No source found] Against: Jason Colavito, Following Up on the Westford Knight and Levitating Pyramid Stones.
+- Whoever holds the mind on the bond of body and space, or on the lightness of cotton, passes through space. [Single witness] For: Patanjali, with Vyasa and Vachaspati Mishra, tr. Rama Prasada, Yoga-sutras, book III, III.41, in other editions III.42.
+- Joseph of Cupertino rose into the air in prayer, before many witnesses. Note: There is much testimony and no measurement. Judge the witnesses, and remember that they expected a miracle. [Disputed] For: Psi Encyclopedia, Society for Psychical Research, Religious Levitation; Carlos Eire, They Flew: A History of the Impossible, excerpt, who asks historians to take the testimony seriously. Against: Wikipedia, Levitation (paranormal), which reports that such claims are disputed.
+- Leedskalnin moved the stones of Coral Castle by magnetism or by singing. Note: He said only that he knew the secret of the pyramids. [Disputed] For: Live Science, Mystery of the Coral Castle Explained, reports the stories. Against: Brian Dunning, Skeptoid, Coral Castle, episode 149, photographs of a tripod and block and tackle; Wikipedia, Coral Castle, photographs and eyewitnesses.
+- A spinning superconductor makes things above it a little lighter. Note: The teams could not rebuild his disc exactly, so the question was never fully closed. [Disputed] For: G. Modanese, Updating the theoretical analysis of the weak gravitational shielding experiment, on Podkletnov's experiments. Against: arXiv 2206.07574, Interaction between macroscopic quantum systems and gravity, an attempt of 2001 did not find it.
 
 ## As above, so below
 
