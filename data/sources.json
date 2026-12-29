@@ -3200,5 +3200,27 @@
     "rights": "Library page",
     "url": "https://www.library.wisc.edu/specialcollections/collections/history-of-science/khunraths-amphitheatrum-sapientiae-aeternae-1595/",
     "witness": "wisconsin-khunrath"
+  },
+  {
+    "id": "khunrath-amphitheatre",
+    "author": "Heinrich Khunrath",
+    "title": "Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom)",
+    "year": 1609,
+    "when": "first form 1595; this edition Hanau 1609",
+    "kind": "primary",
+    "rights": "Public domain; scan of the Getty copy",
+    "url": "https://archive.org/details/amphitheatrvmsap00khun",
+    "witness": "khunrath"
+  },
+  {
+    "id": "princeton-khunrath",
+    "author": "Princeton University, course HIS 291",
+    "title": "Alchemy: Khunrath's laboratory",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "Course page",
+    "url": "https://www.princeton.edu/~his291/Alchemy_1.html",
+    "witness": "princeton-khunrath"
   }
 ]

@@ -278,6 +278,7 @@
 - Key to the Hebrew-Egyptian Mystery in the Source of Measures, J. Ralston Skinner, 1875. Read whole. Reads the Great Pyramid, Solomon's temple and Genesis as one book of measures. It rests on a value for pi that is wrong from the sixth decimal on, so its fine matches prove little. The history of the numbers is the useful part. https://archive.org/details/keytohebrewegypt00skin
 - Three Books of Occult Philosophy, book II: Celestial Magic, Heinrich Cornelius Agrippa, 1533, English of 1651. Read in part. Chapters III-XIIII on the numbers and XXII on the squares, through a reading tool. Still to read: chapter XV on the numbers above twelve, and the rest word for word. https://www.esotericarchives.com/agrippa/op2.htm
 - Numbers: Their Occult Power and Mystic Virtues, W. Wynn Westcott, 1890, third edition 1911. Still to read. One chapter for each number to thirteen, then higher ones. Hall leans on it. https://archive.org/details/numberstheiroccu1911west
+- Amphitheatrum sapientiae aeternae, Heinrich Khunrath, 1595; 1609. Read in part. In Latin, with some German. 365 verses from the Bible, one for each day of a year, in seven steps, with large engraved plates. All plates seen; the commentary is being read. https://archive.org/details/amphitheatrvmsap00khun
 - Elements, Book I, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html
 - Elements, subject index (Books I-XIII), Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/subjindex.html
 - Elements, Book XIII, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookXIII/bookXIII.html
@@ -487,3 +488,5 @@
 - Furnace and Fugue: a digital edition of Michael Maier's Atalanta fugiens, Tara Nummedal and Donna Bilak (eds), book of 1617-1618; edition 2020. Cited in the almanac. https://open.upress.virginia.edu/projects/furnace-and-fugue
 - The Signature of All Things, Jacob Boehme, written 1622; English edition 1912. Cited in the almanac. https://sacred-texts.com/book/the-signature-of-all-things/chapter-i
 - Khunrath's Amphitheatrum sapientiae aeternae (1595), University of Wisconsin-Madison Libraries, read 2026. Cited in the almanac. https://www.library.wisc.edu/specialcollections/collections/history-of-science/khunraths-amphitheatrum-sapientiae-aeternae-1595/
+- Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), Heinrich Khunrath, first form 1595; this edition Hanau 1609. Cited in the almanac. https://archive.org/details/amphitheatrvmsap00khun
+- Alchemy: Khunrath's laboratory, Princeton University, course HIS 291, read 2026. Cited in the almanac. https://www.princeton.edu/~his291/Alchemy_1.html

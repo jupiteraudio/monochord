@@ -44,6 +44,7 @@ Etymology still to be read.
 - The world lasts because its four elements are equal: heavy balances light, hot balances cold, and none is stronger. [Single witness] For: Pseudo-Aristotle, translated by E. S. Forster, On the Universe (De mundo), ch. 5, 396b-397a.
 - One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed. Note: Jung signed the text with the name of Basilides, a Gnostic teacher of the 2nd century, but wrote it himself. Most other sources on this page see four as solid and just. [Single witness] For: C. G. Jung, Seven Sermons to the Dead, Sermon IV.
 - One becomes two, two becomes three, and out of the third comes the one as the fourth. Note: Said to come from Maria, an early alchemist. Her own books are lost, and later writers quote the saying in more than one form. [Single witness] For: Wikipedia, Axiom of Maria, overview.
+- Put away the two, and through the four lead the three back to the one. Note: The words run round a circle that holds a square, and in the square a triangle with the human being in it. The same steps are told for the soul and for the stone. [Single witness] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), circular plate of the square and triangle; also p. 70.
 
 ## History
 

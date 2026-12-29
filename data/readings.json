@@ -6859,6 +6859,27 @@
       "url": "https://archive.org/details/numberstheiroccu1911west",
       "read": "no",
       "note": "One chapter for each number to thirteen, then higher ones. Hall leans on it."
+    },
+    {
+      "title": "Amphitheatrum sapientiae aeternae",
+      "author": "Heinrich Khunrath",
+      "when": "1595; 1609",
+      "theme": "Alchemy",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "alchemy",
+        "four",
+        "macrocosm-and-microcosm"
+      ],
+      "url": "https://archive.org/details/amphitheatrvmsap00khun",
+      "read": "part",
+      "note": "In Latin, with some German. 365 verses from the Bible, one for each day of a year, in seven steps, with large engraved plates. All plates seen; the commentary is being read."
     }
   ]
 }
