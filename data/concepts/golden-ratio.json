@@ -7,7 +7,10 @@
     "extreme and mean ratio",
     "goldener Schnitt",
     "phi",
-    "1.618"
+    "1.618",
+    "nautilus",
+    "spiral",
+    "shell"
   ],
   "numbers": [
     1.618,
@@ -133,6 +136,21 @@
         {
           "id": "wiki-golden",
           "at": "reports studies that dispute it"
+        }
+      ]
+    },
+    {
+      "text": "The shell of the nautilus grows in a golden spiral.",
+      "sources": [],
+      "links": [],
+      "against": [
+        {
+          "id": "bartlett-nautilus",
+          "at": "opening pages: a spiral that grows evenly, but not in the golden ratio; calls the claim a myth"
+        },
+        {
+          "id": "sharp-nautilus",
+          "at": "part 4: a golden spiral does not turn often enough to match the shell"
         }
       ]
     }

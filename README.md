@@ -2,7 +2,7 @@
 
 *Working title.* A free, open-source map of esoteric ideas: where a concept comes from, how its name travelled between languages, what it connects to, and who says so.
 
-This is a first prototype: eleven concepts of sacred geometry, the music of the spheres, and the frame they are read in, Western esotericism: 51 claims, 66 sources. The thinking behind it is in `docs/FOUNDATION.md`.
+This is a first prototype: eleven concepts of sacred geometry, the music of the spheres, and the frame they are read in, Western esotericism: 52 claims, 85 sources. The thinking behind it is in `docs/FOUNDATION.md`.
 
 ## Principles
 
@@ -57,4 +57,4 @@ Code: AGPL-3.0-or-later (`LICENSE`). Content in `data/`: CC BY-SA 4.0 (`data/LIC
 
 ## Timeline
 
-The page also has a timeline: 12 periods and 92 dated events, from the first drawings to today, in two lanes (the wider world and esoteric currents). General events are in `data/timeline.json`; the history of every concept joins in by itself. The dates of the periods are ours.
+The page also has a timeline: 12 periods and 92 dated events, from the first drawings to today, in two lanes (the wider world and esoteric currents). General events are in `data/timeline.json`; the history of every concept joins in by itself. Every period has a definition, an overview and up to four people, ideas and things made, from all parts of the world. The build refuses a fifth. The dates of the periods are ours.

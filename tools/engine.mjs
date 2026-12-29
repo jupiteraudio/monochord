@@ -46,6 +46,19 @@ export function chronicle(T, concepts) {
 export function timeProblems(T, concepts, sources) {
   const out = [];
   T.eras.forEach((p, i) => { if (i && p.from !== T.eras[i - 1].to) out.push(`period ${p.id}: gap or overlap`); });
+  for (const p of T.eras) {
+    if (!p.definition || !p.overview) out.push(`period ${p.id}: needs a definition and an overview`);
+    for (const k of ["people", "ideas", "things"]) {
+      const list = p[k] || [];
+      if (list.length > 4) out.push(`period ${p.id}: more than 4 ${k}. Choose, do not pile up`);
+      for (const x of list) {
+        if (x.text.length > 110) out.push(`${p.id}, ${x.name}: longer than one line`);
+        if (!T.regions.includes(x.region)) out.push(`${p.id}, ${x.name}: unknown region ${x.region}`);
+        if (!sources[x.source]) out.push(`${p.id}, ${x.name}: unknown source ${x.source}`);
+      }
+    }
+    if (p.meeting && !sources[p.meeting.source]) out.push(`period ${p.id}: meeting without a known source`);
+  }
   if (!sources[T.note_source]) out.push("timeline note: unknown source");
   for (const e of chronicle(T, concepts)) {
     if (e.era < 0) out.push(`event ${e.when}: outside every period`);

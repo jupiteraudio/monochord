@@ -26,7 +26,49 @@
       "from": -100000,
       "to": -3200,
       "when": "before c. 3200 BCE",
-      "about": "People draw patterns and raise stones long before they write. We can date the marks. Nobody can read them, so any esoteric meaning is a later guess."
+      "definition": "The long time before writing. We know what people made, not what they said about it.",
+      "overview": "People bury their dead, carve figures and raise stones. These are the first signs that something meant more than itself. No names survive and no text explains them, so every reading here is a modern one.",
+      "people": [],
+      "ideas": [
+        {
+          "name": "Care for the dead",
+          "region": "Oceania",
+          "text": "A cremated burial near Lake Mungo, Australia, about 40,000 BCE.",
+          "source": "wiki-religion"
+        },
+        {
+          "name": "A mark that stands for something",
+          "region": "Africa",
+          "text": "The crossed lines at Blombos are drawn on purpose. Their meaning is unknown.",
+          "source": "blombos"
+        },
+        {
+          "name": "A place set apart",
+          "region": "West Asia",
+          "text": "Göbekli Tepe is read as a communal building, not a house.",
+          "source": "unesco-gobekli"
+        }
+      ],
+      "things": [
+        {
+          "name": "Lion-man figure",
+          "region": "Europe",
+          "text": "A carved figure, half human and half lion, about 38,000 BCE. Possibly a god.",
+          "source": "wiki-religion"
+        },
+        {
+          "name": "Baghor stone",
+          "region": "South Asia",
+          "text": "Perhaps an early shrine, 10,000–8,000 BCE.",
+          "source": "wiki-religion"
+        },
+        {
+          "name": "Pillars of Göbekli Tepe",
+          "region": "West Asia",
+          "text": "T-shaped stones carved with wild animals.",
+          "source": "unesco-gobekli"
+        }
+      ]
     },
     {
       "id": "temples",
@@ -34,7 +76,80 @@
       "from": -3200,
       "to": -600,
       "when": "c. 3200–600 BCE",
-      "about": "Writing arrives, and with it the first religious texts and the first knowledge marked as secret."
+      "definition": "The first cities, the first writing, and the first texts about gods and the dead.",
+      "overview": "Priests and scribes keep the calendar, read the sky and guard ritual knowledge. Egypt, Mesopotamia, India and China each write down their own order of the world. In Central America, people raise the first temple pyramids.",
+      "people": [
+        {
+          "name": "Ptahhotep",
+          "region": "Africa",
+          "text": "Egyptian author of one of the earliest books of advice on how to live and rule.",
+          "source": "wiki-african"
+        },
+        {
+          "name": "Akhenaten",
+          "region": "Africa",
+          "text": "Egyptian king whose reign begins in 1353 or 1351 BCE.",
+          "source": "wiki-religion"
+        },
+        {
+          "name": "Yajnavalkya",
+          "region": "South Asia",
+          "text": "Vedic sage, 700–600 BCE, linked with the idea that all is one.",
+          "source": "wiki-eastern"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Maat",
+          "region": "Africa",
+          "text": "The Egyptian word for truth, justice and what is right.",
+          "source": "wiki-african"
+        },
+        {
+          "name": "Change",
+          "region": "East Asia",
+          "text": "The I Ching begins as a book of divination: 64 figures made of six lines.",
+          "source": "wiki-iching"
+        },
+        {
+          "name": "The altar as geometry",
+          "region": "South Asia",
+          "text": "The Shulba Sutras give rules for fire altars, perhaps from 800–500 BCE.",
+          "source": "wiki-shulba"
+        },
+        {
+          "name": "Secret knowledge",
+          "region": "West Asia",
+          "text": "Babylonian scribes mark some texts as secret.",
+          "source": "cuneiform"
+        }
+      ],
+      "things": [
+        {
+          "name": "Newgrange",
+          "region": "Europe",
+          "text": "Passage tomb in Ireland, 3200–3100 BCE.",
+          "source": "wiki-religion"
+        },
+        {
+          "name": "Pyramid Texts",
+          "region": "Africa",
+          "text": "Spells that help a dead king rise to heaven.",
+          "source": "ucl-pyramid"
+        },
+        {
+          "name": "Rigveda",
+          "region": "South Asia",
+          "text": "Hymns composed 1500–1000 BCE.",
+          "source": "wiki-religion"
+        },
+        {
+          "name": "Olmec pyramids",
+          "region": "Americas",
+          "text": "Early pyramids and temples, from about 1200 BCE.",
+          "source": "wiki-religion"
+        }
+      ]
     },
     {
       "id": "paganism",
@@ -42,7 +157,74 @@
       "from": -600,
       "to": 1,
       "when": "c. 600–1 BCE",
-      "about": "Greek thinkers ask what the world is made of: number, shape, harmony. Later esoteric writers keep coming back here."
+      "definition": "The centuries when thinkers in Greece, India and China ask how the world is ordered and how to live in it.",
+      "overview": "The Buddha, Confucius and Plato live within about two hundred years. They do not know each other, and their answers differ. Greek thinkers look for order in number and shape, which later esoteric writers take up again and again.",
+      "people": [
+        {
+          "name": "Buddha",
+          "region": "South Asia",
+          "text": "Siddhartha Gautama, c. 563–483 BCE.",
+          "source": "wiki-eastern"
+        },
+        {
+          "name": "Confucius",
+          "region": "East Asia",
+          "text": "By tradition 551–479 BCE.",
+          "source": "wiki-eastern"
+        },
+        {
+          "name": "Laozi",
+          "region": "East Asia",
+          "text": "Named as founder of Taoism, probably 6th century BCE.",
+          "source": "wiki-eastern"
+        },
+        {
+          "name": "Plato",
+          "region": "Europe",
+          "text": "Links the elements with solid shapes and the heavens with music.",
+          "source": "plato-bury"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "The five solids",
+          "region": "Europe",
+          "text": "Plato gives fire, air, water and earth each a shape.",
+          "source": "plato-bury"
+        },
+        {
+          "name": "Harmony",
+          "region": "Europe",
+          "text": "Simple number ratios give the main consonances.",
+          "source": "haar"
+        },
+        {
+          "name": "Yin, yang and the Ten Wings",
+          "region": "East Asia",
+          "text": "Commentaries turn the I Ching into a book about the cosmos, 500–200 BCE.",
+          "source": "wiki-iching"
+        }
+      ],
+      "things": [
+        {
+          "name": "Parthenon",
+          "region": "Europe",
+          "text": "Dedicated to Athena in 447 BCE.",
+          "source": "wiki-religion"
+        },
+        {
+          "name": "Tao Te Ching on bamboo",
+          "region": "East Asia",
+          "text": "The oldest known copy, about 300 BCE.",
+          "source": "wiki-religion"
+        },
+        {
+          "name": "Falcon altar at Kausambi",
+          "region": "South Asia",
+          "text": "2nd century BCE. Its size does not match the rule books.",
+          "source": "wiki-shulba"
+        }
+      ]
     },
     {
       "id": "gnosis",
@@ -50,7 +232,68 @@
       "from": 1,
       "to": 529,
       "when": "1st century–529 CE",
-      "about": "In Roman Egypt and beyond, Hermetic, Gnostic and Neoplatonic writers look for knowledge that saves the soul."
+      "definition": "Late antiquity: the centuries when many people look for a knowledge that frees the soul.",
+      "overview": "In Roman Egypt, Greek philosophy meets Egyptian and Jewish traditions. Hermetic, Gnostic and Neoplatonic texts come from this mix. In India, Nagarjuna founds one of the great schools of Buddhist thought.",
+      "people": [
+        {
+          "name": "Plotinus",
+          "region": "Africa",
+          "text": "204/5–270. Leaves Alexandria for Rome and founds a school there.",
+          "source": "sep-neoplatonism"
+        },
+        {
+          "name": "Nicomachus",
+          "region": "West Asia",
+          "text": "From Gerasa. Ties the strings of the lyre to the planets.",
+          "source": "nicomachus"
+        },
+        {
+          "name": "Nagarjuna",
+          "region": "South Asia",
+          "text": "c. 150–250. Founder of the Madhyamaka school of Buddhism.",
+          "source": "wiki-eastern"
+        },
+        {
+          "name": "Proclus",
+          "region": "Europe",
+          "text": "5th century. One of the last great Neoplatonists.",
+          "source": "sep-neoplatonism"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Hermetism",
+          "region": "Africa",
+          "text": "Wisdom under the name of Hermes Trismegistus.",
+          "source": "wiki-esotericism"
+        },
+        {
+          "name": "Gnosticism",
+          "region": "Africa",
+          "text": "Known today from its own books, thanks to Nag Hammadi.",
+          "source": "nag-hammadi"
+        },
+        {
+          "name": "Neoplatonism",
+          "region": "Europe",
+          "text": "From the middle of the 3rd century to the middle of the 7th.",
+          "source": "sep-neoplatonism"
+        }
+      ],
+      "things": [
+        {
+          "name": "Nag Hammadi books",
+          "region": "Africa",
+          "text": "Twelve books in Coptic with 52 texts, 4th century.",
+          "source": "nag-hammadi"
+        },
+        {
+          "name": "The Hermetic writings",
+          "region": "Africa",
+          "text": "Greek texts of the 2nd and 3rd centuries.",
+          "source": "wiki-esotericism"
+        }
+      ]
     },
     {
       "id": "passage",
@@ -58,7 +301,78 @@
       "from": 529,
       "to": 1100,
       "when": "529–c. 1100",
-      "about": "The schools of Athens close. The books travel on through Byzantium and the Islamic world."
+      "definition": "The centuries when the learning of Greece and India travels through the Islamic world.",
+      "overview": "Baghdad gathers and translates books from many languages. India gives numbers their zero. Java builds a Buddhist temple you climb like a mountain. Western Europe knows little of all this yet.",
+      "people": [
+        {
+          "name": "Brahmagupta",
+          "region": "South Asia",
+          "text": "c. 598–668. Gives rules for counting with zero.",
+          "source": "wiki-brahmagupta"
+        },
+        {
+          "name": "Huineng",
+          "region": "East Asia",
+          "text": "638–713. Chinese Buddhist teacher.",
+          "source": "wiki-eastern"
+        },
+        {
+          "name": "Al-Khwarizmi",
+          "region": "West Asia",
+          "text": "c. 780–850. Works in Baghdad. 'Algorithm' comes from his name.",
+          "source": "wiki-khwarizmi"
+        },
+        {
+          "name": "Avicenna",
+          "region": "West Asia",
+          "text": "980–1037. Separates what a thing is from the fact that it is.",
+          "source": "wiki-islamic"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Zero as a number",
+          "region": "South Asia",
+          "text": "In a work of 628.",
+          "source": "wiki-brahmagupta"
+        },
+        {
+          "name": "Advaita",
+          "region": "South Asia",
+          "text": "'Not two': Shankara, c. 788–820, teaches that all is one.",
+          "source": "wiki-eastern"
+        },
+        {
+          "name": "As above, so below",
+          "region": "West Asia",
+          "text": "The motto goes back to the Arabic Emerald Tablet.",
+          "source": "wiki-emerald"
+        }
+      ],
+      "things": [
+        {
+          "name": "Borobudur",
+          "region": "Southeast Asia",
+          "text": "Buddhist temple on Java, 8th and 9th centuries.",
+          "source": "unesco-borobudur"
+        },
+        {
+          "name": "Kojiki",
+          "region": "East Asia",
+          "text": "The oldest Shinto text, written in 712.",
+          "source": "wiki-religion"
+        },
+        {
+          "name": "Encyclopedia of the Brethren of Purity",
+          "region": "West Asia",
+          "text": "10th century, Basra: science, music and faith in one work.",
+          "source": "wiki-islamic"
+        }
+      ],
+      "meeting": {
+        "text": "Brahmagupta's books are put into Arabic at the court of al-Mansur. India's numbers start their way west.",
+        "source": "wiki-brahmagupta"
+      }
     },
     {
       "id": "hidden",
@@ -66,7 +380,78 @@
       "from": 1100,
       "to": 1438,
       "when": "c. 1100–1438",
-      "about": "Kabbalah takes shape in France and Spain. Arabic learning, with alchemy, is put into Latin."
+      "definition": "The High Middle Ages: hidden teachings are written down, and Arabic science reaches Latin Europe.",
+      "overview": "Kabbalah grows in southern France and Spain. Suhrawardi in Persia builds a philosophy of light. Zhu Xi renews Confucian thought in China. Maya scribes follow Venus in their books, and Polynesian sailors reach the last islands by the stars.",
+      "people": [
+        {
+          "name": "Suhrawardi",
+          "region": "West Asia",
+          "text": "1155–1191. Founder of the school of Illumination.",
+          "source": "wiki-islamic"
+        },
+        {
+          "name": "Zhu Xi",
+          "region": "East Asia",
+          "text": "1130–1200. Confucian thinker of the School of Principle.",
+          "source": "wiki-eastern"
+        },
+        {
+          "name": "Moses de León",
+          "region": "Europe",
+          "text": "Brings out the Zohar. Most scholars think he wrote it.",
+          "source": "ency-cabala"
+        },
+        {
+          "name": "Ibn Khaldun",
+          "region": "Africa",
+          "text": "1332–1406. Asks what laws govern history.",
+          "source": "wiki-islamic"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Kabbalah",
+          "region": "Europe",
+          "text": "Jewish mystical teaching, from the 12th century on.",
+          "source": "ency-cabala"
+        },
+        {
+          "name": "Star paths",
+          "region": "Oceania",
+          "text": "Maori tradition tells how Kupe's navigator followed stars to Aotearoa.",
+          "source": "whe-polynesia"
+        },
+        {
+          "name": "The sacred count of 260 days",
+          "region": "Americas",
+          "text": "Maya books link it to Venus and Mars.",
+          "source": "wiki-dresden"
+        }
+      ],
+      "things": [
+        {
+          "name": "Chartres Cathedral",
+          "region": "Europe",
+          "text": "Begun in 1145, rebuilt in 26 years after the fire of 1194.",
+          "source": "unesco-chartres"
+        },
+        {
+          "name": "Dresden Codex",
+          "region": "Americas",
+          "text": "Maya book of the 11th or 12th century.",
+          "source": "wiki-dresden"
+        },
+        {
+          "name": "Zohar",
+          "region": "Europe",
+          "text": "Written mostly 1280–1286.",
+          "source": "ency-cabala"
+        }
+      ],
+      "meeting": {
+        "text": "Al-Khwarizmi's book on Indian arithmetic is put into Latin. Europe learns the numerals we still use.",
+        "source": "wiki-khwarizmi"
+      }
     },
     {
       "id": "renaissance",
@@ -74,7 +459,68 @@
       "from": 1438,
       "to": 1517,
       "when": "1438–1517",
-      "about": "Florence reads Plato and Hermes. Scholars believe in one ancient wisdom shared by all peoples."
+      "definition": "The return to ancient books in Italy, with the belief that all old wisdom had one source.",
+      "overview": "Ficino translates Plato and Hermes. Pico adds Kabbalah. They think Hermes was as old as Moses, which later proves wrong. In the same years Guru Nanak founds Sikhism, and Wang Yangming teaches in China.",
+      "people": [
+        {
+          "name": "Marsilio Ficino",
+          "region": "Europe",
+          "text": "1433–1499. Translator of the Hermetic books.",
+          "source": "roma-ficino"
+        },
+        {
+          "name": "Giovanni Pico della Mirandola",
+          "region": "Europe",
+          "text": "1463–1494. Seeks agreement between all philosophies.",
+          "source": "wiki-esotericism"
+        },
+        {
+          "name": "Guru Nanak",
+          "region": "South Asia",
+          "text": "1469–1539. Founder of Sikhism.",
+          "source": "wiki-religion"
+        },
+        {
+          "name": "Wang Yangming",
+          "region": "East Asia",
+          "text": "1472–1529. Confucian thinker.",
+          "source": "wiki-eastern"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Hermes as ancient teacher",
+          "region": "Europe",
+          "text": "Ficino's preface tells his life as if he were real.",
+          "source": "roma-ficino"
+        },
+        {
+          "name": "Teotl",
+          "region": "Americas",
+          "text": "In Aztec thought, the ever-changing unity behind all things.",
+          "source": "wiki-aztec"
+        },
+        {
+          "name": "Divine proportion",
+          "region": "Europe",
+          "text": "Pacioli's name for what we call the golden ratio.",
+          "source": "fowler"
+        }
+      ],
+      "things": [
+        {
+          "name": "Pimander",
+          "region": "Europe",
+          "text": "Ficino's Hermes: 24 printed editions before 1600.",
+          "source": "roma-ficino"
+        },
+        {
+          "name": "Divina proportione",
+          "region": "Europe",
+          "text": "Pacioli's book, printed in Venice in 1509.",
+          "source": "fowler"
+        }
+      ]
     },
     {
       "id": "reformations",
@@ -82,7 +528,74 @@
       "from": 1517,
       "to": 1660,
       "when": "1517–1660",
-      "about": "Churches split. Magic, alchemy and new science share the same desks, and Hermes loses his great age."
+      "definition": "The age of split churches, new science and European conquest.",
+      "overview": "Paracelsus wants a new medicine, Bruno an infinite universe. Conquerors burn most Aztec and Maya books, and what survives is often written down afterwards. Scholars in Timbuktu and Ethiopia write on justice and faith.",
+      "people": [
+        {
+          "name": "Paracelsus",
+          "region": "Europe",
+          "text": "Healer and alchemist who breaks with the old medical books.",
+          "source": "ency-paracelsus"
+        },
+        {
+          "name": "Giordano Bruno",
+          "region": "Europe",
+          "text": "1548–1600. Teaches a universe without end.",
+          "source": "sep-bruno"
+        },
+        {
+          "name": "Ahmed Baba",
+          "region": "Africa",
+          "text": "1556–1627. Scholar of Timbuktu, argues against slavery based on race.",
+          "source": "wiki-african"
+        },
+        {
+          "name": "Zera Yacob",
+          "region": "Africa",
+          "text": "Ethiopian philosopher of the 17th century, on ethics and evil.",
+          "source": "wiki-african"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "The infinite, living universe",
+          "region": "Europe",
+          "text": "Bruno: countless worlds, all alive.",
+          "source": "sep-bruno"
+        },
+        {
+          "name": "Existence comes first",
+          "region": "West Asia",
+          "text": "Mulla Sadra: that a thing is comes before what it is.",
+          "source": "wiki-islamic"
+        },
+        {
+          "name": "The hidden brotherhood",
+          "region": "Europe",
+          "text": "The Rosicrucian texts promise a reform of the world.",
+          "source": "wiki-esotericism"
+        }
+      ],
+      "things": [
+        {
+          "name": "Codex Borgia",
+          "region": "Americas",
+          "text": "Mexican painted book from about the time of the conquest.",
+          "source": "wiki-aztec"
+        },
+        {
+          "name": "Popol Vuh",
+          "region": "Americas",
+          "text": "K'iche' Maya story of creation, written down about 1550.",
+          "source": "wiki-popol"
+        },
+        {
+          "name": "Harmonies of the World",
+          "region": "Europe",
+          "text": "Kepler gives each planet its own voice, 1619.",
+          "source": "kepler-harmony"
+        }
+      ]
     },
     {
       "id": "reason",
@@ -90,8 +603,67 @@
       "from": 1660,
       "to": 1789,
       "when": "1660–1789",
-      "about": "Reason becomes the judge. What fails its test is put aside, and people start to collect what was put aside.",
-      "short": "Science and reason"
+      "short": "Science and reason",
+      "definition": "The time when reason and experiment decide what counts as knowledge.",
+      "overview": "Newton explains the motion of the planets, and also studies ancient wisdom in private. Swedenborg reports on heaven and Kant mocks him. Mesmer is tested and fails. What is refused here becomes the 'occult' of the next century.",
+      "people": [
+        {
+          "name": "Isaac Newton",
+          "region": "Europe",
+          "text": "Keeps his notes on Pythagoras and gravity unprinted.",
+          "source": "mcguire-rattansi"
+        },
+        {
+          "name": "Emanuel Swedenborg",
+          "region": "Europe",
+          "text": "1688–1772. Scientist, then visionary.",
+          "source": "wiki-swedenborg"
+        },
+        {
+          "name": "Anton Wilhelm Amo",
+          "region": "Africa",
+          "text": "Born in what is now Ghana, professor at Halle and Jena.",
+          "source": "wiki-african"
+        },
+        {
+          "name": "Guru Gobind Singh",
+          "region": "South Asia",
+          "text": "Creates the Sikh Khalsa in 1699.",
+          "source": "wiki-religion"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Animal magnetism",
+          "region": "Europe",
+          "text": "Mesmer's healing fluid. The commission of 1784 finds no proof of it.",
+          "source": "franklin-1784"
+        },
+        {
+          "name": "World of spirits",
+          "region": "Europe",
+          "text": "Swedenborg describes life after death as if on a journey.",
+          "source": "wiki-swedenborg"
+        }
+      ],
+      "things": [
+        {
+          "name": "Ximénez's Popol Vuh",
+          "region": "Americas",
+          "text": "A friar copies the K'iche' text in 1701–1703. No older copy survives.",
+          "source": "unc-popol"
+        },
+        {
+          "name": "Principia",
+          "region": "Europe",
+          "text": "Newton's book of 1687.",
+          "source": "wiki-scirev"
+        }
+      ],
+      "meeting": {
+        "text": "The Jesuit Joachim Bouvet compares the 64 figures of the I Ching with Leibniz's binary numbers.",
+        "source": "maitre-hexagrams"
+      }
     },
     {
       "id": "romantic",
@@ -99,8 +671,67 @@
       "from": 1789,
       "to": 1900,
       "when": "1789–1900",
-      "about": "Spirits knock on tables, societies are founded, and the word 'esotericism' comes into use.",
-      "short": "Romanticism"
+      "short": "Romanticism",
+      "definition": "The century of industry, séances and occult societies.",
+      "overview": "Many people leave the churches but not the search. Spiritualism spreads from the United States. The Theosophical Society looks to India. The Golden Dawn builds rituals from Kabbalah and Egypt. The word 'esotericism' settles in.",
+      "people": [
+        {
+          "name": "Helena Blavatsky",
+          "region": "Europe",
+          "text": "1831–1891. Joins Western occultism with ideas from India.",
+          "source": "wiki-esotericism"
+        },
+        {
+          "name": "Swami Vivekananda",
+          "region": "South Asia",
+          "text": "1863–1902. Brings Vedanta to a wide Western public.",
+          "source": "artic-vivekananda"
+        },
+        {
+          "name": "Éliphas Lévi",
+          "region": "Europe",
+          "text": "1810–1875. Leading voice of French occultism.",
+          "source": "wiki-esotericism"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Spiritualism",
+          "region": "Americas",
+          "text": "The dead can speak, through a medium.",
+          "source": "spr-before"
+        },
+        {
+          "name": "Theosophy",
+          "region": "Europe",
+          "text": "One ancient wisdom behind all religions.",
+          "source": "wiki-esotericism"
+        },
+        {
+          "name": "'Esotericism'",
+          "region": "Europe",
+          "text": "Jacques Matter uses the word in French in 1828.",
+          "source": "pasi-2016"
+        }
+      ],
+      "things": [
+        {
+          "name": "The Secret Doctrine",
+          "region": "Europe",
+          "text": "Blavatsky's main work, 1888.",
+          "source": "wiki-esotericism"
+        },
+        {
+          "name": "Golden Dawn rituals",
+          "region": "Europe",
+          "text": "Ceremonies of a London society founded in 1888.",
+          "source": "denisoff"
+        }
+      ],
+      "meeting": {
+        "text": "At the World's Parliament of Religions in Chicago, 1893, Vivekananda presents Hinduism to America.",
+        "source": "artic-vivekananda"
+      }
     },
     {
       "id": "modern",
@@ -108,7 +739,68 @@
       "from": 1900,
       "to": 1960,
       "when": "1900–1960",
-      "about": "Esoteric ideas move into painting and psychology."
+      "definition": "The first half of the 20th century: wars, psychology and modern art.",
+      "overview": "Jung reads dreams and alchemy as maps of the mind. Painters look for the spiritual in pure colour. Aurobindo and Nishida write new philosophy in India and Japan. In 1945 a farmer in Egypt finds the lost Gnostic books.",
+      "people": [
+        {
+          "name": "Carl Jung",
+          "region": "Europe",
+          "text": "Works on his Red Book from 1914 to 1930.",
+          "source": "loc-jung"
+        },
+        {
+          "name": "Wassily Kandinsky",
+          "region": "Europe",
+          "text": "Painter who wants art to speak to the spirit.",
+          "source": "artforum-kandinsky"
+        },
+        {
+          "name": "Sri Aurobindo",
+          "region": "South Asia",
+          "text": "1872–1950. Indian philosopher.",
+          "source": "wiki-eastern"
+        },
+        {
+          "name": "Nishida Kitaro",
+          "region": "East Asia",
+          "text": "1870–1945. Japanese philosopher.",
+          "source": "wiki-eastern"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Active imagination",
+          "region": "Europe",
+          "text": "Jung's method of working with inner images.",
+          "source": "loc-jung"
+        },
+        {
+          "name": "Rastafari",
+          "region": "Americas",
+          "text": "The movement begins after Haile Selassie is crowned in 1930.",
+          "source": "wiki-religion"
+        },
+        {
+          "name": "Bantu philosophy",
+          "region": "Africa",
+          "text": "Title of Placide Tempels's book of 1945.",
+          "source": "wiki-african"
+        }
+      ],
+      "things": [
+        {
+          "name": "The Red Book",
+          "region": "Europe",
+          "text": "Hand-written and painted, 205 pages.",
+          "source": "loc-jung"
+        },
+        {
+          "name": "Nag Hammadi find",
+          "region": "Africa",
+          "text": "Lost for some 1,600 years, found in 1945.",
+          "source": "nag-hammadi"
+        }
+      ]
     },
     {
       "id": "now",
@@ -116,7 +808,62 @@
       "from": 1960,
       "to": 2100,
       "when": "since 1960",
-      "about": "The New Age makes these ideas popular, and universities begin to study their history."
+      "definition": "From the 1960s to today: old ideas for a mass public, and a new field of study.",
+      "overview": "The New Age mixes traditions freely. Historians such as Yates and Faivre begin to study esotericism with care. Living traditions, from Yoruba divination to Polynesian star navigation, are taught by their own people and recognised worldwide.",
+      "people": [
+        {
+          "name": "Frances Yates",
+          "region": "Europe",
+          "text": "Her book on Bruno, 1964, puts Hermes back into history.",
+          "source": "pasi-2016"
+        },
+        {
+          "name": "Antoine Faivre",
+          "region": "Europe",
+          "text": "Gives the field its first systematic definition, 1992.",
+          "source": "pasi-2016"
+        },
+        {
+          "name": "Henry Odera Oruka",
+          "region": "Africa",
+          "text": "Kenyan philosopher who studies the wisdom of living sages.",
+          "source": "wiki-african"
+        }
+      ],
+      "ideas": [
+        {
+          "name": "Ubuntu",
+          "region": "Africa",
+          "text": "Southern African idea: people are people through each other.",
+          "source": "wiki-african"
+        },
+        {
+          "name": "Ifá",
+          "region": "Africa",
+          "text": "Yoruba divination with 256 figures. Old practice, UNESCO list 2008.",
+          "source": "unesco-ifa"
+        },
+        {
+          "name": "New Age",
+          "region": "Americas",
+          "text": "Grows out of the counterculture of the 1960s and 1970s.",
+          "source": "wiki-esotericism"
+        }
+      ],
+      "things": [
+        {
+          "name": "Star navigation today",
+          "region": "Oceania",
+          "text": "Voyaging societies in the Pacific still teach the old methods.",
+          "source": "wiki-polynesia"
+        },
+        {
+          "name": "The Ancient Secret of the Flower of Life",
+          "region": "Americas",
+          "text": "The book that made the pattern famous, 1999.",
+          "source": "wiki-circles"
+        }
+      ]
     }
   ],
   "events": [
@@ -393,5 +1140,15 @@
       "text": "Jung's Red Book is published for the first time.",
       "source": "loc-jung"
     }
+  ],
+  "regions": [
+    "Africa",
+    "Americas",
+    "East Asia",
+    "Europe",
+    "Oceania",
+    "South Asia",
+    "Southeast Asia",
+    "West Asia"
   ]
 }
