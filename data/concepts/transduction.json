@@ -268,6 +268,35 @@
         "macrocosm-and-microcosm"
       ],
       "against": []
+    },
+    {
+      "text": "Iron loses its magnetism when it glows and finds it again when it cools. So a flame can keep a piece of iron swinging, or make a current.",
+      "sources": [
+        {
+          "id": "tesla-1894",
+          "at": "ch. XXXVI"
+        }
+      ],
+      "links": [
+        "resonance"
+      ],
+      "against": [],
+      "note": "In one small test the iron swung 400 to 500 times a minute."
+    },
+    {
+      "text": "A turning magnetic field spins copper balls and eggs without touching them.",
+      "sources": [
+        {
+          "id": "tesla-1894",
+          "at": "ch. XLII, on the Chicago exhibition of 1893"
+        }
+      ],
+      "links": [
+        "tesla",
+        "levitation"
+      ],
+      "against": [],
+      "note": "It spins them. It does not lift them."
     }
   ]
 }

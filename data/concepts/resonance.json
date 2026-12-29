@@ -127,6 +127,47 @@
         "transduction"
       ],
       "against": []
+    },
+    {
+      "text": "A well made vibrator keeps its own time. A stronger push makes the swing longer, not faster.",
+      "sources": [
+        {
+          "id": "tesla-1894",
+          "at": "ch. XLIII, on the oscillators, Chicago 1893"
+        }
+      ],
+      "links": [
+        "tesla"
+      ],
+      "against": [],
+      "note": "As told by the editor. Tesla compares it with a stretched string and a heavy pendulum."
+    },
+    {
+      "text": "Give a machine and its electric circuit the same period, and they fall into step.",
+      "sources": [
+        {
+          "id": "tesla-1894",
+          "at": "ch. XLIII, on the oscillators, Chicago 1893"
+        }
+      ],
+      "links": [
+        "transduction"
+      ],
+      "against": []
+    },
+    {
+      "text": "The ear could notice tones far above its usual limit, if they were strong enough. The eye could not do the same with light.",
+      "sources": [
+        {
+          "id": "tesla-1894",
+          "at": "ch. XXIX, from an article of February 1891"
+        }
+      ],
+      "links": [
+        "transduction"
+      ],
+      "against": [],
+      "note": "A conviction he drew from his own tests, not a measured limit. Loud sound can harm hearing, even where it is hard to hear."
     }
   ]
 }

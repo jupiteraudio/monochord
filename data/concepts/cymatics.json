@@ -121,6 +121,19 @@
       ],
       "against": [],
       "note": "He saw one swing for eight minutes and drew no firm conclusion."
+    },
+    {
+      "text": "A shaken steel rod has points that stand still. Tesla fixed his wires there.",
+      "sources": [
+        {
+          "id": "tesla-1894",
+          "at": "ch. XLIII, on the oscillators, Chicago 1893"
+        }
+      ],
+      "links": [
+        "resonance"
+      ],
+      "against": []
     }
   ]
 }

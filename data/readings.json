@@ -4843,8 +4843,8 @@
         "tesla"
       ],
       "url": "",
-      "read": "no",
-      "note": ""
+      "read": "part",
+      "note": "The long part that Martin reprints in the book of 1894, chapter XXIX."
     },
     {
       "title": "Alternate Current Electrostatic Induction Apparatus",
@@ -4862,7 +4862,7 @@
         "tesla"
       ],
       "url": "https://www.gutenberg.org/ebooks/39272",
-      "read": "no",
+      "read": "whole",
       "note": "In the book of 1894, free at Project Gutenberg."
     },
     {
@@ -4900,7 +4900,7 @@
         "tesla"
       ],
       "url": "https://www.gutenberg.org/ebooks/39272",
-      "read": "no",
+      "read": "whole",
       "note": "In the book of 1894, free at Project Gutenberg."
     },
     {
@@ -4919,7 +4919,7 @@
         "tesla"
       ],
       "url": "https://www.gutenberg.org/ebooks/39272",
-      "read": "no",
+      "read": "whole",
       "note": "In the book of 1894, free at Project Gutenberg."
     },
     {
@@ -4938,7 +4938,7 @@
         "tesla"
       ],
       "url": "https://www.gutenberg.org/ebooks/39272",
-      "read": "no",
+      "read": "whole",
       "note": "In the book of 1894, free at Project Gutenberg."
     },
     {
@@ -6629,7 +6629,7 @@
       ],
       "url": "https://www.gutenberg.org/ebooks/39272",
       "read": "part",
-      "note": "The great lectures of 1891, 1892 and 1893 were read whole. The chapters on motors and the later parts are still to read."
+      "note": "Everything from chapter XXV to the end was read whole. Chapters I to XXIV, on motors, are still to read."
     },
     {
       "title": "On the Creation of the World (De opificio mundi)",
