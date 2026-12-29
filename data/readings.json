@@ -6714,6 +6714,88 @@
       "url": "https://www.youtube.com/@theplanetarysystem",
       "read": "no",
       "note": "Takes the solar system as a model for thought and cooperation. Only its description has been read."
+    },
+    {
+      "title": "Three Books of Occult Philosophy, book I: Natural Magic",
+      "author": "Heinrich Cornelius Agrippa",
+      "when": "1533, English of 1651, edition of 1898",
+      "theme": "Magic and astrology",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "macrocosm-and-microcosm",
+        "gematria",
+        "seven"
+      ],
+      "url": "http://www.archive.org/details/cu31924028928236",
+      "read": "whole",
+      "note": "How things below answer to the stars above. With a life of Agrippa and texts by the editor.",
+      "pages": 316
+    },
+    {
+      "title": "The Secret Teachings of All Ages",
+      "author": "Manly P. Hall",
+      "when": "1928",
+      "theme": "Foundations",
+      "kind": "Original text",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "",
+      "read": "no",
+      "note": "A wide tour through symbols, mysteries and secret orders.",
+      "pages": 675
+    },
+    {
+      "title": "The Secret Societies of All Ages and Countries",
+      "author": "Charles William Heckethorn",
+      "when": "1875",
+      "theme": "Foundations",
+      "kind": "Original text",
+      "eras": [
+        "romantic"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "western-esotericism"
+      ],
+      "url": "http://archive.org/details/cu31924092567050",
+      "read": "no",
+      "note": "From the mysteries of antiquity to the orders of the 19th century.",
+      "pages": 422
+    },
+    {
+      "title": "Key to the Hebrew-Egyptian Mystery in the Source of Measures",
+      "author": "J. Ralston Skinner",
+      "when": "1875",
+      "theme": "Number and geometry",
+      "kind": "Original text",
+      "eras": [
+        "romantic"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "gematria"
+      ],
+      "url": "https://archive.org/details/keytohebrewegypt00skin",
+      "read": "no",
+      "note": "Ties Hebrew letters, the circle and old measures together. The author's own theory.",
+      "pages": 420
     }
   ]
 }

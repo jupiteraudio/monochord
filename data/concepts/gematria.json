@@ -143,6 +143,20 @@
         "alchemy"
       ],
       "against": []
+    },
+    {
+      "text": "The Hebrew letters mirror the sky: twelve simple ones for the signs, seven double ones for the planets and three mothers for fire, water and earth.",
+      "sources": [
+        {
+          "id": "agrippa-1",
+          "at": "ch. LXXIV"
+        }
+      ],
+      "links": [
+        "seven"
+      ],
+      "against": [],
+      "note": "Agrippa carries the scheme over to Greek and Latin: vowels for the planets, most consonants for the signs. He counts air as the glue between the elements."
     }
   ]
 }

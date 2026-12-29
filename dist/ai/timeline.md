@@ -67,6 +67,7 @@
 - 1525: Dürer names the shape a fish bladder in his book on geometry. (Amelia Carolina Sparavigna, A discussion of a geometric shape ... mandorla or vesica piscis (working paper))
 - 1527: Paracelsus burns Avicenna's Canon in Basel and lectures in German. (Encyclopedia.com, Paracelsus)
 - c. 1530: Paracelsus adds salt to the older pair of sulphur and mercury. (Cabinet, University of Oxford, Alchemy, the Four Elements, and the Tria Prima)
+- 1510 to 1533: Agrippa writes, and later prints, his Occult Philosophy. (Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic)
 - 1543: Copernicus publishes his book on the heavenly spheres, with the Sun at the centre. (Wikipedia, Scientific Revolution)
 - 1589: 'The harmony of the spheres' is staged in Florence. (James Haar, Pythagorean Harmony of the Universe, in Dictionary of the History of Ideas, vol. 4)
 - 17 February 1600: Giordano Bruno is burned alive in Rome as a heretic. He taught an infinite, living universe. (Stanford Encyclopedia of Philosophy, Giordano Bruno)

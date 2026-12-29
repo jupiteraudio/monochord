@@ -2319,5 +2319,16 @@
     "url": "https://link.springer.com/article/10.1186/s40902-024-00411-2",
     "id": "golden-face-2024",
     "witness": "golden-face-2024"
+  },
+  {
+    "author": "Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead",
+    "title": "Three Books of Occult Philosophy, book I: Natural Magic",
+    "year": 1533,
+    "when": "written 1510, printed 1533; edition of 1898",
+    "kind": "primary",
+    "rights": "Public domain",
+    "url": "http://www.archive.org/details/cu31924028928236",
+    "id": "agrippa-1",
+    "witness": "agrippa"
   }
 ]

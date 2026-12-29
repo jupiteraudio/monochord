@@ -103,6 +103,20 @@
         "sphere"
       ],
       "against": []
+    },
+    {
+      "text": "The four elements stand in proportion: fire is twice as thin as air, three times as mobile and four times as bright, and so on down to earth.",
+      "sources": [
+        {
+          "id": "agrippa-1",
+          "at": "ch. III"
+        }
+      ],
+      "links": [
+        "tetractys"
+      ],
+      "against": [],
+      "note": "Agrippa gives it as an opinion of Plato."
     }
   ]
 }

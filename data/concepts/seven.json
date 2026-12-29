@@ -123,6 +123,18 @@
       ],
       "against": [],
       "note": "A wordplay by Philo. No dictionary has been read on it for this almanac."
+    },
+    {
+      "text": "Apollonius wore seven rings, one for each day and its planet.",
+      "sources": [
+        {
+          "id": "agrippa-1",
+          "at": "ch. XLVII"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "note": "Agrippa retells it from Philostratus."
     }
   ]
 }

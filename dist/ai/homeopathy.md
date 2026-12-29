@@ -17,6 +17,7 @@ Etymology still to be read.
 - Molecules speak to each other by low electromagnetic frequencies. [Disputed] For: Philip Ball, Nature, The memory of water, on Benveniste's later work. Against: Wikipedia, Benveniste affair, independent groups could not repeat the results.
 - Remedies differ physically from plain water in some measurements. [Disputed] For: S. D. Klein and others, Physicochemical investigations of homeopathic preparations: a systematic review. Against: Wikipedia, Evidence and efficacy of homeopathy.
 - It works better than placebo. [No source found] Against: HTAnalysts for NHMRC, Australia, Homeopathy for preventing and treating health conditions: evidence evaluation, little to no benefit for most outcomes; a possible effect in a few, with low certainty.
+- A sick person's trust in the physician sometimes helps more than the medicine. Note: An old remark on what is now called the placebo effect. It was made about all medicine, long before homeopathy. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. LXVI.
 
 ## History
 

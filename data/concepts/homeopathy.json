@@ -148,6 +148,18 @@
           "at": "little to no benefit for most outcomes; a possible effect in a few, with low certainty"
         }
       ]
+    },
+    {
+      "text": "A sick person's trust in the physician sometimes helps more than the medicine.",
+      "sources": [
+        {
+          "id": "agrippa-1",
+          "at": "ch. LXVI"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "note": "An old remark on what is now called the placebo effect. It was made about all medicine, long before homeopathy."
     }
   ]
 }

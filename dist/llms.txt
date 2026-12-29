@@ -119,6 +119,7 @@ Every letter is also a number, so every word has a sum.
 - The 318 servants of Abraham stand for one man, Eliezer, whose name has the number 318. [Disputed] For: Wikipedia, Gematria, on the Pesikta. Against: Wikipedia, Gematria, the Epistle of Barnabas reads 318 as the name of Jesus and the cross.
 - 666 is the emperor Nero, written in Hebrew letters. [Single witness] For: Wikipedia, Gematria, view of some historians.
 - A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 3, p. 41.
+- The Hebrew letters mirror the sky: twelve simple ones for the signs, seven double ones for the planets and three mothers for fire, water and earth. Note: Agrippa carries the scheme over to Greek and Latin: vowels for the planets, most consonants for the signs. He counts air as the glue between the elements. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. LXXIV.
 
 ## Golden ratio
 
@@ -153,6 +154,7 @@ Hahnemann's medicine: like heals like, and less is meant to act more.
 - Molecules speak to each other by low electromagnetic frequencies. [Disputed] For: Philip Ball, Nature, The memory of water, on Benveniste's later work. Against: Wikipedia, Benveniste affair, independent groups could not repeat the results.
 - Remedies differ physically from plain water in some measurements. [Disputed] For: S. D. Klein and others, Physicochemical investigations of homeopathic preparations: a systematic review. Against: Wikipedia, Evidence and efficacy of homeopathy.
 - It works better than placebo. [No source found] Against: HTAnalysts for NHMRC, Australia, Homeopathy for preventing and treating health conditions: evidence evaluation, little to no benefit for most outcomes; a possible effect in a few, with low certainty.
+- A sick person's trust in the physician sometimes helps more than the medicine. Note: An old remark on what is now called the placebo effect. It was made about all medicine, long before homeopathy. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. LXVI.
 
 ## Law of octaves
 
@@ -207,6 +209,10 @@ The human being as a small world, the world as a great human being.
 - A human being is a small heaven that lives a short time, and carries starlike natures within. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §82.
 - The world was first a plan in the mind of God, as a city is first a plan in its architect. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §17–20.
 - The stars give signs, but they are not the first cause of what happens. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §45–46 and 58–59.
+- The world is one long string from the First Cause to the lowest thing. Touch one end and the whole of it trembles, like strings in a well tuned lute. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XXXVII.
+- There are three worlds, elementary, celestial and intellectual, and each lower one is ruled by the one above. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. I.
+- The seven openings of the head belong to the seven planets. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XXII, giving Hermes as its source.
+- In a plant the root belongs to Saturn, the wood to Mars, the leaf to the Moon, the flower to Venus, the seed and bark to Mercury and the fruit to Jupiter. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XXX.
 
 ## Music of the spheres
 
@@ -252,6 +258,7 @@ The five regular bodies: four elements and the universe.
 - There are constructions for all five: pyramid, octahedron, cube, icosahedron and dodecahedron. [Single witness] For: Euclid, Elements, Book XIII, Prop. 13-18.
 - The dodecahedron and the golden ratio belong together. [Single witness] For: Euclid, Elements, Book XIII, Prop. 17, corollary.
 - In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 5, p. 62.
+- The four elements stand in proportion: fire is twice as thin as air, three times as mobile and four times as bright, and so on down to earth. Note: Agrippa gives it as an opinion of Plato. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. III.
 
 ## Quantum
 
@@ -288,6 +295,7 @@ The number of the week, the wandering stars and the strings of the lyre.
 - Seven strings of the lyre answer to seven planets. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §126.
 - Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729. Note: This can be checked: 64 is 8 × 8 and 4 × 4 × 4. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §91–94.
 - The Latin word septem comes from the Greek for venerable. Note: A wordplay by Philo. No dictionary has been read on it for this almanac. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §127.
+- Apollonius wore seven rings, one for each day and its planet. Note: Agrippa retells it from Philostratus. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XLVII.
 
 ## Solfeggio tones
 
@@ -405,3 +413,4 @@ The modern name for a family of old currents, and the frame of this almanac.
 - Faivre asks for four traits: correspondences, living nature, imagination with mediations, and transmutation. Two more are optional: concordance and transmission. [Repeated] For: Marco Pasi, Esotericism Emergent, On Faivre; Wikipedia, Western esotericism, Definitions.
 - Esotericism is a practical label chosen by scholars, not a thing with an essence of its own. [Single witness] For: Wouter J. Hanegraaff, Here, There & Everywhere, p. 304.
 - Esotericism is one hidden inner tradition behind all religions. [Disputed] For: Wikipedia, Western esotericism, Definitions, as the view of esotericists such as A. E. Waite. Against: Wouter J. Hanegraaff, Here, There & Everywhere, p. 304: no essence behind the label.
+- Agrippa says that he reports many things rather than affirms them, and that he later took back much of the book. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, To the Reader.

@@ -39,6 +39,12 @@
       "lane": "esoteric"
     },
     {
+      "year": 1533,
+      "when": "1510 to 1533",
+      "text": "Agrippa writes, and later prints, his Occult Philosophy.",
+      "source": "agrippa-1"
+    },
+    {
       "year": 1617,
       "when": "early 17th century",
       "text": "Robert Fludd draws the Sun and the heart as a pair.",
@@ -156,6 +162,57 @@
       ],
       "links": [
         "western-esotericism"
+      ],
+      "against": []
+    },
+    {
+      "text": "The world is one long string from the First Cause to the lowest thing. Touch one end and the whole of it trembles, like strings in a well tuned lute.",
+      "sources": [
+        {
+          "id": "agrippa-1",
+          "at": "ch. XXXVII"
+        }
+      ],
+      "links": [
+        "resonance",
+        "music-of-the-spheres"
+      ],
+      "against": []
+    },
+    {
+      "text": "There are three worlds, elementary, celestial and intellectual, and each lower one is ruled by the one above.",
+      "sources": [
+        {
+          "id": "agrippa-1",
+          "at": "ch. I"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "The seven openings of the head belong to the seven planets.",
+      "sources": [
+        {
+          "id": "agrippa-1",
+          "at": "ch. XXII, giving Hermes as its source"
+        }
+      ],
+      "links": [
+        "seven"
+      ],
+      "against": []
+    },
+    {
+      "text": "In a plant the root belongs to Saturn, the wood to Mars, the leaf to the Moon, the flower to Venus, the seed and bark to Mercury and the fruit to Jupiter.",
+      "sources": [
+        {
+          "id": "agrippa-1",
+          "at": "ch. XXX"
+        }
+      ],
+      "links": [
+        "seven"
       ],
       "against": []
     }

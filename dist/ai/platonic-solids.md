@@ -15,6 +15,7 @@ Named after Plato, whose Timaeus matches them to the elements. Etymologies of th
 - There are constructions for all five: pyramid, octahedron, cube, icosahedron and dodecahedron. [Single witness] For: Euclid, Elements, Book XIII, Prop. 13-18.
 - The dodecahedron and the golden ratio belong together. [Single witness] For: Euclid, Elements, Book XIII, Prop. 17, corollary.
 - In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 5, p. 62.
+- The four elements stand in proportion: fire is twice as thin as air, three times as mobile and four times as bright, and so on down to earth. Note: Agrippa gives it as an opinion of Plato. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. III.
 
 ## History
 
@@ -31,5 +32,5 @@ Named after Plato, whose Timaeus matches them to the elements. Etymologies of th
 - [Sphere](sphere.md): There are constructions for all five: pyramid, octahedron, cube, icosahedron and dodecahedron.
 - [Golden ratio](golden-ratio.md): The dodecahedron and the golden ratio belong together.
 - [Alchemy](alchemy.md): In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe.
-- [Tetractys](tetractys.md): One is the point, two the line, three the surface, four the solid. Four nuts show it: three on the floor and one on top.
+- [Tetractys](tetractys.md): The four elements stand in proportion: fire is twice as thin as air, three times as mobile and four times as bright, and so on down to earth.
 - [Equilateral triangle](triangle.md): Two half-equilateral triangles joined give the equilateral triangle; the faces of the solids of fire, air and water are made from them.

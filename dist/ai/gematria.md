@@ -20,6 +20,7 @@ The path is debated: the same page also gives Greek grammatia and 'gamma tria', 
 - The 318 servants of Abraham stand for one man, Eliezer, whose name has the number 318. [Disputed] For: Wikipedia, Gematria, on the Pesikta. Against: Wikipedia, Gematria, the Epistle of Barnabas reads 318 as the name of Jesus and the cross.
 - 666 is the emperor Nero, written in Hebrew letters. [Single witness] For: Wikipedia, Gematria, view of some historians.
 - A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 3, p. 41.
+- The Hebrew letters mirror the sky: twelve simple ones for the signs, seven double ones for the planets and three mothers for fire, water and earth. Note: Agrippa carries the scheme over to Greek and Latin: vowels for the planets, most consonants for the signs. He counts air as the glue between the elements. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. LXXIV.
 
 ## History
 
@@ -32,7 +33,7 @@ The path is debated: the same page also gives Greek grammatia and 'gamma tria', 
 
 - [Tetractys](tetractys.md): Aristotle links the Greek practice with the Pythagoreans.
 - [Alchemy](alchemy.md): A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55.
+- [The number seven](seven.md): The Hebrew letters mirror the sky: twelve simple ones for the signs, seven double ones for the planets and three mothers for fire, water and earth.
 - [As above, so below](macrocosm-and-microcosm.md): Every compound body has a number, and without number nothing can be put together or dissolved.
-- [The number seven](seven.md): The Latin word septem comes from the Greek for venerable.
 - [Solfeggio tones](solfeggio-tones.md): Six of the tones come from the verse numbers of Numbers 7, reduced to one digit.
 - [Vortex mathematics](vortex-mathematics.md): Rodin's search began with a name: Abha, a holy name of the Bahá'í Faith, whose Arabic letters add up to nine.
