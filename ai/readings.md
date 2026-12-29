@@ -146,10 +146,10 @@
 - Rosenkreuz als europäisches Phänomen im 17. Jahrhundert, In de Pelikaan, Amsterdam, 2002. Still to read.
 - Aurora (Morgen-Röte im Aufgangk), Jacob Böhme, 1612. Still to read.
 - The Occult Roots of Nazism; Black Sun, Nicholas Goodrick-Clarke, 1985; 2002. Still to read.
-- The Power of Limits, György Doczi, 1981. Read in part. Proportion in plants, crafts, music and the human hand, East and West.
+- The Power of Limits, György Doczi, 1981. Read whole. Finds the same few ratios in plants, shells, crafts, music and buildings: 1:2, 2:3, 3:4 and 0.618. The matches are his own measurements and often loose, so read them as a designer's eye, not as proof.
 - The Geometry of Art and Life, Matila Ghyka, 1946. Read whole. Warns against mixing root 2, root 3 and golden proportions in one design. Says crystals can never show the pentagon: quasicrystals, found in 1982, do.
 - Order in Space, Keith Critchlow, 1969. Read whole. Builds all regular shapes from touching balls. Three families of proportion: root 2, root 3 and the golden ratio.
-- The Dimensions of Paradise, John Michell, 1988; new ed. 2008. Read in part. Argues for one ancient canon of number behind temples and texts.
+- The Dimensions of Paradise, John Michell, 1988; new ed. 2008. Read whole. Reads Stonehenge, Glastonbury, Plato's cities and Revelation as one plan built on twelve. The figures are rounded to fit: 7,920 miles for the Earth is close, the exact ancient units are his own reconstruction, and word sums may be one off.
 - Implosion's Grand Attractor, Dan Winter, c. 2005. Read in part. Links golden ratio, waves and emotion. The author's own theory.
 - Sacred Geometry: Philosophy and Practice, Robert Lawlor, 1982. Read whole. Geometry as an exercise in contemplation, with drawings to follow.
 - LOVE: The Real Da Vinci Code, Leonard G. Horowitz, 2007. Read whole. Joins letter numbers, Rodin's circuit and the Solfeggio tones.
@@ -158,7 +158,7 @@
 - Corpus Hermeticum, books I-XVIII (Italian), attributed to Hermes Trismegistus, 2nd-3rd century. Read whole. Read XII 15 on the number in every body, VIII 5 on man as image of the cosmos, XVIII on God as musician. https://archive.sacred-texts.com/chr/herm/index.htm
 - Cryptex: Map of Consciousness, Austinaut, Static in the Attic, 2020s. Read whole. A ladder of art, writing and temples through the ages.
 - The Crystal Bible, Judy Hall, 2003. Read in part. A directory of stones and what crystal healers use them for.
-- The Geomatrix, Tyler Engle, Static in the Attic, 2020s. Searched, every page. From the circle to four dimensions, with fractals and light.
+- The Geomatrix, Tyler Engle, Static in the Attic, 2020s. Read whole. A modern picture book, from the circle to four dimensions and fractals. Mixes textbook physics with belief and gives few sources. One slip: the eight-pointed star holds 1 + root 2, not the golden ratio.
 - The Emerald Tablets of Thoth the Atlantean (Italian), Maurice Doreal, tr. Elio Lupo, c. 1930. Searched, every page. Presented as very ancient. First known around 1930, from Doreal. Not the Arabic Emerald Tablet.
 - Selected Writings, Paracelsus, ed. Jolande Jacobi, 16th century; ed. 1951. Read whole. An anthology in his own words. Start with man as a small world, then the chapter on alchemy: bringing to completion what nature leaves unfinished.
 - The Chymical Wedding of Christian Rosenkreutz, anonymous (Johann Valentin Andreae), 1616; tr. 1690. Read whole. A seven-day alchemical story, free of copyright. Seven weights test the guests: 126 of them each match a different combination.
