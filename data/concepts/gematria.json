@@ -164,11 +164,15 @@
         {
           "id": "hall-secret",
           "at": "pdf p. 58"
+        },
+        {
+          "id": "irenaeus",
+          "at": "book I, ch. 24, 7"
         }
       ],
       "links": [],
       "against": [],
-      "note": "Hall takes this from Godfrey Higgins. The sum for Mithras depends on the spelling chosen."
+      "note": "Hall takes this from Godfrey Higgins. The sum for Mithras depends on the spelling chosen. Irenaeus tells it of Abraxas only: 1 + 2 + 100 + 1 + 60 + 1 + 200 = 365."
     },
     {
       "text": "The table that gives English letters the values 1 to 9 is modern. Nothing old supports the claim that it comes from Pythagoras.",

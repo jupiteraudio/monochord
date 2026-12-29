@@ -2506,5 +2506,49 @@
     "url": "https://archive.org/details/keytohebrewegypt00skin",
     "id": "skinner-measures",
     "witness": "skinner"
+  },
+  {
+    "author": "Book of Enoch, tr. R. H. Charles",
+    "title": "The Book of Enoch, part III: the heavenly luminaries",
+    "year": -250,
+    "when": "about 3rd to 2nd century BC; tr. 1912",
+    "kind": "primary",
+    "rights": "Public domain",
+    "url": "https://sacred-texts.com/bib/boe/boe075.htm",
+    "id": "enoch-luminaries",
+    "witness": "enoch"
+  },
+  {
+    "author": "Book of Jubilees, tr. R. H. Charles",
+    "title": "The Book of Jubilees",
+    "year": -150,
+    "when": "2nd century BC; tr. 1902",
+    "kind": "primary",
+    "rights": "Public domain",
+    "url": "https://archive.sacred-texts.com/bib/jub/jub20.htm",
+    "id": "jubilees",
+    "witness": "jubilees"
+  },
+  {
+    "author": "Irenaeus of Lyon",
+    "title": "Against Heresies, book I",
+    "year": 180,
+    "when": "about AD 180; tr. 1885",
+    "kind": "primary",
+    "rights": "Public domain",
+    "url": "https://www.newadvent.org/fathers/0103124.htm",
+    "id": "irenaeus",
+    "witness": "irenaeus"
+  },
+  {
+    "author": "Paris magical papyrus, tr. G. R. S. Mead",
+    "title": "A Mithriac Ritual (the Mithras Liturgy)",
+    "year": 350,
+    "when": "4th century AD; tr. 1907",
+    "kind": "primary",
+    "rights": "Public domain",
+    "url": "https://archive.org/details/amythicritu06meaduoft",
+    "id": "mithras-liturgy",
+    "witness": "mithras-liturgy"
   }
 ]

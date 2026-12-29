@@ -270,7 +270,7 @@
 - The Inventions, Researches and Writings of Nikola Tesla, Nikola Tesla, ed. T. C. Martin, 1894. Read whole. All 43 chapters. The three great lectures hold most of what matters here. The rest describes motors and lamps. https://www.gutenberg.org/ebooks/39272
 - On the Creation of the World (De opificio mundi), Philo of Alexandria, tr. C. D. Yonge, 1st century. Read whole. All 172 sections. Genesis read with Plato and with number. https://cts.perseids.org/read/greekLit/tlg0018/tlg001/1st1K-eng1/1-20
 - Gospel of Thomas (Italian translation), anonymous, 2nd century. Read whole. All 114 sayings. The page beside it adds free modern retellings, which are not part of the ancient text. http://usderviese.it/varie/bibbia/05_07.htm
-- Il ritorno dello gnosticismo, not named in the opening pages, PDF of 2015. Read in part. From a lecture in Turin, 386 pages. It places Qumran in Egypt. Qumran lies by the Dead Sea, so check its facts elsewhere.
+- Il ritorno dello gnosticismo, not named in the opening pages, PDF of 2015. Read in part. From a lecture in Turin, 386 pages. A wide survey stitched together from other scholars, mostly without saying whose words they are. Some slips: it places Qumran in Egypt, and it cites verses of Genesis as Exodus.
 - The Planetary System (video channel), The Planetary System, read 2026. Still to read. Takes the solar system as a model for thought and cooperation. Only its description has been read. https://www.youtube.com/@theplanetarysystem
 - Three Books of Occult Philosophy, book I: Natural Magic, Heinrich Cornelius Agrippa, 1533, English of 1651, edition of 1898. Read whole. How things below answer to the stars above. With a life of Agrippa and texts by the editor. http://www.archive.org/details/cu31924028928236
 - The Secret Teachings of All Ages, Manly P. Hall, 1928. Read whole. A wide tour through symbols, mysteries and secret orders. Often leans on older compilers, so check its sources. The chapters on Bacon and Shakespeare are the author's own theory.
@@ -432,3 +432,7 @@
 - Bass à la Mode, Stuart Litobarski, read 2026. Cited in the almanac. https://www.muzines.co.uk/articles/bass-á-la-mode/8219
 - Room Acoustics, University of Trieste, course notes, read 2026. Cited in the almanac. https://moodle2.units.it/pluginfile.php/850603/mod_resource/content/3/Room%20Acoustics.html
 - Materials database, Pyroomacoustics project, read 2026. Cited in the almanac. https://pyroomacoustics.readthedocs.io/en/pypi-release/pyroomacoustics.materials.database.html
+- The Book of Enoch, part III: the heavenly luminaries, Book of Enoch, tr. R. H. Charles, about 3rd to 2nd century BC; tr. 1912. Cited in the almanac. https://sacred-texts.com/bib/boe/boe075.htm
+- The Book of Jubilees, Book of Jubilees, tr. R. H. Charles, 2nd century BC; tr. 1902. Cited in the almanac. https://archive.sacred-texts.com/bib/jub/jub20.htm
+- Against Heresies, book I, Irenaeus of Lyon, about AD 180; tr. 1885. Cited in the almanac. https://www.newadvent.org/fathers/0103124.htm
+- A Mithriac Ritual (the Mithras Liturgy), Paris magical papyrus, tr. G. R. S. Mead, 4th century AD; tr. 1907. Cited in the almanac. https://archive.org/details/amythicritu06meaduoft

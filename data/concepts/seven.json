@@ -227,11 +227,19 @@
         {
           "id": "skinner-measures",
           "at": "pdf p. 229 and 255"
+        },
+        {
+          "id": "enoch-luminaries",
+          "at": "ch. 72, v. 32"
+        },
+        {
+          "id": "jubilees",
+          "at": "ch. 6, v. 30-32"
         }
       ],
       "links": [],
       "against": [],
-      "note": "One day is left over against the year of 365 days."
+      "note": "One day is left over against the year of 365 days. Enoch and Jubilees both hold to 364, so that every feast keeps its day of the week."
     },
     {
       "text": "Samson is the Sun, and his seven locks are the seven warm months. When they are cut, his strength is gone until spring.",
@@ -244,6 +252,30 @@
       "links": [],
       "against": [],
       "note": "The name Samson does come from the Hebrew word for sun. The rest is Skinner's reading."
+    },
+    {
+      "text": "On the way up to the highest god, the seeker greets seven maidens of fate with the faces of snakes, then seven young lords of the pole with the faces of bulls, each by name.",
+      "sources": [
+        {
+          "id": "mithras-liturgy",
+          "at": "lines 657-692 of the papyrus"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "note": "The usual name is Mithras Liturgy. Many scholars now doubt that it belonged to the cult of Mithras."
+    },
+    {
+      "text": "The year has four parts of three months, and one extra day stands at the head of each part: 360 and 4 make 364.",
+      "sources": [
+        {
+          "id": "enoch-luminaries",
+          "at": "ch. 82, v. 4-11"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "note": "364 is 4 times 91, and 91 is 13 weeks. The Sun takes about 365.24 days, so such a year drifts by a month in some 24 years."
     }
   ]
 }
