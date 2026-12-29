@@ -2965,5 +2965,97 @@
     "kind": "primary",
     "rights": "In copyright; read, not copied here",
     "url": "https://origin-production.wikiwand.com/en/The_Seven_Sermons_To_The_Dead"
+  },
+  {
+    "id": "petrie-gizeh",
+    "author": "W. M. Flinders Petrie",
+    "title": "The Pyramids and Temples of Gizeh",
+    "year": 1883,
+    "when": "1883",
+    "kind": "scholarship",
+    "rights": "Public domain",
+    "url": "https://www.rombergintegrali.org/gizapiramitleri/Pyramids_and_Temples_of_Gizeh/c21.html"
+  },
+  {
+    "id": "greenberg-pyramid",
+    "author": "Ralph Greenberg, University of Washington",
+    "title": "Pi and the Great Pyramid",
+    "year": 2000,
+    "when": "read 2026",
+    "kind": "scholarship",
+    "rights": "Free to read online",
+    "url": "https://sites.math.washington.edu/~greenber/PiPyr.html"
+  },
+  {
+    "id": "nexus-khufu",
+    "author": "Nexus Network Journal",
+    "title": "The Design of the Great Pyramid of Khufu",
+    "year": 2014,
+    "when": "2014",
+    "kind": "scholarship",
+    "rights": "Abstract and opening read, free",
+    "url": "https://link.springer.com/article/10.1007/s00004-014-0193-9"
+  },
+  {
+    "id": "wiki-seked",
+    "author": "Wikipedia",
+    "title": "Seked",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "CC BY-SA 4.0",
+    "url": "https://en.wikipedia.org/wiki/Seked"
+  },
+  {
+    "id": "exodus-25",
+    "author": "The Bible",
+    "title": "Exodus 25, the ark of the covenant",
+    "year": -500,
+    "when": "1st millennium BCE",
+    "kind": "primary",
+    "rights": "Public domain",
+    "url": "https://biblehub.com/kjv/exodus/25-10.htm",
+    "witness": "bible"
+  },
+  {
+    "id": "augustine-city-15",
+    "author": "Augustine of Hippo, tr. M. Dods",
+    "title": "The City of God, book XV",
+    "year": 420,
+    "when": "early 5th century; tr. 1871",
+    "kind": "primary",
+    "rights": "Public domain",
+    "url": "https://bkv.unifr.ch/works/cpl-313/versions/the-city-of-god/divisions/445/",
+    "witness": "augustine"
+  },
+  {
+    "id": "livescience-chichen",
+    "author": "Live Science",
+    "title": "Chichén Itzá: Maya temples in the Yucatán",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "secondary",
+    "rights": "Free to read online",
+    "url": "https://www.livescience.com/23262-chichen-itza.html"
+  },
+  {
+    "id": "natgeo-chichen",
+    "author": "National Geographic",
+    "title": "Chichén Itzá",
+    "year": 2010,
+    "when": "2010",
+    "kind": "secondary",
+    "rights": "Free to read online",
+    "url": "https://www.nationalgeographic.com/travel/world-heritage/chichen-itza/"
+  },
+  {
+    "id": "wiki-borobudur",
+    "author": "Wikipedia",
+    "title": "Borobudur",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "CC BY-SA 4.0",
+    "url": "https://en.wikipedia.org/wiki/Borobudur"
   }
 ]

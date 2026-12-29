@@ -53,6 +53,7 @@ Number > Numbers and their meanings > The number ten.
 - [The number five](five.md): Five holds the middle of ten and shares it in two equal halves. So it was called justice.
 - [The number forty-two](forty-two.md): Ten can be split into whole numbers in exactly forty-two ways.
 - [The number four](four.md): Four holds ten inside it, because one, two, three and four add up to ten.
+- [Measured temples](measured-temples.md): Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep.
 - [The number nine](nine.md): Nine is the horizon, because nothing lies beyond it but ten.
 - [The number one](one.md): The first of the ten Sefirot is the Spirit of the living God.
 - [Tetractys](tetractys.md): Ten is the limit around which the numbers turn like runners around a post.

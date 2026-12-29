@@ -2,11 +2,165 @@
   "note": "Six large themes hold all the ideas. The first four are the quadrivium, the four studies of number that the schools of antiquity and the Middle Ages taught. The last two were added for this almanac. An idea stands in one place only, and its sourced links still cross from one theme to another.",
   "source": "hall-secret",
   "themes": [
-    { "id": "number", "name": "Number", "figure": "tetractys", "study": "Arithmetic", "summary": "Quantity by itself: counting, sums and letters that count.", "holds": [["numbers", ["one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve", "beyond-twelve", "forty-two"]], ["counting-systems", ["vortex-mathematics"]], "planetary-squares", "quadrivium", "tetractys", "gematria"] },
-    { "id": "form", "name": "Form", "figure": "vesica-piscis", "study": "Geometry", "summary": "Size at rest: figures, solids and proportions.", "holds": [["circle", [["vesica-piscis", ["flower-of-life"]]]], "triangle", ["square", ["cube"]], ["golden-ratio", ["pentagram", "leaf-spirals"]], ["sphere", ["platonic-solids", "close-packing"]]] },
-    { "id": "sound", "name": "Sound", "figure": "cymatics", "study": "Music", "summary": "Quantity in relation: intervals, rhythm and what answers to them.", "holds": [["resonance", ["cymatics", "transduction", "resonant-room"]], ["cosmic-octave", ["solfeggio-tones"]]] },
-    { "id": "cosmos", "name": "Cosmos", "figure": "music-of-the-spheres", "study": "Astronomy", "summary": "Size in motion: the turning sky, and the human being as its image.", "holds": ["macrocosm-and-microcosm", ["music-of-the-spheres", ["orbits-in-step", "sounding-cosmos"]]] },
-    { "id": "matter", "name": "Matter", "figure": "quantum", "study": "Physics and chemistry", "summary": "What things are made of, and the forces that hold, lift and change them.", "holds": [["quantum", ["law-of-octaves"]], "crystals", ["levitation", ["flying-saucers"]], "tesla", "homeopathy"] },
-    { "id": "teaching", "name": "Teachings", "figure": "western-esotericism", "study": "History of ideas", "summary": "Currents that handed ideas like these on, and their texts.", "holds": [["western-esotericism", ["alchemy", "gospel-of-thomas"]]] }
+    {
+      "id": "number",
+      "name": "Number",
+      "figure": "tetractys",
+      "study": "Arithmetic",
+      "summary": "Quantity by itself: counting, sums and letters that count.",
+      "holds": [
+        [
+          "numbers",
+          [
+            "one",
+            "two",
+            "three",
+            "four",
+            "five",
+            "six",
+            "seven",
+            "eight",
+            "nine",
+            "ten",
+            "eleven",
+            "twelve",
+            "beyond-twelve",
+            "forty-two"
+          ]
+        ],
+        [
+          "counting-systems",
+          [
+            "vortex-mathematics"
+          ]
+        ],
+        "planetary-squares",
+        "quadrivium",
+        "tetractys",
+        "gematria"
+      ]
+    },
+    {
+      "id": "form",
+      "name": "Form",
+      "figure": "vesica-piscis",
+      "study": "Geometry",
+      "summary": "Size at rest: figures, solids and proportions.",
+      "holds": [
+        [
+          "circle",
+          [
+            [
+              "vesica-piscis",
+              [
+                "flower-of-life"
+              ]
+            ]
+          ]
+        ],
+        "triangle",
+        [
+          "square",
+          [
+            "cube"
+          ]
+        ],
+        [
+          "golden-ratio",
+          [
+            "pentagram",
+            "leaf-spirals"
+          ]
+        ],
+        [
+          "sphere",
+          [
+            "platonic-solids",
+            "close-packing"
+          ]
+        ],
+        "measured-temples"
+      ]
+    },
+    {
+      "id": "sound",
+      "name": "Sound",
+      "figure": "cymatics",
+      "study": "Music",
+      "summary": "Quantity in relation: intervals, rhythm and what answers to them.",
+      "holds": [
+        [
+          "resonance",
+          [
+            "cymatics",
+            "transduction",
+            "resonant-room"
+          ]
+        ],
+        [
+          "cosmic-octave",
+          [
+            "solfeggio-tones"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "cosmos",
+      "name": "Cosmos",
+      "figure": "music-of-the-spheres",
+      "study": "Astronomy",
+      "summary": "Size in motion: the turning sky, and the human being as its image.",
+      "holds": [
+        "macrocosm-and-microcosm",
+        [
+          "music-of-the-spheres",
+          [
+            "orbits-in-step",
+            "sounding-cosmos"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "matter",
+      "name": "Matter",
+      "figure": "quantum",
+      "study": "Physics and chemistry",
+      "summary": "What things are made of, and the forces that hold, lift and change them.",
+      "holds": [
+        [
+          "quantum",
+          [
+            "law-of-octaves"
+          ]
+        ],
+        "crystals",
+        [
+          "levitation",
+          [
+            "flying-saucers"
+          ]
+        ],
+        "tesla",
+        "homeopathy"
+      ]
+    },
+    {
+      "id": "teaching",
+      "name": "Teachings",
+      "figure": "western-esotericism",
+      "study": "History of ideas",
+      "summary": "Currents that handed ideas like these on, and their texts.",
+      "holds": [
+        [
+          "western-esotericism",
+          [
+            "alchemy",
+            "gospel-of-thomas"
+          ]
+        ]
+      ]
+    }
   ]
 }

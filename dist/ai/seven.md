@@ -70,6 +70,7 @@ Number > Numbers and their meanings > The number seven.
 - [Gematria](gematria.md): The Hebrew letters mirror the sky: twelve simple ones for the signs, seven double ones for the planets and three mothers for fire, water and earth.
 - [Law of octaves](law-of-octaves.md): Put the elements in order of weight, and every eighth one is like the first, as in a scale.
 - [As above, so below](macrocosm-and-microcosm.md): A human being is a small heaven that lives a short time, and carries starlike natures within.
+- [Measured temples](measured-temples.md): The Great Pyramid was planned 280 cubits high on a side of 440: seven parts up for eleven along each side.
 - [Squares of the planets](planetary-squares.md): Each planet has its square: Saturn three rows, Jupiter four, Mars five, the Sun six, Venus seven, Mercury eight, the Moon nine.
 - [Western esotericism](western-esotericism.md): Seven is the birthday of the world: a feast for all the Earth, not for one city.
 - [Tetractys](tetractys.md): Within ten, seven neither makes another number nor is made by one. So it was called motherless, and likened to the ruler of all.

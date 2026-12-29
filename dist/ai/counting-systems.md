@@ -35,3 +35,4 @@ Number > Ways of counting. Holds: Vortex mathematics.
 - [Gematria](gematria.md): Hebrew and Greek had no separate digits. Letters were numbers, so every word had a sum.
 - [Vortex mathematics](vortex-mathematics.md): A digit sum belongs to counting in tens. Count in twelves, and the same number leads to another digit.
 - [The number nine](nine.md): A digit sum belongs to counting in tens. Count in twelves, and the same number leads to another digit.
+- [Measured temples](measured-temples.md): The pyramid of Kukulkan at Chichén Itzá has one step for each day of the year.

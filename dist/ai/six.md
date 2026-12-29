@@ -53,6 +53,7 @@ Number > Numbers and their meanings > The number six.
 ## Connected to
 
 - [The number forty-two](forty-two.md): Forty-two books of Hermes held all the wisdom of the Egyptian priests: thirty-six of philosophy and six of medicine.
+- [Measured temples](measured-temples.md): Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep.
 - [Numbers and their meanings](numbers.md): Number is like measure in all God made. For that reason the science of numbers should not be despised.
 - [The number seven](seven.md): Six is perfect, because its parts one, two and three add up to six again.
 - [The number two](two.md): Six joins male and female, because it is two times three.

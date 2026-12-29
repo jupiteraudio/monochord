@@ -1,0 +1,182 @@
+{
+  "id": "measured-temples",
+  "name": "Measured temples",
+  "also": [
+    "sacred architecture",
+    "great pyramid",
+    "pyramid",
+    "temple proportions",
+    "noah's ark",
+    "ark of the covenant",
+    "borobudur",
+    "el castillo"
+  ],
+  "numbers": [
+    7,
+    22,
+    72,
+    280,
+    365,
+    432,
+    440,
+    504
+  ],
+  "summary": "Buildings whose size or number of parts was chosen, or is read, as a message.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": 420,
+      "when": "early 5th century",
+      "text": "Augustine reads the measures of Noah's ark as those of a human body.",
+      "source": "augustine-city-15",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1859,
+      "when": "1859",
+      "text": "John Taylor proposes that the Great Pyramid holds the ratio of a circle.",
+      "source": "greenberg-pyramid",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1883,
+      "when": "1883",
+      "text": "Petrie publishes his survey of the pyramids of Giza.",
+      "source": "petrie-gizeh",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "The Great Pyramid was planned 280 cubits high on a side of 440: seven parts up for eleven along each side.",
+      "sources": [
+        {
+          "id": "petrie-gizeh",
+          "at": "ch. XXI, §143-144"
+        },
+        {
+          "id": "wiki-seked",
+          "at": "overview"
+        }
+      ],
+      "links": [
+        "seven",
+        "eleven"
+      ],
+      "against": [],
+      "note": "Checked: 280 to 440 is 7 to 11. Half a side goes 220 for a rise of 280, so the slope is 51.84 degrees."
+    },
+    {
+      "text": "The Great Pyramid was built to hold the ratio of a circle to its width.",
+      "sources": [
+        {
+          "id": "petrie-gizeh",
+          "at": "ch. XXI, §143-145"
+        },
+        {
+          "id": "greenberg-pyramid",
+          "at": "on John Taylor, 1859"
+        }
+      ],
+      "links": [
+        "circle"
+      ],
+      "against": [
+        {
+          "id": "greenberg-pyramid",
+          "at": "conclusion"
+        }
+      ],
+      "note": "The fit is real: four sides divided by the height give 6.2857, and a circle divided by its radius gives 6.2832. The objection is that the Egyptian way to set a slope, in palms and fingers, gives this fit without anyone looking for it."
+    },
+    {
+      "text": "The Great Pyramid was built on the golden ratio.",
+      "sources": [
+        {
+          "id": "nexus-khufu",
+          "at": "on the theory"
+        }
+      ],
+      "links": [
+        "golden-ratio"
+      ],
+      "against": [
+        {
+          "id": "greenberg-pyramid",
+          "at": "on the golden ratio"
+        },
+        {
+          "id": "nexus-khufu",
+          "at": "on Herodotus and on intention"
+        }
+      ],
+      "note": "With 280 and 440 cubits the sloping height divided by half a side is 1.6186; the golden ratio is 1.6180. The circle and the golden ratio come together here, because 4 divided by pi is nearly the square root of the golden ratio. A fit does not show a plan."
+    },
+    {
+      "text": "Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep.",
+      "sources": [
+        {
+          "id": "augustine-city-15",
+          "at": "ch. 26"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm",
+        "six",
+        "ten"
+      ],
+      "against": [],
+      "note": "The ark is 300 cubits long, 50 wide and 30 high. Checked: 300 is 6 x 50 and 10 x 30."
+    },
+    {
+      "text": "The ark of the covenant was two and a half cubits long, one and a half wide and one and a half high.",
+      "sources": [
+        {
+          "id": "exodus-25",
+          "at": "25:10"
+        }
+      ],
+      "links": [
+        "golden-ratio",
+        "cube"
+      ],
+      "against": [],
+      "note": "That is 5 to 3 to 3. Modern books often call it a golden rectangle: 5 divided by 3 is 1.667, three parts in a hundred above the golden ratio."
+    },
+    {
+      "text": "The pyramid of Kukulkan at Chichén Itzá has one step for each day of the year.",
+      "sources": [
+        {
+          "id": "livescience-chichen",
+          "at": "El Castillo"
+        },
+        {
+          "id": "natgeo-chichen",
+          "at": "caption"
+        }
+      ],
+      "links": [
+        "counting-systems"
+      ],
+      "against": [],
+      "note": "Four stairs of 91 steps make 364, and the top platform or the last step makes 365."
+    },
+    {
+      "text": "Borobudur held 504 figures of the Buddha. On the round terraces 72 of them sit inside bell-shaped stupas.",
+      "sources": [
+        {
+          "id": "wiki-borobudur",
+          "at": "introduction"
+        }
+      ],
+      "links": [
+        "beyond-twelve",
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "note": "Checked: 504 less 72 leaves 432 for the square terraces, so the two groups stand as 6 to 1. Many modern books link 72 and 432 to the slow turning of the sky."
+    }
+  ]
+}

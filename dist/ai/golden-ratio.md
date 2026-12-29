@@ -42,6 +42,7 @@ Form > Golden ratio. Holds: Pentagram, Leaf spirals.
 - [Pentagram](pentagram.md): The pentagon's diagonals cut each other in this ratio.
 - [As above, so below](macrocosm-and-microcosm.md): The ideal human face and body are built on the golden ratio.
 - [Leaf spirals](leaf-spirals.md): Quite different things that avoid repeating themselves arrive at this ratio: leaves on a stem, atoms in a quasicrystal.
+- [Measured temples](measured-temples.md): The Great Pyramid was built on the golden ratio.
 - [Orbits in step](orbits-in-step.md): Venus and Earth are locked in the exact ratio 13 to 8.
 - [Platonic solids](platonic-solids.md): The dodecahedron and the golden ratio belong together.
 - [Quantum](quantum.md): In a magnet near absolute zero, the two lowest tones come close to the golden ratio.

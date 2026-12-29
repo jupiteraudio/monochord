@@ -61,6 +61,7 @@ Cosmos > As above, so below.
 - [Resonance](resonance.md): The world is one long string from the First Cause to the lowest thing. Touch one end and the whole of it trembles, like strings in a well tuned lute.
 - [The resonant room](resonant-room.md): The tent of Moses is a small universe: two parts for land and sea, one for heaven, seven lamps for the planets and twelve loaves for the months.
 - [Numbers and their meanings](numbers.md): Skin is like the sky, flesh like the earth, bones like mountains, veins like rivers, blood like the sea and hair like plants.
+- [Measured temples](measured-temples.md): Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep.
 - [The number nine](nine.md): Nine is the number of the human being, after the nine months in the womb.
 - [The number one](one.md): In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements.
 - [The number six](six.md): Six is the scale of the world. In six days it was finished, and on the sixth the human being was made.
