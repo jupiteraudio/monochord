@@ -41,4 +41,6 @@ Teachings > Western esotericism > Alchemy.
 - [Crystals](crystals.md): The same three make up the human being. Salt is the body.
 - [The number seven](seven.md): The metals did not always have the same planets. An older list gives tin to Venus, iron to Mercury and copper to Jupiter. The later one gives copper to Venus, iron to Mars and tin to Jupiter.
 - [Gematria](gematria.md): A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55.
+- [The number one](one.md): In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements.
 - [Platonic solids](platonic-solids.md): In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe.
+- [The number three](three.md): Salt, sulphur and mercury: three principles make up all bodies.

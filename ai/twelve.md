@@ -1,0 +1,55 @@
+# The number twelve
+
+The circle of the year: months, signs, tribes and hours.
+
+Also called: 12, dodecad, dozen, duodecimal. Numbers: 12.
+
+## The word
+
+Etymology still to be read.
+
+## 12 in each system
+
+- Agrippa: Grace, the measure of the sky (Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IV-XIIII)
+- Sefer Yetzirah: The twelve simple letters (Manly P. Hall, The Secret Teachings of All Ages, pdf p. 350-353, his version)
+
+## By arithmetic alone
+
+- It can be divided by 1, 2, 3, 4, 6, 12.
+- Its smaller parts add up to 16, more than itself. The old word is abundant.
+- The numbers from 1 to 12 add up to 78.
+- A circle in 12 equal parts: 30 degrees each.
+- Written: Hebrew letters יב; Greek letters ιβʹ; Roman XII; In twos 1100; In twelves 1 : 0; In twenties 12; In sixties 12.
+- One part in 12 of a string sounds a fifth above the open string, 3 octaves higher, and 2 cents sharp of the piano.
+
+## What the sources say
+
+- Twelve is the measure of the sky: twelve signs, twelve months, and twelve years for one round of Jupiter. Note: Jupiter needs 11.86 years. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XIIII.
+- Twelve tribes, twelve prophets, twelve apostles: one twelvefold God shows himself in twelve ways. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 419.
+- Twelve jewels on the breast of the high priest stand for the twelve signs. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 419.
+- Twelve simple letters made the signs, the months and the limbs of the body. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 356-357, his version; Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. LXXIV.
+- The Sun has six gates in the east and six in the west, and goes through them in the course of the year. [Single witness] For: Book of Enoch, tr. R. H. Charles, The Book of Enoch, part III: the heavenly luminaries, ch. 72, v. 2-6.
+- Twelve torments of matter leave the soul when ten powers come. [Single witness] For: Corpus Hermeticum, Books I and XIII (Italian edition), XIII, 7-10.
+- Twelve equal balls fit around one, each touching it. [Single witness] For: Wikipedia, Sphere packing.
+
+## History
+
+- 1533: Agrippa gives twelve a double table, one of the Bible and one of Orpheus. (Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic)
+
+## Its place
+
+Number > Numbers and their meanings > The number twelve.
+
+## Connected to
+
+- [Numbers beyond twelve](beyond-twelve.md): 108: twelve parts of the sky times nine planets. So the number stands for the universe.
+- [The number eleven](eleven.md): Eleven oversteps ten, the number of the commandments, and does not reach twelve, the number of grace. So it stands for sin and penance.
+- [The number ten](ten.md): Ten powers come in the new birth and drive out twelve torments. The human being is then made divine.
+- [Orbits in step](orbits-in-step.md): Twelve is the measure of the sky: twelve signs, twelve months, and twelve years for one round of Jupiter.
+- [Music of the spheres](music-of-the-spheres.md): Twelve is the measure of the sky: twelve signs, twelve months, and twelve years for one round of Jupiter.
+- [Western esotericism](western-esotericism.md): Twelve tribes, twelve prophets, twelve apostles: one twelvefold God shows himself in twelve ways.
+- [Crystals](crystals.md): Twelve jewels on the breast of the high priest stand for the twelve signs.
+- [Gematria](gematria.md): Twelve simple letters made the signs, the months and the limbs of the body.
+- [As above, so below](macrocosm-and-microcosm.md): Twelve simple letters made the signs, the months and the limbs of the body.
+- [The number seven](seven.md): The Sun has six gates in the east and six in the west, and goes through them in the course of the year.
+- [Close packing](close-packing.md): Twelve equal balls fit around one, each touching it.

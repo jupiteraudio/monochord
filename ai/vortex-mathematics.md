@@ -22,10 +22,13 @@ No etymology read yet.
 
 ## Its place
 
-Number > Vortex mathematics.
+Number > Ways of counting > Vortex mathematics.
 
 ## Connected to
 
+- [Ways of counting](counting-systems.md): A digit sum belongs to counting in tens. Count in twelves, and the same number leads to another digit.
+- [The number nine](nine.md): Nine multiplied by any number leads back to nine.
+- [Numbers and their meanings](numbers.md): Add the digits of any number until one is left. So every number goes back to one of the first nine.
 - [The number seven](seven.md): Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729.
 - [Solfeggio tones](solfeggio-tones.md): All nine lead to 3, 6 or 9 when their digits are added, the numbers that stand apart in vortex mathematics.
 - [Nikola Tesla](tesla.md): As a boy he counted his steps, and every repeated act had to be divisible by three.

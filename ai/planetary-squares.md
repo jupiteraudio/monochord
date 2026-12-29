@@ -1,0 +1,35 @@
+# Squares of the planets
+
+Numbers set in a square so that every row gives the same sum.
+
+Also called: magic square, magic squares, kamea, lo shu, luoshu. Numbers: 15, 34, 65, 111, 175, 260, 369.
+
+## The word
+
+Etymology still to be read.
+
+## What the sources say
+
+- Each planet has its square: Saturn three rows, Jupiter four, Mars five, the Sun six, Venus seven, Mercury eight, the Moon nine. Note: The order is that of the old sky, from the slowest planet to the fastest. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XXII.
+- The rows add up to 15, 34, 65, 111, 175, 260 and 369. Note: Checked: a square of n rows holds 1 to n x n, and each row gives n x (n x n + 1) / 2. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XXII.
+- The square of three rows is the oldest. In China it is the Lo Shu, with five in the middle. [Several witnesses] For: Wikipedia, Luoshu Square; Mathematical Association of America, Page on the Lo Shu and magic squares.
+- Apart from turning and mirroring there is only one such square with three rows. [Single witness] For: Wikipedia, Luoshu Square.
+- The halls of ancient Chinese temples followed its nine fields. [Single witness] For: Mathematical Association of America, Page on the Lo Shu and magic squares.
+
+## History
+
+- 1533: Agrippa prints seven squares, one for each planet. (Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic)
+
+## Its place
+
+Number > Squares of the planets.
+
+## Connected to
+
+- [The number nine](nine.md): One to nine in a square give fifteen in every row, column and diagonal. A turtle brought the figure out of the river Luo.
+- [The number seven](seven.md): Each planet has its square: Saturn three rows, Jupiter four, Mars five, the Sun six, Venus seven, Mercury eight, the Moon nine.
+- [Music of the spheres](music-of-the-spheres.md): Each planet has its square: Saturn three rows, Jupiter four, Mars five, the Sun six, Venus seven, Mercury eight, the Moon nine.
+- [Numbers and their meanings](numbers.md): The rows add up to 15, 34, 65, 111, 175, 260 and 369.
+- [The number five](five.md): The square of three rows is the oldest. In China it is the Lo Shu, with five in the middle.
+- [The resonant room](resonant-room.md): The halls of ancient Chinese temples followed its nine fields.
+- [The number six](six.md): The square of the Sun has six rows. Each adds up to 111, and all of it to 666.

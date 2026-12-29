@@ -1,0 +1,57 @@
+# The number one
+
+The beginning of number, and for many schools not yet a number.
+
+Also called: 1, monad, unity, unit. Numbers: 1.
+
+## The word
+
+Etymology still to be read.
+
+## 1 in each system
+
+- Pythagorean: Mind, Apollo, the source (Manly P. Hall, The Secret Teachings of All Ages, pdf p. 209-214)
+- Agrippa: Concord, one God, the Sun (Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IV-XIIII)
+- Modern numerology: The Sun (Sepharial (Walter Gorn Old), The Kabala of Numbers, table of planets and colours)
+- Sefer Yetzirah: Spirit of the living God (Manly P. Hall, The Secret Teachings of All Ages, pdf p. 350-353, his version)
+- The Great Plan: Five elements (Book of Documents, tr. J. Legge (1879), The Great Plan, the nine divisions)
+- Book of Changes: The Great Extreme (Book of Changes, tr. J. Legge (1882), Yi King, the Great Appendix, section I, 70)
+- Vortex mathematics: In the circuit of six (Rodin Aerodynamics, Vortex Based Mathematics, the number map)
+
+## By arithmetic alone
+
+- It divides every number, and only itself divides it.
+- The numbers from 1 to 1 add up to 1.
+- Written: Hebrew letters א; Greek letters αʹ; Roman I; In twos 1; In twelves 1; In twenties 1; In sixties 1.
+- One part in 1 of a string sounds the same note as the open string.
+
+## What the sources say
+
+- One is not a number but the source of them all. It measures every number and nothing divides it. Note: Hall gathers the Pythagorean names from late authors. [Several witnesses] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IV; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 209-211.
+- One is both odd and even. Added to an even number it makes it odd, and added to an odd one it makes it even. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 206 and 209; Plutarch, tr. ed. W. W. Goodwin (1874), On the E at Delphi, ch. 8.
+- The Way produced one, one produced two, two produced three, and three produced all things. Note: The translator reads the two as yin and yang, and does not dare to say what the three are. [Single witness] For: Laozi, tr. J. Legge (1891), Tao Teh King, chapter 42, 42.
+- One is the point, from which line, surface and body follow. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §49.
+- Its Pythagorean names include mind, Apollo, the seed, the axis and the tower of Jupiter. Note: Hall gathers the Pythagorean names from late authors. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 209-210.
+- In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IV.
+- The first of the ten Sefirot is the Spirit of the living God. Note: His version of the Sefer Yetzirah. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 352, his version.
+
+## History
+
+- about 4th to 3rd century BCE: The book of Laozi lets one, two, three and all things come out of the Way. (Laozi, tr. J. Legge (1891), Tao Teh King, chapter 42)
+
+## Its place
+
+Number > Numbers and their meanings > The number one.
+
+## Connected to
+
+- [Numbers and their meanings](numbers.md): Numbers have powers of their own, hidden in things and at work in nature.
+- [The number two](two.md): One is both odd and even. Added to an even number it makes it odd, and added to an odd one it makes it even.
+- [The number three](three.md): The Way produced one, one produced two, two produced three, and three produced all things.
+- [Tetractys](tetractys.md): One is the point, from which line, surface and body follow.
+- [Circle](circle.md): One is the point, from which line, surface and body follow.
+- [Western esotericism](western-esotericism.md): Its Pythagorean names include mind, Apollo, the seed, the axis and the tower of Jupiter.
+- [Alchemy](alchemy.md): In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements.
+- [As above, so below](macrocosm-and-microcosm.md): In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements.
+- [Gematria](gematria.md): The first of the ten Sefirot is the Spirit of the living God.
+- [The number ten](ten.md): The first of the ten Sefirot is the Spirit of the living God.

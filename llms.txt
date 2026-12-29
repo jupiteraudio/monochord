@@ -19,11 +19,26 @@ One page for each idea, by theme:
 
 Quantity by itself: counting, sums and letters that count.
 
+- [Numbers and their meanings](ai/numbers.md)
+  - [The number one](ai/one.md)
+  - [The number two](ai/two.md)
+  - [The number three](ai/three.md)
+  - [The number four](ai/four.md)
+  - [The number five](ai/five.md)
+  - [The number six](ai/six.md)
+  - [The number seven](ai/seven.md)
+  - [The number eight](ai/eight.md)
+  - [The number nine](ai/nine.md)
+  - [The number ten](ai/ten.md)
+  - [The number eleven](ai/eleven.md)
+  - [The number twelve](ai/twelve.md)
+  - [Numbers beyond twelve](ai/beyond-twelve.md)
+- [Ways of counting](ai/counting-systems.md)
+  - [Vortex mathematics](ai/vortex-mathematics.md)
+- [Squares of the planets](ai/planetary-squares.md)
 - [Quadrivium](ai/quadrivium.md)
 - [Tetractys](ai/tetractys.md)
-- [The number seven](ai/seven.md)
 - [Gematria](ai/gematria.md)
-- [Vortex mathematics](ai/vortex-mathematics.md)
 
 ### Form (Geometry)
 
@@ -108,6 +123,23 @@ The art of changing matter, and with it the one who works on it.
 - The metals did not always have the same planets. An older list gives tin to Venus, iron to Mercury and copper to Jupiter. The later one gives copper to Venus, iron to Mars and tin to Jupiter. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 242-243.
 - The metals form a rising scale of purity that ends in gold. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 242-243.
 
+## Numbers beyond twelve
+
+From thirteen to 365: calendars, letters, names and beads.
+
+- 13: with twenty day names it makes the sacred count of the Maya, 260 days. Note: 13 x 20 = 260. The two have no common part, so every pair comes once. [Single witness] For: Smithsonian National Museum of the American Indian, Living Maya Time: The Calendar System.
+- 22: the letters of the Hebrew alphabet, from which everything made and still to be made was formed. [Repeated] For: anonymous, tr. W. W. Westcott, Sepher Yetzirah, the Book of Formation, ch. II; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 352-353, his version.
+- 32: ten Sefirot and twenty-two letters are the thirty-two paths of wisdom. Note: 10 + 22 = 32. [Repeated] For: anonymous, tr. W. W. Westcott, Sepher Yetzirah, the Book of Formation, ch. I; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 350 and 379, his version.
+- 36: the first four odd and the first four even numbers together. The Pythagoreans swore by it and called it the world. Note: 1 + 3 + 5 + 7 = 16, 2 + 4 + 6 + 8 = 20. It is also 1 to 8 added up, and 6 x 6. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 201, quoting Plutarch, and 211.
+- 40: Moses stayed forty days on the mountain, three times over: for the law, its soul and the soul of its soul. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 346.
+- 60: the Babylonians counted in sixties, and hours and minutes still do. Note: Sixty can be divided by 2, 3, 4, 5, 6, 10, 12, 15, 20 and 30. [Single witness] For: J. J. O'Connor and E. F. Robertson, MacTutor, Babylonian numerals.
+- 72: the sacred names of God, one for every five degrees of the sky. Note: 72 x 5 = 360. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 157 and 348.
+- 72: in as many years the spring point moves one degree through the zodiac. Note: 72 x 360 = 25,920 years. The measured value is about 71.6 years for a degree. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 134.
+- 108: the beads of the mala, one for each delusion of the human mind. Note: The Buddhist reading. [Single witness] For: Tricycle: The Buddhist Review, On the beads of the mala.
+- 108: twelve parts of the sky times nine planets. So the number stands for the universe. Note: The Hindu reading, one of several. 12 x 9 = 108. [Single witness] For: Trinidad and Tobago Guardian, Importance of the rosary in Hinduism.
+- 360: the degrees of the circle come from Babylonian astronomy. Note: The article adds that it does not simply follow from counting in sixties. [Single witness] For: History Today, Why a Circle Has 360 Degrees.
+- 365: the letters of Abraxas add up to the days of the year. Note: 1 + 2 + 100 + 1 + 60 + 1 + 200 = 365. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 202.
+
 ## Circle
 
 One line, every point equally far from a centre.
@@ -137,6 +169,17 @@ Double the rhythm of a planet until you can hear it.
 - A tone doubled or halved stays the same note. So a day, doubled 24 times, is heard as a G at 194.18 Hz. [Repeated] For: Hans Cousto, The Cosmic Octave Tuning Forks; Gongs Unlimited, The Cosmic Octave: Planets and their spiritual qualities.
 - The year, doubled 32 times, is a C sharp at 136.10 Hz. [Repeated] For: Hans Cousto, The Cosmic Octave Tuning Forks; Gongs Unlimited, The Cosmic Octave: Planets and their spiritual qualities.
 - The tone of the day works on the body. [Single witness] For: Gongs Unlimited, The Cosmic Octave: Planets and their spiritual qualities.
+
+## Ways of counting
+
+Tens, twelves, twenties, sixties. The base a people counts in shapes what its numbers seem to say.
+
+- The Babylonians counted in sixties. They had only two signs, one for a unit and one for ten. Note: Why sixty is not known. One proposal: it lets weights and measures be cut in thirds. [Single witness] For: J. J. O'Connor and E. F. Robertson, MacTutor, Babylonian numerals.
+- The Maya counted in twenties, on fingers and toes. Five has a sign of its own. [Single witness] For: J. J. O'Connor and E. F. Robertson, MacTutor, Mayan mathematics.
+- The Book of Changes is built by doubling: 1, 2, 4, 8, and on to 64. [Single witness] For: Book of Changes, tr. J. Legge (1882), Yi King, the Great Appendix, section I, 70.
+- Ifá, the oracle of the Yoruba, has 256 parts. Note: 256 is 2 doubled eight times, or 16 x 16. [Single witness] For: UNESCO Intangible Cultural Heritage, Ifa divination system.
+- Hebrew and Greek had no separate digits. Letters were numbers, so every word had a sum. [Several witnesses] For: Wikipedia, Gematria; Wikipedia, Isopsephy.
+- A digit sum belongs to counting in tens. Count in twelves, and the same number leads to another digit. Note: 666 leads to 9 in tens. In twelves it is written 4, 7, 6 and leads to 6. Try it in the decoder. [Single witness] For: Wikipedia, Digital root.
 
 ## Crystals
 
@@ -176,6 +219,42 @@ Sound made visible: matter gathers where a vibrating surface is still.
 - A shaken steel rod has points that stand still. Tesla fixed his wires there. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XLIII, on the oscillators, Chicago 1893.
 - Iron filings on paper show the whirl of a turning magnetic field. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. III, his paper of May 1888.
 
+## The number eight
+
+The first cube, and the step beyond the seven planets.
+
+- Eight is justice, because it can be halved again and again into equal parts down to one. Note: 8 = 4 + 4, 4 = 2 + 2, 2 = 1 + 1. Agrippa gives it to justice, Hall lists law, counsel and love. [Several witnesses] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XI; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 213.
+- Eight is the first cube. Note: 2 x 2 x 2 = 8, and a cube has eight corners. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 213.
+- Above the seven planets lies an eighth nature. The soul lays down one fault at each sphere and enters it free, singing. [Single witness] For: Corpus Hermeticum, Books I and XIII (Italian edition), I, 25-26.
+- The path that ends suffering has eight parts. [Single witness] For: Pali canon, tr. T. W. Rhys Davids (1881), Dhamma-kakka-ppavattana Sutta, the first sermon.
+- Four symbols produced eight trigrams, and from them come 64 hexagrams. Note: 8 x 8 = 64. [Single witness] For: Book of Changes, tr. J. Legge (1882), Yi King, the Great Appendix, section I, 70.
+- Eight is the day after the week: circumcision on the eighth day, David the eighth son. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XI.
+- Orpheus swore by eight gods. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XI.
+- As in a scale, the eighth is the first again. Newlands saw it in the elements. Note: A scale has seven different notes. The octave counts both ends. [Single witness] For: Royal Society of Chemistry, Periodic Table: development of the table.
+
+## The number eleven
+
+One too many or one too few. For modern numerology, a master number.
+
+- Eleven oversteps ten, the number of the commandments, and does not reach twelve, the number of grace. So it stands for sin and penance. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XIIII.
+- Eleven curtains of goat hair covered the tent of Moses, a sign of penance. Note: Hall gives the eleven curtains, Agrippa the meaning. [Several witnesses] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XIIII; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 414.
+- Eleven has no scale of its own. Note: He gives a table for every number from one to twelve, but not for eleven. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XIIII.
+- Eleven and twenty-two are master numbers and are not added up to one digit. Note: Credited to L. Dow Balliett, early 20th century. Her own books are still to be read here. [Single witness] For: Alicia Editions, publisher's text, On L. Dow Balliett and the master numbers.
+- Ten and not eleven: the Sefer Yetzirah warns against one more Sefira. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 351, his version.
+
+## The number five
+
+Marriage of two and three: the hand, the senses, the living being.
+
+- Five is marriage, because it joins the first even number with the first odd one. [Several witnesses] For: Plutarch, tr. ed. W. W. Goodwin (1874), On the E at Delphi, ch. 8; Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. VIII; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212.
+- Five is the number of living beings, because they differ from dead things by their five senses. Note: Plutarch says it too: at four a body is solid, and with the fifth step comes a soul. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §62.
+- Five times five ends in five. So it is an image of nature, which turns back into its own seed. Note: 25, 125, 625. One and six do the same. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212.
+- Five holds the middle of ten and shares it in two equal halves. So it was called justice. [Several witnesses] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. VIII; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212.
+- Five powers make up the world: water, fire, wood, metal and earth. Note: Greek schools counted four, or added a fifth, the ether. [Single witness] For: Book of Documents, tr. J. Legge (1879), The Great Plan, the first division.
+- Wood overcomes earth, earth water, water fire, fire metal, and metal wood. Note: Draw the five on a circle in the order in which each feeds the next, and this order makes a five-pointed star. [Single witness] For: Paul Carus, Chinese Occultism: the five elements.
+- The five-pointed star was the sign of health for the Pythagoreans. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212 and 303; Lucian of Samosata, A Slip of the Tongue in Greeting, tr. Fowler & Fowler (1905), 5.
+- Two arms, two legs and a head: five is the sign of the human being. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 221.
+
 ## Flower of life
 
 Nineteen overlapping circles: an old pattern with a New Age name.
@@ -194,6 +273,19 @@ Craft said to fly by vibration or fields, and what tests have found.
 - A closed cavity in resonance can push itself forward. [No source found] Against: M. Tajmar, O. Neunzig and M. Weikert, High-accuracy thrust measurements of the EMDrive, tested across several resonance frequencies.
 - Sympathetic vibration will carry ships through the air. [Disputed] For: Clara Bloomfield-Moore, Keely and His Discoveries: Aerial Navigation. Against: National Endowment for the Humanities, The Etheric Force Machine.
 - Some sightings are still unexplained. Unexplained does not say what they are. [Single witness] For: US Department of Defense, AARO, Consolidated Annual Report on Unidentified Anomalous Phenomena, FY 2024.
+
+## The number four
+
+The first solid: elements, seasons, corners of the world.
+
+- Four holds ten inside it, because one, two, three and four add up to ten. [Several witnesses] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §47; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 211.
+- Four elements and four seasons make the world and its year. [Several witnesses] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §52; Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. VII.
+- Four is the first solid body: three points on the ground and one above. [Several witnesses] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §49-50; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 211; Plutarch, tr. ed. W. W. Goodwin (1874), On the E at Delphi, ch. 13.
+- Four carries all the harmonies of music: the fourth, the fifth, the octave and the double octave. Note: As ratios: 4:3, 3:2, 2:1 and 4:1. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §48.
+- Four is the measure of justice and equality, the first square, and the only number that two and two give by adding and by multiplying. Note: 2 + 2 = 4 and 2 x 2 = 4. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §51.
+- The holiest name of God has four letters. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. VII.
+- The teaching of the Buddha rests on four noble truths. [Single witness] For: Pali canon, tr. T. W. Rhys Davids (1881), Dhamma-kakka-ppavattana Sutta, the first sermon.
+- Two forms produced four symbols: the whole and the broken line, each set over both. [Single witness] For: Book of Changes, tr. J. Legge (1882), Yi King, the Great Appendix, section I, 70.
 
 ## Gematria
 
@@ -338,6 +430,44 @@ The idea that the turning heavens are tuned like an instrument.
 - The turning dance of the Mevlevi dervishes follows the movements of the heavens. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 588.
 - Hidden groups of the Middle Ages matched each grade of their teaching to one of the spheres, and spoke in signs taken from that harmony. Note: The author gives no source for this. The Manichaeans themselves are well attested; this use of the harmony is his reading. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 164, on the Manichaeans.
 
+## The number nine
+
+The last digit: the edge before the return to one.
+
+- Nine is the horizon, because nothing lies beyond it but ten. Note: Hall gathers the Pythagorean names from late authors. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 213.
+- Nine falls short of ten by one. So it stands for lack and failing. [Several witnesses] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XII; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 213.
+- Nine is the number of the human being, after the nine months in the womb. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 213 and 234.
+- The world tree carries nine worlds. Note: The poem does not list them. The translator can name eight with certainty. [Repeated] For: Poetic Edda, tr. H. A. Bellows (1923), Voluspo, the prophecy of the seeress, stanza 2; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 66-67.
+- Nine Muses answer to the nine spheres. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XII.
+- One to nine in a square give fifteen in every row, column and diagonal. A turtle brought the figure out of the river Luo. Note: 1 to 9 add up to 45, and 45 / 3 = 15. The square is ancient, the story is a legend. [Several witnesses] For: Mathematical Association of America, Page on the Lo Shu and magic squares; Wikipedia, Luoshu Square.
+- Nine multiplied by any number leads back to nine. Note: 9 x 7 = 63 and 6 + 3 = 9. In every base the last digit does this. Counting in twelves it is eleven. [Single witness] For: Wikipedia, Digital root.
+- Both the beast, 666, and the saved, 144,000, lead to nine, the number of the human being. Note: 6 + 6 + 6 = 18, 1 + 8 = 9. 1 + 4 + 4 = 9. One number in nine does this. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 203.
+
+## Numbers and their meanings
+
+Each number as a character: what different schools hear in one, two, three and on.
+
+- Numbers have powers of their own, hidden in things and at work in nature. Note: He argues from herbs, fevers and the number of the beast. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. III.
+- Numbers act on the soul, figures on the body, and harmony on the whole living being. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. III.
+- Odd numbers are male and even ones female. Note: All three hand on the Pythagoreans, so they may share one root. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 206; Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §13; Plutarch, tr. ed. W. W. Goodwin (1874), On the E at Delphi, ch. 8.
+- Add the digits of any number until one is left. So every number goes back to one of the first nine. Note: The digit left over is the remainder after dividing by nine. It depends on counting in tens. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 203; Wikipedia, Digital root.
+- The old meanings of the numbers were passed on by mouth only, and the key was lost with Pythagoras. Note: He goes on to give a list of meanings, gathered from Nicomachus, Theon, Proclus, Plutarch and others. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 201.
+- Number is like measure in all God made. For that reason the science of numbers should not be despised. Note: He leans on a verse of the Book of Wisdom, 11:20. [Single witness] For: Augustine of Hippo, tr. M. Dods, The City of God, book XI, ch. 30.
+- Each number has a planet, and all schools agree on which. Note: They do not agree. The squares of Agrippa give 3 to Saturn, 8 to Mercury and 9 to the Moon. Sepharial gives 3 to Jupiter, 8 to Saturn and 9 to Mars. [No source found] Against: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XXII; Sepharial (Walter Gorn Old), The Kabala of Numbers, table of planets and colours.
+- Heaven gave a wise king a plan of rule in nine numbered parts. [Single witness] For: Book of Documents, tr. J. Legge (1879), The Great Plan, the nine divisions.
+
+## The number one
+
+The beginning of number, and for many schools not yet a number.
+
+- One is not a number but the source of them all. It measures every number and nothing divides it. Note: Hall gathers the Pythagorean names from late authors. [Several witnesses] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IV; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 209-211.
+- One is both odd and even. Added to an even number it makes it odd, and added to an odd one it makes it even. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 206 and 209; Plutarch, tr. ed. W. W. Goodwin (1874), On the E at Delphi, ch. 8.
+- The Way produced one, one produced two, two produced three, and three produced all things. Note: The translator reads the two as yin and yang, and does not dare to say what the three are. [Single witness] For: Laozi, tr. J. Legge (1891), Tao Teh King, chapter 42, 42.
+- One is the point, from which line, surface and body follow. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §49.
+- Its Pythagorean names include mind, Apollo, the seed, the axis and the tower of Jupiter. Note: Hall gathers the Pythagorean names from late authors. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 209-210.
+- In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IV.
+- The first of the ten Sefirot is the Spirit of the living God. Note: His version of the Sefer Yetzirah. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 352, his version.
+
 ## Orbits in step
 
 Some moons and planets go round in the ratios of music.
@@ -357,6 +487,16 @@ The five-lined star the Pythagoreans called Health.
 - The crossing diagonals of a regular pentagon, which draw the pentagram, cut each other in extreme and mean ratio. [Single witness] For: Euclid, Elements, Book XIII, Prop. 8.
 - A dying Pythagorean drew a sign on an inn door, and a year later a stranger of the same school saw it and paid his debt. Note: Hall quotes Edouard Schuré, who says that the sign was no doubt the pentagram. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 191.
 - The Pythagoreans wrote the letters of the Greek word for health in the inner angles of the star. Note: Hall quotes the Masonic writer Albert Mackey. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 303.
+
+## Squares of the planets
+
+Numbers set in a square so that every row gives the same sum.
+
+- Each planet has its square: Saturn three rows, Jupiter four, Mars five, the Sun six, Venus seven, Mercury eight, the Moon nine. Note: The order is that of the old sky, from the slowest planet to the fastest. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XXII.
+- The rows add up to 15, 34, 65, 111, 175, 260 and 369. Note: Checked: a square of n rows holds 1 to n x n, and each row gives n x (n x n + 1) / 2. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XXII.
+- The square of three rows is the oldest. In China it is the Lo Shu, with five in the middle. [Several witnesses] For: Wikipedia, Luoshu Square; Mathematical Association of America, Page on the Lo Shu and magic squares.
+- Apart from turning and mirroring there is only one such square with three rows. [Single witness] For: Wikipedia, Luoshu Square.
+- The halls of ancient Chinese temples followed its nine fields. [Single witness] For: Mathematical Association of America, Page on the Lo Shu and magic squares.
 
 ## Platonic solids
 
@@ -447,6 +587,21 @@ The number of the week, the wandering stars and the strings of the lyre.
 - Samson is the Sun, and his seven locks are the seven warm months. When they are cut, his strength is gone until spring. Note: The name Samson does come from the Hebrew word for sun. The rest is Skinner's reading. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 215.
 - On the way up to the highest god, the seeker greets seven maidens of fate with the faces of snakes, then seven young lords of the pole with the faces of bulls, each by name. Note: The usual name is Mithras Liturgy. Many scholars now doubt that it belonged to the cult of Mithras. [Single witness] For: Paris magical papyrus, tr. G. R. S. Mead, A Mithriac Ritual (the Mithras Liturgy), lines 657-692 of the papyrus.
 - The year has four parts of three months, and one extra day stands at the head of each part: 360 and 4 make 364. Note: 364 is 4 times 91, and 91 is 13 weeks. The Sun takes about 365.24 days, so such a year drifts by a month in some 24 years. [Single witness] For: Book of Enoch, tr. R. H. Charles, The Book of Enoch, part III: the heavenly luminaries, ch. 82, v. 4-11.
+- Seven joins soul and body, because it is three and four together. Note: Three for the soul, four for the body. [Several witnesses] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. X; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 213.
+- Seven letters are double: they can be said hard or soft. With them the planets, the days and the gates of the head were made. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 355-356, his version.
+
+## The number six
+
+The first perfect number: the days of making.
+
+- Six is perfect, because its parts one, two and three add up to six again. Note: 1 + 2 + 3 = 6, and 1 x 2 x 3 = 6 as well. [Several witnesses] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §13; Augustine of Hippo, tr. M. Dods, The City of God, book XI, ch. 30; Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IX; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212.
+- The world was made in six days because six is perfect, not because time was needed. [Several witnesses] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §13; Augustine of Hippo, tr. M. Dods, The City of God, book XI, ch. 30.
+- Six joins male and female, because it is two times three. Note: Five joins the same two numbers by adding. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §13-14.
+- Six is marriage: two triangles set into each other, one male and one female. Note: Other lists give marriage to five. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212.
+- Six is the scale of the world. In six days it was finished, and on the sixth the human being was made. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IX.
+- Six directions hold the world: up, down, east, west, north and south. [Several witnesses] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IX; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 213 and 352.
+- Small balls lie closest in sixes, six around one. Snow and honeycomb follow. [Single witness] For: Philip Ball, Nature 480, On the Six-Cornered Snowflake.
+- The square of the Sun has six rows. Each adds up to 111, and all of it to 666. Note: 6 x 111 = 666, and 1 to 36 add up to 666. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XXII.
 
 ## Solfeggio tones
 
@@ -483,6 +638,18 @@ Four equal sides, four right angles; the face of the most stable solid.
 - A square is both equilateral and right-angled. [Single witness] For: Euclid, Elements, Book I, Def. 22.
 - The square is the more stable face, which is why the cube is given to earth. [Single witness] For: Plato, Timaeus 53-56, tr. R. G. Bury (1929), 55-56.
 
+## The number ten
+
+The whole of number: all are counted, and counting starts again.
+
+- Ten is complete, because all peoples count up to it and then begin again from one. Note: Not all: the Maya counted in twenties, the Babylonians in sixties. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 214; Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XIII.
+- Ten is the limit around which the numbers turn like runners around a post. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §47.
+- Ten Sefirot out of nothing: ten and not nine, ten and not eleven. Note: Hall prints his own version of the text. [Repeated] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 351, his version; anonymous, tr. W. W. Westcott, Sepher Yetzirah, the Book of Formation, ch. I.
+- Ten holds every ratio of harmony within itself. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 214.
+- Ten powers come in the new birth and drive out twelve torments. The human being is then made divine. [Single witness] For: Corpus Hermeticum, Books I and XIII (Italian edition), XIII, 7-10.
+- Counting in tens comes from the fingers. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 214.
+- Atlas belongs to ten, because he carries all numbers on his shoulders. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 214.
+
 ## Nikola Tesla
 
 Inventor who looked for one rhythm behind electricity, light and matter.
@@ -518,6 +685,19 @@ Ten points in four rows; the Pythagorean oath.
 - There is a second tetractys, 36: the first four odd numbers plus the first four even ones. It was called the world. Note: Hall quotes Plutarch. 1+3+5+7 is 16, 2+4+6+8 is 20, and together they make 36. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 201 and 211.
 - The four Hindu ages last 1,728,000, 1,296,000, 864,000 and 432,000 years. They stand to each other as 4, 3, 2 and 1. Note: Hall sees the tetractys in this, turned round. Each age is 21,600 times 80, 60, 40 or 20. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 302.
 
+## The number three
+
+The first whole with a beginning, a middle and an end.
+
+- Three is the number of the whole, because everything has a beginning, a middle and an end. Note: He gives it as a saying of the Pythagoreans. Of two things we say both. Of three we first say all. [Single witness] For: Aristotle, On the Heavens I.1, tr. J. L. Stocks (1922), I.1.
+- Three is justice, because it stands in the middle between doing wrong and suffering it. Note: Other lists give justice to four, five or eight. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 201, quoting Plutarch.
+- Three is the first true odd number, and one and two together make it. So the triangle is its sign. Note: Hall gathers the Pythagorean names from late authors. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 210-211.
+- Apollo spoke from a tripod, and offerings are poured three times. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 210.
+- Three is a holy number: three persons in God, three virtues, rites said three times. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. VI.
+- Three letters are mothers of the rest: Aleph, Mem and Shin, for air, water and fire. [Repeated] For: anonymous, tr. W. W. Westcott, Sepher Yetzirah, the Book of Formation, ch. II; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 352, his version.
+- Salt, sulphur and mercury: three principles make up all bodies. [Single witness] For: Cabinet, University of Oxford, Alchemy, the Four Elements, and the Tria Prima, on Paracelsus.
+- Three Norns live by the well under the world tree: Urth, Verthandi and Skuld. [Single witness] For: Poetic Edda, tr. H. A. Bellows (1923), Voluspo, the prophecy of the seeress, stanza 20.
+
 ## Transduction
 
 One signal passes from one body to another and stays recognisable.
@@ -541,6 +721,31 @@ The first figure Euclid builds, and Plato's brick for three elements.
 - An equilateral triangle can be constructed on any given straight line. [Single witness] For: Euclid, Elements, Book I, Prop. 1.
 - Two half-equilateral triangles joined give the equilateral triangle; the faces of the solids of fire, air and water are made from them. [Single witness] For: Plato, Timaeus 53-56, tr. R. G. Bury (1929), 53-55.
 - The numbers 1, 2, 3 and 4 laid out in rows form a perfect triangle. [Repeated] For: Lucian of Samosata, Philosophies for Sale 4, tr. A. M. Harmon (1915), 4; Joel Kalvesmaki, The Theology of Arithmetic, Excursus B, Excursus B.
+
+## The number twelve
+
+The circle of the year: months, signs, tribes and hours.
+
+- Twelve is the measure of the sky: twelve signs, twelve months, and twelve years for one round of Jupiter. Note: Jupiter needs 11.86 years. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XIIII.
+- Twelve tribes, twelve prophets, twelve apostles: one twelvefold God shows himself in twelve ways. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 419.
+- Twelve jewels on the breast of the high priest stand for the twelve signs. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 419.
+- Twelve simple letters made the signs, the months and the limbs of the body. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 356-357, his version; Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. LXXIV.
+- The Sun has six gates in the east and six in the west, and goes through them in the course of the year. [Single witness] For: Book of Enoch, tr. R. H. Charles, The Book of Enoch, part III: the heavenly luminaries, ch. 72, v. 2-6.
+- Twelve torments of matter leave the soul when ten powers come. [Single witness] For: Corpus Hermeticum, Books I and XIII (Italian edition), XIII, 7-10.
+- Twelve equal balls fit around one, each touching it. [Single witness] For: Wikipedia, Sphere packing.
+
+## The number two
+
+The first division: pair, opposition, mother and strife.
+
+- Two stands for strife and boldness, because it was the first to step away from one. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 201, quoting Plutarch; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 210, quoting Westcott.
+- Two is the mother, as one is the father. Isis, Rhea and Ceres belong to it. Note: Hall gathers the Pythagorean names from late authors. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 210.
+- Two is the number of marriage and of company, and also of discord and confusion. Note: He gives both sides in one chapter. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. V.
+- Two is the line, drawn out from the point. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §49.
+- The Great Extreme produced two forms: a whole line and a broken one. [Single witness] For: Book of Changes, tr. J. Legge (1882), Yi King, the Great Appendix, section I, 70.
+- Sun and Moon in the sky, earth and water below, heart and brain in the body: the scale of two. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. V.
+- Make the two one. [Single witness] For: anonymous, Gospel of Thomas (Italian translation), saying 22.
+- Half a string sounds the octave. Two to one is the first interval of all. [Several witnesses] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §48; Nicomachus of Gerasa, Handbook of Harmonics, in Godwin, The Harmony of the Spheres (Google Books preview), VI.26-31.
 
 ## Vesica piscis
 

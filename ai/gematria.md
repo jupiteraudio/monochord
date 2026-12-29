@@ -45,6 +45,10 @@ Number > Gematria.
 
 ## Connected to
 
+- [Numbers beyond twelve](beyond-twelve.md): 22: the letters of the Hebrew alphabet, from which everything made and still to be made was formed.
+- [Ways of counting](counting-systems.md): Hebrew and Greek had no separate digits. Letters were numbers, so every word had a sum.
+- [The number eleven](eleven.md): Ten and not eleven: the Sefer Yetzirah warns against one more Sefira.
+- [The number four](four.md): The holiest name of God has four letters.
 - [Tetractys](tetractys.md): Aristotle links the Greek practice with the Pythagoreans.
 - [Alchemy](alchemy.md): A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55.
 - [The number seven](seven.md): The Hebrew letters mirror the sky: twelve simple ones for the signs, seven double ones for the planets and three mothers for fire, water and earth.
@@ -53,6 +57,13 @@ Number > Gematria.
 - [Resonance](resonance.md): God made the world with numbers, letters and sounds, and in him the three are one.
 - [Circle](circle.md): The number 318 is a sign for Christ. It is also how wide a circle is that measures 1,000 around.
 - [Orbits in step](orbits-in-step.md): The Hebrew word for year adds up to 355, the days of a long year of twelve moons.
+- [The number nine](nine.md): Both the beast, 666, and the saved, 144,000, lead to nine, the number of the human being.
+- [Numbers and their meanings](numbers.md): Add the digits of any number until one is left. So every number goes back to one of the first nine.
+- [The number one](one.md): The first of the ten Sefirot is the Spirit of the living God.
+- [The number six](six.md): The square of the Sun has six rows. Each adds up to 111, and all of it to 666.
 - [Solfeggio tones](solfeggio-tones.md): Six of the tones come from the verse numbers of Numbers 7, reduced to one digit.
+- [The number ten](ten.md): Ten Sefirot out of nothing: ten and not nine, ten and not eleven.
+- [The number three](three.md): Three letters are mothers of the rest: Aleph, Mem and Shin, for air, water and fire.
 - [Transduction](transduction.md): Give each letter its own note, and two musicians can talk through their instruments.
+- [The number twelve](twelve.md): Twelve simple letters made the signs, the months and the limbs of the body.
 - [Vortex mathematics](vortex-mathematics.md): Rodin's search began with a name: Abha, a holy name of the Bahá'í Faith, whose Arabic letters add up to nine.

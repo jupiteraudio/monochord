@@ -276,6 +276,8 @@
 - The Secret Teachings of All Ages, Manly P. Hall, 1928. Read whole. A wide tour through symbols, mysteries and secret orders. Often leans on older compilers, so check its sources. The chapters on Bacon and Shakespeare are the author's own theory.
 - The Secret Societies of All Ages and Countries, volume I, Charles William Heckethorn, 1875. Read whole. From the old mysteries to the lodges of the 19th century. Few exact references. It rests on the author's idea of one lost first knowledge, and on ideas of race from its time that scholarship has dropped. http://archive.org/details/cu31924092567050
 - Key to the Hebrew-Egyptian Mystery in the Source of Measures, J. Ralston Skinner, 1875. Read whole. Reads the Great Pyramid, Solomon's temple and Genesis as one book of measures. It rests on a value for pi that is wrong from the sixth decimal on, so its fine matches prove little. The history of the numbers is the useful part. https://archive.org/details/keytohebrewegypt00skin
+- Three Books of Occult Philosophy, book II: Celestial Magic, Heinrich Cornelius Agrippa, 1533, English of 1651. Read in part. Chapters III-XIIII on the numbers and XXII on the squares, through a reading tool. Still to read: chapter XV on the numbers above twelve, and the rest word for word. https://www.esotericarchives.com/agrippa/op2.htm
+- Numbers: Their Occult Power and Mystic Virtues, W. Wynn Westcott, 1890, third edition 1911. Still to read. One chapter for each number to thirteen, then higher ones. Hall leans on it. https://archive.org/details/numberstheiroccu1911west
 - Elements, Book I, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html
 - Elements, subject index (Books I-XIII), Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/subjindex.html
 - Elements, Book XIII, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookXIII/bookXIII.html
@@ -436,3 +438,24 @@
 - The Book of Jubilees, Book of Jubilees, tr. R. H. Charles, 2nd century BC; tr. 1902. Cited in the almanac. https://archive.sacred-texts.com/bib/jub/jub20.htm
 - Against Heresies, book I, Irenaeus of Lyon, about AD 180; tr. 1885. Cited in the almanac. https://www.newadvent.org/fathers/0103124.htm
 - A Mithriac Ritual (the Mithras Liturgy), Paris magical papyrus, tr. G. R. S. Mead, 4th century AD; tr. 1907. Cited in the almanac. https://archive.org/details/amythicritu06meaduoft
+- Tao Teh King, chapter 42, Laozi, tr. J. Legge (1891), about 4th to 3rd century BCE; tr. 1891. Cited in the almanac. https://sacred-texts.com/tao/sbe39/sbe39049.htm
+- Sepher Yetzirah, the Book of Formation, anonymous, tr. W. W. Westcott, date disputed, about 2nd to 6th century; tr. 1887. Cited in the almanac. https://en.wikisource.org/wiki/Sepher_Yetzirah/Sepher_Yetzirah
+- Voluspo, the prophecy of the seeress, Poetic Edda, tr. H. A. Bellows (1923), 10th century; tr. 1923. Cited in the almanac. https://en.wikisource.org/wiki/The_Poetic_Edda_(tr._Bellows)/Voluspo
+- The City of God, book XI, Augustine of Hippo, tr. M. Dods, early 5th century; tr. 1871. Cited in the almanac. https://logoslibrary.org/augustine/city/1130.html
+- On the Heavens I.1, tr. J. L. Stocks (1922), Aristotle, c. 350 BCE. Cited in the almanac. https://classics.mit.edu/Aristotle/heavens.1.i.html
+- The Great Plan, Book of Documents, tr. J. Legge (1879), 1st millennium BCE, date disputed; tr. 1879. Cited in the almanac. https://ctext.org/shang-shu/great-plan
+- On the E at Delphi, Plutarch, tr. ed. W. W. Goodwin (1874), about AD 100; tr. 1874. Cited in the almanac. https://cts.perseids.org/read/greekLit/tlg0007/tlg090/perseus-eng4/1-20
+- Yi King, the Great Appendix, Book of Changes, tr. J. Legge (1882), about 3rd to 2nd century BCE; tr. 1882. Cited in the almanac. https://en.wikisource.org/wiki/Sacred_Books_of_the_East/Volume_16/Introduction/Chapter_2
+- Dhamma-kakka-ppavattana Sutta, the first sermon, Pali canon, tr. T. W. Rhys Davids (1881), handed down by mouth, written later; tr. 1881. Cited in the almanac. https://www.sacred-texts.com/bud/sbe11/sbe1104.htm
+- Chinese Occultism: the five elements, Paul Carus, 1907. Cited in the almanac. https://sacred-texts.com/cfu/choc/choc06.htm
+- Page on the Lo Shu and magic squares, Mathematical Association of America, read 2026. Cited in the almanac. https://www.maa.org/node/108216
+- Babylonian numerals, J. J. O'Connor and E. F. Robertson, MacTutor, read 2026. Cited in the almanac. https://mathshistory.st-andrews.ac.uk/HistTopics/Babylonian_numerals/
+- Why a Circle Has 360 Degrees, History Today, read 2026. Cited in the almanac. https://www.historytoday.com/archive/history-matters/why-circle-has-360-degrees
+- Living Maya Time: The Calendar System, Smithsonian National Museum of the American Indian, read 2026. Cited in the almanac. https://maya.nmai.si.edu/calendar/calendar-system
+- Mayan mathematics, J. J. O'Connor and E. F. Robertson, MacTutor, read 2026. Cited in the almanac. https://mathshistory.st-andrews.ac.uk/HistTopics/Mayan_mathematics
+- On the beads of the mala, Tricycle: The Buddhist Review, read 2026. Cited in the almanac. https://tricycle.org/magazine/mala-beads-history/
+- Importance of the rosary in Hinduism, Trinidad and Tobago Guardian, read 2026. Cited in the almanac. https://www.guardian.co.tt/article/importance-of-the-rosary-in-hinduism-6.2.2354518.2d4c1e8988
+- The Kabala of Numbers, Sepharial (Walter Gorn Old), early 20th century. Cited in the almanac. https://www.scribd.com/document/558507950/The-Kabala-of-Numbers
+- The Philosophy of Numbers: Their Tone and Colors, Mrs. L. Dow Balliett, 1908. Cited in the almanac. https://archive.org/details/philosophyofnumb00ball
+- On L. Dow Balliett and the master numbers, Alicia Editions, publisher's text, 2019. Cited in the almanac. https://angusrobertson.com.au/ebooks/the-balliett-philosophy-of-number-vibration-l-dow-balliett/p/9782357283572
+- Books I and XIII (Italian edition), Corpus Hermeticum, 2nd-3rd century CE. Cited in the almanac. https://archive.sacred-texts.com/chr/herm/index.htm

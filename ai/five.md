@@ -1,0 +1,62 @@
+# The number five
+
+Marriage of two and three: the hand, the senses, the living being.
+
+Also called: 5, pentad, quinary. Numbers: 5.
+
+## The word
+
+Etymology still to be read.
+
+## 5 in each system
+
+- Pythagorean: Balance, nature, health (Manly P. Hall, The Secret Teachings of All Ages, pdf p. 209-214)
+- Agrippa: Wedlock and justice (Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IV-XIIII)
+- Squares of the planets: Mars, sum 65 (Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XXII)
+- Sefer Yetzirah: Height (Manly P. Hall, The Secret Teachings of All Ages, pdf p. 350-353, his version)
+- The Great Plan: The royal standard, in the middle (Book of Documents, tr. J. Legge (1879), The Great Plan, the nine divisions)
+- Vortex mathematics: In the circuit of six (Rodin Aerodynamics, Vortex Based Mathematics, the number map)
+
+## By arithmetic alone
+
+- Prime: only one and itself divide it.
+- Its smaller parts add up to 1, less than itself. The old word is deficient.
+- The numbers from 1 to 5 add up to 15.
+- A circle in 5 equal parts: 72 degrees each.
+- Written: Hebrew letters ה; Greek letters εʹ; Roman V; In twos 101; In twelves 5; In twenties 5; In sixties 5.
+- One part in 5 of a string sounds a major third above the open string, 2 octaves higher, and 14 cents flat of the piano.
+
+## What the sources say
+
+- Five is marriage, because it joins the first even number with the first odd one. [Several witnesses] For: Plutarch, tr. ed. W. W. Goodwin (1874), On the E at Delphi, ch. 8; Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. VIII; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212.
+- Five is the number of living beings, because they differ from dead things by their five senses. Note: Plutarch says it too: at four a body is solid, and with the fifth step comes a soul. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §62.
+- Five times five ends in five. So it is an image of nature, which turns back into its own seed. Note: 25, 125, 625. One and six do the same. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212.
+- Five holds the middle of ten and shares it in two equal halves. So it was called justice. [Several witnesses] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. VIII; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212.
+- Five powers make up the world: water, fire, wood, metal and earth. Note: Greek schools counted four, or added a fifth, the ether. [Single witness] For: Book of Documents, tr. J. Legge (1879), The Great Plan, the first division.
+- Wood overcomes earth, earth water, water fire, fire metal, and metal wood. Note: Draw the five on a circle in the order in which each feeds the next, and this order makes a five-pointed star. [Single witness] For: Paul Carus, Chinese Occultism: the five elements.
+- The five-pointed star was the sign of health for the Pythagoreans. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212 and 303; Lucian of Samosata, A Slip of the Tongue in Greeting, tr. Fowler & Fowler (1905), 5.
+- Two arms, two legs and a head: five is the sign of the human being. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 221.
+
+## History
+
+- about AD 100: Plutarch asks why a letter E, the sign for five, hangs in the temple at Delphi. (Plutarch, tr. ed. W. W. Goodwin (1874), On the E at Delphi)
+
+## Its place
+
+Number > Numbers and their meanings > The number five.
+
+## Connected to
+
+- [Numbers beyond twelve](beyond-twelve.md): 72: the sacred names of God, one for every five degrees of the sky.
+- [Ways of counting](counting-systems.md): The Maya counted in twenties, on fingers and toes. Five has a sign of its own.
+- [The number two](two.md): Five is marriage, because it joins the first even number with the first odd one.
+- [The number three](three.md): Five is marriage, because it joins the first even number with the first odd one.
+- [The number four](four.md): Five is the number of living beings, because they differ from dead things by their five senses.
+- [Leaf spirals](leaf-spirals.md): Five times five ends in five. So it is an image of nature, which turns back into its own seed.
+- [The number ten](ten.md): Five holds the middle of ten and shares it in two equal halves. So it was called justice.
+- [Pentagram](pentagram.md): Wood overcomes earth, earth water, water fire, fire metal, and metal wood.
+- [As above, so below](macrocosm-and-microcosm.md): Two arms, two legs and a head: five is the sign of the human being.
+- [The number nine](nine.md): One to nine in a square give fifteen in every row, column and diagonal. A turtle brought the figure out of the river Luo.
+- [Numbers and their meanings](numbers.md): Heaven gave a wise king a plan of rule in nine numbered parts.
+- [Squares of the planets](planetary-squares.md): The square of three rows is the oldest. In China it is the Lo Shu, with five in the middle.
+- [The number six](six.md): Six joins male and female, because it is two times three.

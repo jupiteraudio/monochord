@@ -41,6 +41,7 @@ Form > Circle. Holds: Vesica piscis.
 
 ## Connected to
 
+- [Numbers beyond twelve](beyond-twelve.md): 360: the degrees of the circle come from Babylonian astronomy.
 - [Equilateral triangle](triangle.md): Two circles, each centred on the end of the other's radius, give the equilateral triangle.
 - [Vesica piscis](vesica-piscis.md): Two circles, each centred on the end of the other's radius, give the equilateral triangle.
 - [Nikola Tesla](tesla.md): Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this.
@@ -52,6 +53,7 @@ Form > Circle. Holds: Vesica piscis.
 - [Gematria](gematria.md): The number 318 is a sign for Christ. It is also how wide a circle is that measures 1,000 around.
 - [Leaf spirals](leaf-spirals.md): New leaves often stand about 137.5 degrees from the last one: the circle cut in the golden ratio.
 - [Music of the spheres](music-of-the-spheres.md): On each of eight circles a Siren sings one note, and the eight make one harmony.
+- [The number one](one.md): One is the point, from which line, surface and body follow.
 - [Quadrivium](quadrivium.md): Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion.
 - [The resonant room](resonant-room.md): People call rounded rooms beautiful more often than straight-lined ones.
 - [Sphere](sphere.md): A cone, a ball and a cylinder of the same width and height fill space as 1 to 2 to 3.

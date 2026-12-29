@@ -34,3 +34,4 @@ Form > Circle > Vesica piscis > Flower of life.
 - [Cymatics](cymatics.md): Each sound has one figure of its own, a sign of a hidden order.
 - [Circle](circle.md): The pattern is built from circles whose radius equals the distance between their centres.
 - [Vesica piscis](vesica-piscis.md): The pattern is built from circles whose radius equals the distance between their centres.
+- [The number six](six.md): Small balls lie closest in sixes, six around one. Snow and honeycomb follow.

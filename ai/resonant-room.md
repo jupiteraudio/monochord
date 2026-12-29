@@ -40,6 +40,7 @@ Sound > Resonance > The resonant room.
 - [Cube](cube.md): The holiest room in the tent of Moses was a cube, ten cubits each way.
 - [Gematria](gematria.md): The measures of a building can be read like the letters of a word. They tell what it was made for.
 - [As above, so below](macrocosm-and-microcosm.md): The tent of Moses is a small universe: two parts for land and sea, one for heaven, seven lamps for the planets and twelve loaves for the months.
+- [Squares of the planets](planetary-squares.md): The halls of ancient Chinese temples followed its nine fields.
 - [Resonance](resonance.md): Chanted names, songs and instruments were a way of healing: sound was to undo the discord of the body.
 - [Sounding cosmos](sounding-cosmos.md): Ancient stone chambers were tuned near 110 Hz, to carry a chanting voice.
 - [Transduction](transduction.md): Near 110 Hz, brain activity at the front of the head shifted from the left side to the right.

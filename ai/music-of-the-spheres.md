@@ -59,7 +59,10 @@ Cosmos > Music of the spheres. Holds: Orbits in step, Sounding cosmos.
 
 ## Connected to
 
+- [Numbers beyond twelve](beyond-twelve.md): 72: in as many years the spring point moves one degree through the zodiac.
 - [Cosmic octave](cosmic-octave.md): A tone doubled or halved stays the same note. So a day, doubled 24 times, is heard as a G at 194.18 Hz.
+- [The number eight](eight.md): Above the seven planets lies an eighth nature. The soul lays down one fault at each sphere and enters it free, singing.
+- [The number four](four.md): Four carries all the harmonies of music: the fourth, the fifth, the octave and the double octave.
 - [Law of octaves](law-of-octaves.md): Put the elements in order of weight, and every eighth one is like the first, as in a scale.
 - [Floating bodies](levitation.md): Tibetan monks raised stones with drums, trumpets and chant.
 - [As above, so below](macrocosm-and-microcosm.md): Each of the seven planets has its organ in the body: the Sun, for one, is the heart.
@@ -69,8 +72,14 @@ Cosmos > Music of the spheres. Holds: Orbits in step, Sounding cosmos.
 - [Platonic solids](platonic-solids.md): Kepler tied the spacing of the planets to the five regular solids and their speeds to musical ratios.
 - [Resonance](resonance.md): The universe is a monochord: one string, fixed above to spirit and below to matter.
 - [Western esotericism](western-esotericism.md): Hidden groups of the Middle Ages matched each grade of their teaching to one of the spheres, and spoke in signs taken from that harmony.
+- [The number nine](nine.md): Nine Muses answer to the nine spheres.
+- [Numbers and their meanings](numbers.md): Numbers act on the soul, figures on the body, and harmony on the whole living being.
 - [Orbits in step](orbits-in-step.md): Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves.
+- [Squares of the planets](planetary-squares.md): Each planet has its square: Saturn three rows, Jupiter four, Mars five, the Sun six, Venus seven, Mercury eight, the Moon nine.
 - [Quadrivium](quadrivium.md): Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion.
 - [Quantum](quantum.md): The colours of glowing hydrogen follow a simple rule of whole numbers.
 - [The number seven](seven.md): Seven strings of the lyre answer to seven planets.
 - [Sounding cosmos](sounding-cosmos.md): The Sun rings like a bell, in millions of tones at once.
+- [The number ten](ten.md): Ten holds every ratio of harmony within itself.
+- [The number twelve](twelve.md): Twelve is the measure of the sky: twelve signs, twelve months, and twelve years for one round of Jupiter.
+- [The number two](two.md): Half a string sounds the octave. Two to one is the first interval of all.

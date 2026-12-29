@@ -44,6 +44,7 @@ Cosmos > As above, so below.
 - [Circle](circle.md): The stone temples of the Druids are round because the circle stands for the universe.
 - [Cosmic octave](cosmic-octave.md): The year, doubled 32 times, is a C sharp at 136.10 Hz.
 - [Cube](cube.md): The holiest room in the tent of Moses was a cube, ten cubits each way.
+- [The number five](five.md): Two arms, two legs and a head: five is the sign of the human being.
 - [Gematria](gematria.md): The measures of a building can be read like the letters of a word. They tell what it was made for.
 - [Golden ratio](golden-ratio.md): The ideal human face and body are built on the golden ratio.
 - [Gospel of Thomas](gospel-of-thomas.md): The Kingdom is within you and outside you.
@@ -57,5 +58,11 @@ Cosmos > As above, so below.
 - [Western esotericism](western-esotericism.md): The stars give signs, but they are not the first cause of what happens.
 - [Resonance](resonance.md): The world is one long string from the First Cause to the lowest thing. Touch one end and the whole of it trembles, like strings in a well tuned lute.
 - [The resonant room](resonant-room.md): The tent of Moses is a small universe: two parts for land and sea, one for heaven, seven lamps for the planets and twelve loaves for the months.
+- [The number nine](nine.md): Nine is the number of the human being, after the nine months in the womb.
+- [Numbers and their meanings](numbers.md): Numbers have powers of their own, hidden in things and at work in nature.
+- [The number one](one.md): In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements.
+- [The number six](six.md): Six is the scale of the world. In six days it was finished, and on the sixth the human being was made.
 - [Nikola Tesla](tesla.md): Atoms and molecules spin and move in orbits, much as the heavenly bodies do. He said this in 1891, 22 years before Bohr's model.
 - [Transduction](transduction.md): Iron rings hang from a magnet in a chain, and each holds more weakly than the one before. So every copy is fainter than its model.
+- [The number twelve](twelve.md): Twelve simple letters made the signs, the months and the limbs of the body.
+- [The number two](two.md): Sun and Moon in the sky, earth and water below, heart and brain in the body: the scale of two.

@@ -1,0 +1,63 @@
+# The number four
+
+The first solid: elements, seasons, corners of the world.
+
+Also called: 4, tetrad, quaternary. Numbers: 4.
+
+## The word
+
+Etymology still to be read.
+
+## 4 in each system
+
+- Pythagorean: Root of all things, the solid (Manly P. Hall, The Secret Teachings of All Ages, pdf p. 209-214)
+- Agrippa: Firm ground, the name of God (Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IV-XIIII)
+- Squares of the planets: Jupiter, sum 34 (Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XXII)
+- Modern numerology: The Sun, second number (Sepharial (Walter Gorn Old), The Kabala of Numbers, table of planets and colours)
+- Sefer Yetzirah: Fire (Manly P. Hall, The Secret Teachings of All Ages, pdf p. 350-353, his version)
+- The Great Plan: Five dividers of time (Book of Documents, tr. J. Legge (1879), The Great Plan, the nine divisions)
+- Book of Changes: Four symbols (Book of Changes, tr. J. Legge (1882), Yi King, the Great Appendix, section I, 70)
+- Vortex mathematics: In the circuit of six (Rodin Aerodynamics, Vortex Based Mathematics, the number map)
+
+## By arithmetic alone
+
+- It can be divided by 1, 2, 4.
+- Its smaller parts add up to 3, less than itself. The old word is deficient.
+- A square: 2 times 2.
+- The numbers from 1 to 4 add up to 10.
+- A circle in 4 equal parts: 90 degrees each.
+- Written: Hebrew letters ד; Greek letters δʹ; Roman IV; In twos 100; In twelves 4; In twenties 4; In sixties 4.
+- One part in 4 of a string sounds the same note as the open string, 2 octaves higher.
+
+## What the sources say
+
+- Four holds ten inside it, because one, two, three and four add up to ten. [Several witnesses] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §47; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 211.
+- Four elements and four seasons make the world and its year. [Several witnesses] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §52; Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. VII.
+- Four is the first solid body: three points on the ground and one above. [Several witnesses] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §49-50; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 211; Plutarch, tr. ed. W. W. Goodwin (1874), On the E at Delphi, ch. 13.
+- Four carries all the harmonies of music: the fourth, the fifth, the octave and the double octave. Note: As ratios: 4:3, 3:2, 2:1 and 4:1. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §48.
+- Four is the measure of justice and equality, the first square, and the only number that two and two give by adding and by multiplying. Note: 2 + 2 = 4 and 2 x 2 = 4. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §51.
+- The holiest name of God has four letters. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. VII.
+- The teaching of the Buddha rests on four noble truths. [Single witness] For: Pali canon, tr. T. W. Rhys Davids (1881), Dhamma-kakka-ppavattana Sutta, the first sermon.
+- Two forms produced four symbols: the whole and the broken line, each set over both. [Single witness] For: Book of Changes, tr. J. Legge (1882), Yi King, the Great Appendix, section I, 70.
+
+## History
+
+- first half of the 1st century: Philo of Alexandria praises four as the source of ten and of the elements. (Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi))
+
+## Its place
+
+Number > Numbers and their meanings > The number four.
+
+## Connected to
+
+- [The number eight](eight.md): Eight is justice, because it can be halved again and again into equal parts down to one.
+- [The number five](five.md): Five is the number of living beings, because they differ from dead things by their five senses.
+- [Tetractys](tetractys.md): Four holds ten inside it, because one, two, three and four add up to ten.
+- [The number ten](ten.md): Four holds ten inside it, because one, two, three and four add up to ten.
+- [Platonic solids](platonic-solids.md): Four elements and four seasons make the world and its year.
+- [Square](square.md): Four elements and four seasons make the world and its year.
+- [Music of the spheres](music-of-the-spheres.md): Four carries all the harmonies of music: the fourth, the fifth, the octave and the double octave.
+- [Gematria](gematria.md): The holiest name of God has four letters.
+- [The number two](two.md): Two forms produced four symbols: the whole and the broken line, each set over both.
+- [The number seven](seven.md): Seven joins soul and body, because it is three and four together.
+- [The number three](three.md): Three is a holy number: three persons in God, three virtues, rites said three times.
