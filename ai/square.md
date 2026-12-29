@@ -25,6 +25,7 @@ The source gives the chain without meanings. The word pushed out Old English fē
 
 ## Connected to
 
+- [Circle](circle.md): Take the height of the Great Pyramid as a radius: the circle has the same length as the four sides of the base.
 - [Cube](cube.md): Earth is made of cubes, because it is the least mobile element and has the most stable bases.
 - [Cymatics](cymatics.md): The shape of the plate decides which figures can appear. The tone only picks one of them.
 - [The number seven](seven.md): Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729.
