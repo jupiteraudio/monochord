@@ -169,6 +169,18 @@
       "links": [],
       "against": [],
       "note": "Hall takes this from Godfrey Higgins. The sum for Mithras depends on the spelling chosen."
+    },
+    {
+      "text": "The table that gives English letters the values 1 to 9 is modern. Nothing old supports the claim that it comes from Pythagoras.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 204"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "note": "Pythagoras counted in tens, Hall argues, and this table counts in nines."
     }
   ]
 }

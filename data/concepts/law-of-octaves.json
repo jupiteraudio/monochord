@@ -82,6 +82,20 @@
         }
       ],
       "note": "The idea of a returning pattern was right. The fixed step of seven was not: the rows grow longer."
+    },
+    {
+      "text": "The repeating pattern of the chemical elements confirms the harmonic order that Pythagoras taught.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 242"
+        }
+      ],
+      "links": [
+        "music-of-the-spheres"
+      ],
+      "against": [],
+      "note": "Hall writes this in 1928, of Newlands and his law of octaves."
     }
   ]
 }

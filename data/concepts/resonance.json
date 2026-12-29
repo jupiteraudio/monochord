@@ -168,6 +168,32 @@
       ],
       "against": [],
       "note": "A conviction he drew from his own tests, not a measured limit. Loud sound can harm hearing, even where it is hard to hear."
+    },
+    {
+      "text": "At Dodona brass vases stood in a row. Strike one, and the sound passed on to all the others.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 183"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "note": "Hall gives this as what some writers say. Others describe a single vase, struck by small metal balls when the wind blew."
+    },
+    {
+      "text": "Touch one string and its neighbours answer without being touched. In the same way, a rite was thought to bring the mind into accord with the god.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 162"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "note": "Kircher on the Table of Isis, quoted by Hall."
     }
   ]
 }

@@ -74,6 +74,18 @@
         "golden-ratio"
       ],
       "against": []
+    },
+    {
+      "text": "A dying Pythagorean drew a sign on an inn door, and a year later a stranger of the same school saw it and paid his debt.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 191"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "note": "Hall quotes Edouard Schuré, who says that the sign was no doubt the pentagram."
     }
   ]
 }

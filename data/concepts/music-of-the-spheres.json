@@ -338,6 +338,10 @@
         {
           "id": "wiki-hammers",
           "at": "calls the hammer story demonstrably false"
+        },
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 241: hammers do not give these tones"
         }
       ]
     },
@@ -412,6 +416,45 @@
           "at": "credits the true rule for weights on strings to Vincenzo Galilei, not Pythagoras"
         }
       ]
+    },
+    {
+      "text": "The universe is a monochord: one string, fixed above to spirit and below to matter.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 245"
+        }
+      ],
+      "links": [
+        "resonance",
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "note": "Hall gives it as the view of Pythagoras. The drawings he shows are by Robert Fludd."
+    },
+    {
+      "text": "From the Earth to the highest heaven is two octaves, with the Sun in the middle.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 246"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "note": "Robert Fludd's world string, as Hall describes it. Another tradition in this list counts one octave from the Earth to the stars."
+    },
+    {
+      "text": "Hammers on metal do not give the tones of the old story. Pythagoras more likely worked with a single string and movable frets.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 241"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "note": "This weighs against the tale of the smithy and the weights."
     }
   ]
 }

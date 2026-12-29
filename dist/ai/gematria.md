@@ -22,6 +22,7 @@ The path is debated: the same page also gives Greek grammatia and 'gamma tria', 
 - A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 3, p. 41.
 - The Hebrew letters mirror the sky: twelve simple ones for the signs, seven double ones for the planets and three mothers for fire, water and earth. Note: Agrippa carries the scheme over to Greek and Latin: vowels for the planets, most consonants for the signs. He counts air as the glue between the elements. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. LXXIV.
 - The letters of Abraxas add up to 365, the days of the year, and so do those of Mithras. Note: Hall takes this from Godfrey Higgins. The sum for Mithras depends on the spelling chosen. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 58.
+- The table that gives English letters the values 1 to 9 is modern. Nothing old supports the claim that it comes from Pythagoras. Note: Pythagoras counted in tens, Hall argues, and this table counts in nines. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 204.
 
 ## History
 

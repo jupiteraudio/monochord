@@ -18,6 +18,7 @@ Where the k comes from is unexplained, says the source. Source: Wiktionary, τε
 - The Pythagoreans swore their oath by it. [Several witnesses] For: Lucian of Samosata, Philosophies for Sale 4, tr. A. M. Harmon (1915), 4; Joel Kalvesmaki, The Theology of Arithmetic, Excursus B, Excursus B, on the Golden Poem.
 - The numbers 6, 8, 9 and 12, the main musical intervals, are also called tetractys. [Several witnesses] For: Wiktionary, τετρακτύς, sense 2; Joscelyn Godwin, The Harmony of the Spheres, editor's introductions (Google Books preview), introduction to Nicomachus; Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §107, without the word tetractys.
 - One is the point, two the line, three the surface, four the solid. Four nuts show it: three on the floor and one on top. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §49–50.
+- There is a second tetractys, 36: the first four odd numbers plus the first four even ones. It was called the world. Note: Hall quotes Plutarch. 1+3+5+7 is 16, 2+4+6+8 is 20, and together they make 36. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 201 and 211.
 
 ## History
 
