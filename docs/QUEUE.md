@@ -21,7 +21,7 @@ What is still to do, in order inside each part. Move an item to the changelog of
 
 ## Design
 
-- A new page design built on the proportions in the books. After part 1 of the reading.
+- Done, first version: a start page with the string, three doors (Learn, Listen, Make), letters in 3:4:6:8:12, spaces from 12, one ratio family. Next: let Tommy judge it on his phone and computer, then refine.
 - Rule from Vitruvius, by way of Ghyka: every part in proportion to every other part and to the whole.
 - Rule from Alberti and Hambidge, by way of Ghyka: do not mix root 2, root 3 and the golden ratio in one flat design. The square goes with all of them.
 - One theme for the page frame. The three families of Critchlow (root 3, root 2, golden) could mark three kinds of content instead.
