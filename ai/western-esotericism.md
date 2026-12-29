@@ -40,6 +40,7 @@ Teachings > Western esotericism. Holds: Alchemy, Gospel of Thomas.
 ## Connected to
 
 - [The number eight](eight.md): Orpheus swore by eight gods.
+- [The number forty-two](forty-two.md): Before forty-two judges the dead in Egypt declare that they are innocent, one fault before each judge.
 - [As above, so below](macrocosm-and-microcosm.md): The stars give signs, but they are not the first cause of what happens.
 - [Music of the spheres](music-of-the-spheres.md): Hidden groups of the Middle Ages matched each grade of their teaching to one of the spheres, and spoke in signs taken from that harmony.
 - [The number one](one.md): Its Pythagorean names include mind, Apollo, the seed, the axis and the tower of Jupiter.

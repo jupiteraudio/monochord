@@ -45,3 +45,4 @@ Number > Numbers and their meanings > Numbers beyond twelve.
 - [The number nine](nine.md): 108: twelve parts of the sky times nine planets. So the number stands for the universe.
 - [Circle](circle.md): 360: the degrees of the circle come from Babylonian astronomy.
 - [The number eleven](eleven.md): Eleven and twenty-two are master numbers and are not added up to one digit.
+- [The number forty-two](forty-two.md): Forty-two books of Hermes held all the wisdom of the Egyptian priests: thirty-six of philosophy and six of medicine.

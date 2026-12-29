@@ -50,6 +50,7 @@ Form > Circle. Holds: Vesica piscis.
 - [As above, so below](macrocosm-and-microcosm.md): The stone temples of the Druids are round because the circle stands for the universe.
 - [Cymatics](cymatics.md): The shape of the plate decides which figures can appear. The tone only picks one of them.
 - [Flower of life](flower-of-life.md): The pattern is built from circles whose radius equals the distance between their centres.
+- [The number forty-two](forty-two.md): The rainbow stands forty-two degrees away from the point opposite the Sun.
 - [Gematria](gematria.md): The number 318 is a sign for Christ. It is also how wide a circle is that measures 1,000 around.
 - [Leaf spirals](leaf-spirals.md): New leaves often stand about 137.5 degrees from the last one: the circle cut in the golden ratio.
 - [Music of the spheres](music-of-the-spheres.md): On each of eight circles a Siren sings one note, and the eight make one harmony.

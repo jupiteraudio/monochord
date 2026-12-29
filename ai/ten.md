@@ -16,6 +16,8 @@ Etymology still to be read.
 
 ## By arithmetic alone
 
+- Divisors: 1, 2, 5, 10. As pairs: 1 x 10, 2 x 5. Primes: 2 x 5.
+- Multiples: 10, 20, 30, 40, 50, 60, 70, 80, 90, 100, 110, 120.
 - It can be divided by 1, 2, 5, 10.
 - Its smaller parts add up to 8, less than itself. The old word is deficient.
 - A triangle of pebbles: 1 to 4 add up to 10.
@@ -48,6 +50,7 @@ Number > Numbers and their meanings > The number ten.
 - [Ways of counting](counting-systems.md): The Babylonians counted in sixties. They had only two signs, one for a unit and one for ten.
 - [The number eleven](eleven.md): Eleven oversteps ten, the number of the commandments, and does not reach twelve, the number of grace. So it stands for sin and penance.
 - [The number five](five.md): Five holds the middle of ten and shares it in two equal halves. So it was called justice.
+- [The number forty-two](forty-two.md): Ten can be split into whole numbers in exactly forty-two ways.
 - [The number four](four.md): Four holds ten inside it, because one, two, three and four add up to ten.
 - [The number nine](nine.md): Nine is the horizon, because nothing lies beyond it but ten.
 - [The number one](one.md): The first of the ten Sefirot is the Spirit of the living God.

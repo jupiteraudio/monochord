@@ -20,9 +20,12 @@ Etymology still to be read.
 
 ## By arithmetic alone
 
+- Divisors: 1, 2, 3, 6. As pairs: 1 x 6, 2 x 3. Primes: 2 x 3.
+- Multiples: 6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72.
 - It can be divided by 1, 2, 3, 6.
 - Perfect: its smaller parts add up to it again, 3 + 2 + 1 = 6.
 - A triangle of pebbles: 1 to 3 add up to 6.
+- An oblong of pebbles, one longer than wide: 2 times 3. The even numbers from 2 to 4 add up to it.
 - The numbers from 1 to 6 add up to 21.
 - A circle in 6 equal parts: 60 degrees each.
 - Written: Hebrew letters ו; Greek letters ϛʹ; Roman VI; In twos 110; In twelves 6; In twenties 6; In sixties 6.
@@ -49,6 +52,7 @@ Number > Numbers and their meanings > The number six.
 
 ## Connected to
 
+- [The number forty-two](forty-two.md): Forty-two books of Hermes held all the wisdom of the Egyptian priests: thirty-six of philosophy and six of medicine.
 - [Numbers and their meanings](numbers.md): Number is like measure in all God made. For that reason the science of numbers should not be despised.
 - [The number seven](seven.md): Six is perfect, because its parts one, two and three add up to six again.
 - [The number two](two.md): Six joins male and female, because it is two times three.

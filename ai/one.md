@@ -20,6 +20,8 @@ Etymology still to be read.
 
 ## By arithmetic alone
 
+- Divisors: 1. As pairs: 1 x 1.
+- Multiples: 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12.
 - It divides every number, and only itself divides it.
 - The numbers from 1 to 1 add up to 1.
 - Written: Hebrew letters א; Greek letters αʹ; Roman I; In twos 1; In twelves 1; In twenties 1; In sixties 1.

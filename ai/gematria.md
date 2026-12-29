@@ -48,6 +48,7 @@ Number > Gematria.
 - [Numbers beyond twelve](beyond-twelve.md): 22: the letters of the Hebrew alphabet, from which everything made and still to be made was formed.
 - [Ways of counting](counting-systems.md): Hebrew and Greek had no separate digits. Letters were numbers, so every word had a sum.
 - [The number eleven](eleven.md): Ten and not eleven: the Sefer Yetzirah warns against one more Sefira.
+- [The number forty-two](forty-two.md): God has a name of forty-two letters. With it the world was made.
 - [The number four](four.md): The holiest name of God has four letters.
 - [Tetractys](tetractys.md): Aristotle links the Greek practice with the Pythagoreans.
 - [Alchemy](alchemy.md): A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55.

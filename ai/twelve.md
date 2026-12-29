@@ -15,8 +15,11 @@ Etymology still to be read.
 
 ## By arithmetic alone
 
+- Divisors: 1, 2, 3, 4, 6, 12. As pairs: 1 x 12, 2 x 6, 3 x 4. Primes: 2 x 2 x 3.
+- Multiples: 12, 24, 36, 48, 60, 72, 84, 96, 108, 120, 132, 144.
 - It can be divided by 1, 2, 3, 4, 6, 12.
 - Its smaller parts add up to 16, more than itself. The old word is abundant.
+- An oblong of pebbles, one longer than wide: 3 times 4. The even numbers from 2 to 6 add up to it.
 - The numbers from 1 to 12 add up to 78.
 - A circle in 12 equal parts: 30 degrees each.
 - Written: Hebrew letters יב; Greek letters ιβʹ; Roman XII; In twos 1100; In twelves 1 : 0; In twenties 12; In sixties 12.

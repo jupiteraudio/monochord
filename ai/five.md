@@ -19,6 +19,8 @@ Etymology still to be read.
 
 ## By arithmetic alone
 
+- Divisors: 1, 5. As pairs: 1 x 5.
+- Multiples: 5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 55, 60.
 - Prime: only one and itself divide it.
 - Its smaller parts add up to 1, less than itself. The old word is deficient.
 - The numbers from 1 to 5 add up to 15.
