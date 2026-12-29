@@ -1,5 +1,7 @@
 # Use the almanac from an AI
 
+Online, with nothing to install: [llms.txt](https://jupiteraudio.github.io/monochord/llms.txt) says how to answer and lists the concepts. [almanac.json](https://jupiteraudio.github.io/monochord/almanac.json) holds all the data.
+
 The almanac holds knowledge in a form that a program can read: claims, sources for and against, a status for each, tones, dates and readings. An AI can ask it and answer with sources instead of from memory.
 
 ## An AI on your own computer (MCP)
