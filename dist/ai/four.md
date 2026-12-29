@@ -54,6 +54,7 @@ Number > Numbers and their meanings > The number four.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): An alchemist dreams of an altar shaped like a bowl of boiling water. A priest tells him that he was cut apart by the rule of harmony, burned, and became spirit.
 - [The number eight](eight.md): Eight is justice, because it can be halved again and again into equal parts down to one.
 - [The number five](five.md): Five is the number of living beings, because they differ from dead things by their five senses.
 - [Tetractys](tetractys.md): Four holds ten inside it, because one, two, three and four add up to ten.

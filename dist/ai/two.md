@@ -60,6 +60,7 @@ Number > Numbers and their meanings > The number two.
 - [Numbers and their meanings](numbers.md): Odd numbers are male and even ones female.
 - [The number one](one.md): One is both odd and even. Added to an even number it makes it odd, and added to an odd one it makes it even.
 - [The number six](six.md): Six joins male and female, because it is two times three.
+- [Sphere](sphere.md): The first human beings were round, with four arms, four legs and two faces. They were cut in half, and each half still looks for the other.
 - [The number three](three.md): Two is the mother, as one is the father. Isis, Rhea and Ceres belong to it.
 - [Tetractys](tetractys.md): Two is the line, drawn out from the point.
 - [As above, so below](macrocosm-and-microcosm.md): Sun and Moon in the sky, earth and water below, heart and brain in the body: the scale of two.

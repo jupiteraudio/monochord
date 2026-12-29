@@ -3057,5 +3057,27 @@
     "kind": "reference",
     "rights": "CC BY-SA 4.0",
     "url": "https://en.wikipedia.org/wiki/Borobudur"
+  },
+  {
+    "id": "wiki-zosimos",
+    "author": "Wikipedia",
+    "title": "Zosimos of Panopolis",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "CC BY-SA 4.0",
+    "url": "https://en.wikipedia.org/wiki/Zosimos_of_Panopolis",
+    "witness": "zosimos"
+  },
+  {
+    "id": "plato-symposium",
+    "author": "Plato, tr. B. Jowett",
+    "title": "Symposium",
+    "year": -380,
+    "when": "about 380 BCE; tr. 1871",
+    "kind": "primary",
+    "rights": "Public domain",
+    "url": "https://www.ellopos.net/elpenor/greek-texts/ancient-greece/plato/plato-symposium.asp?pg=14",
+    "witness": "plato"
   }
 ]

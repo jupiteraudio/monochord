@@ -189,6 +189,21 @@
       ],
       "links": [],
       "against": []
+    },
+    {
+      "text": "An alchemist dreams of an altar shaped like a bowl of boiling water. A priest tells him that he was cut apart by the rule of harmony, burned, and became spirit.",
+      "sources": [
+        {
+          "id": "wiki-zosimos",
+          "at": "on the Visions"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm",
+        "four"
+      ],
+      "against": [],
+      "note": "Zosimos of Panopolis, about 300. On waking he takes the dream to be about the mixing of the waters in his craft. C. G. Jung read it in 1937 as a picture of inner change; other scholars read it through Egyptian temple rites."
     }
   ]
 }
