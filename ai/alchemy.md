@@ -36,6 +36,7 @@ No etymology read yet.
 - The Work can be sung. Fifty pictures each carry a verse and a fugue for three voices. Note: Michael Maier's Atalanta fugiens. The title and story come from Ovid's runner Atalanta. Modern recordings of the fugues are free to hear at the source. [Single witness. About the past] For: Tara Nummedal and Donna Bilak (eds), Furnace and Fugue: a digital edition of Michael Maier's Atalanta fugiens, overview.
 - The human mind holds the signature of all things, like a well made instrument. It only needs the master who can play it. Note: By signature Boehme means the outer form that shows what a thing is within. [Single witness. Taught or told] For: Jacob Boehme, The Signature of All Things, chapter I.
 - In the middle of the alchemist's workroom, between the place of prayer and the furnace, stands a table with musical instruments. Note: The worn words on the tablecloth begin with "Musica sancta", sacred music, and speak of driving out sadness and bad spirits. A Princeton course page reads the instruments as the harmony of numbers behind nature. [Several witnesses. About the past] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), circular plate of the oratory and laboratory; Princeton University, course HIS 291, Alchemy: Khunrath's laboratory, on the engraving.
+- Whoever makes the stone may spend one tenth of its yield on the world. The other nine belong to God, through people in need. Note: Khunrath turns the usual tithe round: other people give a tenth to good causes and keep nine. [Single witness. Taught or told] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), introduction to the third figure, corollary 2, p. 207.
 
 ## History
 
@@ -65,6 +66,7 @@ Teachings > Western esotericism > Alchemy.
 - [Music of the spheres](music-of-the-spheres.md): The Work can be sung. Fifty pictures each carry a verse and a fugue for three voices.
 - [The number three](three.md): The Work can be sung. Fifty pictures each carry a verse and a fugue for three voices.
 - [Resonance](resonance.md): The human mind holds the signature of all things, like a well made instrument. It only needs the master who can play it.
+- [The number ten](ten.md): Whoever makes the stone may spend one tenth of its yield on the world. The other nine belong to God, through people in need.
 - [Gematria](gematria.md): A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55.
 - [The number one](one.md): In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements.
 - [Platonic solids](platonic-solids.md): In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe.

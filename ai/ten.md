@@ -57,6 +57,7 @@ Number > Numbers and their meanings > The number ten.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): Whoever makes the stone may spend one tenth of its yield on the world. The other nine belong to God, through people in need.
 - [Numbers beyond twelve](beyond-twelve.md): 32: ten Sefirot and twenty-two letters are the thirty-two paths of wisdom.
 - [Ways of counting](counting-systems.md): The Babylonians counted in sixties. They had only two signs, one for a unit and one for ten.
 - [The number eleven](eleven.md): Eleven oversteps ten, the number of the commandments, and does not reach twelve, the number of grace. So it stands for sin and penance.
