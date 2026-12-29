@@ -20,8 +20,11 @@ Etymology still to be read.
 
 ## By arithmetic alone
 
+- Divisors: 1, 2. As pairs: 1 x 2.
+- Multiples: 2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24.
 - Prime: only one and itself divide it.
 - Its smaller parts add up to 1, less than itself. The old word is deficient.
+- An oblong of pebbles, one longer than wide: 1 times 2. The even numbers from 2 to 2 add up to it.
 - The numbers from 1 to 2 add up to 3.
 - Written: Hebrew letters ב; Greek letters βʹ; Roman II; In twos 10; In twelves 2; In twenties 2; In sixties 2.
 - One part in 2 of a string sounds the same note as the open string, 1 octave higher.

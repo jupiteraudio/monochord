@@ -20,6 +20,8 @@ Etymology still to be read.
 
 ## By arithmetic alone
 
+- Divisors: 1, 3, 9. As pairs: 1 x 9, 3 x 3. Primes: 3 x 3.
+- Multiples: 9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 99, 108.
 - It can be divided by 1, 3, 9.
 - Its smaller parts add up to 4, less than itself. The old word is deficient.
 - A square: 3 times 3.

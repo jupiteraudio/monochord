@@ -1,0 +1,245 @@
+{
+  "id": "forty-two",
+  "name": "The number forty-two",
+  "also": [
+    "42",
+    "forty two",
+    "quarantadue",
+    "mem bet"
+  ],
+  "numbers": [
+    42
+  ],
+  "summary": "Six times seven: judges of the dead, letters of a hidden name, stages of a journey.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": -1550,
+      "when": "from about 1550 BCE",
+      "text": "The dead declare their innocence before forty-two judges.",
+      "source": "ucl-bd125",
+      "lane": "esoteric"
+    },
+    {
+      "year": 200,
+      "when": "about AD 200",
+      "text": "Clement of Alexandria counts forty-two books of Hermes.",
+      "source": "clement-stromata",
+      "lane": "esoteric"
+    },
+    {
+      "year": 2019,
+      "when": "2019",
+      "text": "Forty-two is written as a sum of three cubes.",
+      "source": "mit-42",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Before forty-two judges the dead in Egypt declare that they are innocent, one fault before each judge.",
+      "sources": [
+        {
+          "id": "ucl-bd125",
+          "at": ""
+        }
+      ],
+      "links": [
+        "western-esotericism",
+        "numbers"
+      ],
+      "against": [],
+      "note": "The oldest written copies are from the New Kingdom, about 1550 to 1069 BCE."
+    },
+    {
+      "text": "The forty-two judges stand for the forty-two provinces of Egypt.",
+      "sources": [
+        {
+          "id": "worldhistory-42",
+          "at": ""
+        }
+      ],
+      "links": [
+        "numbers"
+      ],
+      "against": []
+    },
+    {
+      "text": "Forty-two books of Hermes held all the wisdom of the Egyptian priests: thirty-six of philosophy and six of medicine.",
+      "sources": [
+        {
+          "id": "clement-stromata",
+          "at": "ch. 4"
+        },
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 96-97, quoting Clement",
+          "witness": "clement"
+        }
+      ],
+      "links": [
+        "western-esotericism",
+        "six",
+        "beyond-twelve"
+      ],
+      "against": [],
+      "note": "36 + 6 = 42. The books are lost."
+    },
+    {
+      "text": "God has a name of forty-two letters. With it the world was made.",
+      "sources": [
+        {
+          "id": "wiki-ana-bekoach",
+          "at": ""
+        }
+      ],
+      "links": [
+        "gematria",
+        "beyond-twelve"
+      ],
+      "against": [],
+      "note": "The Talmud, Kiddushin 71a, mentions the name but does not write it down. The making of the world with it is a later, Kabbalistic teaching."
+    },
+    {
+      "text": "A prayer hides that name: seven lines of six words. The first letters of the words spell it.",
+      "sources": [
+        {
+          "id": "wiki-ana-bekoach",
+          "at": ""
+        }
+      ],
+      "links": [
+        "six",
+        "seven",
+        "gematria"
+      ],
+      "against": [],
+      "note": "7 x 6 = 42. The prayer in this form is known from the 13th century."
+    },
+    {
+      "text": "Israel went from Egypt to the promised land in forty-two stages.",
+      "sources": [
+        {
+          "id": "bible-42",
+          "at": "Numbers 33",
+          "witness": "numbers-33"
+        }
+      ],
+      "links": [
+        "numbers"
+      ],
+      "against": [],
+      "note": "Later teachers match the stages with the letters of the name, and with the steps of a life."
+    },
+    {
+      "text": "From Abraham to Christ there are three times fourteen generations.",
+      "sources": [
+        {
+          "id": "bible-42",
+          "at": "Matthew 1:17",
+          "witness": "matthew"
+        }
+      ],
+      "links": [
+        "three",
+        "seven"
+      ],
+      "against": [],
+      "note": "3 x 14 = 42. The names listed come to forty-one."
+    },
+    {
+      "text": "For forty-two months the holy city is trodden down, and as long the beast has power.",
+      "sources": [
+        {
+          "id": "bible-42",
+          "at": "Revelation 11:2-3 and 13:5",
+          "witness": "revelation"
+        }
+      ],
+      "links": [
+        "gematria",
+        "seven"
+      ],
+      "against": [],
+      "note": "42 x 30 = 1,260 days, the other measure in the same text. It is three and a half years, half of seven."
+    },
+    {
+      "text": "The rainbow stands forty-two degrees away from the point opposite the Sun.",
+      "sources": [
+        {
+          "id": "sciam-rainbow",
+          "at": ""
+        }
+      ],
+      "links": [
+        "circle",
+        "resonance"
+      ],
+      "against": [],
+      "note": "Red about 42 degrees, violet about 40. It depends on how water bends light, and on the choice of 360 degrees for a circle."
+    },
+    {
+      "text": "Forty-two was the last number under a hundred to be written as a sum of three cubes. It took until 2019 and the spare time of 400,000 computers.",
+      "sources": [
+        {
+          "id": "mit-42",
+          "at": ""
+        }
+      ],
+      "links": [
+        "cube",
+        "three"
+      ],
+      "against": [],
+      "note": "(-80538738812075974)^3 + 80435758145817515^3 + 12602123297335631^3 = 42. Checked here."
+    },
+    {
+      "text": "Ten can be split into whole numbers in exactly forty-two ways.",
+      "sources": [
+        {
+          "id": "wiki-42",
+          "at": ""
+        }
+      ],
+      "links": [
+        "ten"
+      ],
+      "against": [],
+      "note": "Counted again here. A figure with seven sides can also be cut into triangles in forty-two ways."
+    },
+    {
+      "text": "Forty-two is the answer to life, the universe and everything.",
+      "sources": [
+        {
+          "id": "baez-42",
+          "at": ""
+        },
+        {
+          "id": "mit-42",
+          "at": ""
+        }
+      ],
+      "links": [
+        "numbers"
+      ],
+      "against": [],
+      "note": "A joke by Douglas Adams, on radio in 1978. He said that he only wanted an ordinary, smallish number."
+    },
+    {
+      "text": "Before Adams there was Alice: Rule Forty-two is the oldest rule in the book, says the King.",
+      "sources": [
+        {
+          "id": "oup-42",
+          "at": ""
+        }
+      ],
+      "links": [
+        "numbers"
+      ],
+      "against": [],
+      "note": "Lewis Carroll, 1865. The post adds that the first Alice has forty-two pictures."
+    }
+  ]
+}

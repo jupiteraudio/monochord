@@ -18,11 +18,18 @@ export function facts(n) {
   out.push(n === 1 ? "It divides every number, and only itself divides it." : d.length === 2 ? "Prime: only one and itself divide it." : `It can be divided by ${d.join(", ")}.`);
   if (n > 1) out.push(sum === n ? `Perfect: its smaller parts add up to it again, ${[...parts].reverse().join(" + ")} = ${n}.` : `Its smaller parts add up to ${sum}, ${sum < n ? "less" : "more"} than itself. The old word is ${sum < n ? "deficient" : "abundant"}.`);
   if (n > 1 && Number.isInteger(t)) out.push(`A triangle of pebbles: 1 to ${t} add up to ${n}.`);
+  const o = Math.floor(r); if (n > 1 && o * (o + 1) === n) out.push(`An oblong of pebbles, one longer than wide: ${o} times ${o + 1}. The even numbers from 2 to ${2 * o} add up to it.`);
   if (n > 1 && Number.isInteger(r)) out.push(`A square: ${r} times ${r}.`);
   if (n > 1 && c ** 3 === n) out.push(`A cube: ${c} times ${c} times ${c}.`);
   out.push(`The numbers from 1 to ${n} add up to ${n * (n + 1) / 2}.`);
   if (n > 2) { const a = 360 / n; out.push(`A circle in ${n} equal parts: ${Number.isInteger(a) ? a : "about " + a.toFixed(2)} degrees each.`); }
   return out;
+}
+// What a number is made of, and what it makes: pairs of factors, prime factors, and the first multiples.
+export function family(n, count = 12) {
+  const pairs = divisors(n).filter(d => d * d <= n).map(d => [d, n / d]), primes = []; let r = n;
+  for (let p = 2; r > 1; p++) while (r % p === 0) { primes.push(p); r /= p; }
+  return { divisors: divisors(n), pairs, primes, multiples: Array.from({ length: count }, (_, i) => n * (i + 1)) };
 }
 const STEP = ["the same note as", "a semitone above", "a whole tone above", "a minor third above", "a major third above", "a fourth above", "close to a tritone above", "a fifth above", "a minor sixth above", "a major sixth above", "a minor seventh above", "a major seventh above"];
 // The n-th part of a string sounds n times as fast. Named by the nearest step of the equal scale, with the difference in cents.

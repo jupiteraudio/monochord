@@ -2,7 +2,7 @@
 import { readFileSync as rd, readdirSync, mkdirSync, writeFileSync, rmSync } from "node:fs";
 import { decode } from "./decode.mjs";
 import { GUIDE } from "./almanac-mcp.mjs";
-import { facts, writings, overtone, numberProblems } from "./numbers.mjs";
+import { facts, family, writings, overtone, numberProblems } from "./numbers.mjs";
 import { STATUS, status, edges, problems, chronicle, timeProblems, decoderProblems, frequencyProblems, library, readingProblems, familyProblems, branches } from "./engine.mjs";
 const root = new URL("..", import.meta.url).pathname, json = f => JSON.parse(rd(root + f, "utf8"));
 const sources = Object.fromEntries(json("data/sources.json").map(s => [s.id, s]));
@@ -22,7 +22,8 @@ const perSystem = c => {
   const p = Nu.pages.find(x => x.id === c.id);
   if (c.id === "numbers") return "\n\n## One to twelve, system by system\n\n" + Nu.systems.map(s => `- ${s.name} (${ref({ id: s.source, at: s.at })}): ${Object.entries(s.says).map(([n, x]) => `${n} ${x}`).join("; ")}.`).join("\n");
   if (!p?.n) return "";
-  return `\n\n## ${p.n} in each system\n\n${Nu.systems.filter(s => s.says[p.n]).map(s => `- ${s.name}: ${s.says[p.n]} (${ref({ id: s.source, at: s.at })})`).join("\n")}\n\n## By arithmetic alone\n\n${facts(p.n).map(x => "- " + x).join("\n")}\n- Written: ${writings(p.n).map(([a, b]) => `${a} ${b}`).join("; ")}.\n- One part in ${p.n} of a string sounds ${overtone(p.n).text}.`;
+  const f = family(p.n), sy = Nu.systems.filter(s => s.says[p.n]);
+  return `${sy.length ? `\n\n## ${p.n} in each system\n\n` : ""}${sy.map(s => `- ${s.name}: ${s.says[p.n]} (${ref({ id: s.source, at: s.at })})`).join("\n")}\n\n## By arithmetic alone\n\n- Divisors: ${f.divisors.join(", ")}. As pairs: ${f.pairs.map(x => x.join(" x ")).join(", ")}.${f.primes.length > 1 ? ` Primes: ${f.primes.join(" x ")}.` : ""}\n- Multiples: ${f.multiples.join(", ")}.\n${facts(p.n).map(x => "- " + x).join("\n")}\n- Written: ${writings(p.n).map(([a, b]) => `${a} ${b}`).join("; ")}.\n- One part in ${p.n} of a string sounds ${overtone(p.n).text}.`;
 };
 const md = c => `# ${c.name}\n\n${c.summary}\n\nAlso called: ${c.also.join(", ")}.${c.numbers.length ? ` Numbers: ${c.numbers.join(", ")}.` : ""}\n\n## The word\n\n${c.roots.map(r => `- ${r.form}${r.translit ? ` (${r.translit})` : ""}, ${r.lang}${r.gloss ? ": " + r.gloss : ""}${r.reconstructed ? ", reconstructed" : ""}`).join("\n")}${c.roots.length ? "\n\n" : ""}${c.roots_note}${c.roots_source ? " Source: " + ref({ id: c.roots_source }) + "." : ""}${perSystem(c)}\n\n## What the sources say\n\n${c.claims.map(say).join("\n")}${(c.common ?? []).map(r => `\n\n## ${r.name}\n\n${r.text}\n\n${r.cells.map(x => `- ${x.field}: ${x.text} (${ref({ id: x.source })})`).join("\n")}`).join("")}\n\n## History\n\n${[...c.timeline].sort((a, b) => a.year - b.year).map(t => `- ${t.when}: ${t.text} (${ref({ id: t.source })})`).join("\n")}\n\n## Its place\n\n${placeOf(c.id)}\n\n## Connected to\n\n${all.edges.filter(e => e.a === c.id || e.b === c.id).map(e => { const o = e.a === c.id ? e.b : e.a; return `- [${concepts.find(x => x.id === o).name}](${o}.md): ${e.why}`; }).join("\n")}\n`;
 rmSync(root + "dist/ai", { recursive: true, force: true }); mkdirSync(root + "dist/ai");

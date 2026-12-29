@@ -57,6 +57,7 @@ What is still to do, in order inside each part. Move an item to the changelog of
 - Read Agrippa II, chapter XV, and all of book II word for word: so far it was read through a tool that sums up. Then Westcott, *Numbers*, and Balliett, 1908.
 - Sepharial: check the table in the book, above all five and seven. Add Cheiro.
 - More systems: Chinese lucky and unlucky numbers, India, Islam and the Arabic letters, the Tarot, the Maya numbers one to thirteen.
+- Forty-two: read Kiddushin 71a itself, the Sutra of Forty-two Sections, and the forty-two peaceful deities of the Tibetan Book of the Dead.
 - Roots of the number words, in every language family.
 
 ## Data

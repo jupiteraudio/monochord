@@ -20,6 +20,8 @@ Etymology still to be read.
 
 ## By arithmetic alone
 
+- Divisors: 1, 3. As pairs: 1 x 3.
+- Multiples: 3, 6, 9, 12, 15, 18, 21, 24, 27, 30, 33, 36.
 - Prime: only one and itself divide it.
 - Its smaller parts add up to 1, less than itself. The old word is deficient.
 - A triangle of pebbles: 1 to 2 add up to 3.
@@ -51,6 +53,7 @@ Number > Numbers and their meanings > The number three.
 
 - [Numbers beyond twelve](beyond-twelve.md): 40: Moses stayed forty days on the mountain, three times over: for the law, its soul and the soul of its soul.
 - [The number five](five.md): Five is marriage, because it joins the first even number with the first odd one.
+- [The number forty-two](forty-two.md): From Abraham to Christ there are three times fourteen generations.
 - [The number nine](nine.md): The world tree carries nine worlds.
 - [Numbers and their meanings](numbers.md): Odd numbers are male and even ones female.
 - [The number one](one.md): The Way produced one, one produced two, two produced three, and three produced all things.

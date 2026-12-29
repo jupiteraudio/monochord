@@ -459,3 +459,11 @@
 - The Philosophy of Numbers: Their Tone and Colors, Mrs. L. Dow Balliett, 1908. Cited in the almanac. https://archive.org/details/philosophyofnumb00ball
 - On L. Dow Balliett and the master numbers, Alicia Editions, publisher's text, 2019. Cited in the almanac. https://angusrobertson.com.au/ebooks/the-balliett-philosophy-of-number-vibration-l-dow-balliett/p/9782357283572
 - Books I and XIII (Italian edition), Corpus Hermeticum, 2nd-3rd century CE. Cited in the almanac. https://archive.sacred-texts.com/chr/herm/index.htm
+- Book of the Dead, chapter 125B, Digital Egypt, University College London, read 2026; the text is from about 1550-1069 BCE. Cited in the almanac. https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/bd125b.html
+- The Forty-Two Judges, Joshua J. Mark, World History Encyclopedia, read 2026. Cited in the almanac. https://www.worldhistory.org/article/185/the-forty-two-judges/
+- The Stromata, book VI, Clement of Alexandria, tr. W. Wilson, about AD 200; tr. 1869. Cited in the almanac. https://www.logoslibrary.org/clement/stromata/604.html
+- Numbers, Matthew and Revelation, places with forty-two, The Bible, 1st millennium BCE to about AD 100. Cited in the almanac. https://biblehub.com/topical/f/forty-two.htm
+- The answer to life, the universe, and everything, MIT News, 2019. Cited in the almanac. https://news.mit.edu/2019/answer-life-universe-and-everything-sum-three-cubes-mathematics-0910
+- Why are rainbows curved?, Scientific American, 1999. Cited in the almanac. https://www.scientificamerican.com/article/why-are-rainbows-curved-i/
+- 42, John Baez, read 2026. Cited in the almanac. https://math.ucr.edu/home/baez/42/42_web.pdf
+- On Alice and forty-two, Oxford University Press blog, read 2026. Cited in the almanac. https://blog.oup.com/?p=754

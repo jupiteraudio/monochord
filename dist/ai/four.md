@@ -21,6 +21,8 @@ Etymology still to be read.
 
 ## By arithmetic alone
 
+- Divisors: 1, 2, 4. As pairs: 1 x 4, 2 x 2. Primes: 2 x 2.
+- Multiples: 4, 8, 12, 16, 20, 24, 28, 32, 36, 40, 44, 48.
 - It can be divided by 1, 2, 4.
 - Its smaller parts add up to 3, less than itself. The old word is deficient.
 - A square: 2 times 2.

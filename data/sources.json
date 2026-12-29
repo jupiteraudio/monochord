@@ -2803,5 +2803,115 @@
     "url": "https://archive.sacred-texts.com/chr/herm/index.htm",
     "id": "hermetica-it",
     "witness": "hermetica"
+  },
+  {
+    "author": "Digital Egypt, University College London",
+    "title": "Book of the Dead, chapter 125B",
+    "year": 2003,
+    "when": "read 2026; the text is from about 1550-1069 BCE",
+    "kind": "reference",
+    "rights": "Free to read online",
+    "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/bd125b.html",
+    "id": "ucl-bd125",
+    "witness": "book-of-the-dead"
+  },
+  {
+    "author": "Joshua J. Mark, World History Encyclopedia",
+    "title": "The Forty-Two Judges",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "Free to read online",
+    "url": "https://www.worldhistory.org/article/185/the-forty-two-judges/",
+    "id": "worldhistory-42",
+    "witness": "worldhistory-42"
+  },
+  {
+    "author": "Clement of Alexandria, tr. W. Wilson",
+    "title": "The Stromata, book VI",
+    "year": 200,
+    "when": "about AD 200; tr. 1869",
+    "kind": "primary",
+    "rights": "Public domain",
+    "url": "https://www.logoslibrary.org/clement/stromata/604.html",
+    "id": "clement-stromata",
+    "witness": "clement"
+  },
+  {
+    "author": "Wikipedia",
+    "title": "Ana BeKoach",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "CC BY-SA 4.0",
+    "url": "https://en.wikipedia.org/wiki/Ana_BeKoach",
+    "id": "wiki-ana-bekoach",
+    "witness": "wiki-ana-bekoach"
+  },
+  {
+    "author": "The Bible",
+    "title": "Numbers, Matthew and Revelation, places with forty-two",
+    "year": 100,
+    "when": "1st millennium BCE to about AD 100",
+    "kind": "primary",
+    "rights": "Public domain",
+    "url": "https://biblehub.com/topical/f/forty-two.htm",
+    "id": "bible-42",
+    "witness": "bible"
+  },
+  {
+    "author": "MIT News",
+    "title": "The answer to life, the universe, and everything",
+    "year": 2019,
+    "when": "2019",
+    "kind": "reference",
+    "rights": "Free to read online",
+    "url": "https://news.mit.edu/2019/answer-life-universe-and-everything-sum-three-cubes-mathematics-0910",
+    "id": "mit-42",
+    "witness": "mit-42"
+  },
+  {
+    "author": "Scientific American",
+    "title": "Why are rainbows curved?",
+    "year": 1999,
+    "when": "1999",
+    "kind": "reference",
+    "rights": "Free to read online",
+    "url": "https://www.scientificamerican.com/article/why-are-rainbows-curved-i/",
+    "id": "sciam-rainbow",
+    "witness": "sciam-rainbow"
+  },
+  {
+    "author": "Wikipedia",
+    "title": "42 (number)",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "CC BY-SA 4.0",
+    "url": "https://en.wikipedia.org/wiki/42_(number)",
+    "id": "wiki-42",
+    "witness": "wiki-42"
+  },
+  {
+    "author": "John Baez",
+    "title": "42",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "Free to read online",
+    "url": "https://math.ucr.edu/home/baez/42/42_web.pdf",
+    "id": "baez-42",
+    "witness": "baez-42"
+  },
+  {
+    "author": "Oxford University Press blog",
+    "title": "On Alice and forty-two",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "Free to read online",
+    "url": "https://blog.oup.com/?p=754",
+    "id": "oup-42",
+    "witness": "oup-42"
   }
 ]

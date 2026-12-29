@@ -38,12 +38,13 @@ Etymology still to be read.
 
 ## Its place
 
-Number > Numbers and their meanings. Holds: The number one, The number two, The number three, The number four, The number five, The number six, The number seven, The number eight, The number nine, The number ten, The number eleven, The number twelve, Numbers beyond twelve.
+Number > Numbers and their meanings. Holds: The number one, The number two, The number three, The number four, The number five, The number six, The number seven, The number eight, The number nine, The number ten, The number eleven, The number twelve, Numbers beyond twelve, The number forty-two.
 
 ## Connected to
 
 - [Numbers beyond twelve](beyond-twelve.md): 108: the beads of the mala, one for each delusion of the human mind.
 - [The number eleven](eleven.md): Eleven has no scale of its own.
+- [The number forty-two](forty-two.md): Before forty-two judges the dead in Egypt declare that they are innocent, one fault before each judge.
 - [The number one](one.md): Numbers have powers of their own, hidden in things and at work in nature.
 - [As above, so below](macrocosm-and-microcosm.md): Numbers have powers of their own, hidden in things and at work in nature.
 - [Quadrivium](quadrivium.md): Numbers act on the soul, figures on the body, and harmony on the whole living being.

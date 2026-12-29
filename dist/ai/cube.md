@@ -45,4 +45,5 @@ Form > Square > Cube.
 - [The number seven](seven.md): The Kaaba in Mecca is built close to a cube, though its sides are not quite equal.
 - [The number eight](eight.md): Eight is the first cube.
 - [The number eleven](eleven.md): Eleven curtains of goat hair covered the tent of Moses, a sign of penance.
+- [The number forty-two](forty-two.md): Forty-two was the last number under a hundred to be written as a sum of three cubes. It took until 2019 and the spare time of 400,000 computers.
 - [The number six](six.md): Six directions hold the world: up, down, east, west, north and south.

@@ -39,6 +39,7 @@ Sound > Resonance. Holds: Cymatics, Transduction, The resonant room.
 - [Circle](circle.md): Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this.
 - [Cymatics](cymatics.md): Sand on a sounding plate moves to the lines that stay still.
 - [Flying saucers](flying-saucers.md): A closed cavity in resonance can push itself forward.
+- [The number forty-two](forty-two.md): The rainbow stands forty-two degrees away from the point opposite the Sun.
 - [Gematria](gematria.md): God made the world with numbers, letters and sounds, and in him the three are one.
 - [Gospel of Thomas](gospel-of-thomas.md): The sign of the Father in you is movement and rest.
 - [Homeopathy](homeopathy.md): Water keeps an imprint of what was in it.

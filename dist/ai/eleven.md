@@ -14,6 +14,8 @@ Etymology still to be read.
 
 ## By arithmetic alone
 
+- Divisors: 1, 11. As pairs: 1 x 11.
+- Multiples: 11, 22, 33, 44, 55, 66, 77, 88, 99, 110, 121, 132.
 - Prime: only one and itself divide it.
 - Its smaller parts add up to 1, less than itself. The old word is deficient.
 - The numbers from 1 to 11 add up to 66.

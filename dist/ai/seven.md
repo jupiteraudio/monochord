@@ -19,6 +19,8 @@ Etymology still to be read.
 
 ## By arithmetic alone
 
+- Divisors: 1, 7. As pairs: 1 x 7.
+- Multiples: 7, 14, 21, 28, 35, 42, 49, 56, 63, 70, 77, 84.
 - Prime: only one and itself divide it.
 - Its smaller parts add up to 1, less than itself. The old word is deficient.
 - The numbers from 1 to 7 add up to 28.
@@ -64,6 +66,7 @@ Number > Numbers and their meanings > The number seven.
 - [Crystals](crystals.md): Each planet and each sign of the zodiac has its own stones, but the old lists do not agree. The emerald, for one, goes to Jupiter and also to Venus.
 - [Cube](cube.md): The Kaaba in Mecca is built close to a cube, though its sides are not quite equal.
 - [The number eight](eight.md): Above the seven planets lies an eighth nature. The soul lays down one fault at each sphere and enters it free, singing.
+- [The number forty-two](forty-two.md): A prayer hides that name: seven lines of six words. The first letters of the words spell it.
 - [Gematria](gematria.md): The Hebrew letters mirror the sky: twelve simple ones for the signs, seven double ones for the planets and three mothers for fire, water and earth.
 - [Law of octaves](law-of-octaves.md): Put the elements in order of weight, and every eighth one is like the first, as in a scale.
 - [As above, so below](macrocosm-and-microcosm.md): A human being is a small heaven that lives a short time, and carries starlike natures within.
