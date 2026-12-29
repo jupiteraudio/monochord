@@ -108,6 +108,21 @@
         "vesica-piscis"
       ],
       "against": []
+    },
+    {
+      "text": "Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this.",
+      "sources": [
+        {
+          "id": "tesla-1894",
+          "at": "ch. III, his paper of May 1888"
+        }
+      ],
+      "links": [
+        "tesla",
+        "resonance"
+      ],
+      "against": [],
+      "note": "This can be checked: the squares of a sine and a cosine always add up to one."
     }
   ]
 }

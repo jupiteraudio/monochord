@@ -134,6 +134,19 @@
         "resonance"
       ],
       "against": []
+    },
+    {
+      "text": "Iron filings on paper show the whirl of a turning magnetic field.",
+      "sources": [
+        {
+          "id": "tesla-1894",
+          "at": "ch. III, his paper of May 1888"
+        }
+      ],
+      "links": [
+        "circle"
+      ],
+      "against": []
     }
   ]
 }
