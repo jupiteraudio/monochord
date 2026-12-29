@@ -19,6 +19,7 @@ Origin unknown before Greek: no certain relatives outside it. The root stops her
 - The world was made as a sphere, equidistant every way from its centre. [Single witness] For: Plato, Timaeus, tr. B. Jowett (excerpts), the making of the world's body.
 - The regular solids can be constructed inside a sphere. [Single witness] For: Euclid, Elements, Book XIII, Prop. 13-17.
 - A ball rests on a point and a cube on a face. So the ball stands for spirit and movement, the cube for matter and weight. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 453, on the plates of Georg von Welling, 1735.
+- A cone, a ball and a cylinder of the same width and height fill space as 1 to 2 to 3. Note: This can be checked. The first three numbers also give the octave, 2 to 1, and the fifth, 3 to 2. The book does not say so. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 376, after Archimedes.
 
 ## History
 
@@ -39,3 +40,4 @@ Form > Sphere. Holds: Platonic solids, Close packing.
 - [As above, so below](macrocosm-and-microcosm.md): The human being is the third living being, made in the image of the cosmos, which is made in the image of God.
 - [Music of the spheres](music-of-the-spheres.md): The heavens really sound as they turn.
 - [Platonic solids](platonic-solids.md): There are constructions for all five: pyramid, octahedron, cube, icosahedron and dodecahedron.
+- [Circle](circle.md): A cone, a ball and a cylinder of the same width and height fill space as 1 to 2 to 3.

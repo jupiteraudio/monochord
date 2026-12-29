@@ -25,6 +25,8 @@ Etymology still to be read.
 - The tomb of Christian Rosenkreutz had seven sides, each five feet wide and eight feet high. Note: Five and eight also follow each other in the row of Fibonacci. The text itself does not say so. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 427, retelling the Fama of 1614.
 - In the rites of Mithras a ladder of seven steps leads up from the cave to the place of joy. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 73.
 - Nature works through seven properties: drawing in, pushing back, circling, fire, light, sound and body. Fire stands in the middle, and body holds the other six at rest. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 39-40.
+- Four weeks of seven days make 28. Thirteen times 28 make 364, a year of 52 whole weeks. Note: One day is left over against the year of 365 days. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 229 and 255.
+- Samson is the Sun, and his seven locks are the seven warm months. When they are cut, his strength is gone until spring. Note: The name Samson does come from the Hebrew word for sun. The rest is Skinner's reading. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 215.
 
 ## History
 

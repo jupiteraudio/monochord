@@ -28,6 +28,9 @@ The path is debated: the same page also gives Greek grammatia and 'gamma tria', 
 - Twenty-two letters, joined two by two, open 231 gates. Two stones build two houses, three build six, and seven build 5,040. Note: The sums are right. The first counts pairs, the second counts orders in a row. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 354 and 357, his version of the Sefer Yetzirah.
 - Adam is 46 in Greek letters, and the Temple was forty-six years in the building. So the first human being is an image of the Temple. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 390, after Augustine.
 - In Greek letters the name Jesus adds up to 888, and names proposed for the beast, such as Lateinos and Teitan, add up to 666. Note: The sums are right. Many other names reach 666 as well, which is why the reading stays open. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 625, after Kircher and Pryse.
+- The number 318 is a sign for Christ. It is also how wide a circle is that measures 1,000 around. Note: Both hold on their own: the first is an old Christian reading, and 1,000 divided by pi is 318.3. That the one explains the other is Skinner's idea. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 85 and 233-234.
+- The four letters over the cross, I N R I, name the elements in Hebrew: water, fire, air and earth. Note: The Gospel of John gives the plain meaning: Jesus of Nazareth, King of the Jews. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 324.
+- The Hebrew word for year adds up to 355, the days of a long year of twelve moons. Note: The sum is right. Twelve moons take a little over 354 days, and the Hebrew calendar has years of 353, 354 and 355 days. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 208.
 
 ## History
 
@@ -48,6 +51,8 @@ Number > Gematria.
 - [The resonant room](resonant-room.md): The measures of a building can be read like the letters of a word. They tell what it was made for.
 - [As above, so below](macrocosm-and-microcosm.md): The measures of a building can be read like the letters of a word. They tell what it was made for.
 - [Resonance](resonance.md): God made the world with numbers, letters and sounds, and in him the three are one.
+- [Circle](circle.md): The number 318 is a sign for Christ. It is also how wide a circle is that measures 1,000 around.
+- [Orbits in step](orbits-in-step.md): The Hebrew word for year adds up to 355, the days of a long year of twelve moons.
 - [Solfeggio tones](solfeggio-tones.md): Six of the tones come from the verse numbers of Numbers 7, reduced to one digit.
 - [Transduction](transduction.md): Give each letter its own note, and two musicians can talk through their instruments.
 - [Vortex mathematics](vortex-mathematics.md): Rodin's search began with a name: Abha, a holy name of the Bahá'í Faith, whose Arabic letters add up to nine.
