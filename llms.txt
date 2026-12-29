@@ -117,6 +117,16 @@ An ancient ratio with a surprisingly young name.
 - The Parthenon was designed with the golden ratio. [Disputed] For: Wikipedia, List of works designed with the golden ratio, reports the claim. Against: Wikipedia, List of works designed with the golden ratio, reports studies that dispute it.
 - The shell of the nautilus grows in a golden spiral. [No source found] Against: Christopher Bartlett, Nautilus Spirals and the Meta-Golden Ratio Chi, Nexus Network Journal, opening pages: an even spiral, but in another ratio; John Sharp, Spirals and the Golden Section, part 4, Nexus Network Journal, part 4: a golden spiral turns less often than the shell.
 
+## Gospel of Thomas
+
+One hundred and fourteen sayings of Jesus, found again in the sand of Egypt.
+
+- The Kingdom is within you and outside you. [Single witness] For: anonymous, Gospel of Thomas (Italian translation), saying 3.
+- Make the two one: the inside like the outside, the above like the below. Note: The words stand close to 'as above, so below'. No link between the two texts has been shown here. [Single witness] For: anonymous, Gospel of Thomas (Italian translation), saying 22.
+- Light is in all things: in split wood and under a lifted stone. [Several witnesses] For: anonymous, Gospel of Thomas (Italian translation), saying 77; Smithsonian, National Museum of Asian Art, The Earliest Scriptures: Logia Jesou (Gospel of Thomas), on the Greek leaf, which has the wood and the stone.
+- The sign of the Father in you is movement and rest. Note: Beside sand figures, where movement leaves still lines, this is a likeness and nothing more. [Single witness] For: anonymous, Gospel of Thomas (Italian translation), saying 50.
+- It was written down while Jesus was still speaking. Note: Proposed dates run from about 60 to 250. Most scholars choose the 2nd century. [Disputed] For: Usdervièse, Vangelo secondo Tommaso, perché viene tenuto all'oscuro ai fedeli?. Against: Wikipedia, Gospel of Thomas, on the date.
+
 ## Homeopathy
 
 Hahnemann's medicine: like heals like, and less is meant to act more.
@@ -151,6 +161,9 @@ The human being as a small world, the world as a great human being.
 - The wider idea is older and found in many places: Mesopotamia, Iran, China and Greece. [Single witness] For: Wikipedia, Macrocosm and microcosm.
 - Each of the seven planets has its organ in the body: the Sun, for one, is the heart. [Single witness] For: Wikipedia, Macrocosm and microcosm, on Fludd.
 - The heavens and the world below the Moon follow different rules. [Single witness] For: Wikipedia, Macrocosm and microcosm, on Aristotle.
+- A human being is a small heaven that lives a short time, and carries starlike natures within. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §82.
+- The world was first a plan in the mind of God, as a city is first a plan in its architect. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §17–20.
+- The stars give signs, but they are not the first cause of what happens. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §45–46 and 58–59.
 
 ## Music of the spheres
 
@@ -162,7 +175,7 @@ The idea that the turning heavens are tuned like an instrument.
 - The outermost sphere has the highest note and the innermost the lowest. [Disputed] For: Cicero, The Dream of Scipio, tr. W. D. Pearman (1883), 10; Theon of Smyrna, Mathematics Useful for Understanding Plato, in Godwin, The Harmony of the Spheres (Google Books preview), II.15, verses of an Alexander: Theon says of Aetolia, scholars say probably of Ephesus: Earth low, stars high; Boethius, De institutione musica, ed. and tr. Jurij Snoj (Latin and Slovene), I.27, p. 70, reporting Cicero. Against: Nicomachus of Gerasa, Handbook of Harmonics, in Godwin, The Harmony of the Spheres (Google Books preview), III.13-14: Saturn has the lowest note, the Moon the string at the other end; Johannes Kepler, Harmonies of the World, book V, tr. C. G. Wallis (1939), ch. 8: the outer planets Saturn and Jupiter are the bass, the inner planet Mercury the soprano; Boethius, De institutione musica, ed. and tr. Jurij Snoj (Latin and Slovene), I.27, p. 70: first gives the other order, Saturn on the lowest string and the Moon on the highest; John MacInnis, The Harmony of All Things: Music, Soul, and Cosmos in the Writings of John Scottus Eriugena, p. 68, on Eriugena: the stars are highest, but Saturn is the lowest and the Sun is in the middle.
 - We do not notice the sound because it has been in our ears since birth. [Single witness] For: Aristotle, On the Heavens II.9, tr. J. L. Stocks (1922), II.9, reporting a view he rejects.
 - We do not hear the sound because it is too great for our ears. [Single witness] For: Cicero, The Dream of Scipio, tr. W. D. Pearman (1883), 11.
-- The numbers of the tetractys give the main consonances: octave 2:1, fifth 3:2, fourth 4:3. [Single witness] For: James Haar, Pythagorean Harmony of the Universe, in Dictionary of the History of Ideas, vol. 4, on Pythagoras, whose own part is unknown.
+- The numbers of the tetractys give the main consonances: octave 2:1, fifth 3:2, fourth 4:3. [Several witnesses] For: James Haar, Pythagorean Harmony of the Universe, in Dictionary of the History of Ideas, vol. 4, on Pythagoras, whose own part is unknown; Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §48.
 - From the Earth to the stars is one octave. [Several witnesses] For: Pliny the Elder, Natural History, book II, in Godwin, The Harmony of the Spheres (Google Books preview), II.20: counts seven tones, and calls it playful; Theon of Smyrna, Mathematics Useful for Understanding Plato, in Godwin, The Harmony of the Spheres (Google Books preview), II.15, verses of an Alexander: Theon says of Aetolia, scholars say probably of Ephesus: counts six tones.
 - Pythagoras found the musical ratios by hanging weights of 12, 9, 8 and 6 on equal strings. [Disputed] For: Nicomachus of Gerasa, Handbook of Harmonics, in Godwin, The Harmony of the Spheres (Google Books preview), VI.26-31. Against: arXiv 2608.22572, The Birth of Number Theory from the Arithmetization of Pythagorean Music, the weight must be four times greater for an octave, not twice; credited to Vincenzo Galilei; Wikipedia, Pythagorean hammers, calls the hammer story demonstrably false.
 - Music is threefold: of the cosmos, of the human being, and of instruments. [Repeated] For: Gregor Reisch, Margarita philosophica (1503), Source Library edition, p. 198; James Haar, Pythagorean Harmony of the Universe, in Dictionary of the History of Ideas, vol. 4, on Boethius.
@@ -200,6 +213,18 @@ A small push at the right moment makes a body answer.
 - The heartbeat is the measure for breathing: six beats in, three held, six out, three empty. [Single witness] For: Yogi Ramacharaka, The Hindu-Yogi Science of Breath, ch. XIII, p. 48.
 - In a tuned cavity sound grows strong enough to hold a small object in the air. [Single witness] For: M. A. B. Andrade, N. Perez and J. C. Adamowski, Review of Progress in Acoustic Levitation.
 - Many light taps keep a bell sounding with less energy than a few heavy blows. Light should be made the same way. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVII, the London lecture of 1892, on lamps.
+
+## The number seven
+
+The number of the week, the wandering stars and the strings of the lyre.
+
+- Seven is the birthday of the world: a feast for all the Earth, not for one city. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §89.
+- Within ten, seven neither makes another number nor is made by one. So it was called motherless, and likened to the ruler of all. Note: He names the Pythagoreans and quotes Philolaus. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §99–100.
+- One to seven add up to 28, and the Moon runs its course in four times seven days. Note: He counts the days in which the Moon is seen. From new moon to new moon it takes about 29.5. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §101.
+- Human life moves in steps of seven years. Note: He gives two versions: Solon with ten steps, Hippocrates with seven ages. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §103–105.
+- Seven strings of the lyre answer to seven planets. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §126.
+- Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729. Note: This can be checked: 64 is 8 × 8 and 4 × 4 × 4. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §91–94.
+- The Latin word septem comes from the Greek for venerable. Note: A wordplay by Philo. No dictionary has been read on it for this almanac. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §127.
 
 ## Solfeggio tones
 
@@ -252,9 +277,10 @@ Inventor who looked for one rhythm behind electricity, light and matter.
 
 Ten points in four rows; the Pythagorean oath.
 
-- One, two, three and four make ten, and ten is a perfect triangle. [Repeated] For: Lucian of Samosata, Philosophies for Sale 4, tr. A. M. Harmon (1915), 4; Joel Kalvesmaki, The Theology of Arithmetic, Excursus B, Excursus B.
+- One, two, three and four make ten, and ten is a perfect triangle. [Several witnesses] For: Lucian of Samosata, Philosophies for Sale 4, tr. A. M. Harmon (1915), 4; Joel Kalvesmaki, The Theology of Arithmetic, Excursus B, Excursus B; Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §47.
 - The Pythagoreans swore their oath by it. [Several witnesses] For: Lucian of Samosata, Philosophies for Sale 4, tr. A. M. Harmon (1915), 4; Joel Kalvesmaki, The Theology of Arithmetic, Excursus B, Excursus B, on the Golden Poem.
-- The numbers 6, 8, 9 and 12, the main musical intervals, are also called tetractys. [Several witnesses] For: Wiktionary, τετρακτύς, sense 2; Joscelyn Godwin, The Harmony of the Spheres, editor's introductions (Google Books preview), introduction to Nicomachus.
+- The numbers 6, 8, 9 and 12, the main musical intervals, are also called tetractys. [Several witnesses] For: Wiktionary, τετρακτύς, sense 2; Joscelyn Godwin, The Harmony of the Spheres, editor's introductions (Google Books preview), introduction to Nicomachus; Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §107, without the word tetractys.
+- One is the point, two the line, three the surface, four the solid. Four nuts show it: three on the floor and one on top. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §49–50.
 
 ## Transduction
 
@@ -267,6 +293,7 @@ One signal passes from one body to another and stays recognisable.
 - Living cells hand on information through water by electromagnetic signals. [Disputed] For: L. Montagnier and others, Transduction of DNA information through water and electromagnetic waves. Against: Wikipedia, Water memory, on the lack of confirmed water memory.
 - A healer's thought crosses space like Marconi's waves and reaches the person tuned to it. Note: A teaching of its time, told by one author. No test of it has been read for this almanac. [Single witness] For: Yogi Ramacharaka, The Science of Psychic Healing, ch. IX, p. 88.
 - All schools of mind healing cure about equally often, whatever they believe. So one common power must be at work. Note: He gives no figures. [Single witness] For: Yogi Ramacharaka, The Science of Psychic Healing, ch. XVI, p. 159, and ch. XVIII, p. 169.
+- Iron rings hang from a magnet in a chain, and each holds more weakly than the one before. So every copy is fainter than its model. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §141.
 
 ## Equilateral triangle
 
