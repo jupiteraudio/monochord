@@ -2,6 +2,11 @@
 
 What is still to do, in order inside each part. Move an item to the changelog of the commit when it is done.
 
+## The harmoniser
+
+- The goal of the project, see `GOAL.md`. First version: sound in, purpose, sound out, and why. Wait for Tommy to choose the first kind of input.
+- For every rule in the almanac that could steer it, note: what it acts on, for what purpose, and its kind (measured, arithmetic, tradition).
+
 ## Read
 
 1. Doczi, *The Power of Limits*; Michell, *The Dimensions of Paradise*; *The Geomatrix*. They come first, because the new design rests on them.

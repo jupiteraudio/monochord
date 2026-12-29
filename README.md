@@ -4,6 +4,10 @@
 
 It has six parts. The **decoder** reads a word, a name or a number the way different traditions do. The **frequencies** follow one key, Hertz, from galaxies through the human body to light. The **monitor** plays a tone, draws its figure in sand and shows the same rhythm in other bodies. The **concepts** say where an idea comes from. The **timeline** says when. The **readings** list what to read, by period, concept, place, kind and reading state. This is a first prototype: 35 concepts, 237 claims, 213 sources. The thinking behind it is in `docs/FOUNDATION.md`.
 
+## Where it is going
+
+The goal is to harmonise any input, so that it can resonate at the frequency it needs for its purpose. The almanac is the knowledge under that. The tool itself is not built yet, and the draft is in `docs/GOAL.md`.
+
 ## Principles
 
 1. **Every claim has a source.** Work, edition and place, with a link where possible.
