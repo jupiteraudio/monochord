@@ -42,6 +42,34 @@
       "lane": "esoteric"
     },
     {
+      "year": 1564,
+      "when": "1564",
+      "text": "John Dee prints a book on one sign that is meant to hold the whole of nature.",
+      "source": "wiki-monas",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1595,
+      "when": "1595",
+      "text": "Heinrich Khunrath's Amphitheatre of Eternal Wisdom joins alchemy, Christian faith and magic in large engraved plates.",
+      "source": "wisconsin-khunrath",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1617,
+      "when": "1617",
+      "text": "Michael Maier sets alchemy to music in Atalanta fugiens.",
+      "source": "furnace-fugue",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1622,
+      "when": "1622",
+      "text": "Jacob Boehme writes The Signature of All Things.",
+      "source": "boehme-signature",
+      "lane": "esoteric"
+    },
+    {
       "year": 1689,
       "when": "1689",
       "text": "England lifts its old ban on multiplying gold. All gold so made must go to the mint in the Tower.",
@@ -218,6 +246,36 @@
       ],
       "against": [],
       "note": "In the story a pupil finds this one sentence in a temple column that split open, and takes it as his master's whole teaching. The text is from the 1st century and only borrows the name of Democritus."
+    },
+    {
+      "text": "The Work can be sung. Fifty pictures each carry a verse and a fugue for three voices.",
+      "sources": [
+        {
+          "id": "furnace-fugue",
+          "at": "overview"
+        }
+      ],
+      "links": [
+        "music-of-the-spheres",
+        "three"
+      ],
+      "against": [],
+      "note": "Michael Maier's Atalanta fugiens. The title and story come from Ovid's runner Atalanta. Modern recordings of the fugues are free to hear at the source."
+    },
+    {
+      "text": "The human mind holds the signature of all things, like a well made instrument. It only needs the master who can play it.",
+      "sources": [
+        {
+          "id": "boehme-signature",
+          "at": "chapter I"
+        }
+      ],
+      "links": [
+        "resonance",
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "note": "By signature Boehme means the outer form that shows what a thing is within."
     }
   ]
 }

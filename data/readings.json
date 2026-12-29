@@ -24,7 +24,7 @@
         "alchemy",
         "music-of-the-spheres"
       ],
-      "url": "",
+      "url": "https://open.upress.virginia.edu/projects/furnace-and-fugue",
       "read": "no",
       "note": ""
     },
@@ -136,7 +136,7 @@
       "concepts": [
         "alchemy"
       ],
-      "url": "",
+      "url": "https://archive.org/details/collectiondesanc01bert",
       "read": "no",
       "note": ""
     },
@@ -514,11 +514,12 @@
         "Europe"
       ],
       "concepts": [
-        "western-esotericism"
+        "western-esotericism",
+        "alchemy"
       ],
       "url": "",
-      "read": "no",
-      "note": ""
+      "read": "part",
+      "note": "Calls esotericism the knowledge that the modern university threw out, and studies it without judging if it is true. Sets a Platonic model, a fixed harmony from above, beside an alchemical one, a process that rises from matter."
     },
     {
       "title": "Historia critica philosophiae",

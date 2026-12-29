@@ -60,6 +60,7 @@ Cosmos > Music of the spheres. Holds: Orbits in step, Sounding cosmos.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): The Work can be sung. Fifty pictures each carry a verse and a fugue for three voices.
 - [Numbers beyond twelve](beyond-twelve.md): 72: in as many years the spring point moves one degree through the zodiac.
 - [Cosmic octave](cosmic-octave.md): A tone doubled or halved stays the same note. So a day, doubled 24 times, is heard as a G at 194.18 Hz.
 - [The number eight](eight.md): Above the seven planets lies an eighth nature. The soul lays down one fault at each sphere and enters it free, singing.

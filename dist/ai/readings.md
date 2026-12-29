@@ -1,12 +1,12 @@
 # Readings
 
-- Atalanta fugiens, Michael Maier, 1617-18. Still to read.
+- Atalanta fugiens, Michael Maier, 1617-18. Still to read. https://open.upress.virginia.edu/projects/furnace-and-fugue
 - Arcana sapienza, Michela Pereira, 2001. Still to read.
 - The Secrets of Alchemy, Lawrence M. Principe, 2012. Still to read.
 - Rosarium philosophorum, anonymous, 1550. Still to read.
 - Theatrum chemicum, Lazarus Zetzner (publisher), 1602-61. Still to read.
 - Psychology and Alchemy, C. G. Jung, 1944. Still to read.
-- Collection des anciens alchimistes grecs, Marcellin Berthelot (ed.), 1887-88. Still to read.
+- Collection des anciens alchimistes grecs, Marcellin Berthelot (ed.), 1887-88. Still to read. https://archive.org/details/collectiondesanc01bert
 - Alchemy vs. Chemistry (Early Science and Medicine 3), William Newman and Lawrence Principe, 1998. Still to read.
 - Ambix (journal), Society for the History of Alchemy and Chemistry, 1937-. Still to read.
 - Dictionnaire étymologique de la langue grecque, Pierre Chantraine, 1968-80. Still to read.
@@ -29,7 +29,7 @@
 - Access to Western Esotericism, Antoine Faivre, 1994. Still to read.
 - Esoterica (online journal), Michigan State University, 1999-. Still to read.
 - Der Esoteriker und die Esoterik (Aries 10:2), Monika Neugebauer-Wölk, 2010. Still to read.
-- Western Esotericism: A Guide for the Perplexed, Wouter J. Hanegraaff, 2013. Still to read.
+- Western Esotericism: A Guide for the Perplexed, Wouter J. Hanegraaff, 2013. Read in part. Calls esotericism the knowledge that the modern university threw out, and studies it without judging if it is true. Sets a Platonic model, a fixed harmony from above, beside an alchemical one, a process that rises from matter.
 - Historia critica philosophiae, Johann Jacob Brucker, 1742-44. Still to read.
 - Das Platonisch-Hermetisches Christenthum, Ehregott Daniel Colberg, 1690-91. Still to read.
 - Theosophy, Imagination, Tradition, Antoine Faivre, 2000. Still to read.
@@ -484,3 +484,6 @@
 - Katha Upanishad, sixth section, Katha Upanishad, tr. F. Max Müller, some centuries BCE; Sacred Books of the East 15. Cited in the almanac. https://sacred-texts.com/hin/sbe15/sbe15015.htm
 - Timaeus 89-92, tr. R. G. Bury (1929), Plato, c. 360 BCE. Cited in the almanac. https://cts.perseids.org/read/greekLit/tlg0059/tlg031/perseus-eng2/89-92
 - Bahman Yasht, chapter I, Bahman Yasht, tr. E. W. West, medieval Persian text on older ground; tr. 1880. Cited in the almanac. https://sacred-texts.com/zor/sbe05/sbe0557.htm
+- Furnace and Fugue: a digital edition of Michael Maier's Atalanta fugiens, Tara Nummedal and Donna Bilak (eds), book of 1617-1618; edition 2020. Cited in the almanac. https://open.upress.virginia.edu/projects/furnace-and-fugue
+- The Signature of All Things, Jacob Boehme, written 1622; English edition 1912. Cited in the almanac. https://sacred-texts.com/book/the-signature-of-all-things/chapter-i
+- Khunrath's Amphitheatrum sapientiae aeternae (1595), University of Wisconsin-Madison Libraries, read 2026. Cited in the almanac. https://www.library.wisc.edu/specialcollections/collections/history-of-science/khunraths-amphitheatrum-sapientiae-aeternae-1595/

@@ -36,6 +36,7 @@ Sound > Resonance. Holds: Cymatics, Transduction, The resonant room.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): The human mind holds the signature of all things, like a well made instrument. It only needs the master who can play it.
 - [Circle](circle.md): Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this.
 - [Cymatics](cymatics.md): Sand on a sounding plate moves to the lines that stay still.
 - [Flying saucers](flying-saucers.md): A closed cavity in resonance can push itself forward.

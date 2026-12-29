@@ -3156,5 +3156,49 @@
     "rights": "CC BY-SA 4.0",
     "url": "https://en.wikipedia.org/wiki/Axiom_of_Maria",
     "witness": "maria-prophetissa"
+  },
+  {
+    "id": "furnace-fugue",
+    "author": "Tara Nummedal and Donna Bilak (eds)",
+    "title": "Furnace and Fugue: a digital edition of Michael Maier's Atalanta fugiens",
+    "year": 2020,
+    "when": "book of 1617-1618; edition 2020",
+    "kind": "reference",
+    "rights": "Open access",
+    "url": "https://open.upress.virginia.edu/projects/furnace-and-fugue",
+    "witness": "michael-maier"
+  },
+  {
+    "id": "boehme-signature",
+    "author": "Jacob Boehme",
+    "title": "The Signature of All Things",
+    "year": 1622,
+    "when": "written 1622; English edition 1912",
+    "kind": "primary",
+    "rights": "Public domain",
+    "url": "https://sacred-texts.com/book/the-signature-of-all-things/chapter-i",
+    "witness": "boehme"
+  },
+  {
+    "id": "wiki-monas",
+    "author": "Wikipedia",
+    "title": "Monas Hieroglyphica",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "CC BY-SA 4.0",
+    "url": "https://en.wikipedia.org/wiki/Monas_Hieroglyphica",
+    "witness": "wiki-monas"
+  },
+  {
+    "id": "wisconsin-khunrath",
+    "author": "University of Wisconsin-Madison Libraries",
+    "title": "Khunrath's Amphitheatrum sapientiae aeternae (1595)",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "Library page",
+    "url": "https://www.library.wisc.edu/specialcollections/collections/history-of-science/khunraths-amphitheatrum-sapientiae-aeternae-1595/",
+    "witness": "wisconsin-khunrath"
   }
 ]
