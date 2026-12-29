@@ -220,6 +220,30 @@
       ],
       "links": [],
       "against": []
+    },
+    {
+      "text": "Four weeks of seven days make 28. Thirteen times 28 make 364, a year of 52 whole weeks.",
+      "sources": [
+        {
+          "id": "skinner-measures",
+          "at": "pdf p. 229 and 255"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "note": "One day is left over against the year of 365 days."
+    },
+    {
+      "text": "Samson is the Sun, and his seven locks are the seven warm months. When they are cut, his strength is gone until spring.",
+      "sources": [
+        {
+          "id": "skinner-measures",
+          "at": "pdf p. 215"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "note": "The name Samson does come from the Hebrew word for sun. The rest is Skinner's reading."
     }
   ]
 }

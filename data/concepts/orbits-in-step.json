@@ -97,6 +97,18 @@
       ],
       "links": [],
       "against": []
+    },
+    {
+      "text": "After 600 years the Sun and the Moon stand together again at the same place.",
+      "sources": [
+        {
+          "id": "skinner-measures",
+          "at": "pdf p. 236, after Cassini"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "note": "This can be checked: 7,421 moons are about one day longer than 600 years."
     }
   ]
 }

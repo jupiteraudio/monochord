@@ -2495,5 +2495,16 @@
     "url": "http://archive.org/details/cu31924092567050",
     "id": "heckethorn",
     "witness": "heckethorn"
+  },
+  {
+    "author": "J. Ralston Skinner",
+    "title": "Key to the Hebrew-Egyptian Mystery in the Source of Measures",
+    "year": 1875,
+    "when": "1875, with a supplement; this copy printed later by David McKay",
+    "kind": "secondary",
+    "rights": "Public domain",
+    "url": "https://archive.org/details/keytohebrewegypt00skin",
+    "id": "skinner-measures",
+    "witness": "skinner"
   }
 ]

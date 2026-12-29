@@ -208,6 +208,34 @@
         "macrocosm-and-microcosm"
       ],
       "against": []
+    },
+    {
+      "text": "Solomon's house was 60 cubits long, 20 wide and 30 high. The numbers stand as 6 to 2 to 3.",
+      "sources": [
+        {
+          "id": "skinner-measures",
+          "at": "pdf p. 190, on 1 Kings 6"
+        }
+      ],
+      "links": [
+        "cube"
+      ],
+      "against": [],
+      "note": "For sound these measures share many low tones, because each is a simple multiple of ten cubits."
+    },
+    {
+      "text": "The King's Chamber in the Great Pyramid is twice as long as it is wide: twenty cubits by ten.",
+      "sources": [
+        {
+          "id": "skinner-measures",
+          "at": "pdf p. 106"
+        }
+      ],
+      "links": [
+        "square"
+      ],
+      "against": [],
+      "note": "Skinner gives 34.38 by 17.19 feet, and a height of about 19.1 feet."
     }
   ]
 }

@@ -249,6 +249,48 @@
       "links": [],
       "against": [],
       "note": "The sums are right. Many other names reach 666 as well, which is why the reading stays open."
+    },
+    {
+      "text": "The number 318 is a sign for Christ. It is also how wide a circle is that measures 1,000 around.",
+      "sources": [
+        {
+          "id": "skinner-measures",
+          "at": "pdf p. 85 and 233-234"
+        }
+      ],
+      "links": [
+        "circle"
+      ],
+      "against": [],
+      "note": "Both hold on their own: the first is an old Christian reading, and 1,000 divided by pi is 318.3. That the one explains the other is Skinner's idea."
+    },
+    {
+      "text": "The four letters over the cross, I N R I, name the elements in Hebrew: water, fire, air and earth.",
+      "sources": [
+        {
+          "id": "skinner-measures",
+          "at": "pdf p. 324"
+        }
+      ],
+      "links": [
+        "alchemy"
+      ],
+      "against": [],
+      "note": "The Gospel of John gives the plain meaning: Jesus of Nazareth, King of the Jews."
+    },
+    {
+      "text": "The Hebrew word for year adds up to 355, the days of a long year of twelve moons.",
+      "sources": [
+        {
+          "id": "skinner-measures",
+          "at": "pdf p. 208"
+        }
+      ],
+      "links": [
+        "orbits-in-step"
+      ],
+      "against": [],
+      "note": "The sum is right. Twelve moons take a little over 354 days, and the Hebrew calendar has years of 353, 354 and 355 days."
     }
   ]
 }

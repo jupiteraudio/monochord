@@ -147,12 +147,30 @@
         {
           "id": "hall-secret",
           "at": "pdf p. 608"
+        },
+        {
+          "id": "skinner-measures",
+          "at": "pdf p. 76-77: laid open, its bars count three and four, which make seven"
         }
       ],
       "links": [
         "square"
       ],
       "against": []
+    },
+    {
+      "text": "Eight equal cubes make the next cube, twice as wide. So eight stands for one that has become a new whole.",
+      "sources": [
+        {
+          "id": "skinner-measures",
+          "at": "pdf p. 186 and 195"
+        }
+      ],
+      "links": [
+        "square"
+      ],
+      "against": [],
+      "note": "Twice the width is also an octave lower for the same room shape."
     }
   ]
 }

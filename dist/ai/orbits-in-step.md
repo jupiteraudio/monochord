@@ -15,6 +15,7 @@ The word orbit still has to be looked up here.
 - In eight years Venus and Earth meet five times and draw a five-petalled figure. [Several witnesses] For: Guy Ottewell, EarthSky, The 5 petals of Venus and its 8-year cycle; David Shortt, The Planetary Society, Some Details About Transits of Venus.
 - Venus and Earth are locked in the exact ratio 13 to 8. Note: The figure of the five petals turns slowly for this reason. [No source found] Against: David Shortt, The Planetary Society, Some Details About Transits of Venus, very close, but not a true resonance.
 - The Egyptian year of 365 days slips against the star Sirius by one day in four years. In the 1,461st year the two meet again, and that return is the phoenix. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 93.
+- After 600 years the Sun and the Moon stand together again at the same place. Note: This can be checked: 7,421 moons are about one day longer than 600 years. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 236, after Cassini.
 
 ## History
 
@@ -26,6 +27,7 @@ Cosmos > Music of the spheres > Orbits in step.
 
 ## Connected to
 
+- [Gematria](gematria.md): The Hebrew word for year adds up to 355, the days of a long year of twelve moons.
 - [Cosmic octave](cosmic-octave.md): Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves.
 - [Music of the spheres](music-of-the-spheres.md): Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves.
 - [Resonance](resonance.md): Six planets of TRAPPIST-1 have periods close to 8:5, 5:3, 3:2, 3:2 and 4:3. The last ones are fifths and a fourth.

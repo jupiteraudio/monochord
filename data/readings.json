@@ -6800,11 +6800,17 @@
         "Europe"
       ],
       "concepts": [
-        "gematria"
+        "gematria",
+        "circle",
+        "cube",
+        "sphere",
+        "seven",
+        "orbits-in-step",
+        "resonant-room"
       ],
       "url": "https://archive.org/details/keytohebrewegypt00skin",
-      "read": "no",
-      "note": "Ties Hebrew letters, the circle and old measures together. The author's own theory.",
+      "read": "whole",
+      "note": "Reads the Great Pyramid, Solomon's temple and Genesis as one book of measures. It rests on a value for pi that is wrong from the sixth decimal on, so its fine matches prove little. The history of the numbers is the useful part.",
       "pages": 420
     }
   ]

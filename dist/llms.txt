@@ -115,9 +115,13 @@ One line, every point equally far from a centre.
 - A circle is a plane figure bounded by one line, with all straight lines from one inner point to that line equal. [Single witness] For: Euclid, Elements, Book I, Def. 15.
 - Two circles, each centred on the end of the other's radius, give the equilateral triangle. [Single witness] For: Euclid, Elements, Book I, Prop. 1.
 - Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this. Note: This can be checked: the squares of a sine and a cosine always add up to one. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. III, his paper of May 1888.
-- Take the height of the Great Pyramid as a radius: the circle has the same length as the four sides of the base. Note: With Hall's round figures, 486 and 764 feet, the ratio comes to 3.144. Pi is 3.142. The match says nothing on whether the builders intended it. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 111.
+- Take the height of the Great Pyramid as a radius: the circle has the same length as the four sides of the base. Note: With Hall's round figures, 486 and 764 feet, the ratio comes to 3.144. Pi is 3.142. The match says nothing on whether the builders intended it. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 111; J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 104, after John Taylor.
 - Arthur gave his knights a round table, so that no seat stood above another. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 597, after Hargrave Jennings; Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 179: a perfect figure, with no first and no last.
 - The stone temples of the Druids are round because the circle stands for the universe. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 128.
+- Of all figures with the same outline length, the circle holds the most space. Of the regular ones, the triangle holds the least. Note: This is a known result of geometry. Parker built his own value for the circle on it, and that value does not hold. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 41-42, after John A. Parker.
+- A circle 113 wide measures 355 around. Note: This is very close: 355 divided by 113 gives 3.1415929, and pi is 3.1415927. The same was known in China long before. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 39 and 47, on Metius.
+- The exact numbers of the circle are 6,561 across and 20,612 around, and the ancient measures grew from them. Note: The numbers are not exact. They give 3.1415943, and pi is 3.1415927. Pi has no exact fraction at all, as Lambert showed in the 18th century. The whole book rests on this claim. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 28-32, after John A. Parker.
+- Old Indian tables cut the circle into 21,600 parts and give its radius as 3,438 of the same parts. Note: This can be checked: it makes pi 3.1414. The 21,600 parts are the minutes in 360 degrees. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 112, after John Bentley.
 
 ## Close packing
 
@@ -157,7 +161,8 @@ Six squares; in Plato, the shape of earth.
 - The holiest room in the tent of Moses was a cube, ten cubits each way. Note: For sound a cube is the hardest room of all, because its lowest tones fall on one another. This tent, though, had walls of cloth and boards. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 414, after Josephus.
 - The New Jerusalem is a perfect cube: its length, breadth and height are equal. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 626-627, on Revelation 21.
 - The Kaaba in Mecca is built close to a cube, though its sides are not quite equal. Note: Hall gives about 38 by 30 feet, and 35 feet high. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 636.
-- Unfold a cube and it becomes a cross. So the cross came to stand for the earth. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 608.
+- Unfold a cube and it becomes a cross. So the cross came to stand for the earth. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 608; J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 76-77: laid open, its bars count three and four, which make seven.
+- Eight equal cubes make the next cube, twice as wide. So eight stands for one that has become a new whole. Note: Twice the width is also an octave lower for the same room shape. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 186 and 195.
 
 ## Cymatics
 
@@ -208,6 +213,9 @@ Every letter is also a number, so every word has a sum.
 - Twenty-two letters, joined two by two, open 231 gates. Two stones build two houses, three build six, and seven build 5,040. Note: The sums are right. The first counts pairs, the second counts orders in a row. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 354 and 357, his version of the Sefer Yetzirah.
 - Adam is 46 in Greek letters, and the Temple was forty-six years in the building. So the first human being is an image of the Temple. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 390, after Augustine.
 - In Greek letters the name Jesus adds up to 888, and names proposed for the beast, such as Lateinos and Teitan, add up to 666. Note: The sums are right. Many other names reach 666 as well, which is why the reading stays open. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 625, after Kircher and Pryse.
+- The number 318 is a sign for Christ. It is also how wide a circle is that measures 1,000 around. Note: Both hold on their own: the first is an old Christian reading, and 1,000 divided by pi is 318.3. That the one explains the other is Skinner's idea. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 85 and 233-234.
+- The four letters over the cross, I N R I, name the elements in Hebrew: water, fire, air and earth. Note: The Gospel of John gives the plain meaning: Jesus of Nazareth, King of the Jews. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 324.
+- The Hebrew word for year adds up to 355, the days of a long year of twelve moons. Note: The sum is right. Twelve moons take a little over 354 days, and the Hebrew calendar has years of 353, 354 and 355 days. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 208.
 
 ## Golden ratio
 
@@ -339,6 +347,7 @@ Some moons and planets go round in the ratios of music.
 - In eight years Venus and Earth meet five times and draw a five-petalled figure. [Several witnesses] For: Guy Ottewell, EarthSky, The 5 petals of Venus and its 8-year cycle; David Shortt, The Planetary Society, Some Details About Transits of Venus.
 - Venus and Earth are locked in the exact ratio 13 to 8. Note: The figure of the five petals turns slowly for this reason. [No source found] Against: David Shortt, The Planetary Society, Some Details About Transits of Venus, very close, but not a true resonance.
 - The Egyptian year of 365 days slips against the star Sirius by one day in four years. In the 1,461st year the two meet again, and that return is the phoenix. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 93.
+- After 600 years the Sun and the Moon stand together again at the same place. Note: This can be checked: 7,421 moons are about one day longer than 600 years. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 236, after Cassini.
 
 ## Pentagram
 
@@ -412,6 +421,8 @@ A room is an instrument, and the people in it stand inside.
 - By size, material, line and curve a builder can call up a chosen feeling in the person who looks. Note: Hall describes a guild of ancient temple builders. He gives no ancient text for this rule. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 582, on the builders of Dionysos.
 - A building should suit the one it is for: strong plain columns for Mars, slender ones with leaves for Venus. Note: An old rule for fitting form to purpose. It rests on custom and meaning, not on measurement. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 582-583, quoting Vitruvius.
 - A lodge is built as a small world: it lies from east to west, with a ceiling of stars above and a floor of many colours for the Earth. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 284-286, on lodges of the 18th and 19th centuries.
+- Solomon's house was 60 cubits long, 20 wide and 30 high. The numbers stand as 6 to 2 to 3. Note: For sound these measures share many low tones, because each is a simple multiple of ten cubits. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 190, on 1 Kings 6.
+- The King's Chamber in the Great Pyramid is twice as long as it is wide: twenty cubits by ten. Note: Skinner gives 34.38 by 17.19 feet, and a height of about 19.1 feet. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 106.
 
 ## The number seven
 
@@ -432,6 +443,8 @@ The number of the week, the wandering stars and the strings of the lyre.
 - The tomb of Christian Rosenkreutz had seven sides, each five feet wide and eight feet high. Note: Five and eight also follow each other in the row of Fibonacci. The text itself does not say so. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 427, retelling the Fama of 1614.
 - In the rites of Mithras a ladder of seven steps leads up from the cave to the place of joy. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 73.
 - Nature works through seven properties: drawing in, pushing back, circling, fire, light, sound and body. Fire stands in the middle, and body holds the other six at rest. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 39-40.
+- Four weeks of seven days make 28. Thirteen times 28 make 364, a year of 52 whole weeks. Note: One day is left over against the year of 365 days. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 229 and 255.
+- Samson is the Sun, and his seven locks are the seven warm months. When they are cut, his strength is gone until spring. Note: The name Samson does come from the Hebrew word for sun. The rest is Skinner's reading. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 215.
 
 ## Solfeggio tones
 
@@ -459,6 +472,7 @@ The circle in space, and for Plato the shape of the world.
 - The world was made as a sphere, equidistant every way from its centre. [Single witness] For: Plato, Timaeus, tr. B. Jowett (excerpts), the making of the world's body.
 - The regular solids can be constructed inside a sphere. [Single witness] For: Euclid, Elements, Book XIII, Prop. 13-17.
 - A ball rests on a point and a cube on a face. So the ball stands for spirit and movement, the cube for matter and weight. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 453, on the plates of Georg von Welling, 1735.
+- A cone, a ball and a cylinder of the same width and height fill space as 1 to 2 to 3. Note: This can be checked. The first three numbers also give the octave, 2 to 1, and the fifth, 3 to 2. The book does not say so. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 376, after Archimedes.
 
 ## Square
 

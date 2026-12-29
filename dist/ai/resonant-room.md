@@ -22,6 +22,8 @@ Etymology still to be read.
 - By size, material, line and curve a builder can call up a chosen feeling in the person who looks. Note: Hall describes a guild of ancient temple builders. He gives no ancient text for this rule. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 582, on the builders of Dionysos.
 - A building should suit the one it is for: strong plain columns for Mars, slender ones with leaves for Venus. Note: An old rule for fitting form to purpose. It rests on custom and meaning, not on measurement. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 582-583, quoting Vitruvius.
 - A lodge is built as a small world: it lies from east to west, with a ceiling of stars above and a floor of many colours for the Earth. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 284-286, on lodges of the 18th and 19th centuries.
+- Solomon's house was 60 cubits long, 20 wide and 30 high. The numbers stand as 6 to 2 to 3. Note: For sound these measures share many low tones, because each is a simple multiple of ten cubits. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 190, on 1 Kings 6.
+- The King's Chamber in the Great Pyramid is twice as long as it is wide: twenty cubits by ten. Note: Skinner gives 34.38 by 17.19 feet, and a height of about 19.1 feet. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 106.
 
 ## History
 
@@ -43,3 +45,4 @@ Sound > Resonance > The resonant room.
 - [Transduction](transduction.md): Near 110 Hz, brain activity at the front of the head shifted from the left side to the right.
 - [Circle](circle.md): People call rounded rooms beautiful more often than straight-lined ones.
 - [Golden ratio](golden-ratio.md): By size, material, line and curve a builder can call up a chosen feeling in the person who looks.
+- [Square](square.md): The King's Chamber in the Great Pyramid is twice as long as it is wide: twenty cubits by ten.

@@ -21,7 +21,8 @@ The source gives the chain without meanings for the older forms. Source: Wiktion
 - The holiest room in the tent of Moses was a cube, ten cubits each way. Note: For sound a cube is the hardest room of all, because its lowest tones fall on one another. This tent, though, had walls of cloth and boards. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 414, after Josephus.
 - The New Jerusalem is a perfect cube: its length, breadth and height are equal. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 626-627, on Revelation 21.
 - The Kaaba in Mecca is built close to a cube, though its sides are not quite equal. Note: Hall gives about 38 by 30 feet, and 35 feet high. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 636.
-- Unfold a cube and it becomes a cross. So the cross came to stand for the earth. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 608.
+- Unfold a cube and it becomes a cross. So the cross came to stand for the earth. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 608; J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 76-77: laid open, its bars count three and four, which make seven.
+- Eight equal cubes make the next cube, twice as wide. So eight stands for one that has become a new whole. Note: Twice the width is also an octave lower for the same room shape. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 186 and 195.
 
 ## History
 

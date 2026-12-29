@@ -130,6 +130,10 @@
         {
           "id": "hall-secret",
           "at": "pdf p. 111"
+        },
+        {
+          "id": "skinner-measures",
+          "at": "pdf p. 104, after John Taylor"
         }
       ],
       "links": [
@@ -165,6 +169,56 @@
         "macrocosm-and-microcosm"
       ],
       "against": []
+    },
+    {
+      "text": "Of all figures with the same outline length, the circle holds the most space. Of the regular ones, the triangle holds the least.",
+      "sources": [
+        {
+          "id": "skinner-measures",
+          "at": "pdf p. 41-42, after John A. Parker"
+        }
+      ],
+      "links": [
+        "triangle"
+      ],
+      "against": [],
+      "note": "This is a known result of geometry. Parker built his own value for the circle on it, and that value does not hold."
+    },
+    {
+      "text": "A circle 113 wide measures 355 around.",
+      "sources": [
+        {
+          "id": "skinner-measures",
+          "at": "pdf p. 39 and 47, on Metius"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "note": "This is very close: 355 divided by 113 gives 3.1415929, and pi is 3.1415927. The same was known in China long before."
+    },
+    {
+      "text": "The exact numbers of the circle are 6,561 across and 20,612 around, and the ancient measures grew from them.",
+      "sources": [
+        {
+          "id": "skinner-measures",
+          "at": "pdf p. 28-32, after John A. Parker"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "note": "The numbers are not exact. They give 3.1415943, and pi is 3.1415927. Pi has no exact fraction at all, as Lambert showed in the 18th century. The whole book rests on this claim."
+    },
+    {
+      "text": "Old Indian tables cut the circle into 21,600 parts and give its radius as 3,438 of the same parts.",
+      "sources": [
+        {
+          "id": "skinner-measures",
+          "at": "pdf p. 112, after John Bentley"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "note": "This can be checked: it makes pi 3.1414. The 21,600 parts are the minutes in 360 degrees."
     }
   ]
 }
