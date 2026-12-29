@@ -1,0 +1,97 @@
+{
+  "id": "macrocosm-and-microcosm",
+  "name": "As above, so below",
+  "also": [
+    "macrocosm",
+    "microcosm",
+    "human body",
+    "correspondence",
+    "hermes",
+    "emerald tablet"
+  ],
+  "numbers": [
+    2
+  ],
+  "summary": "The human being as a small world, the world as a great human being.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "No etymology read yet.",
+  "timeline": [
+    {
+      "year": -360,
+      "when": "4th century BCE",
+      "text": "Plato's Timaeus calls the cosmos alive, with a soul of its own.",
+      "source": "wiki-macrocosm",
+      "lane": "wider"
+    },
+    {
+      "year": 950,
+      "when": "10th century",
+      "text": "The Brethren of Purity take up the human being as a small world.",
+      "source": "wiki-macrocosm",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1145,
+      "when": "12th century",
+      "text": "The Emerald Tablet is put into Latin.",
+      "source": "wiki-emerald",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1617,
+      "when": "early 17th century",
+      "text": "Robert Fludd draws the Sun and the heart as a pair.",
+      "source": "wiki-macrocosm",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "The motto comes from the Emerald Tablet, first known in Arabic from about 800. It is a Hermetic text, but not part of the Corpus Hermeticum.",
+      "sources": [
+        {
+          "id": "wiki-emerald",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "The wider idea is older and found in many places: Mesopotamia, Iran, China and Greece.",
+      "sources": [
+        {
+          "id": "wiki-macrocosm",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "Each of the seven planets has its organ in the body: the Sun, for one, is the heart.",
+      "sources": [
+        {
+          "id": "wiki-macrocosm",
+          "at": "on Fludd"
+        }
+      ],
+      "links": [
+        "music-of-the-spheres"
+      ],
+      "against": []
+    },
+    {
+      "text": "The heavens and the world below the Moon follow different rules.",
+      "sources": [
+        {
+          "id": "wiki-macrocosm",
+          "at": "on Aristotle"
+        }
+      ],
+      "links": [],
+      "against": []
+    }
+  ]
+}

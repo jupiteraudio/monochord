@@ -1,0 +1,135 @@
+{
+  "id": "gematria",
+  "name": "Gematria",
+  "also": [
+    "isopsephy",
+    "numerology",
+    "letters as numbers",
+    "abjad",
+    "kabbalah"
+  ],
+  "numbers": [
+    22,
+    27
+  ],
+  "summary": "Every letter is also a number, so every word has a sum.",
+  "roots": [
+    {
+      "form": "γεωμετρία",
+      "lang": "Greek",
+      "gloss": "geometry",
+      "translit": "geometria",
+      "reconstructed": false
+    },
+    {
+      "form": "גימטריה",
+      "lang": "Hebrew",
+      "gloss": "letters read as numbers",
+      "translit": "gimatriyya",
+      "reconstructed": false
+    },
+    {
+      "form": "gematria",
+      "lang": "English",
+      "gloss": "",
+      "translit": "",
+      "reconstructed": false
+    }
+  ],
+  "roots_source": "wiki-gematria",
+  "roots_note": "The path is debated: the same page also gives Greek grammatia and 'gamma tria', gamma as three. The Greek practice has its own name, isopsephy: isos, equal, and psephos, pebble, because people counted with pebbles.",
+  "timeline": [
+    {
+      "year": -710,
+      "when": "8th century BCE",
+      "text": "An inscription of Sargon II gives a wall the length of the number of his name.",
+      "source": "wiki-gematria",
+      "lane": "esoteric"
+    },
+    {
+      "year": 79,
+      "when": "by 79 CE",
+      "text": "A wall in Pompeii says: I love her whose number is 545.",
+      "source": "wiki-isopsephy",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1523,
+      "when": "1523",
+      "text": "John Skelton uses an English letter code in a poem.",
+      "source": "wiki-gematria",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1976,
+      "when": "1976",
+      "text": "James Lees makes the English Qaballa to read Crowley's Book of the Law.",
+      "source": "wiki-gematria",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "The first known use is an Assyrian inscription: a wall of 16,283 cubits, to match the king's name.",
+      "sources": [
+        {
+          "id": "wiki-gematria",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "Aristotle links the Greek practice with the Pythagoreans.",
+      "sources": [
+        {
+          "id": "wiki-gematria",
+          "at": ""
+        }
+      ],
+      "links": [
+        "tetractys"
+      ],
+      "against": []
+    },
+    {
+      "text": "The Hebrew word for 'alive', chai, adds up to 18, and 18 became a lucky number.",
+      "sources": [
+        {
+          "id": "wiki-gematria",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "The 318 servants of Abraham stand for one man, Eliezer, whose name has the number 318.",
+      "sources": [
+        {
+          "id": "wiki-gematria",
+          "at": "on the Pesikta"
+        }
+      ],
+      "links": [],
+      "against": [
+        {
+          "id": "wiki-gematria",
+          "at": "the Epistle of Barnabas reads 318 as the name of Jesus and the cross"
+        }
+      ]
+    },
+    {
+      "text": "666 is the emperor Nero, written in Hebrew letters.",
+      "sources": [
+        {
+          "id": "wiki-gematria",
+          "at": "view of some historians"
+        }
+      ],
+      "links": [],
+      "against": []
+    }
+  ]
+}

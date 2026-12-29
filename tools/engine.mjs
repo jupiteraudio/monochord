@@ -67,3 +67,17 @@ export function timeProblems(T, concepts, sources) {
   }
   return out;
 }
+export function decoderProblems(d, concepts, sources, decode) {
+  const ids = new Set(concepts.map(c => c.id)), out = [];
+  for (const x of d.readings) { if (!sources[x.source]) out.push(`reading ${x.n}: unknown source ${x.source}`); if (x.concept && !ids.has(x.concept)) out.push(`reading ${x.n}: unknown concept ${x.concept}`); }
+  for (const m of d.methods) for (const s of m.sources) if (!sources[s]) out.push(`method ${m.name}: unknown source ${s}`);
+  for (const [script, l] of Object.entries(d.words)) for (const x of l) if (decode(x.form)?.script !== script) out.push(`word ${x.form}: not ${script}`);
+  return out;
+}
+export function frequencyProblems(d, sources) {
+  const out = [];
+  d.regions.forEach((p, i) => { if (i && p.from !== d.regions[i - 1].to) out.push(`region ${p.id}: gap or overlap`); });
+  for (const x of d.items) { if (!sources[x.source]) out.push(`${x.name}: unknown source ${x.source}`); if (!["world", "body", "idea"].includes(x.lane)) out.push(`${x.name}: unknown lane`); if (!(x.hz > 0 || x.to > x.from)) out.push(`${x.name}: no frequency`); }
+  for (const p of d.pairs) { if (!d.kinds[p.kind]) out.push(`${p.above}: unknown kind`); if (!p.limit) out.push(`${p.above}: say where the likeness ends`); for (const s of p.sources) if (!sources[s]) out.push(`${p.above}: unknown source ${s}`); }
+  return out;
+}

@@ -1,0 +1,110 @@
+{
+  "id": "vortex-mathematics",
+  "name": "Vortex mathematics",
+  "also": [
+    "vortex maths",
+    "vortex based mathematics",
+    "rodin",
+    "torus",
+    "369",
+    "digital root",
+    "modulo 9"
+  ],
+  "numbers": [
+    3,
+    6,
+    9
+  ],
+  "summary": "Marko Rodin's reading of what numbers do when you double them and add their digits.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "No etymology read yet.",
+  "timeline": [
+    {
+      "year": 2007,
+      "when": "2007",
+      "text": "Leonard Horowitz's book 'LOVE: The Real Da Vinci Code' brings Rodin's figure together with the Solfeggio tones.",
+      "source": "horowitz-love",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Double one again and again, add the digits, and the result runs 1, 2, 4, 8, 7, 5 and starts anew.",
+      "sources": [
+        {
+          "id": "vbm-site",
+          "at": ""
+        },
+        {
+          "id": "vbm-modular",
+          "at": ""
+        },
+        {
+          "id": "wiki-digital-root",
+          "at": "rule for multiplication"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "3 and 6 turn into each other, and 9 stays 9. Rodin calls 9 the control, and spirit.",
+      "sources": [
+        {
+          "id": "vbm-site",
+          "at": ""
+        },
+        {
+          "id": "rodin-map",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "The circuit shows how energy moves, on a figure shaped like a ring: the torus.",
+      "sources": [
+        {
+          "id": "vbm-site",
+          "at": ""
+        },
+        {
+          "id": "rodin-map",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "The pattern belongs to counting in tens. It is the remainder after dividing by nine, and another base gives another pattern.",
+      "sources": [
+        {
+          "id": "wiki-digital-root",
+          "at": "base dependence"
+        },
+        {
+          "id": "vbm-modular",
+          "at": "opening"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "Rodin's search began with a name: Abha, a holy name of the Bahá'í Faith, whose Arabic letters add up to nine.",
+      "sources": [
+        {
+          "id": "vbm-site",
+          "at": ""
+        }
+      ],
+      "links": [
+        "gematria"
+      ],
+      "against": []
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "id": "solfeggio-tones",
+  "name": "Solfeggio tones",
+  "also": [
+    "solfeggio frequencies",
+    "528",
+    "hertz",
+    "healing tones",
+    "puleo",
+    "horowitz"
+  ],
+  "numbers": [
+    174,
+    285,
+    396,
+    417,
+    528,
+    639,
+    741,
+    852,
+    963
+  ],
+  "summary": "Nine tones whose digits always lead to 3, 6 or 9.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "No etymology read yet.",
+  "timeline": [
+    {
+      "year": 1050,
+      "when": "11th century",
+      "text": "Do, re, mi: the names of the notes are taken from the lines of a chant.",
+      "source": "leguillou-solfeggio",
+      "lane": "wider"
+    },
+    {
+      "year": 1974,
+      "when": "1970s",
+      "text": "Joseph Puleo reads tones out of verse numbers in the Book of Numbers.",
+      "source": "leguillou-solfeggio",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Six of the tones come from the verse numbers of Numbers 7, reduced to one digit.",
+      "sources": [
+        {
+          "id": "leguillou-solfeggio",
+          "at": ""
+        },
+        {
+          "id": "murphy-solfeggio",
+          "at": ""
+        },
+        {
+          "id": "meer-solfeggio",
+          "at": ""
+        }
+      ],
+      "links": [
+        "gematria"
+      ],
+      "against": []
+    },
+    {
+      "text": "They are the notes of the old hymn to John the Baptist.",
+      "sources": [
+        {
+          "id": "murphy-solfeggio",
+          "at": "reports the claim and its critics"
+        },
+        {
+          "id": "meer-solfeggio",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": [
+        {
+          "id": "leguillou-solfeggio",
+          "at": "apart from the name, the two are unrelated"
+        }
+      ]
+    },
+    {
+      "text": "The tones heal.",
+      "sources": [
+        {
+          "id": "meer-solfeggio",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": [
+        {
+          "id": "leguillou-solfeggio",
+          "at": "finds no evidence of an effect on the body; small studies on auditory beats are a different thing"
+        }
+      ]
+    },
+    {
+      "text": "All nine lead to 3, 6 or 9 when their digits are added, the numbers that stand apart in vortex mathematics.",
+      "sources": [
+        {
+          "id": "meer-solfeggio",
+          "at": "on the six first tones"
+        }
+      ],
+      "links": [
+        "vortex-mathematics"
+      ],
+      "against": []
+    }
+  ]
+}

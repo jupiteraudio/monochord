@@ -1,0 +1,77 @@
+{
+  "id": "cosmic-octave",
+  "name": "Cosmic octave",
+  "also": [
+    "cousto",
+    "planetary tones",
+    "136.1",
+    "octave",
+    "hertz",
+    "frequency"
+  ],
+  "numbers": [
+    2,
+    136.1,
+    194.18
+  ],
+  "summary": "Double the rhythm of a planet until you can hear it.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "No etymology read yet.",
+  "timeline": [
+    {
+      "year": 1978,
+      "when": "1978",
+      "text": "Hans Cousto works out audible tones for the day, the year and the planets.",
+      "source": "gongs-cousto",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "A tone doubled or halved stays the same note. So a day, doubled 24 times, is heard as a G at 194.18 Hz.",
+      "sources": [
+        {
+          "id": "cousto-forks",
+          "at": ""
+        },
+        {
+          "id": "gongs-cousto",
+          "at": ""
+        }
+      ],
+      "links": [
+        "music-of-the-spheres"
+      ],
+      "against": []
+    },
+    {
+      "text": "The year, doubled 32 times, is a C sharp at 136.10 Hz.",
+      "sources": [
+        {
+          "id": "cousto-forks",
+          "at": ""
+        },
+        {
+          "id": "gongs-cousto",
+          "at": ""
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": []
+    },
+    {
+      "text": "The tone of the day works on the body.",
+      "sources": [
+        {
+          "id": "gongs-cousto",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": []
+    }
+  ]
+}

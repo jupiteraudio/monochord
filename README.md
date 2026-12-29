@@ -2,7 +2,7 @@
 
 *Working title.* A free, open-source map of esoteric ideas: where a concept comes from, how its name travelled between languages, what it connects to, and who says so.
 
-This is a first prototype: eleven concepts of sacred geometry, the music of the spheres, and the frame they are read in, Western esotericism: 52 claims, 85 sources. The thinking behind it is in `docs/FOUNDATION.md`.
+It has four parts. The **decoder** reads a word, a name or a number the way different traditions do. The **frequencies** follow one key, Hertz, from galaxies through the human body to light. The **concepts** say where an idea comes from. The **timeline** says when. This is a first prototype: 18 concepts, 73 claims, 113 sources. The thinking behind it is in `docs/FOUNDATION.md`.
 
 ## Principles
 
@@ -51,10 +51,18 @@ Open `dist/index.html` in a browser.
 - One source (Schoot, on the term "golden section") was read only as a search excerpt.
 - Everything was drafted by an AI and still needs a human check.
 
+## Decoder
+
+`tools/decode.mjs` does the arithmetic (Hebrew, Greek and Latin letters, digit sums, doubling circuits in any base) and the build copies it into the page. `data/decoder.json` holds the word list, the known readings of single numbers and the notes on method, each with its source. The decoder shows what a system says and who uses it. It does not take sides: supporters and critics are both listed as sources. The word list was fixed before counting and holds opposites on purpose.
+
+## Frequencies
+
+`data/frequencies.json` holds eight regions, what swings in each, what the body does there, and the tones that traditions have given meaning. `tools/tones.mjs` folds any frequency by octaves and compares it with the others, next to what chance would give. The pairs under 'As above, so below' are sorted by what joins them: a cause, the same mathematics, or a likeness told by someone. The build refuses a pair that does not say where the likeness ends.
+
 ## Licence
 
 Code: AGPL-3.0-or-later (`LICENSE`). Content in `data/`: CC BY-SA 4.0 (`data/LICENSE`).
 
 ## Timeline
 
-The page also has a timeline: 12 periods and 92 dated events, from the first drawings to today, in two lanes (the wider world and esoteric currents). General events are in `data/timeline.json`; the history of every concept joins in by itself. Every period has a definition, an overview and up to four people, ideas and things made, from all parts of the world. The build refuses a fifth. The dates of the periods are ours.
+The page also has a timeline: 12 periods and 104 dated events, from the first drawings to today, in two lanes (the wider world and esoteric currents). General events are in `data/timeline.json`; the history of every concept joins in by itself. Every period has a definition, an overview and up to four people, ideas and things made, from all parts of the world. The build refuses a fifth. The dates of the periods are ours.

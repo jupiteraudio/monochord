@@ -1,0 +1,707 @@
+{
+  "note": "The word list was chosen before counting, with opposites on purpose.",
+  "words": {
+    "latin": [
+      {
+        "form": "love"
+      },
+      {
+        "form": "hate"
+      },
+      {
+        "form": "god"
+      },
+      {
+        "form": "devil"
+      },
+      {
+        "form": "heaven"
+      },
+      {
+        "form": "earth"
+      },
+      {
+        "form": "sun"
+      },
+      {
+        "form": "moon"
+      },
+      {
+        "form": "star"
+      },
+      {
+        "form": "fire"
+      },
+      {
+        "form": "water"
+      },
+      {
+        "form": "air"
+      },
+      {
+        "form": "wind"
+      },
+      {
+        "form": "sea"
+      },
+      {
+        "form": "stone"
+      },
+      {
+        "form": "tree"
+      },
+      {
+        "form": "rose"
+      },
+      {
+        "form": "wolf"
+      },
+      {
+        "form": "lion"
+      },
+      {
+        "form": "bird"
+      },
+      {
+        "form": "snake"
+      },
+      {
+        "form": "man"
+      },
+      {
+        "form": "woman"
+      },
+      {
+        "form": "child"
+      },
+      {
+        "form": "mother"
+      },
+      {
+        "form": "father"
+      },
+      {
+        "form": "king"
+      },
+      {
+        "form": "queen"
+      },
+      {
+        "form": "priest"
+      },
+      {
+        "form": "angel"
+      },
+      {
+        "form": "demon"
+      },
+      {
+        "form": "spirit"
+      },
+      {
+        "form": "soul"
+      },
+      {
+        "form": "body"
+      },
+      {
+        "form": "mind"
+      },
+      {
+        "form": "heart"
+      },
+      {
+        "form": "blood"
+      },
+      {
+        "form": "bone"
+      },
+      {
+        "form": "eye"
+      },
+      {
+        "form": "hand"
+      },
+      {
+        "form": "voice"
+      },
+      {
+        "form": "word"
+      },
+      {
+        "form": "name"
+      },
+      {
+        "form": "number"
+      },
+      {
+        "form": "letter"
+      },
+      {
+        "form": "book"
+      },
+      {
+        "form": "sound"
+      },
+      {
+        "form": "music"
+      },
+      {
+        "form": "silence"
+      },
+      {
+        "form": "harmony"
+      },
+      {
+        "form": "chaos"
+      },
+      {
+        "form": "order"
+      },
+      {
+        "form": "law"
+      },
+      {
+        "form": "truth"
+      },
+      {
+        "form": "lie"
+      },
+      {
+        "form": "good"
+      },
+      {
+        "form": "evil"
+      },
+      {
+        "form": "light"
+      },
+      {
+        "form": "dark"
+      },
+      {
+        "form": "day"
+      },
+      {
+        "form": "night"
+      },
+      {
+        "form": "life"
+      },
+      {
+        "form": "death"
+      },
+      {
+        "form": "birth"
+      },
+      {
+        "form": "sleep"
+      },
+      {
+        "form": "dream"
+      },
+      {
+        "form": "time"
+      },
+      {
+        "form": "space"
+      },
+      {
+        "form": "beginning"
+      },
+      {
+        "form": "end"
+      },
+      {
+        "form": "one"
+      },
+      {
+        "form": "two"
+      },
+      {
+        "form": "three"
+      },
+      {
+        "form": "seven"
+      },
+      {
+        "form": "nine"
+      },
+      {
+        "form": "ten"
+      },
+      {
+        "form": "circle"
+      },
+      {
+        "form": "square"
+      },
+      {
+        "form": "triangle"
+      },
+      {
+        "form": "sphere"
+      },
+      {
+        "form": "cube"
+      },
+      {
+        "form": "cross"
+      },
+      {
+        "form": "ring"
+      },
+      {
+        "form": "wheel"
+      },
+      {
+        "form": "key"
+      },
+      {
+        "form": "door"
+      },
+      {
+        "form": "gate"
+      },
+      {
+        "form": "path"
+      },
+      {
+        "form": "road"
+      },
+      {
+        "form": "temple"
+      },
+      {
+        "form": "house"
+      },
+      {
+        "form": "tower"
+      },
+      {
+        "form": "city"
+      },
+      {
+        "form": "garden"
+      },
+      {
+        "form": "mountain"
+      },
+      {
+        "form": "river"
+      },
+      {
+        "form": "faith"
+      },
+      {
+        "form": "doubt"
+      },
+      {
+        "form": "trust"
+      },
+      {
+        "form": "fear"
+      },
+      {
+        "form": "hope"
+      },
+      {
+        "form": "joy"
+      },
+      {
+        "form": "anger"
+      },
+      {
+        "form": "peace"
+      },
+      {
+        "form": "war"
+      },
+      {
+        "form": "power"
+      },
+      {
+        "form": "wealth"
+      },
+      {
+        "form": "health"
+      },
+      {
+        "form": "wisdom"
+      },
+      {
+        "form": "folly"
+      },
+      {
+        "form": "science"
+      },
+      {
+        "form": "magic"
+      },
+      {
+        "form": "nature"
+      },
+      {
+        "form": "reason"
+      },
+      {
+        "form": "memory"
+      },
+      {
+        "form": "freedom"
+      },
+      {
+        "form": "gold"
+      },
+      {
+        "form": "silver"
+      },
+      {
+        "form": "iron"
+      },
+      {
+        "form": "lead"
+      },
+      {
+        "form": "salt"
+      },
+      {
+        "form": "mercury"
+      },
+      {
+        "form": "sulphur"
+      },
+      {
+        "form": "seed"
+      },
+      {
+        "form": "root"
+      },
+      {
+        "form": "crown"
+      },
+      {
+        "form": "sword"
+      },
+      {
+        "form": "cup"
+      },
+      {
+        "form": "mirror"
+      },
+      {
+        "form": "mask"
+      },
+      {
+        "form": "energy"
+      },
+      {
+        "form": "matter"
+      },
+      {
+        "form": "universe"
+      },
+      {
+        "form": "creator"
+      },
+      {
+        "form": "machine"
+      },
+      {
+        "form": "money"
+      },
+      {
+        "form": "bread"
+      },
+      {
+        "form": "wine"
+      }
+    ],
+    "hebrew": [
+      {
+        "form": "אהבה",
+        "gloss": "love"
+      },
+      {
+        "form": "אחד",
+        "gloss": "one"
+      },
+      {
+        "form": "חי",
+        "gloss": "alive"
+      },
+      {
+        "form": "אליעזר",
+        "gloss": "Eliezer"
+      },
+      {
+        "form": "נרון קסר",
+        "gloss": "Nero Caesar"
+      },
+      {
+        "form": "אור",
+        "gloss": "light"
+      },
+      {
+        "form": "רז",
+        "gloss": "secret"
+      },
+      {
+        "form": "אדם",
+        "gloss": "human being"
+      },
+      {
+        "form": "שלום",
+        "gloss": "peace"
+      },
+      {
+        "form": "אמת",
+        "gloss": "truth"
+      },
+      {
+        "form": "חכמה",
+        "gloss": "wisdom"
+      },
+      {
+        "form": "תורה",
+        "gloss": "Torah"
+      },
+      {
+        "form": "משיח",
+        "gloss": "anointed one"
+      },
+      {
+        "form": "נחש",
+        "gloss": "snake"
+      },
+      {
+        "form": "יין",
+        "gloss": "wine"
+      },
+      {
+        "form": "סוד",
+        "gloss": "secret, counsel"
+      },
+      {
+        "form": "שמים",
+        "gloss": "heaven"
+      },
+      {
+        "form": "ארץ",
+        "gloss": "earth"
+      },
+      {
+        "form": "מים",
+        "gloss": "water"
+      },
+      {
+        "form": "אש",
+        "gloss": "fire"
+      },
+      {
+        "form": "רוח",
+        "gloss": "spirit, wind"
+      },
+      {
+        "form": "לב",
+        "gloss": "heart"
+      }
+    ],
+    "greek": [
+      {
+        "form": "ἀγάπη",
+        "gloss": "love"
+      },
+      {
+        "form": "θέλημα",
+        "gloss": "will"
+      },
+      {
+        "form": "Ἰησοῦς",
+        "gloss": "Jesus"
+      },
+      {
+        "form": "λόγος",
+        "gloss": "word"
+      },
+      {
+        "form": "σοφία",
+        "gloss": "wisdom"
+      },
+      {
+        "form": "κόσμος",
+        "gloss": "world"
+      },
+      {
+        "form": "ἁρμονία",
+        "gloss": "harmony"
+      },
+      {
+        "form": "ψυχή",
+        "gloss": "soul"
+      },
+      {
+        "form": "φῶς",
+        "gloss": "light"
+      },
+      {
+        "form": "ἥλιος",
+        "gloss": "sun"
+      },
+      {
+        "form": "σελήνη",
+        "gloss": "moon"
+      },
+      {
+        "form": "θεός",
+        "gloss": "god"
+      },
+      {
+        "form": "ἀλήθεια",
+        "gloss": "truth"
+      },
+      {
+        "form": "ζωή",
+        "gloss": "life"
+      },
+      {
+        "form": "εἰρήνη",
+        "gloss": "peace"
+      },
+      {
+        "form": "πῦρ",
+        "gloss": "fire"
+      },
+      {
+        "form": "ὕδωρ",
+        "gloss": "water"
+      },
+      {
+        "form": "γῆ",
+        "gloss": "earth"
+      },
+      {
+        "form": "ἀγαθός",
+        "gloss": "good"
+      },
+      {
+        "form": "ἅγιος",
+        "gloss": "holy"
+      }
+    ]
+  },
+  "readings": [
+    {
+      "n": 9,
+      "text": "Rodin: the control, spirit, the point of unity.",
+      "source": "vbm-site",
+      "concept": "vortex-mathematics"
+    },
+    {
+      "n": 3,
+      "text": "Rodin: turns into 6 and back, outside the circuit of six.",
+      "source": "vbm-site",
+      "concept": "vortex-mathematics"
+    },
+    {
+      "n": 6,
+      "text": "Rodin: turns into 3 and back, outside the circuit of six.",
+      "source": "vbm-site",
+      "concept": "vortex-mathematics"
+    },
+    {
+      "n": 18,
+      "text": "Chai, 'alive' in Hebrew. A lucky number.",
+      "source": "wiki-gematria",
+      "concept": "gematria"
+    },
+    {
+      "n": 64,
+      "text": "The figures of the I Ching, each made of six lines.",
+      "source": "wiki-iching",
+      "concept": null
+    },
+    {
+      "n": 137,
+      "text": "The number that held the physicist Wolfgang Pauli's interest.",
+      "source": "wiki-numerology",
+      "concept": null
+    },
+    {
+      "n": 256,
+      "text": "The parts of the Ifá corpus of the Yoruba.",
+      "source": "unesco-ifa",
+      "concept": null
+    },
+    {
+      "n": 260,
+      "text": "Days in the sacred count of the Maya.",
+      "source": "wiki-maya-astronomy",
+      "concept": null
+    },
+    {
+      "n": 318,
+      "text": "Eliezer, or the name of Jesus and the cross: two old readings of Genesis 14:14.",
+      "source": "wiki-gematria",
+      "concept": "gematria"
+    },
+    {
+      "n": 365,
+      "text": "Days in the Haab', the solar year of the Maya.",
+      "source": "wiki-maya-astronomy",
+      "concept": null
+    },
+    {
+      "n": 545,
+      "text": "The beloved on a wall in Pompeii: 'I love her whose number is 545.'",
+      "source": "wiki-isopsephy",
+      "concept": "gematria"
+    },
+    {
+      "n": 666,
+      "text": "The number of the beast. Some historians read Nero.",
+      "source": "wiki-gematria",
+      "concept": "gematria"
+    },
+    {
+      "n": 1005,
+      "text": "Nero in Greek letters, in a verse passed around against him.",
+      "source": "wiki-isopsephy",
+      "concept": "gematria"
+    },
+    {
+      "n": 16283,
+      "text": "The name of Sargon II, built into a wall.",
+      "source": "wiki-gematria",
+      "concept": "gematria"
+    }
+  ],
+  "methods": [
+    {
+      "name": "Letters as numbers",
+      "text": "Hebrew and Greek had no separate digits, so each letter was also a numeral. A word's sum could be compared with another word's sum. Two words with one sum were read as belonging together.",
+      "sources": [
+        "wiki-gematria",
+        "wiki-isopsephy"
+      ],
+      "concept": "gematria"
+    },
+    {
+      "name": "English letters",
+      "text": "English has several codes and none is official. Here you see three simple counts. The one to nine count is the usual one in modern numerology.",
+      "sources": [
+        "wiki-numerology"
+      ],
+      "concept": "gematria"
+    },
+    {
+      "name": "Vortex mathematics",
+      "text": "Add the digits until one is left, then double. For Rodin the path shows how energy moves. In arithmetic it is the remainder after dividing by nine. Change the counting system above to see which part of the pattern changes.",
+      "sources": [
+        "vbm-site",
+        "wiki-digital-root"
+      ],
+      "concept": "vortex-mathematics"
+    }
+  ]
+}

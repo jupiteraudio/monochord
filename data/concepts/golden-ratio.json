@@ -146,11 +146,11 @@
       "against": [
         {
           "id": "bartlett-nautilus",
-          "at": "opening pages: a spiral that grows evenly, but not in the golden ratio; calls the claim a myth"
+          "at": "opening pages: an even spiral, but in another ratio"
         },
         {
           "id": "sharp-nautilus",
-          "at": "part 4: a golden spiral does not turn often enough to match the shell"
+          "at": "part 4: a golden spiral turns less often than the shell"
         }
       ]
     }
