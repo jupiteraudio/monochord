@@ -18,6 +18,7 @@ The word was made by Hans Jenny, a Swiss doctor, in the 20th century. Source: Wi
 - Chladni found a formula that foretells the figures of round plates. [Single witness] For: American Physical Society, This Month in Physics History: the first experiments that inspired Chladni figures.
 - Each sound has one figure of its own, a sign of a hidden order. [No source found] Against: Wikipedia, Cymatics, the figure depends on the plate and its edges, not on the sound alone.
 - A thread of light in thin gas can swing like a string, with points that stay still. Note: He saw one swing for eight minutes and drew no firm conclusion. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVII, the London lecture of 1892, on the thread of light.
+- A shaken steel rod has points that stand still. Tesla fixed his wires there. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XLIII, on the oscillators, Chicago 1893.
 
 ## History
 

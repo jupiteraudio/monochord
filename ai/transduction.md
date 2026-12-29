@@ -18,6 +18,8 @@ Etymology still to be read.
 - A healer's thought crosses space like Marconi's waves and reaches the person tuned to it. Note: A teaching of its time, told by one author. No test of it has been read for this almanac. [Single witness] For: Yogi Ramacharaka, The Science of Psychic Healing, ch. IX, p. 88.
 - All schools of mind healing cure about equally often, whatever they believe. So one common power must be at work. Note: He gives no figures. [Single witness] For: Yogi Ramacharaka, The Science of Psychic Healing, ch. XVI, p. 159, and ch. XVIII, p. 169.
 - Iron rings hang from a magnet in a chain, and each holds more weakly than the one before. So every copy is fainter than its model. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §141.
+- Iron loses its magnetism when it glows and finds it again when it cools. So a flame can keep a piece of iron swinging, or make a current. Note: In one small test the iron swung 400 to 500 times a minute. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXXVI.
+- A turning magnetic field spins copper balls and eggs without touching them. Note: It spins them. It does not lift them. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XLII, on the Chicago exhibition of 1893.
 
 ## Movement and electricity
 

@@ -18,6 +18,9 @@ Etymology still to be read.
 - The heartbeat is the measure for breathing: six beats in, three held, six out, three empty. [Single witness] For: Yogi Ramacharaka, The Hindu-Yogi Science of Breath, ch. XIII, p. 48.
 - In a tuned cavity sound grows strong enough to hold a small object in the air. [Single witness] For: M. A. B. Andrade, N. Perez and J. C. Adamowski, Review of Progress in Acoustic Levitation.
 - Many light taps keep a bell sounding with less energy than a few heavy blows. Light should be made the same way. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVII, the London lecture of 1892, on lamps.
+- A well made vibrator keeps its own time. A stronger push makes the swing longer, not faster. Note: As told by the editor. Tesla compares it with a stretched string and a heavy pendulum. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XLIII, on the oscillators, Chicago 1893.
+- Give a machine and its electric circuit the same period, and they fall into step. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XLIII, on the oscillators, Chicago 1893.
+- The ear could notice tones far above its usual limit, if they were strong enough. The eye could not do the same with light. Note: A conviction he drew from his own tests, not a measured limit. Loud sound can harm hearing, even where it is hard to hear. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXIX, from an article of February 1891.
 
 ## History
 

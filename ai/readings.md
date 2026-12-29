@@ -174,12 +174,12 @@
 - The Zohar, Pritzker Edition, vol. 12, tr. Nathan Wolski and Joel Hecker, 13th century; tr. 2017. Searched, every page. Halls, commandments, secrets of the letters and the Line of Measure.
 - Mr. Nikola Tesla on Alternating Current Motors, Nikola Tesla, Electrical World, 25 May 1887. Still to read.
 - Tesla Replies to Dr. Duncan, Nikola Tesla, Electrical Review, 12 June 1888. Still to read.
-- Phenomena of Alternating Currents of Very High Frequency, Nikola Tesla, Electrical World, 21 February 1891. Still to read.
-- Alternate Current Electrostatic Induction Apparatus, Nikola Tesla, Electrical Engineer, 6 May 1891. Still to read. In the book of 1894, free at Project Gutenberg. https://www.gutenberg.org/ebooks/39272
+- Phenomena of Alternating Currents of Very High Frequency, Nikola Tesla, Electrical World, 21 February 1891. Read in part. The long part that Martin reprints in the book of 1894, chapter XXIX.
+- Alternate Current Electrostatic Induction Apparatus, Nikola Tesla, Electrical Engineer, 6 May 1891. Read whole. In the book of 1894, free at Project Gutenberg. https://www.gutenberg.org/ebooks/39272
 - An Electrolytic Clock, Nikola Tesla, Electrical Engineer, 6 May 1891. Still to read.
-- Electric Discharge in Vacuum Tubes, Nikola Tesla, Electrical Engineer, 1 July 1891. Still to read. In the book of 1894, free at Project Gutenberg. https://www.gutenberg.org/ebooks/39272
-- Notes on a Unipolar Dynamo, Nikola Tesla, Electrical Engineer, 1 September 1891. Still to read. In the book of 1894, free at Project Gutenberg. https://www.gutenberg.org/ebooks/39272
-- 'Massage' with Currents of High Frequency, Nikola Tesla, Electrical Engineer, 23 December 1891. Still to read. In the book of 1894, free at Project Gutenberg. https://www.gutenberg.org/ebooks/39272
+- Electric Discharge in Vacuum Tubes, Nikola Tesla, Electrical Engineer, 1 July 1891. Read whole. In the book of 1894, free at Project Gutenberg. https://www.gutenberg.org/ebooks/39272
+- Notes on a Unipolar Dynamo, Nikola Tesla, Electrical Engineer, 1 September 1891. Read whole. In the book of 1894, free at Project Gutenberg. https://www.gutenberg.org/ebooks/39272
+- 'Massage' with Currents of High Frequency, Nikola Tesla, Electrical Engineer, 23 December 1891. Read whole. In the book of 1894, free at Project Gutenberg. https://www.gutenberg.org/ebooks/39272
 - On the Dissipation of the Electrical Energy of the Hertz Resonator, Nikola Tesla, Electrical Engineer, 21 December 1892. Still to read.
 - The Physiological and Other Effects of High Frequency Currents, Nikola Tesla, Electrical Engineer, 1 February 1893. Still to read.
 - Tesla's Oscillator and Other Inventions, Nikola Tesla, Century Magazine, April 1895. Still to read.
@@ -267,7 +267,7 @@
 - The Herbal Healer, J. Dilhan, 21st century. Read whole. A popular guide without sources for its claims. Read as a sign of its time, not as medical advice.
 - Cryptex: Divergent Science of the Ancient World, Tyler Engle, 2025. Searched, every page. Resonance, sound figures and temples. The full book behind the shorter Map of Consciousness.
 - The Hindu-Yogi Science of Breath, Yogi Ramacharaka, 1903. Read whole. Breathing in the rhythm of the heart, told to Western readers.
-- The Inventions, Researches and Writings of Nikola Tesla, Nikola Tesla, ed. T. C. Martin, 1894. Read in part. The great lectures of 1891, 1892 and 1893 were read whole. The chapters on motors and the later parts are still to read. https://www.gutenberg.org/ebooks/39272
+- The Inventions, Researches and Writings of Nikola Tesla, Nikola Tesla, ed. T. C. Martin, 1894. Read in part. Everything from chapter XXV to the end was read whole. Chapters I to XXIV, on motors, are still to read. https://www.gutenberg.org/ebooks/39272
 - On the Creation of the World (De opificio mundi), Philo of Alexandria, tr. C. D. Yonge, 1st century. Read whole. All 172 sections. Genesis read with Plato and with number. https://cts.perseids.org/read/greekLit/tlg0018/tlg001/1st1K-eng1/1-20
 - Gospel of Thomas (Italian translation), anonymous, 2nd century. Read whole. All 114 sayings. The page beside it adds free modern retellings, which are not part of the ancient text. http://usderviese.it/varie/bibbia/05_07.htm
 - Il ritorno dello gnosticismo, not named in the opening pages, PDF of 2015. Read in part. From a lecture in Turin, 386 pages. It places Qumran in Egypt. Qumran lies by the Dead Sea, so check its facts elsewhere.
