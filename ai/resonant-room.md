@@ -1,0 +1,37 @@
+# The resonant room
+
+A room is an instrument, and the people in it stand inside.
+
+Also called: room acoustics, archaeoacoustics, chamber resonance, architecture and the body. Numbers: 110.
+
+## The word
+
+Etymology still to be read.
+
+## What the sources say
+
+- Ancient stone chambers were tuned near 110 Hz, to carry a chanting voice. Note: The tones themselves were measured. That they were intended is the open question. [Disputed] For: Ian A. Cook, Sarah K. Pajot and Andrew F. Leuchter, Ancient Architectural Acoustic Resonance Patterns and Regional Brain Activity, summary: a possible purpose. Against: Matthew C. M. Wright, University of Southampton, Lay-language paper 3pAA4 for the Acoustical Society of America, the whole paper: size alone predicts it.
+- Six ancient chambers of different shapes all answered strongly between 95 and 120 Hz. [Single witness] For: Robert G. Jahn, Paul Devereux and Michael Ibison, Acoustical resonances of assorted ancient structures, summary.
+- Near 110 Hz, brain activity at the front of the head shifted from the left side to the right. Note: One study. It measured a change, not a benefit. [Single witness] For: Ian A. Cook, Sarah K. Pajot and Andrew F. Leuchter, Ancient Architectural Acoustic Resonance Patterns and Regional Brain Activity, summary.
+- People call rounded rooms beautiful more often than straight-lined ones. Note: Both studies used pictures of rooms, not a stay in them. [Disputed] For: Oshin Vartanian and others, Impact of contour on aesthetic judgments and approach-avoidance decisions in architecture, summary. Against: Oshin Vartanian and others, Preference for Curvilinear Contour in Interior Architectural Spaces, summary: found for designers, not for other people.
+- Slanted walls end the fluttering echo between two walls, but they do not cure uneven bass. [Single witness] For: Stuart Litobarski, Bass à la Mode, opening of the article.
+- Longer stays among visible wood tended to calm the body and lift the mood. Note: The authors say that the results are not clear-cut and that more research is needed. [Single witness] For: Dean Lipovac and Michael D. Burnard, Effects of visual exposure to wood on human affective states, physiological arousal and cognitive performance, summary: nine trials, 386 people.
+- After stress, a sign of tension in the skin fell faster with nature sounds than with noise. Note: The heart rate showed no clear effect. [Single witness] For: Jesper Alvarsson, Stress recovery during exposure to natural sounds and environmental noise, summary.
+- Light in a room steers sleep and waking: bright by day, dim before bed, dark at night. [Single witness] For: Timothy M. Brown and others, Recommendations for daytime, evening, and nighttime indoor light exposure, the recommendations, for healthy adults of 18 to 55.
+
+## History
+
+- 1996: Tones are measured in six ancient chambers. Each answers strongly somewhere between 95 and 120 Hz. (Robert G. Jahn, Paul Devereux and Michael Ibison, Acoustical resonances of assorted ancient structures)
+- June 2007: Matthew Wright answers that chambers of this size would be expected to do so. (Matthew C. M. Wright, University of Southampton, Lay-language paper 3pAA4 for the Acoustical Society of America)
+- 2013: A brain scanner study compares pictures of rounded and straight-lined rooms. (Oshin Vartanian and others, Impact of contour on aesthetic judgments and approach-avoidance decisions in architecture)
+
+## Its place
+
+Sound > Resonance > The resonant room.
+
+## Connected to
+
+- [Resonance](resonance.md): Ancient stone chambers were tuned near 110 Hz, to carry a chanting voice.
+- [Sounding cosmos](sounding-cosmos.md): Ancient stone chambers were tuned near 110 Hz, to carry a chanting voice.
+- [Transduction](transduction.md): Near 110 Hz, brain activity at the front of the head shifted from the left side to the right.
+- [Circle](circle.md): People call rounded rooms beautiful more often than straight-lined ones.
