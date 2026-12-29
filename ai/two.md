@@ -51,6 +51,7 @@ Number > Numbers and their meanings > The number two.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): Nature delights in nature, nature conquers nature, nature rules nature.
 - [Ways of counting](counting-systems.md): The Book of Changes is built by doubling: 1, 2, 4, 8, and on to 64.
 - [The number eight](eight.md): Four symbols produced eight trigrams, and from them come 64 hexagrams.
 - [The number five](five.md): Five is marriage, because it joins the first even number with the first odd one.

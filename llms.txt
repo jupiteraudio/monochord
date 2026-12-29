@@ -78,6 +78,7 @@ Size in motion: the turning sky, and the human being as its image.
 - [Music of the spheres](ai/music-of-the-spheres.md)
   - [Orbits in step](ai/orbits-in-step.md)
   - [Sounding cosmos](ai/sounding-cosmos.md)
+- [World tree](ai/world-tree.md)
 
 ### Matter (Physics and chemistry)
 
@@ -125,6 +126,7 @@ The art of changing matter, and with it the one who works on it.
 - The metals did not always have the same planets. An older list gives tin to Venus, iron to Mercury and copper to Jupiter. The later one gives copper to Venus, iron to Mars and tin to Jupiter. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 242-243.
 - The metals form a rising scale of purity that ends in gold. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 242-243.
 - An alchemist dreams of an altar shaped like a bowl of boiling water. A priest tells him that he was cut apart by the rule of harmony, burned, and became spirit. Note: Zosimos of Panopolis, about 300. On waking he takes the dream to be about the mixing of the waters in his craft. C. G. Jung read it in 1937 as a picture of inner change; other scholars read it through Egyptian temple rites. [Single witness] For: Wikipedia, Zosimos of Panopolis, on the Visions.
+- Nature delights in nature, nature conquers nature, nature rules nature. Note: In the story a pupil finds this one sentence in a temple column that split open, and takes it as his master's whole teaching. The text is from the 1st century and only borrows the name of Democritus. [Single witness] For: Wikipedia, Pseudo-Democritus, on the saying of Ostanes.
 
 ## Numbers beyond twelve
 
@@ -309,6 +311,7 @@ The first solid: elements, seasons, corners of the world.
 - Two forms produced four symbols: the whole and the broken line, each set over both. [Single witness] For: Book of Changes, tr. J. Legge (1882), Yi King, the Great Appendix, section I, 70.
 - The world lasts because its four elements are equal: heavy balances light, hot balances cold, and none is stronger. [Single witness] For: Pseudo-Aristotle, translated by E. S. Forster, On the Universe (De mundo), ch. 5, 396b-397a.
 - One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed. Note: Jung signed the text with the name of Basilides, a Gnostic teacher of the 2nd century, but wrote it himself. Most other sources on this page see four as solid and just. [Single witness] For: C. G. Jung, Seven Sermons to the Dead, Sermon IV.
+- One becomes two, two becomes three, and out of the third comes the one as the fourth. Note: Said to come from Maria, an early alchemist. Her own books are lost, and later writers quote the saying in more than one form. [Single witness] For: Wikipedia, Axiom of Maria, overview.
 
 ## Gematria
 
@@ -431,6 +434,7 @@ The human being as a small world, the world as a great human being.
 - A temple needs exact proportion between its parts, as a well made body has: the face is a tenth of the height, the head an eighth, the foot a sixth, the forearm a quarter. Note: These are the figures of one ideal man. Real bodies differ. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 580-581, quoting Vitruvius.
 - Do not look for God in the made world. Look in yourself, and ask who there says: my mind, my soul, my body. Note: A letter of the Gnostic Monoimus. It survives only because his opponent copied it. [Single witness] For: Hippolytus of Rome, tr. J. H. Macmahon, The Refutation of All Heresies, book VIII: Monoimus the Arabian, ch. 8, letter to Theophrastus.
 - Skin is like the sky, flesh like the earth, bones like mountains, veins like rivers, blood like the sea and hair like plants. Note: A Zoroastrian book in Middle Persian, written down about the 9th century from older matter. [Single witness] For: Encyclopaedia Iranica, Microcosm and macrocosm, quoting the Bundahishn, ch. 28.
+- The world was made from the body of one giant being, Purusha: the Moon from his mind, the Sun from his eye. One quarter of him is all creatures, and three quarters are immortal in heaven. Note: One of the oldest texts on this page. The Iranian Bundahishn, used in another claim here, also compares a human body with the world. [Single witness] For: Rig Veda, tr. R. T. H. Griffith, Hymn of Purusha, 10.90, verses 1-4 and 13.
 
 ## Measured temples
 
@@ -818,3 +822,13 @@ The modern name for a family of old currents, and the frame of this almanac.
 - Esotericism is a practical label chosen by scholars, not a thing with an essence of its own. [Single witness] For: Wouter J. Hanegraaff, Here, There & Everywhere, p. 304.
 - Esotericism is one hidden inner tradition behind all religions. [Disputed] For: Wikipedia, Western esotericism, Definitions, as the view of esotericists such as A. E. Waite. Against: Wouter J. Hanegraaff, Here, There & Everywhere, p. 304: no essence behind the label.
 - Agrippa says that he reports many things rather than affirms them, and that he later took back much of the book. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, To the Reader.
+
+## World tree
+
+One tree that holds all the worlds, sometimes with its roots in the sky.
+
+- A great tree with roots under the ground holds nine worlds. Note: The translator's note names eight of the worlds and says the ninth is uncertain. [Single witness] For: Poetic Edda, tr. H. A. Bellows (1923), Voluspo, the prophecy of the seeress, stanza 2.
+- An eternal tree grows upside down, with its roots above and its branches below. All worlds rest in it. Note: An old commentary says the tree is the world and its root is Brahman. The translator objects that the verse makes the whole tree Brahman. [Single witness] For: Katha Upanishad, tr. F. Max Müller, Katha Upanishad, sixth section, section 6, verse 1.
+- The human being is a plant of heaven, not of earth. The head is its root, and it hangs from the sky. Note: Plato adds that we set the turnings in our head right by learning the harmonies of the universe. [Single witness] For: Plato, Timaeus 89-92, tr. R. G. Bury (1929), 90a-b.
+- Zoroaster sees a tree with four branches: gold, silver, steel and mixed iron. They are four ages still to come. Note: The third chapter of the same text tells the vision again with seven branches and seven ages. [Single witness] For: Bahman Yasht, tr. E. W. West, Bahman Yasht, chapter I, chapter I, 1-5.
+- The ten Sefirot are drawn as a tree, which shows how the universe came into being. Note: The idea is in medieval Kabbalah. The drawing most people know took shape in the 14th century. [Single witness] For: Wikipedia, Tree of life (Kabbalah), overview and History.

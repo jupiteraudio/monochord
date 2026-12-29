@@ -43,6 +43,7 @@ Etymology still to be read.
 - Two forms produced four symbols: the whole and the broken line, each set over both. [Single witness] For: Book of Changes, tr. J. Legge (1882), Yi King, the Great Appendix, section I, 70.
 - The world lasts because its four elements are equal: heavy balances light, hot balances cold, and none is stronger. [Single witness] For: Pseudo-Aristotle, translated by E. S. Forster, On the Universe (De mundo), ch. 5, 396b-397a.
 - One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed. Note: Jung signed the text with the name of Basilides, a Gnostic teacher of the 2nd century, but wrote it himself. Most other sources on this page see four as solid and just. [Single witness] For: C. G. Jung, Seven Sermons to the Dead, Sermon IV.
+- One becomes two, two becomes three, and out of the third comes the one as the fourth. Note: Said to come from Maria, an early alchemist. Her own books are lost, and later writers quote the saying in more than one form. [Single witness] For: Wikipedia, Axiom of Maria, overview.
 
 ## History
 
@@ -66,4 +67,6 @@ Number > Numbers and their meanings > The number four.
 - [The number two](two.md): Two forms produced four symbols: the whole and the broken line, each set over both.
 - [The number one](one.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
 - [The number three](three.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
+- [As above, so below](macrocosm-and-microcosm.md): The world was made from the body of one giant being, Purusha: the Moon from his mind, the Sun from his eye. One quarter of him is all creatures, and three quarters are immortal in heaven.
 - [The number seven](seven.md): Seven joins soul and body, because it is three and four together.
+- [World tree](world-tree.md): Zoroaster sees a tree with four branches: gold, silver, steel and mixed iron. They are four ages still to come.
