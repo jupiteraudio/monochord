@@ -91,8 +91,11 @@
           "at": "the making of the world's body"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "music-of-the-spheres"
+      ],
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The regular solids can be constructed inside a sphere.",
@@ -105,7 +108,8 @@
       "links": [
         "platonic-solids"
       ],
-      "against": []
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "A ball rests on a point and a cube on a face. So the ball stands for spirit and movement, the cube for matter and weight.",
@@ -119,7 +123,8 @@
         "cube",
         "platonic-solids"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "A cone, a ball and a cylinder of the same width and height fill space as 1 to 2 to 3.",
@@ -133,7 +138,8 @@
         "circle"
       ],
       "against": [],
-      "note": "This can be checked. The first three numbers also give the octave, 2 to 1, and the fifth, 3 to 2. The book does not say so."
+      "note": "This can be checked. The first three numbers also give the octave, 2 to 1, and the fifth, 3 to 2. The book does not say so.",
+      "sort": "worked"
     },
     {
       "text": "The first human beings were round, with four arms, four legs and two faces. They were cut in half, and each half still looks for the other.",
@@ -148,7 +154,8 @@
         "one"
       ],
       "against": [],
-      "note": "In Plato's dialogue the comic poet Aristophanes tells this as a story about love."
+      "note": "In Plato's dialogue the comic poet Aristophanes tells this as a story about love.",
+      "sort": "taught"
     }
   ]
 }

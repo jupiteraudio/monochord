@@ -40,7 +40,8 @@
         "four"
       ],
       "against": [],
-      "note": "8 = 4 + 4, 4 = 2 + 2, 2 = 1 + 1. Agrippa gives it to justice, Hall lists law, counsel and love."
+      "note": "8 = 4 + 4, 4 = 2 + 2, 2 = 1 + 1. Agrippa gives it to justice, Hall lists law, counsel and love.",
+      "sort": "taught"
     },
     {
       "text": "Eight is the first cube.",
@@ -54,7 +55,8 @@
         "cube"
       ],
       "against": [],
-      "note": "2 x 2 x 2 = 8, and a cube has eight corners."
+      "note": "2 x 2 x 2 = 8, and a cube has eight corners.",
+      "sort": "worked"
     },
     {
       "text": "Above the seven planets lies an eighth nature. The soul lays down one fault at each sphere and enters it free, singing.",
@@ -68,7 +70,8 @@
         "seven",
         "music-of-the-spheres"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The path that ends suffering has eight parts.",
@@ -81,7 +84,8 @@
       "links": [
         "four"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Four symbols produced eight trigrams, and from them come 64 hexagrams.",
@@ -96,7 +100,8 @@
         "four"
       ],
       "against": [],
-      "note": "8 x 8 = 64."
+      "note": "8 x 8 = 64.",
+      "sort": "taught"
     },
     {
       "text": "Eight is the day after the week: circumcision on the eighth day, David the eighth son.",
@@ -109,7 +114,8 @@
       "links": [
         "seven"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Orpheus swore by eight gods.",
@@ -122,7 +128,8 @@
       "links": [
         "western-esotericism"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "As in a scale, the eighth is the first again. Newlands saw it in the elements.",
@@ -137,7 +144,8 @@
         "cosmic-octave"
       ],
       "against": [],
-      "note": "A scale has seven different notes. The octave counts both ends."
+      "note": "A scale has seven different notes. The octave counts both ends.",
+      "sort": "tested"
     }
   ]
 }

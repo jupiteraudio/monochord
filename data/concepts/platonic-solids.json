@@ -50,7 +50,8 @@
       "links": [
         "cube"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "A fifth figure was used by the god for the universe. The translator's note calls the passage obscure and suggests the twelve signs of the zodiac.",
@@ -61,7 +62,8 @@
         }
       ],
       "links": [],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "There are constructions for all five: pyramid, octahedron, cube, icosahedron and dodecahedron.",
@@ -75,7 +77,8 @@
         "sphere",
         "cube"
       ],
-      "against": []
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "The dodecahedron and the golden ratio belong together.",
@@ -88,7 +91,8 @@
       "links": [
         "golden-ratio"
       ],
-      "against": []
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe.",
@@ -102,7 +106,8 @@
         "alchemy",
         "sphere"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The four elements stand in proportion: fire is twice as thin as air, three times as mobile and four times as bright, and so on down to earth.",
@@ -116,7 +121,8 @@
         "tetractys"
       ],
       "against": [],
-      "note": "Agrippa gives it as an opinion of Plato."
+      "note": "Agrippa gives it as an opinion of Plato.",
+      "sort": "taught"
     },
     {
       "text": "The four old elements became four new ones: water is hydrogen, air is oxygen, fire is nitrogen and earth is carbon.",
@@ -130,7 +136,8 @@
         "law-of-octaves"
       ],
       "against": [],
-      "note": "Hall's own match. These four make up most of living matter, as he notes from Henry Drummond."
+      "note": "Hall's own match. These four make up most of living matter, as he notes from Henry Drummond.",
+      "sort": "taught"
     }
   ]
 }

@@ -43,7 +43,8 @@
         "two",
         "three"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Five is the number of living beings, because they differ from dead things by their five senses.",
@@ -57,7 +58,8 @@
         "four"
       ],
       "against": [],
-      "note": "Plutarch says it too: at four a body is solid, and with the fifth step comes a soul."
+      "note": "Plutarch says it too: at four a body is solid, and with the fifth step comes a soul.",
+      "sort": "taught"
     },
     {
       "text": "Five times five ends in five. So it is an image of nature, which turns back into its own seed.",
@@ -71,7 +73,8 @@
         "leaf-spirals"
       ],
       "against": [],
-      "note": "25, 125, 625. One and six do the same."
+      "note": "25, 125, 625. One and six do the same.",
+      "sort": "taught"
     },
     {
       "text": "Five holds the middle of ten and shares it in two equal halves. So it was called justice.",
@@ -88,7 +91,8 @@
       "links": [
         "ten"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Five powers make up the world: water, fire, wood, metal and earth.",
@@ -102,7 +106,8 @@
         "four"
       ],
       "against": [],
-      "note": "Greek schools counted four, or added a fifth, the ether."
+      "note": "Greek schools counted four, or added a fifth, the ether.",
+      "sort": "taught"
     },
     {
       "text": "Wood overcomes earth, earth water, water fire, fire metal, and metal wood.",
@@ -116,7 +121,8 @@
         "pentagram"
       ],
       "against": [],
-      "note": "Draw the five on a circle in the order in which each feeds the next, and this order makes a five-pointed star."
+      "note": "Draw the five on a circle in the order in which each feeds the next, and this order makes a five-pointed star.",
+      "sort": "taught"
     },
     {
       "text": "The five-pointed star was the sign of health for the Pythagoreans.",
@@ -133,7 +139,8 @@
       "links": [
         "pentagram"
       ],
-      "against": []
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "Two arms, two legs and a head: five is the sign of the human being.",
@@ -147,7 +154,8 @@
         "macrocosm-and-microcosm",
         "pentagram"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     }
   ]
 }

@@ -188,7 +188,8 @@
           "at": "II.8: reports Aristotle's denial, and approves the Sages for giving up their own view",
           "witness": "aristotle"
         }
-      ]
+      ],
+      "sort": "taught"
     },
     {
       "text": "On each of eight circles a Siren sings one note, and the eight make one harmony.",
@@ -206,7 +207,8 @@
       "links": [
         "circle"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Eight spheres move, but they give only seven notes.",
@@ -222,7 +224,8 @@
         }
       ],
       "links": [],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The outermost sphere has the highest note and the innermost the lowest.",
@@ -262,7 +265,8 @@
           "at": "p. 68, on Eriugena: the stars are highest, but Saturn is the lowest and the Sun is in the middle",
           "witness": "eriugena"
         }
-      ]
+      ],
+      "sort": "taught"
     },
     {
       "text": "We do not notice the sound because it has been in our ears since birth.",
@@ -273,7 +277,8 @@
         }
       ],
       "links": [],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "We do not hear the sound because it is too great for our ears.",
@@ -283,8 +288,11 @@
           "at": "11"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "transduction"
+      ],
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The numbers of the tetractys give the main consonances: octave 2:1, fifth 3:2, fourth 4:3.",
@@ -301,7 +309,8 @@
       "links": [
         "tetractys"
       ],
-      "against": []
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "From the Earth to the stars is one octave.",
@@ -317,7 +326,8 @@
         }
       ],
       "links": [],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Pythagoras found the musical ratios by hanging weights of 12, 9, 8 and 6 on equal strings.",
@@ -343,7 +353,8 @@
           "id": "hall-secret",
           "at": "pdf p. 241: hammers do not give these tones"
         }
-      ]
+      ],
+      "sort": "past"
     },
     {
       "text": "Music is threefold: of the cosmos, of the human being, and of instruments.",
@@ -359,7 +370,8 @@
         }
       ],
       "links": [],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Kepler tied the spacing of the planets to the five regular solids and their speeds to musical ratios.",
@@ -372,7 +384,8 @@
       "links": [
         "platonic-solids"
       ],
-      "against": []
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "The interval between two planets is not fixed: the Sun and Saturn can sound an octave, a fifth or a fourth, as their places change.",
@@ -384,7 +397,8 @@
         }
       ],
       "links": [],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The four strings of the oud answer to the four elements: fire, air, water and earth.",
@@ -398,7 +412,8 @@
       "links": [
         "platonic-solids"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Pythagoras already knew the law of gravity and hid it in the harmony of the spheres.",
@@ -415,7 +430,8 @@
           "id": "arxiv-music",
           "at": "credits the true rule for weights on strings to Vincenzo Galilei, not Pythagoras"
         }
-      ]
+      ],
+      "sort": "past"
     },
     {
       "text": "The universe is a monochord: one string, fixed above to spirit and below to matter.",
@@ -430,7 +446,8 @@
         "macrocosm-and-microcosm"
       ],
       "against": [],
-      "note": "Hall gives it as the view of Pythagoras. The drawings he shows are by Robert Fludd."
+      "note": "Hall gives it as the view of Pythagoras. The drawings he shows are by Robert Fludd.",
+      "sort": "taught"
     },
     {
       "text": "From the Earth to the highest heaven is two octaves, with the Sun in the middle.",
@@ -440,9 +457,12 @@
           "at": "pdf p. 246"
         }
       ],
-      "links": [],
+      "links": [
+        "cosmic-octave"
+      ],
       "against": [],
-      "note": "Robert Fludd's world string, as Hall describes it. Another tradition in this list counts one octave from the Earth to the stars."
+      "note": "Robert Fludd's world string, as Hall describes it. Another tradition in this list counts one octave from the Earth to the stars.",
+      "sort": "taught"
     },
     {
       "text": "Hammers on metal do not give the tones of the old story. Pythagoras more likely worked with a single string and movable frets.",
@@ -452,9 +472,12 @@
           "at": "pdf p. 241"
         }
       ],
-      "links": [],
+      "links": [
+        "resonance"
+      ],
       "against": [],
-      "note": "This weighs against the tale of the smithy and the weights."
+      "note": "This weighs against the tale of the smithy and the weights.",
+      "sort": "tested"
     },
     {
       "text": "The turning dance of the Mevlevi dervishes follows the movements of the heavens.",
@@ -467,7 +490,8 @@
       "links": [
         "macrocosm-and-microcosm"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Hidden groups of the Middle Ages matched each grade of their teaching to one of the spheres, and spoke in signs taken from that harmony.",
@@ -481,7 +505,8 @@
         "western-esotericism"
       ],
       "against": [],
-      "note": "The author gives no source for this. The Manichaeans themselves are well attested; this use of the harmony is his reading."
+      "note": "The author gives no source for this. The Manichaeans themselves are well attested; this use of the harmony is his reading.",
+      "sort": "past"
     },
     {
       "text": "God is like the leader of a choir: he gives the sign, and the whole sky moves and sings as one.",
@@ -494,7 +519,8 @@
       "links": [
         "two"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     }
   ]
 }

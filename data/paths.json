@@ -1,0 +1,338 @@
+{
+  "note": "Each path puts claims from the almanac in an order. The words between them are ours, the claims keep their sources.",
+  "list": [
+    {
+      "id": "string",
+      "name": "The string that answers",
+      "figure": "resonance",
+      "lead": "Pluck one string and another wakes. What people made of that, from Greece to the laboratory.",
+      "end": "The effect is real, and it has limits. The step from two strings to the whole universe is a teaching, not a measurement.",
+      "steps": [
+        {
+          "concept": "resonance",
+          "claim": "Touch one string",
+          "say": "Start with what anyone can try."
+        },
+        {
+          "concept": "resonance",
+          "claim": "A lyre can stir",
+          "say": "In the 3rd century Plotinus takes the step from two lyres to the universe."
+        },
+        {
+          "concept": "macrocosm-and-microcosm",
+          "claim": "The world is one long string",
+          "say": "Thirteen centuries later Agrippa makes the world itself the string."
+        },
+        {
+          "concept": "alchemy",
+          "claim": "The human mind holds",
+          "say": "For Boehme the instrument is the human being."
+        },
+        {
+          "concept": "resonance",
+          "claim": "Every body has a rhythm",
+          "say": "Tesla says the same of machines, and builds with it."
+        },
+        {
+          "concept": "levitation",
+          "claim": "The gap between source",
+          "say": "In a laboratory a space is tuned, and the sound in it can carry weight."
+        },
+        {
+          "concept": "resonance",
+          "claim": "Losses always",
+          "say": "Now the limit. Tesla knew it."
+        },
+        {
+          "concept": "resonance",
+          "claim": "The Tacoma",
+          "say": "And a famous example that does not hold."
+        }
+      ]
+    },
+    {
+      "id": "sky",
+      "name": "How the sky became music",
+      "figure": "music-of-the-spheres",
+      "lead": "From half a string to the sound of the Sun, in eight steps.",
+      "end": "Something does sound out there. It is not what the old texts describe, and that makes both more interesting.",
+      "steps": [
+        {
+          "concept": "two",
+          "claim": "Half a string sounds",
+          "say": "It begins with the simplest cut."
+        },
+        {
+          "concept": "music-of-the-spheres",
+          "claim": "The numbers of the tetractys",
+          "say": "Three more cuts give the main intervals."
+        },
+        {
+          "concept": "music-of-the-spheres",
+          "claim": "On each of eight circles",
+          "say": "Plato puts a voice on every circle of the sky."
+        },
+        {
+          "concept": "music-of-the-spheres",
+          "claim": "The outermost sphere has",
+          "say": "Then the writers disagree about who sings high."
+        },
+        {
+          "concept": "music-of-the-spheres",
+          "claim": "Kepler tied",
+          "say": "Kepler has better numbers, and looks for the music in them."
+        },
+        {
+          "concept": "orbits-in-step",
+          "claim": "Six planets of TRAPPIST",
+          "say": "Some planets do keep such ratios."
+        },
+        {
+          "concept": "sounding-cosmos",
+          "claim": "The Sun rings",
+          "say": "And the Sun does ring, though not one note."
+        },
+        {
+          "concept": "sounding-cosmos",
+          "claim": "These measured waves prove",
+          "say": "Does that prove the old idea? No source says so."
+        }
+      ]
+    },
+    {
+      "id": "six",
+      "name": "Why six?",
+      "figure": "six",
+      "lead": "A perfect number, a week of making, a snowflake. The same six, for quite different reasons.",
+      "end": "Three sixes: one from arithmetic, one from scripture, one from the way balls lie together. They meet in the number and nowhere else that we can show.",
+      "steps": [
+        {
+          "concept": "six",
+          "claim": "Six is perfect",
+          "say": "The arithmetic comes first."
+        },
+        {
+          "concept": "six",
+          "claim": "The world was made in six days",
+          "say": "Philo and Augustine turn the sum into a reason."
+        },
+        {
+          "concept": "six",
+          "claim": "Six directions hold",
+          "say": "Space seems to agree."
+        },
+        {
+          "concept": "close-packing",
+          "claim": "In that stack each ball",
+          "say": "Now put balls together. In space each touches twelve, in a flat layer six."
+        },
+        {
+          "concept": "crystals",
+          "claim": "Snow has six corners",
+          "say": "From there it is one step to snow."
+        },
+        {
+          "concept": "crystals",
+          "claim": "No crystal can have",
+          "say": "Five seemed impossible, until it was found."
+        },
+        {
+          "concept": "six",
+          "claim": "The square of the Sun",
+          "say": "And six keeps its darker side."
+        }
+      ]
+    },
+    {
+      "id": "four",
+      "name": "How four became the world",
+      "figure": "four",
+      "lead": "Four pebbles, four elements, four new elements. The story of a pattern that would not go away.",
+      "end": "The four elements did not survive as chemistry. The wish to order matter by number did.",
+      "steps": [
+        {
+          "concept": "four",
+          "claim": "Four holds ten",
+          "say": "A row of small sums gives four its rank."
+        },
+        {
+          "concept": "four",
+          "claim": "Four is the first solid",
+          "say": "With the fourth point a body begins."
+        },
+        {
+          "concept": "platonic-solids",
+          "claim": "Fire is the tetrahedron",
+          "say": "Plato gives each element a shape."
+        },
+        {
+          "concept": "four",
+          "claim": "The world lasts because",
+          "say": "An early text explains why the four stay in peace."
+        },
+        {
+          "concept": "four",
+          "claim": "One becomes two",
+          "say": "Alchemy turns the four into a path."
+        },
+        {
+          "concept": "three",
+          "claim": "Salt, sulphur and mercury",
+          "say": "Paracelsus prefers three."
+        },
+        {
+          "concept": "law-of-octaves",
+          "claim": "Put the elements in order",
+          "say": "Then chemistry counts again, this time in eights."
+        },
+        {
+          "concept": "platonic-solids",
+          "claim": "The four old elements became",
+          "say": "A modern attempt to save the four."
+        }
+      ]
+    },
+    {
+      "id": "golden",
+      "name": "The golden ratio, claim by claim",
+      "figure": "golden-ratio",
+      "lead": "Eight things people say about one ratio, from certain to unfounded.",
+      "end": "In the pentagon, in leaves and in quasicrystals the ratio is really there. In the Parthenon, the nautilus and the face it is not shown.",
+      "steps": [
+        {
+          "concept": "golden-ratio",
+          "claim": "Euclid defines",
+          "say": "Certain: the ratio is in Euclid, without its modern name."
+        },
+        {
+          "concept": "golden-ratio",
+          "claim": "The pentagon's diagonals",
+          "say": "Certain: every regular pentagon carries it."
+        },
+        {
+          "concept": "golden-ratio",
+          "claim": "The name 'golden'",
+          "say": "The name is young."
+        },
+        {
+          "concept": "leaf-spirals",
+          "claim": "New leaves often",
+          "say": "Measured in plants."
+        },
+        {
+          "concept": "leaf-spirals",
+          "claim": "Drops that push",
+          "say": "And measured where nothing is alive."
+        },
+        {
+          "concept": "leaf-spirals",
+          "claim": "All plants follow",
+          "say": "But not in every plant."
+        },
+        {
+          "concept": "golden-ratio",
+          "claim": "The shell of the nautilus",
+          "say": "Not found in the shell that is always shown."
+        },
+        {
+          "concept": "golden-ratio",
+          "claim": "The ideal human face",
+          "say": "Nor in the face."
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "name": "The human being as a measure",
+      "figure": "macrocosm-and-microcosm",
+      "lead": "Skin as sky, a temple as a body, a room that calms. How people used themselves to measure the world.",
+      "end": "The old texts ask what a building means. The new studies ask what it does. A good room can answer both.",
+      "steps": [
+        {
+          "concept": "macrocosm-and-microcosm",
+          "claim": "Skin is like the sky",
+          "say": "A Persian list matches body and world, piece by piece."
+        },
+        {
+          "concept": "macrocosm-and-microcosm",
+          "claim": "A human being is a small heaven",
+          "say": "Philo says it in one line."
+        },
+        {
+          "concept": "macrocosm-and-microcosm",
+          "claim": "A temple needs exact",
+          "say": "Vitruvius makes it a rule for builders."
+        },
+        {
+          "concept": "measured-temples",
+          "claim": "Noah's ark",
+          "say": "Augustine finds a body in a ship."
+        },
+        {
+          "concept": "macrocosm-and-microcosm",
+          "claim": "The human being stands",
+          "say": "For Pico the middle place means freedom."
+        },
+        {
+          "concept": "resonant-room",
+          "claim": "Bronze vases",
+          "say": "A building can also be tuned to the voice."
+        },
+        {
+          "concept": "resonant-room",
+          "claim": "Longer stays",
+          "say": "Today the effect of a room on the body is measured."
+        }
+      ]
+    },
+    {
+      "id": "letters",
+      "name": "When letters were numbers",
+      "figure": "gematria",
+      "lead": "Why every Greek or Hebrew word had a sum, and what people did with it.",
+      "end": "The sums are right, and anyone can check them. What a sum means is a matter of tradition. So many words share each number that a match alone shows little.",
+      "steps": [
+        {
+          "concept": "counting-systems",
+          "claim": "Hebrew and Greek had",
+          "say": "It starts with a practical fact."
+        },
+        {
+          "concept": "gematria",
+          "claim": "The first known use",
+          "say": "A king has his name built into a wall."
+        },
+        {
+          "concept": "gematria",
+          "claim": "The Hebrew letters mirror",
+          "say": "In the Book of Creation the letters build the sky."
+        },
+        {
+          "concept": "gematria",
+          "claim": "The letters of Abraxas",
+          "say": "A name can hold a year."
+        },
+        {
+          "concept": "gematria",
+          "claim": "Adam is 46",
+          "say": "Augustine reads the first human being as a temple."
+        },
+        {
+          "concept": "gematria",
+          "claim": "666 is the emperor",
+          "say": "A sum can hide a dangerous name."
+        },
+        {
+          "concept": "gematria",
+          "claim": "A riddle of 1616",
+          "say": "Or a joke for alchemists."
+        },
+        {
+          "concept": "gematria",
+          "claim": "The table that gives English",
+          "say": "The version most people meet today is new."
+        }
+      ]
+    }
+  ]
+}

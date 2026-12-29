@@ -37,7 +37,8 @@
       "links": [
         "western-esotericism"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Within ten, seven neither makes another number nor is made by one. So it was called motherless, and likened to the ruler of all.",
@@ -51,7 +52,8 @@
         "tetractys"
       ],
       "against": [],
-      "note": "He names the Pythagoreans and quotes Philolaus."
+      "note": "He names the Pythagoreans and quotes Philolaus.",
+      "sort": "taught"
     },
     {
       "text": "One to seven add up to 28, and the Moon runs its course in four times seven days.",
@@ -65,7 +67,8 @@
         "macrocosm-and-microcosm"
       ],
       "against": [],
-      "note": "He counts the days in which the Moon is seen. From new moon to new moon it takes about 29.5."
+      "note": "He counts the days in which the Moon is seen. From new moon to new moon it takes about 29.5.",
+      "sort": "taught"
     },
     {
       "text": "Human life moves in steps of seven years.",
@@ -79,7 +82,8 @@
         "macrocosm-and-microcosm"
       ],
       "against": [],
-      "note": "He gives two versions: Solon with ten steps, Hippocrates with seven ages."
+      "note": "He gives two versions: Solon with ten steps, Hippocrates with seven ages.",
+      "sort": "taught"
     },
     {
       "text": "Seven strings of the lyre answer to seven planets.",
@@ -92,7 +96,8 @@
       "links": [
         "music-of-the-spheres"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729.",
@@ -108,7 +113,8 @@
         "vortex-mathematics"
       ],
       "against": [],
-      "note": "This can be checked: 64 is 8 × 8 and 4 × 4 × 4."
+      "note": "This can be checked: 64 is 8 × 8 and 4 × 4 × 4.",
+      "sort": "worked"
     },
     {
       "text": "The Latin word septem comes from the Greek for venerable.",
@@ -122,7 +128,8 @@
         "gematria"
       ],
       "against": [],
-      "note": "A wordplay by Philo. No dictionary has been read on it for this almanac."
+      "note": "A wordplay by Philo. No dictionary has been read on it for this almanac.",
+      "sort": "past"
     },
     {
       "text": "Apollonius wore seven rings, one for each day and its planet.",
@@ -132,21 +139,32 @@
           "at": "ch. XLVII"
         }
       ],
-      "links": [],
+      "links": [
+        "crystals"
+      ],
       "against": [],
-      "note": "Agrippa retells it from Philostratus."
+      "note": "Agrippa retells it from Philostratus.",
+      "sort": "taught"
     },
     {
       "text": "Ishtar goes down through seven gates and gives up one piece of her dress at each. On the way back she gets them all again.",
       "sources": [
         {
+          "id": "ishtar-descent",
+          "at": "the seven gates"
+        },
+        {
           "id": "hall-secret",
-          "at": "pdf p. 87-88"
+          "at": "pdf p. 87-88",
+          "witness": "ishtar"
         }
       ],
-      "links": [],
+      "links": [
+        "western-esotericism"
+      ],
       "against": [],
-      "note": "Hall sets it beside the soul in the Hermetic Poimandres, which hands back one power at each of seven planetary rings."
+      "note": "Hall sets it beside the soul in the Hermetic Poimandres, which hands back one power at each of seven planetary rings.",
+      "sort": "taught"
     },
     {
       "text": "Each of the seven heavens sounds one of the seven Greek vowels, and together they make one harmony.",
@@ -160,7 +178,8 @@
         "music-of-the-spheres"
       ],
       "against": [],
-      "note": "Hall cites Irenaeus, who wrote against the people who taught this."
+      "note": "Hall cites Irenaeus, who wrote against the people who taught this.",
+      "sort": "taught"
     },
     {
       "text": "Seven ages of life follow the planets: Moon, Mercury, Venus, Sun, Mars, Jupiter and, last, Saturn.",
@@ -170,8 +189,11 @@
           "at": "pdf p. 159"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "three"
+      ],
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Twenty-eight is a perfect number: its parts 14, 7, 4, 2 and 1 add up to 28 again. The one before it is 6, the next is 496.",
@@ -181,15 +203,23 @@
           "at": "pdf p. 208"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "six"
+      ],
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "The tomb of Christian Rosenkreutz had seven sides, each five feet wide and eight feet high.",
       "sources": [
         {
+          "id": "fama-1614",
+          "at": "p. 77"
+        },
+        {
           "id": "hall-secret",
-          "at": "pdf p. 427, retelling the Fama of 1614"
+          "at": "pdf p. 427, retelling the Fama of 1614",
+          "witness": "fama"
         }
       ],
       "links": [
@@ -197,18 +227,29 @@
         "western-esotericism"
       ],
       "against": [],
-      "note": "Five and eight also follow each other in the row of Fibonacci. The text itself does not say so."
+      "note": "Five and eight also follow each other in the row of Fibonacci. The text itself does not say so.",
+      "sort": "taught"
     },
     {
       "text": "In the rites of Mithras a ladder of seven steps leads up from the cave to the place of joy.",
       "sources": [
         {
+          "id": "origen-celsus",
+          "at": "VI.22"
+        },
+        {
           "id": "heckethorn",
-          "at": "pdf p. 73"
+          "at": "pdf p. 73",
+          "witness": "celsus"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "alchemy",
+        "eight"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Celsus gives each gate its metal: lead, tin, copper, iron, mixed metal, silver and gold. An eighth gate stands on top."
     },
     {
       "text": "Nature works through seven properties: drawing in, pushing back, circling, fire, light, sound and body. Fire stands in the middle, and body holds the other six at rest.",
@@ -218,8 +259,11 @@
           "at": "pdf p. 39-40"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "alchemy"
+      ],
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Four weeks of seven days make 28. Thirteen times 28 make 364, a year of 52 whole weeks.",
@@ -237,9 +281,12 @@
           "at": "ch. 6, v. 30-32"
         }
       ],
-      "links": [],
+      "links": [
+        "beyond-twelve"
+      ],
       "against": [],
-      "note": "One day is left over against the year of 365 days. Enoch and Jubilees both hold to 364, so that every feast keeps its day of the week."
+      "note": "One day is left over against the year of 365 days. Enoch and Jubilees both hold to 364, so that every feast keeps its day of the week.",
+      "sort": "worked"
     },
     {
       "text": "Samson is the Sun, and his seven locks are the seven warm months. When they are cut, his strength is gone until spring.",
@@ -249,9 +296,12 @@
           "at": "pdf p. 215"
         }
       ],
-      "links": [],
+      "links": [
+        "twelve"
+      ],
       "against": [],
-      "note": "The name Samson does come from the Hebrew word for sun. The rest is Skinner's reading."
+      "note": "The name Samson does come from the Hebrew word for sun. The rest is Skinner's reading.",
+      "sort": "taught"
     },
     {
       "text": "On the way up to the highest god, the seeker greets seven maidens of fate with the faces of snakes, then seven young lords of the pole with the faces of bulls, each by name.",
@@ -261,9 +311,12 @@
           "at": "lines 657-692 of the papyrus"
         }
       ],
-      "links": [],
+      "links": [
+        "eight"
+      ],
       "against": [],
-      "note": "The usual name is Mithras Liturgy. Many scholars now doubt that it belonged to the cult of Mithras."
+      "note": "The usual name is Mithras Liturgy. Many scholars now doubt that it belonged to the cult of Mithras.",
+      "sort": "taught"
     },
     {
       "text": "The year has four parts of three months, and one extra day stands at the head of each part: 360 and 4 make 364.",
@@ -273,9 +326,12 @@
           "at": "ch. 82, v. 4-11"
         }
       ],
-      "links": [],
+      "links": [
+        "four"
+      ],
       "against": [],
-      "note": "364 is 4 times 91, and 91 is 13 weeks. The Sun takes about 365.24 days, so such a year drifts by a month in some 24 years."
+      "note": "364 is 4 times 91, and 91 is 13 weeks. The Sun takes about 365.24 days, so such a year drifts by a month in some 24 years.",
+      "sort": "taught"
     },
     {
       "text": "Seven joins soul and body, because it is three and four together.",
@@ -294,11 +350,16 @@
         "four"
       ],
       "against": [],
-      "note": "Three for the soul, four for the body."
+      "note": "Three for the soul, four for the body.",
+      "sort": "taught"
     },
     {
       "text": "Seven letters are double: they can be said hard or soft. With them the planets, the days and the gates of the head were made.",
       "sources": [
+        {
+          "id": "yetzirah-1887",
+          "at": "ch. IV, 1-4"
+        },
         {
           "id": "hall-secret",
           "at": "pdf p. 355-356, his version",
@@ -309,7 +370,8 @@
         "gematria",
         "numbers"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     }
   ]
 }

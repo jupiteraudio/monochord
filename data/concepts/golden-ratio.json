@@ -91,8 +91,11 @@
           "at": "VI Def. 3; II.11; VI.30"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "measured-temples"
+      ],
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "The pentagon's diagonals cut each other in this ratio.",
@@ -105,7 +108,8 @@
       "links": [
         "pentagram"
       ],
-      "against": []
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "The name 'golden' first appears in print in 1835, with Martin Ohm.",
@@ -121,7 +125,8 @@
           "id": "schoot",
           "at": "cites Winkler 1824"
         }
-      ]
+      ],
+      "sort": "past"
     },
     {
       "text": "The Parthenon was designed with the golden ratio.",
@@ -131,18 +136,23 @@
           "at": "reports the claim"
         }
       ],
-      "links": [],
+      "links": [
+        "measured-temples"
+      ],
       "against": [
         {
           "id": "wiki-golden",
           "at": "reports studies that dispute it"
         }
-      ]
+      ],
+      "sort": "past"
     },
     {
       "text": "The shell of the nautilus grows in a golden spiral.",
       "sources": [],
-      "links": [],
+      "links": [
+        "leaf-spirals"
+      ],
       "against": [
         {
           "id": "bartlett-nautilus",
@@ -152,7 +162,8 @@
           "id": "sharp-nautilus",
           "at": "part 4: a golden spiral turns less often than the shell"
         }
-      ]
+      ],
+      "sort": "tested"
     },
     {
       "text": "The ideal human face and body are built on the golden ratio.",
@@ -170,7 +181,8 @@
           "at": ""
         }
       ],
-      "note": "The claim goes back to Adolf Zeising, in the 1850s."
+      "note": "The claim goes back to Adolf Zeising, in the 1850s.",
+      "sort": "tested"
     },
     {
       "text": "Quite different things that avoid repeating themselves arrive at this ratio: leaves on a stem, atoms in a quasicrystal.",
@@ -189,7 +201,8 @@
         "crystals"
       ],
       "against": [],
-      "note": "This is a pattern found by comparing sources. No single source here says it of both."
+      "note": "This is a pattern found by comparing sources. No single source here says it of both.",
+      "sort": "tested"
     }
   ]
 }

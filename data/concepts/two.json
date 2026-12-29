@@ -40,9 +40,11 @@
         }
       ],
       "links": [
-        "one"
+        "one",
+        "three"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Two is the mother, as one is the father. Isis, Rhea and Ceres belong to it.",
@@ -57,7 +59,8 @@
         "three"
       ],
       "against": [],
-      "note": "Hall gathers the Pythagorean names from late authors."
+      "note": "Hall gathers the Pythagorean names from late authors.",
+      "sort": "taught"
     },
     {
       "text": "Two is the number of marriage and of company, and also of discord and confusion.",
@@ -71,7 +74,8 @@
         "numbers"
       ],
       "against": [],
-      "note": "He gives both sides in one chapter."
+      "note": "He gives both sides in one chapter.",
+      "sort": "taught"
     },
     {
       "text": "Two is the line, drawn out from the point.",
@@ -84,7 +88,8 @@
       "links": [
         "tetractys"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The Great Extreme produced two forms: a whole line and a broken one.",
@@ -98,7 +103,8 @@
         "four",
         "eight"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Sun and Moon in the sky, earth and water below, heart and brain in the body: the scale of two.",
@@ -111,7 +117,8 @@
       "links": [
         "macrocosm-and-microcosm"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Make the two one.",
@@ -124,7 +131,8 @@
       "links": [
         "gospel-of-thomas"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Half a string sounds the octave. Two to one is the first interval of all.",
@@ -142,7 +150,8 @@
         "cosmic-octave",
         "music-of-the-spheres"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "Nature loves opposites and makes harmony out of them, not out of things that are alike.",
@@ -156,7 +165,8 @@
         "music-of-the-spheres"
       ],
       "against": [],
-      "note": "The book compares it with paint (white and black), with music (high and low notes) and with writing (vowels and consonants), and quotes Heraclitus for it."
+      "note": "The book compares it with paint (white and black), with music (high and low notes) and with writing (vowels and consonants), and quotes Heraclitus for it.",
+      "sort": "taught"
     }
   ]
 }

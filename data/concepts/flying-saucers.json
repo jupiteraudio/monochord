@@ -52,14 +52,16 @@
         }
       ],
       "links": [
-        "levitation"
+        "levitation",
+        "tesla"
       ],
       "against": [
         {
           "id": "wiki-ttbrown",
           "at": "charged air pushes the disc: an ionic wind"
         }
-      ]
+      ],
+      "sort": "tested"
     },
     {
       "text": "Ionic wind explains all of the push.",
@@ -75,7 +77,8 @@
           "id": "bahder-2003",
           "at": "the US Army authors found their estimate of the wind too small, and left the cause open"
         }
-      ]
+      ],
+      "sort": "tested"
     },
     {
       "text": "A closed cavity in resonance can push itself forward.",
@@ -88,7 +91,8 @@
           "id": "tajmar-emdrive",
           "at": "tested across several resonance frequencies"
         }
-      ]
+      ],
+      "sort": "tested"
     },
     {
       "text": "Sympathetic vibration will carry ships through the air.",
@@ -106,7 +110,8 @@
           "id": "neh-keely",
           "at": ""
         }
-      ]
+      ],
+      "sort": "tested"
     },
     {
       "text": "Some sightings are still unexplained. Unexplained does not say what they are.",
@@ -117,7 +122,8 @@
         }
       ],
       "links": [],
-      "against": []
+      "against": [],
+      "sort": "tested"
     }
   ]
 }

@@ -2,6 +2,16 @@
 
 The human being as a small world, the world as a great human being.
 
+## In plain words
+
+The idea is short: a human being is a small world, and the world is a large human being. What happens in one shows in the other.
+
+It gave people a place in the universe and a way to think about medicine, building and fate. As a method it is an analogy: useful for asking questions, risky as an answer. Bones are not mountains, and yet both carry weight.
+
+Try it: Look at a river delta from the air, then at a leaf, then at a picture of the lungs.
+
+A question: When two things look alike, what would show you that they also work alike?
+
 Also called: macrocosm, microcosm, human body, correspondence, hermes, emerald tablet. Numbers: 2.
 
 ## The word
@@ -10,26 +20,26 @@ No etymology read yet.
 
 ## What the sources say
 
-- The motto comes from the Emerald Tablet, first known in Arabic from about 800. It is a Hermetic text, but not part of the Corpus Hermeticum. [Single witness] For: Wikipedia, Emerald Tablet.
-- The human being is the third living being, made in the image of the cosmos, which is made in the image of God. [Single witness] For: Corpus Hermeticum, Book VIII, That No One of Existing Things Doth Perish, tr. G. R. S. Mead (1906), 5.
-- Every compound body has a number, and without number nothing can be put together or dissolved. [Single witness] For: Corpus Hermeticum, Book XII, About the Common Mind, tr. G. R. S. Mead (1906), 15.
-- The wider idea is older and found in many places: Mesopotamia, Iran, China and Greece. [Single witness] For: Wikipedia, Macrocosm and microcosm.
-- Each of the seven planets has its organ in the body: the Sun, for one, is the heart. [Single witness] For: Wikipedia, Macrocosm and microcosm, on Fludd.
-- The heavens and the world below the Moon follow different rules. [Single witness] For: Wikipedia, Macrocosm and microcosm, on Aristotle.
-- A human being is a small heaven that lives a short time, and carries starlike natures within. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §82.
-- The world was first a plan in the mind of God, as a city is first a plan in its architect. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §17–20.
-- The stars give signs, but they are not the first cause of what happens. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §45–46 and 58–59.
-- The world is one long string from the First Cause to the lowest thing. Touch one end and the whole of it trembles, like strings in a well tuned lute. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XXXVII.
-- There are three worlds, elementary, celestial and intellectual, and each lower one is ruled by the one above. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. I.
-- The seven openings of the head belong to the seven planets. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XXII, giving Hermes as its source.
-- In a plant the root belongs to Saturn, the wood to Mars, the leaf to the Moon, the flower to Venus, the seed and bark to Mercury and the fruit to Jupiter. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XXX.
-- The tent of Moses is a small universe: two parts for land and sea, one for heaven, seven lamps for the planets and twelve loaves for the months. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 417, quoting Josephus.
-- A temple needs exact proportion between its parts, as a well made body has: the face is a tenth of the height, the head an eighth, the foot a sixth, the forearm a quarter. Note: These are the figures of one ideal man. Real bodies differ. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 580-581, quoting Vitruvius.
-- Do not look for God in the made world. Look in yourself, and ask who there says: my mind, my soul, my body. Note: A letter of the Gnostic Monoimus. It survives only because his opponent copied it. [Single witness] For: Hippolytus of Rome, tr. J. H. Macmahon, The Refutation of All Heresies, book VIII: Monoimus the Arabian, ch. 8, letter to Theophrastus.
-- Skin is like the sky, flesh like the earth, bones like mountains, veins like rivers, blood like the sea and hair like plants. Note: A Zoroastrian book in Middle Persian, written down about the 9th century from older matter. [Single witness] For: Encyclopaedia Iranica, Microcosm and macrocosm, quoting the Bundahishn, ch. 28.
-- The world was made from the body of one giant being, Purusha: the Moon from his mind, the Sun from his eye. One quarter of him is all creatures, and three quarters are immortal in heaven. Note: One of the oldest texts on this page. The Iranian Bundahishn, used in another claim here, also compares a human body with the world. [Single witness] For: Rig Veda, tr. R. T. H. Griffith, Hymn of Purusha, 10.90, verses 1-4 and 13.
-- What is hidden in a thing shows itself outside, in a certain proportion, shape and bearing. This is the alphabet of natural magic. Note: Khunrath finds these signs in the four elements, plants, animals, stones and metals, and most of all in the human face. [Single witness] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), p. 141, fifth step.
-- The human being stands in the middle of the world with no fixed nature, free to shape itself. Note: This is a claim about freedom, not about a place in space. [Single witness] For: Giovanni Pico della Mirandola, Oration on the Dignity of Man (excerpt in English), God speaks to Adam.
+- The motto comes from the Emerald Tablet, first known in Arabic from about 800. It is a Hermetic text, but not part of the Corpus Hermeticum. [Single witness. About the past] For: Wikipedia, Emerald Tablet.
+- The human being is the third living being, made in the image of the cosmos, which is made in the image of God. [Single witness. Taught or told] For: Corpus Hermeticum, Book VIII, That No One of Existing Things Doth Perish, tr. G. R. S. Mead (1906), 5.
+- Every compound body has a number, and without number nothing can be put together or dissolved. [Single witness. Taught or told] For: Corpus Hermeticum, Book XII, About the Common Mind, tr. G. R. S. Mead (1906), 15.
+- The wider idea is older and found in many places: Mesopotamia, Iran, China and Greece. [Single witness. About the past] For: Wikipedia, Macrocosm and microcosm.
+- Each of the seven planets has its organ in the body: the Sun, for one, is the heart. [Single witness. Taught or told] For: Wikipedia, Macrocosm and microcosm, on Fludd.
+- The heavens and the world below the Moon follow different rules. [Single witness. Taught or told] For: Wikipedia, Macrocosm and microcosm, on Aristotle.
+- A human being is a small heaven that lives a short time, and carries starlike natures within. [Single witness. Taught or told] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §82.
+- The world was first a plan in the mind of God, as a city is first a plan in its architect. [Single witness. Taught or told] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §17–20.
+- The stars give signs, but they are not the first cause of what happens. [Single witness. Taught or told] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §45–46 and 58–59.
+- The world is one long string from the First Cause to the lowest thing. Touch one end and the whole of it trembles, like strings in a well tuned lute. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XXXVII.
+- There are three worlds, elementary, celestial and intellectual, and each lower one is ruled by the one above. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. I.
+- The seven openings of the head belong to the seven planets. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XXII, giving Hermes as its source.
+- In a plant the root belongs to Saturn, the wood to Mars, the leaf to the Moon, the flower to Venus, the seed and bark to Mercury and the fruit to Jupiter. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XXX.
+- The tent of Moses is a small universe: two parts for land and sea, one for heaven, seven lamps for the planets and twelve loaves for the months. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 417, quoting Josephus.
+- A temple needs exact proportion between its parts, as a well made body has: the face is a tenth of the height, the head an eighth, the foot a sixth, the forearm a quarter. Note: These are the figures of one ideal man. Real bodies differ. [Repeated. Taught or told] For: Vitruvius, tr. J. Gwilt, On Architecture, book III: symmetry in temples and in the human body, III.1; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 580-581, quoting Vitruvius.
+- Do not look for God in the made world. Look in yourself, and ask who there says: my mind, my soul, my body. Note: A letter of the Gnostic Monoimus. It survives only because his opponent copied it. [Single witness. Taught or told] For: Hippolytus of Rome, tr. J. H. Macmahon, The Refutation of All Heresies, book VIII: Monoimus the Arabian, ch. 8, letter to Theophrastus.
+- Skin is like the sky, flesh like the earth, bones like mountains, veins like rivers, blood like the sea and hair like plants. Note: A Zoroastrian book in Middle Persian, written down about the 9th century from older matter. [Single witness. Taught or told] For: Encyclopaedia Iranica, Microcosm and macrocosm, quoting the Bundahishn, ch. 28.
+- The world was made from the body of one giant being, Purusha: the Moon from his mind, the Sun from his eye. One quarter of him is all creatures, and three quarters are immortal in heaven. Note: One of the oldest texts on this page. The Iranian Bundahishn, used in another claim here, also compares a human body with the world. [Single witness. Taught or told] For: Rig Veda, tr. R. T. H. Griffith, Hymn of Purusha, 10.90, verses 1-4 and 13.
+- What is hidden in a thing shows itself outside, in a certain proportion, shape and bearing. This is the alphabet of natural magic. Note: Khunrath finds these signs in the four elements, plants, animals, stones and metals, and most of all in the human face. [Single witness. Taught or told] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), p. 141, fifth step.
+- The human being stands in the middle of the world with no fixed nature, free to shape itself. Note: This is a claim about freedom, not about a place in space. [Single witness. Taught or told] For: Giovanni Pico della Mirandola, Oration on the Dignity of Man (excerpt in English), God speaks to Adam.
 
 ## History
 
@@ -50,6 +60,7 @@ Cosmos > As above, so below.
 - [Cosmic octave](cosmic-octave.md): The year, doubled 32 times, is a C sharp at 136.10 Hz.
 - [Cube](cube.md): The holiest room in the tent of Moses was a cube, ten cubits each way.
 - [The number five](five.md): Two arms, two legs and a head: five is the sign of the human being.
+- [Fractals](fractals.md): Every drop of a pond is a pond again, and every branch of a plant is a garden.
 - [Gematria](gematria.md): The measures of a building can be read like the letters of a word. They tell what it was made for.
 - [Golden ratio](golden-ratio.md): The ideal human face and body are built on the golden ratio.
 - [Gospel of Thomas](gospel-of-thomas.md): The Kingdom is within you and outside you.
@@ -62,14 +73,18 @@ Cosmos > As above, so below.
 - [Platonic solids](platonic-solids.md): The world was first a plan in the mind of God, as a city is first a plan in its architect.
 - [Western esotericism](western-esotericism.md): The stars give signs, but they are not the first cause of what happens.
 - [Resonance](resonance.md): The world is one long string from the First Cause to the lowest thing. Touch one end and the whole of it trembles, like strings in a well tuned lute.
+- [The number three](three.md): There are three worlds, elementary, celestial and intellectual, and each lower one is ruled by the one above.
 - [The resonant room](resonant-room.md): The tent of Moses is a small universe: two parts for land and sea, one for heaven, seven lamps for the planets and twelve loaves for the months.
 - [Numbers and their meanings](numbers.md): Skin is like the sky, flesh like the earth, bones like mountains, veins like rivers, blood like the sea and hair like plants.
 - [The number four](four.md): The world was made from the body of one giant being, Purusha: the Moon from his mind, the Sun from his eye. One quarter of him is all creatures, and three quarters are immortal in heaven.
 - [The number one](one.md): The world was made from the body of one giant being, Purusha: the Moon from his mind, the Sun from his eye. One quarter of him is all creatures, and three quarters are immortal in heaven.
 - [Measured temples](measured-temples.md): Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep.
 - [The number nine](nine.md): Nine is the number of the human being, after the nine months in the womb.
+- [Patterns that make themselves](self-made-patterns.md): Ripples in sand and stripes of a zebra follow the same kind of rule.
 - [The number six](six.md): Six is the scale of the world. In six days it was finished, and on the sixth the human being was made.
+- [Solomon's temple](solomons-temple.md): Newton worked out the plan and measured it in a sacred cubit, longer than the common one by a sixth.
 - [Nikola Tesla](tesla.md): Atoms and molecules spin and move in orbits, much as the heavenly bodies do. He said this in 1891, 22 years before Bohr's model.
+- [The Theosophical Society](theosophy.md): A human being has seven parts, from the body up to pure spirit.
 - [Transduction](transduction.md): Iron rings hang from a magnet in a chain, and each holds more weakly than the one before. So every copy is fainter than its model.
 - [The number twelve](twelve.md): Twelve simple letters made the signs, the months and the limbs of the body.
 - [The number two](two.md): Sun and Moon in the sky, earth and water below, heart and brain in the body: the scale of two.

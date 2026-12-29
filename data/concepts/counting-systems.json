@@ -45,7 +45,8 @@
         "beyond-twelve"
       ],
       "against": [],
-      "note": "Why sixty is not known. One proposal: it lets weights and measures be cut in thirds."
+      "note": "Why sixty is not known. One proposal: it lets weights and measures be cut in thirds.",
+      "sort": "past"
     },
     {
       "text": "The Maya counted in twenties, on fingers and toes. Five has a sign of its own.",
@@ -59,7 +60,8 @@
         "five",
         "ten"
       ],
-      "against": []
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "The Book of Changes is built by doubling: 1, 2, 4, 8, and on to 64.",
@@ -73,7 +75,8 @@
         "two",
         "eight"
       ],
-      "against": []
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "Ifá, the oracle of the Yoruba, has 256 parts.",
@@ -87,7 +90,8 @@
         "two"
       ],
       "against": [],
-      "note": "256 is 2 doubled eight times, or 16 x 16."
+      "note": "256 is 2 doubled eight times, or 16 x 16.",
+      "sort": "past"
     },
     {
       "text": "Hebrew and Greek had no separate digits. Letters were numbers, so every word had a sum.",
@@ -104,7 +108,8 @@
       "links": [
         "gematria"
       ],
-      "against": []
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "A digit sum belongs to counting in tens. Count in twelves, and the same number leads to another digit.",
@@ -119,7 +124,8 @@
         "nine"
       ],
       "against": [],
-      "note": "666 leads to 9 in tens. In twelves it is written 4, 7, 6 and leads to 6. Try it in the decoder."
+      "note": "666 leads to 9 in tens. In twelves it is written 4, 7, 6 and leads to 6. Try it in the decoder.",
+      "sort": "worked"
     }
   ]
 }

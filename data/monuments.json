@@ -1,0 +1,238 @@
+{
+  "note": "What was measured stands apart from what is said about it. This is a first group of fifteen. Karnak, Ur, Delphi, Petra, Nazca, Machu Picchu, Carnac, the temples of Malta and others are next.",
+  "list": [
+    {
+      "id": "gobekli",
+      "name": "Göbekli Tepe",
+      "place": "south-east Turkey",
+      "region": "West Asia",
+      "year": -9500,
+      "when": "from about 9500 BCE",
+      "know": "Rings of carved T-shaped pillars, raised by people who lived by hunting and gathering.",
+      "said": "Some call it the first temple.",
+      "ask": "Did people settle in order to build, or build because they had settled?",
+      "sources": [
+        "unesco-gobekli"
+      ],
+      "concept": "measured-temples"
+    },
+    {
+      "id": "newgrange",
+      "name": "Newgrange",
+      "place": "Ireland",
+      "region": "Europe",
+      "year": -3200,
+      "when": "about 3200 BCE",
+      "know": "On the shortest days of the year the rising Sun enters through an opening above the door and reaches the chamber, about 19 metres inside.",
+      "said": "A study in Nature asked if it was accident or design, and found signs of design in the shape of the opening.",
+      "ask": "For whom was the light meant? The door was closed, and only the dead were inside.",
+      "sources": [
+        "nmi-newgrange",
+        "ray-newgrange"
+      ],
+      "concept": "circle"
+    },
+    {
+      "id": "stonehenge",
+      "name": "Stonehenge",
+      "place": "England",
+      "region": "Europe",
+      "year": -2500,
+      "when": "stones from about 2500 BCE",
+      "know": "The main axis runs from midsummer sunrise to midwinter sunset. The smaller stones came from Wales, about 250 kilometres away.",
+      "said": "Called a calendar, a temple and a place of healing. English Heritage thinks that it was much more than a calendar.",
+      "ask": "Why bring stones so far when there were others close by?",
+      "sources": [
+        "eh-stonehenge",
+        "eh-stonehenge-facts"
+      ],
+      "concept": "circle"
+    },
+    {
+      "id": "giza",
+      "name": "The Great Pyramid",
+      "place": "Giza, Egypt",
+      "region": "Africa",
+      "year": -2560,
+      "when": "about 2560 BCE",
+      "know": "Planned 280 cubits high on a side of 440.",
+      "said": "Pi, phi, the measure of the Earth and a power station have all been read into it.",
+      "ask": "With so many lengths to choose from, which reading could be shown to be wrong?",
+      "sources": [
+        "petrie-gizeh",
+        "greenberg-pyramid"
+      ],
+      "concept": "measured-temples"
+    },
+    {
+      "id": "aindara",
+      "name": "Ain Dara",
+      "place": "northern Syria",
+      "region": "West Asia",
+      "year": -1300,
+      "when": "from about 1300 BCE",
+      "know": "A temple with a porch, a hall and an inner room, close in plan to the one described in the Bible.",
+      "said": "Read by some as proof of the temple of Solomon.",
+      "ask": "What can a neighbour tell us about a house that is gone?",
+      "sources": [
+        "bas-aindara"
+      ],
+      "concept": "solomons-temple"
+    },
+    {
+      "id": "solomon",
+      "name": "Solomon's temple",
+      "place": "Jerusalem",
+      "region": "West Asia",
+      "year": -950,
+      "when": "10th century BCE, by the Bible",
+      "know": "Known from texts. No remains have been identified.",
+      "said": "A perfect house whose measures came from God.",
+      "ask": "Why did so many people rebuild it on paper?",
+      "sources": [
+        "kings-6",
+        "mdpi-temple"
+      ],
+      "concept": "solomons-temple"
+    },
+    {
+      "id": "second-temple",
+      "name": "The Second Temple",
+      "place": "Jerusalem",
+      "region": "West Asia",
+      "year": -516,
+      "when": "c. 516 BCE to 70 CE",
+      "know": "Built after the return from Babylon and made much larger by Herod. The Romans destroyed it.",
+      "said": "Ezekiel saw another temple in a vision. It was never built.",
+      "ask": "What does a religion do when its only temple is gone?",
+      "sources": [
+        "seely-herod"
+      ],
+      "concept": "solomons-temple"
+    },
+    {
+      "id": "parthenon",
+      "name": "The Parthenon",
+      "place": "Athens",
+      "region": "Europe",
+      "year": -447,
+      "when": "from 447 BCE",
+      "know": "The ratio 4 to 9 returns in several places. Many of its lines that look straight are gently curved.",
+      "said": "The golden ratio. The evidence for 4 to 9 is much better.",
+      "ask": "Why do we repeat the golden story and forget the measured one?",
+      "sources": [
+        "akroterion-parthenon"
+      ],
+      "concept": "golden-ratio"
+    },
+    {
+      "id": "pantheon",
+      "name": "The Pantheon",
+      "place": "Rome",
+      "region": "Europe",
+      "year": 125,
+      "when": "about 125 CE",
+      "know": "The room is as high as it is wide, 43.2 metres. A whole ball would fit inside.",
+      "said": "An image of the sky, with the Sun coming through the opening.",
+      "ask": "A temple to all the gods, and at the centre a hole. What did they want us to look at?",
+      "sources": [
+        "mit-pantheon"
+      ],
+      "concept": "sphere"
+    },
+    {
+      "id": "teotihuacan",
+      "name": "Teotihuacan",
+      "place": "Mexico",
+      "region": "Americas",
+      "year": 150,
+      "when": "1st to 3rd century CE",
+      "know": "The city is turned about 15.5 degrees from north. On the days marked by the Pyramid of the Sun, the intervals fit a calendar of 260 days.",
+      "said": "A city laid out as a calendar.",
+      "ask": "How would you find north, or a day of the year, without any instrument?",
+      "sources": [
+        "sprajc-teotihuacan"
+      ],
+      "concept": "counting-systems"
+    },
+    {
+      "id": "borobudur",
+      "name": "Borobudur",
+      "place": "Java",
+      "region": "Asia",
+      "year": 800,
+      "when": "about 800 CE",
+      "know": "It once held 504 figures of the Buddha, 72 of them inside bell-shaped domes on round terraces.",
+      "said": "A mountain, a mandala and a path in one: you walk up from the world of wishes to the world without form.",
+      "ask": "What changes when you walk through a teaching and do not read it?",
+      "sources": [
+        "wiki-borobudur",
+        "unesco-borobudur"
+      ],
+      "concept": "measured-temples"
+    },
+    {
+      "id": "chichen",
+      "name": "The pyramid of Kukulkan",
+      "place": "Chichén Itzá, Mexico",
+      "region": "Americas",
+      "year": 1000,
+      "when": "about 1000 CE",
+      "know": "Four stairs and the top step make 365.",
+      "said": "Around the equinox a shadow like a snake seems to come down the stairs.",
+      "ask": "Was the snake planned, or found?",
+      "sources": [
+        "livescience-chichen",
+        "natgeo-chichen"
+      ],
+      "concept": "measured-temples"
+    },
+    {
+      "id": "angkor",
+      "name": "Angkor Wat",
+      "place": "Cambodia",
+      "region": "Asia",
+      "year": 1130,
+      "when": "12th century CE",
+      "know": "Five towers stand on rising terraces inside a wide moat. The temple faces west.",
+      "said": "An image of Mount Meru, the mountain at the centre of the world.",
+      "ask": "Most temples there face east. Why not this one?",
+      "sources": [
+        "natgeo-angkor"
+      ],
+      "concept": "world-tree"
+    },
+    {
+      "id": "chartres",
+      "name": "Chartres cathedral",
+      "place": "France",
+      "region": "Europe",
+      "year": 1200,
+      "when": "about 1200",
+      "know": "A labyrinth nearly as wide as the nave lies in the floor. It has one path and no wrong turn.",
+      "said": "A pilgrimage for those who could not travel.",
+      "ask": "What do you learn on a path where you cannot get lost?",
+      "sources": [
+        "unesco-chartres",
+        "ed-labyrinth"
+      ],
+      "concept": "circle"
+    },
+    {
+      "id": "cusco",
+      "name": "The lines of Cusco",
+      "place": "Peru",
+      "region": "Americas",
+      "year": 1450,
+      "when": "15th century CE",
+      "know": "Forty-one or forty-two lines of shrines ran out from the Temple of the Sun, 328 shrines in all.",
+      "said": "A calendar, a map of families and a map of water.",
+      "ask": "Can a city be a text?",
+      "sources": [
+        "bauer-ceque",
+        "magli-cusco"
+      ],
+      "concept": "ley-lines"
+    }
+  ]
+}

@@ -61,8 +61,11 @@
           "at": ""
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "alchemy"
+      ],
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "The human being is the third living being, made in the image of the cosmos, which is made in the image of God.",
@@ -75,7 +78,8 @@
       "links": [
         "sphere"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Every compound body has a number, and without number nothing can be put together or dissolved.",
@@ -89,7 +93,8 @@
         "gematria",
         "crystals"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The wider idea is older and found in many places: Mesopotamia, Iran, China and Greece.",
@@ -100,7 +105,8 @@
         }
       ],
       "links": [],
-      "against": []
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "Each of the seven planets has its organ in the body: the Sun, for one, is the heart.",
@@ -113,7 +119,8 @@
       "links": [
         "music-of-the-spheres"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The heavens and the world below the Moon follow different rules.",
@@ -124,7 +131,8 @@
         }
       ],
       "links": [],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "A human being is a small heaven that lives a short time, and carries starlike natures within.",
@@ -137,7 +145,8 @@
       "links": [
         "seven"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The world was first a plan in the mind of God, as a city is first a plan in its architect.",
@@ -150,7 +159,8 @@
       "links": [
         "platonic-solids"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The stars give signs, but they are not the first cause of what happens.",
@@ -163,7 +173,8 @@
       "links": [
         "western-esotericism"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The world is one long string from the First Cause to the lowest thing. Touch one end and the whole of it trembles, like strings in a well tuned lute.",
@@ -177,7 +188,8 @@
         "resonance",
         "music-of-the-spheres"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "There are three worlds, elementary, celestial and intellectual, and each lower one is ruled by the one above.",
@@ -187,8 +199,11 @@
           "at": "ch. I"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "three"
+      ],
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The seven openings of the head belong to the seven planets.",
@@ -201,7 +216,8 @@
       "links": [
         "seven"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "In a plant the root belongs to Saturn, the wood to Mars, the leaf to the Moon, the flower to Venus, the seed and bark to Mercury and the fruit to Jupiter.",
@@ -214,7 +230,8 @@
       "links": [
         "seven"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The tent of Moses is a small universe: two parts for land and sea, one for heaven, seven lamps for the planets and twelve loaves for the months.",
@@ -228,14 +245,20 @@
         "seven",
         "resonant-room"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "A temple needs exact proportion between its parts, as a well made body has: the face is a tenth of the height, the head an eighth, the foot a sixth, the forearm a quarter.",
       "sources": [
         {
+          "id": "vitruvius-3",
+          "at": "III.1"
+        },
+        {
           "id": "hall-secret",
-          "at": "pdf p. 580-581, quoting Vitruvius"
+          "at": "pdf p. 580-581, quoting Vitruvius",
+          "witness": "vitruvius"
         }
       ],
       "links": [
@@ -243,7 +266,8 @@
         "golden-ratio"
       ],
       "against": [],
-      "note": "These are the figures of one ideal man. Real bodies differ."
+      "note": "These are the figures of one ideal man. Real bodies differ.",
+      "sort": "taught"
     },
     {
       "text": "Do not look for God in the made world. Look in yourself, and ask who there says: my mind, my soul, my body.",
@@ -258,7 +282,8 @@
         "western-esotericism"
       ],
       "against": [],
-      "note": "A letter of the Gnostic Monoimus. It survives only because his opponent copied it."
+      "note": "A letter of the Gnostic Monoimus. It survives only because his opponent copied it.",
+      "sort": "taught"
     },
     {
       "text": "Skin is like the sky, flesh like the earth, bones like mountains, veins like rivers, blood like the sea and hair like plants.",
@@ -273,7 +298,8 @@
         "numbers"
       ],
       "against": [],
-      "note": "A Zoroastrian book in Middle Persian, written down about the 9th century from older matter."
+      "note": "A Zoroastrian book in Middle Persian, written down about the 9th century from older matter.",
+      "sort": "taught"
     },
     {
       "text": "The world was made from the body of one giant being, Purusha: the Moon from his mind, the Sun from his eye. One quarter of him is all creatures, and three quarters are immortal in heaven.",
@@ -288,7 +314,8 @@
         "one"
       ],
       "against": [],
-      "note": "One of the oldest texts on this page. The Iranian Bundahishn, used in another claim here, also compares a human body with the world."
+      "note": "One of the oldest texts on this page. The Iranian Bundahishn, used in another claim here, also compares a human body with the world.",
+      "sort": "taught"
     },
     {
       "text": "What is hidden in a thing shows itself outside, in a certain proportion, shape and bearing. This is the alphabet of natural magic.",
@@ -298,9 +325,12 @@
           "at": "p. 141, fifth step"
         }
       ],
-      "links": [],
+      "links": [
+        "alchemy"
+      ],
       "against": [],
-      "note": "Khunrath finds these signs in the four elements, plants, animals, stones and metals, and most of all in the human face."
+      "note": "Khunrath finds these signs in the four elements, plants, animals, stones and metals, and most of all in the human face.",
+      "sort": "taught"
     },
     {
       "text": "The human being stands in the middle of the world with no fixed nature, free to shape itself.",
@@ -314,7 +344,8 @@
         "western-esotericism"
       ],
       "against": [],
-      "note": "This is a claim about freedom, not about a place in space."
+      "note": "This is a claim about freedom, not about a place in space.",
+      "sort": "taught"
     }
   ]
 }

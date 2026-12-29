@@ -1,0 +1,272 @@
+# Patterns
+
+A pattern is a question. For each one we show where it turns up, several reasons why it might, and how you could test it. The explanations are ours, the claims keep their sources.
+
+## Numbers that make triangles
+
+Six, ten, twenty-eight, thirty-six, 666. Very different traditions singled them out. Lay each one out in pebbles, one in the first row, two in the next, and so on. All five make a perfect triangle.
+
+- Six is perfect, because its parts one, two and three add up to six again. Note: 1 + 2 + 3 = 6, and 1 x 2 x 3 = 6 as well. [Several witnesses. Can be worked out] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §13; Augustine of Hippo, tr. M. Dods, The City of God, book XI, ch. 30; Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IX; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212.
+- One, two, three and four make ten, and ten is a perfect triangle. [Several witnesses. Can be worked out] For: Lucian of Samosata, Philosophies for Sale 4, tr. A. M. Harmon (1915), 4; Joel Kalvesmaki, The Theology of Arithmetic, Excursus B, Excursus B; Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §47.
+- One to seven add up to 28, and the Moon runs its course in four times seven days. Note: He counts the days in which the Moon is seen. From new moon to new moon it takes about 29.5. [Single witness. Taught or told] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §101.
+- 36: the first four odd and the first four even numbers together. The Pythagoreans swore by it and called it the world. Note: 1 + 3 + 5 + 7 = 16, 2 + 4 + 6 + 8 = 20. It is also 1 to 8 added up, and 6 x 6. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 201, quoting Plutarch, and 211.
+- The square of the Sun has six rows. Each adds up to 111, and all of it to 666. Note: 6 x 111 = 666, and 1 to 36 add up to 666. [Single witness. Can be worked out] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XXII.
+
+Why it may be so:
+
+- Arithmetic: Adding 1 + 2 + 3 and so on always gives a triangle. Every even perfect number is one, so 6 and 28 had to be. A magic square with six rows holds 1 to 36, and those add up to 666.
+- How people worked: The Greeks learned number with pebbles. A number that made a neat figure on the table was a number to remember.
+- Chance: Only 36 of the numbers up to 666 are triangles, about one in eighteen. Five hits look rare. But we picked five that fit.
+
+How to test it: Write down famous numbers before you check them: 7, 12, 40, 42, 72, 108. None of them is a triangle. So the pattern is real for some, and it is no law.
+
+Try it: Take coins and build 6, then 10, then 28.
+
+## Doubling
+
+One, two, four, eight. The same step makes octaves, hexagrams, the orbits of moons and the circle of Rodin.
+
+- Half a string sounds the octave. Two to one is the first interval of all. [Several witnesses. Can be tested] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §48; Nicomachus of Gerasa, Handbook of Harmonics, in Godwin, The Harmony of the Spheres (Google Books preview), VI.26-31.
+- The Book of Changes is built by doubling: 1, 2, 4, 8, and on to 64. [Single witness. About the past] For: Book of Changes, tr. J. Legge (1882), Yi King, the Great Appendix, section I, 70.
+- A tone doubled or halved stays the same note. So a day, doubled 24 times, is heard as a G at 194.18 Hz. [Repeated. Can be worked out] For: Hans Cousto, The Cosmic Octave Tuning Forks; Gongs Unlimited, The Cosmic Octave: Planets and their spiritual qualities.
+- Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves. Note: The pull between the moons keeps the ratio in place. [Single witness. Can be tested] For: European Space Agency, The orbits of the Galilean moons.
+- Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729. Note: This can be checked: 64 is 8 × 8 and 4 × 4 × 4. [Single witness. Can be worked out] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §91–94.
+- Double one again and again, add the digits, and the result runs 1, 2, 4, 8, 7, 5 and starts anew. [Several witnesses. Can be worked out] For: Rodin Aerodynamics, Vortex Based Mathematics; Paper on Academia.edu, author still to be noted, Vortex-Based Mathematics is Modular Arithmetic; Wikipedia, Digital root, rule for multiplication.
+
+Why it may be so:
+
+- Nature: A string swings in halves as easily as in one piece. So the octave is there before anyone counts it.
+- Arithmetic: Asking yes or no several times always gives a power of two. Six lines, broken or whole, give 64 figures.
+- Limits: Doubling grows very fast. After 24 steps one has become more than 16 million. Between a day and a tone lies a long way.
+
+How to test it: Ask what is doubled each time: a length, a choice, a time or a figure on paper. If it is not the same kind of thing, the likeness is in the arithmetic only.
+
+Try it: Fold a sheet of paper in half as often as you can. Most people stop at six or seven.
+
+## One less, one more
+
+Many traditions pick one full number, and then judge its neighbours. Nine falls short, eleven goes too far, eight begins again.
+
+- Nine falls short of ten by one. So it stands for lack and failing. [Several witnesses. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XII; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 213.
+- Ten Sefirot out of nothing: ten and not nine, ten and not eleven. Note: Hall prints his own version of the text. [Repeated. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 351, his version; anonymous, tr. W. W. Westcott, Sepher Yetzirah, the Book of Formation, ch. I.
+- Eleven oversteps ten, the number of the commandments, and does not reach twelve, the number of grace. So it stands for sin and penance. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XIIII.
+- Above the seven planets lies an eighth nature. The soul lays down one fault at each sphere and enters it free, singing. [Single witness. Taught or told] For: Corpus Hermeticum, Books I and XIII (Italian edition), I, 25-26.
+- Eight is the day after the week: circumcision on the eighth day, David the eighth son. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XI.
+
+Why it may be so:
+
+- The mind: We notice what is nearly complete. A missing tooth is more visible than a full row.
+- Teaching: To say "ten and not nine, ten and not eleven" protects a list. Nobody can add to it or lose one.
+- Counting: The full number depends on the system. Where ten is full, nine lacks. Where seven is full, eight is new.
+
+How to test it: Find the full number first. If a tradition calls nine a lack, it should treat ten as complete. If it does not, the reading comes from somewhere else.
+
+Try it: Think of thirteen at a table, or of a day after the last day. Which full number stands behind it?
+
+## Seven steps up
+
+A soul, a goddess or a seeker goes through seven gates, and gives something up or gains something at each.
+
+- Ishtar goes down through seven gates and gives up one piece of her dress at each. On the way back she gets them all again. Note: Hall sets it beside the soul in the Hermetic Poimandres, which hands back one power at each of seven planetary rings. [Repeated. Taught or told] For: anonymous, Akkadian, The Descent of Ishtar to the Netherworld, the seven gates; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 87-88.
+- In the rites of Mithras a ladder of seven steps leads up from the cave to the place of joy. Note: Celsus gives each gate its metal: lead, tin, copper, iron, mixed metal, silver and gold. An eighth gate stands on top. [Repeated. Taught or told] For: Celsus, quoted by Origen, Against Celsus VI.22, the ladder of Mithras, VI.22; Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 73.
+- Above the seven planets lies an eighth nature. The soul lays down one fault at each sphere and enters it free, singing. [Single witness. Taught or told] For: Corpus Hermeticum, Books I and XIII (Italian edition), I, 25-26.
+- On the way up to the highest god, the seeker greets seven maidens of fate with the faces of snakes, then seven young lords of the pole with the faces of bulls, each by name. Note: The usual name is Mithras Liturgy. Many scholars now doubt that it belonged to the cult of Mithras. [Single witness. Taught or told] For: Paris magical papyrus, tr. G. R. S. Mead, A Mithriac Ritual (the Mithras Liturgy), lines 657-692 of the papyrus.
+- The metals form a rising scale of purity that ends in gold. [Single witness. Taught or told] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 242-243.
+
+Why it may be so:
+
+- The sky: Seven lights wander at different speeds. Order them by speed, and you have a staircase to the fixed stars.
+- Copying: Several of these texts come from the same Roman centuries and the same cities. Teachers met and borrowed.
+- The body: Climbing is effort and gives a wider view. It is a natural picture for learning.
+
+How to test it: Look at the oldest example. Ishtar goes down and not up, and her gates have no planets. So the seven gates may be older than the ladder of planets.
+
+Try it: Write down seven stages of something you have learned well. Did you need seven?
+
+## The one in the middle
+
+The Sun between two octaves, five in the square of nine, fire among seven powers, the human being between beast and angel. The middle place holds the rest together.
+
+- Truth stands at the centre, and falsehood on the rim. Note: Khunrath adds an old saying: in the middle you go most safely. [Single witness. Taught or told] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), p. 7, first step.
+- From the Earth to the highest heaven is two octaves, with the Sun in the middle. Note: Robert Fludd's world string, as Hall describes it. Another tradition in this list counts one octave from the Earth to the stars. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 246.
+- The square of three rows is the oldest. In China it is the Lo Shu, with five in the middle. [Several witnesses. About the past] For: Wikipedia, Luoshu Square; Mathematical Association of America, Page on the Lo Shu and magic squares.
+- Nature works through seven properties: drawing in, pushing back, circling, fire, light, sound and body. Fire stands in the middle, and body holds the other six at rest. [Single witness. Taught or told] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 39-40.
+- Five holds the middle of ten and shares it in two equal halves. So it was called justice. [Several witnesses. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. VIII; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212.
+- The human being stands in the middle of the world with no fixed nature, free to shape itself. Note: This is a claim about freedom, not about a place in space. [Single witness. Taught or told] For: Giovanni Pico della Mirandola, Oration on the Dignity of Man (excerpt in English), God speaks to Adam.
+
+Why it may be so:
+
+- The body: We live in the middle of what we see. The horizon is always a circle around us.
+- Arithmetic: In the square with three rows, five must be in the middle. No other number works there.
+- Society: A king, a fire or an altar in the middle can be reached by all. The picture also says who matters.
+
+How to test it: Ask who stands in the middle, and who drew the picture. Often it is the same one.
+
+Try it: Balance a ruler on one finger. The point where it rests is the only one that needs no force.
+
+## Two that need each other
+
+Heavy and light, male and female, above and below. In many texts harmony is not sameness. It is a good tension.
+
+- Nature loves opposites and makes harmony out of them, not out of things that are alike. Note: The book compares it with paint (white and black), with music (high and low notes) and with writing (vowels and consonants), and quotes Heraclitus for it. [Single witness. Taught or told] For: Pseudo-Aristotle, translated by E. S. Forster, On the Universe (De mundo), ch. 5, 396b.
+- The world lasts because its four elements are equal: heavy balances light, hot balances cold, and none is stronger. [Single witness. Taught or told] For: Pseudo-Aristotle, translated by E. S. Forster, On the Universe (De mundo), ch. 5, 396b-397a.
+- The Great Extreme produced two forms: a whole line and a broken one. [Single witness. Taught or told] For: Book of Changes, tr. J. Legge (1882), Yi King, the Great Appendix, section I, 70.
+- Make the two one: the inside like the outside, the above like the below. Note: The words stand close to 'as above, so below'. No link between the two texts has been shown here. [Single witness. Taught or told] For: anonymous, Gospel of Thomas (Italian translation), saying 22.
+- The Work told as a wedding: king and queen die, are dissolved, become an egg, a bird and ash, and wake again. [Single witness. Taught or told] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, days 4 to 6.
+- The One is a harmony that holds all things: at peace and at war with itself, simple and made of parts at once. Note: Reported by an opponent. [Single witness. Taught or told] For: Hippolytus of Rome, tr. J. H. Macmahon, The Refutation of All Heresies, book VIII: Monoimus the Arabian, ch. 5, on Monoimus.
+
+Why it may be so:
+
+- Nature: A string sounds because two ends pull against each other. Without the pull there is no tone.
+- The mind: We learn by contrast. A child understands hot when it knows cold.
+- Differences: The texts do not want the same thing. One wants balance, one a marriage, one an end of all twoness.
+
+How to test it: For each text ask: do the two stay two, or do they become one? That splits the pattern into two families.
+
+Try it: Hold your arm out and tense both sides of it. It stands still, and it is not at rest.
+
+## Taken apart to be made whole
+
+The dreamer is cut in pieces, the king dies in the flask, a giant becomes the world, round people are halved. Something must come apart before it can be complete.
+
+- The world was made from the body of one giant being, Purusha: the Moon from his mind, the Sun from his eye. One quarter of him is all creatures, and three quarters are immortal in heaven. Note: One of the oldest texts on this page. The Iranian Bundahishn, used in another claim here, also compares a human body with the world. [Single witness. Taught or told] For: Rig Veda, tr. R. T. H. Griffith, Hymn of Purusha, 10.90, verses 1-4 and 13.
+- The first human beings were round, with four arms, four legs and two faces. They were cut in half, and each half still looks for the other. Note: In Plato's dialogue the comic poet Aristophanes tells this as a story about love. [Single witness. Taught or told] For: Plato, tr. B. Jowett, Symposium, 189e-191d.
+- An alchemist dreams of an altar shaped like a bowl of boiling water. A priest tells him that he was cut apart by the rule of harmony, burned, and became spirit. Note: Zosimos of Panopolis, about 300. On waking he takes the dream to be about the mixing of the waters in his craft. C. G. Jung read it in 1937 as a picture of inner change; other scholars read it through Egyptian temple rites. [Single witness. Taught or told] For: Wikipedia, Zosimos of Panopolis, on the Visions.
+- The elements must first die and turn black. Without that the Work cannot be done. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 491.
+- The Work told as a wedding: king and queen die, are dissolved, become an egg, a bird and ash, and wake again. [Single witness. Taught or told] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, days 4 to 6.
+
+Why it may be so:
+
+- Nature: Seeds split, food is chewed, ore is crushed and melted. People saw it every day.
+- Craft: You cannot clean a metal without melting it. The alchemists described what they saw in the fire.
+- The mind: After a loss people often say they fell to pieces. The stories give that a direction.
+
+How to test it: Look at what comes after. In some stories the old whole returns, in others something new appears. These are two different hopes.
+
+Try it: Take apart a pen and put it together again. What do you know now that you did not know before?
+
+## The body as a ruler
+
+Ten fingers, two arms, one head. Long before there were rulers people measured with themselves, and their world came out in human size.
+
+- Counting in tens comes from the fingers. [Single witness. About the past] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 214.
+- The Maya counted in twenties, on fingers and toes. Five has a sign of its own. [Single witness. About the past] For: J. J. O'Connor and E. F. Robertson, MacTutor, Mayan mathematics.
+- Two arms, two legs and a head: five is the sign of the human being. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 221.
+- A temple needs exact proportion between its parts, as a well made body has: the face is a tenth of the height, the head an eighth, the foot a sixth, the forearm a quarter. Note: These are the figures of one ideal man. Real bodies differ. [Repeated. Taught or told] For: Vitruvius, tr. J. Gwilt, On Architecture, book III: symmetry in temples and in the human body, III.1; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 580-581, quoting Vitruvius.
+- Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep. Note: The ark is 300 cubits long, 50 wide and 30 high. Checked: 300 is 6 x 50 and 10 x 30. [Single witness. Taught or told] For: Augustine of Hippo, tr. M. Dods, The City of God, book XV, ch. 26.
+- Skin is like the sky, flesh like the earth, bones like mountains, veins like rivers, blood like the sea and hair like plants. Note: A Zoroastrian book in Middle Persian, written down about the 9th century from older matter. [Single witness. Taught or told] For: Encyclopaedia Iranica, Microcosm and macrocosm, quoting the Bundahishn, ch. 28.
+
+Why it may be so:
+
+- The body: A foot, a hand and a forearm are always with you. So the oldest units carry their names.
+- Building: A door made to the measure of a person feels right to a person. The rule works, whatever its reason.
+- The mind: We see faces in clouds. It is easy to see a body in a ship or a city as well.
+
+How to test it: If a number comes from the body, animals with other bodies would count differently. Which numbers in this almanac would they still find? Try the ones from geometry.
+
+Try it: Compare your height with the width of your open arms. For most people they are close.
+
+## Speaking makes it so
+
+Letters build the world, a name holds power, a song raises walls. In many places creation is something said or sung.
+
+- 22: the letters of the Hebrew alphabet, from which everything made and still to be made was formed. [Repeated. Taught or told] For: anonymous, tr. W. W. Westcott, Sepher Yetzirah, the Book of Formation, ch. II; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 352-353, his version.
+- God has a name of forty-two letters. With it the world was made. Note: The Talmud, Kiddushin 71a, mentions the name but does not write it down. The making of the world with it is a later, Kabbalistic teaching. [Single witness. Taught or told] For: Wikipedia, Ana BeKoach.
+- Each of the seven heavens sounds one of the seven Greek vowels, and together they make one harmony. Note: Hall cites Irenaeus, who wrote against the people who taught this. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 247.
+- God made the world with numbers, letters and sounds, and in him the three are one. Note: Hall blended five English translations and rewrote passages. For exact wording use a scholarly edition. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 351, his version of the Sefer Yetzirah.
+- Amphion played the lyre, and the stones followed the music and became the walls of Thebes. Note: Pausanias also notes that Homer says nothing of the song. [Several witnesses. Taught or told] For: Apollodorus, tr. J. G. Frazer, The Library, book III, 3.5.5; Pausanias, tr. Jones and Ormerod, Description of Greece, book IX, 9.5.8, citing an older poem.
+- Chanted names, songs and instruments were a way of healing: sound was to undo the discord of the body. Note: Hall reports this as the second of seven Hermetic ways. He names no ancient text for it, and it is not proof of an effect. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 341.
+
+Why it may be so:
+
+- Society: Words do make things: a promise, a verdict, a marriage. Nobody lifts a stone, and yet everything has changed.
+- Sound: A voice in a stone hall comes back larger than it left. It feels like an answer.
+- Copying: Hebrew, Greek and Egyptian teachings met in the same cities, above all in Alexandria.
+
+How to test it: Keep two questions apart: does the word change people, or does it change stones? For the first there is evidence every day. For the second we have found none.
+
+Try it: Say a word aloud thirty times. At some point the meaning leaves and only sound is left.
+
+## Whole numbers that nobody put there
+
+Strings, plates, rooms, the Sun and the atom all choose certain tones and refuse the others. Wherever a wave is shut in, whole numbers appear.
+
+- Half a string sounds the octave. Two to one is the first interval of all. [Several witnesses. Can be tested] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §48; Nicomachus of Gerasa, Handbook of Harmonics, in Godwin, The Harmony of the Spheres (Google Books preview), VI.26-31.
+- Sand on a sounding plate moves to the lines that stay still. [Several witnesses. Can be tested] For: Whipple Museum, Cambridge, Ernst Chladni: physicist, musician and musical instrument maker; American Physical Society, This Month in Physics History: the first experiments that inspired Chladni figures.
+- Six ancient chambers of different shapes all answered strongly between 95 and 120 Hz. [Single witness. Can be tested] For: Robert G. Jahn, Paul Devereux and Michael Ibison, Acoustical resonances of assorted ancient structures, summary.
+- The Sun rings like a bell, in millions of tones at once. Note: Most of the power lies near one swing in five minutes, far below hearing. [Several witnesses. Can be tested] For: Max Planck Institute for Solar System Research, The sound of the Sun; Stanford Solar Center, L-NU Diagrams.
+- The whole numbers of the atom arise as they do on a vibrating string, from the number of still points. [Single witness. Can be tested] For: Erwin Schrödinger, Quantisation as an eigenvalue problem, in M. Longair, Quantum Concepts in Physics, ch. 14, first paragraph.
+- The colours of glowing hydrogen follow a simple rule of whole numbers. Note: Balmer multiplied one basic length by 9/5, 4/3, 25/21 and 9/8 and met the four visible lines. [Single witness. Can be tested] For: Johann Jacob Balmer, Note on the Spectral Lines of Hydrogen, tr. Boorse and Motz.
+
+Why it may be so:
+
+- Nature: A wave between two walls must fit: one bulge, two or three. What does not fit dies out.
+- Arithmetic: The same equations describe very different things. So here the likeness goes deep.
+- Limits: The same mathematics does not make them one thing. An atom is not a small guitar.
+
+How to test it: This pattern makes predictions. Change the size of the room, and you can say beforehand how the tone will move. A symbol cannot do that.
+
+Try it: Blow across a bottle, drink a little, and blow again.
+
+## Making the most of space
+
+Leaves, drops, oranges and honeycomb never met, and yet they arrive at the same few arrangements.
+
+- New leaves often stand about 137.5 degrees from the last one: the circle cut in the golden ratio. [Single witness. Can be tested] For: A. Košmrlj, Princeton University, MAE 545, lecture 12: phyllotaxis.
+- Drops that push each other away make the same spirals without any life. Note: The authors explain it as a drift away from simple, repeating angles. [Single witness. Can be tested] For: S. Douady and Y. Couder, Phyllotaxis as a Physical Self-Organized Growth Process, abstract.
+- In that stack each ball touches twelve others. Note: Their centres mark the corners of a cuboctahedron, a solid of eight triangles and six squares. [Single witness. Can be worked out] For: Wikipedia, Sphere packing.
+- Small balls lie closest in sixes, six around one. Snow and honeycomb follow. [Several witnesses. Can be tested] For: Philip Ball, Nature 480, On the Six-Cornered Snowflake; International Union of Crystallography, Johannes Kepler: the first scientific crystallographer.
+- Of all figures with the same outline length, the circle holds the most space. Of the regular ones, the triangle holds the least. Note: This is a known result of geometry. Parker built his own value for the circle on it, and that value does not hold. [Single witness. Can be worked out] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 41-42, after John A. Parker.
+- Quite different things that avoid repeating themselves arrive at this ratio: leaves on a stem, atoms in a quasicrystal. Note: This is a pattern found by comparing sources. No single source here says it of both. [Several witnesses. Can be tested] For: S. Douady and Y. Couder, Phyllotaxis as a Physical Self-Organized Growth Process, leaves; Royal Swedish Academy of Sciences, The Nobel Prize in Chemistry 2011, press release, quasicrystals.
+
+Why it may be so:
+
+- Nature: There are only a few best ways to fill space. Things that push or grow find them without knowing.
+- Arithmetic: The best answer to a packing question is the same for seeds and for atoms.
+- Limits: Real plants and crystals make mistakes. The rule shows in most of them, not in every one.
+
+How to test it: Look for a cause that you can switch off. In the laboratory the drops stop making spirals when they no longer push each other.
+
+Try it: Put peas in a jar, soak them overnight, and look at the shapes they press into each other.
+
+## Young ideas in old clothes
+
+Some of the best known "ancient" ideas are younger than the railway. The thing may be old while its name or its story is new.
+
+- The name 'golden' first appears in print in 1835, with Martin Ohm. [Disputed. About the past] For: D. H. Fowler, A Generalization of the Golden Section, Fibonacci Quarterly 20, p. 146. Against: Schoot, Paper on the term 'golden section', cites Winkler 1824.
+- The name is modern. [Repeated. About the past] For: Wikipedia (via Wikiwand), Overlapping circles grid; Wolfram MathWorld, Flower of Life.
+- The table that gives English letters the values 1 to 9 is modern. Nothing old supports the claim that it comes from Pythagoras. Note: Pythagoras counted in tens, Hall argues, and this table counts in nines. [Single witness. About the past] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 204.
+- The Egyptian story is as old as the pyramids. Note: The version written before 871 tells of the building without moving stones. They appear only in the later one. [No source found. About the past] Against: Jason Colavito, Following Up on the Westford Knight and Levitating Pyramid Stones.
+- The noun is young: it was coined in the late 18th century, long after most of the currents it describes. [Repeated. About the past] For: Marco Pasi, Esotericism Emergent, Origin of the term; Wikipedia, Western esotericism, Etymology.
+- They are the notes of the old hymn to John the Baptist. [Disputed. About the past] For: Brendan Murphy, The Mysterious Solfeggio Tones, reports the claim and its critics; Meer, Solfeggio frequencies. Against: Ian Le Guillou, Science Feedback, Review of a claim about Solfeggio frequencies, apart from the name, the two are unrelated.
+
+Why it may be so:
+
+- Society: Age gives weight. "The ancients knew" sounds stronger than "I noticed".
+- Copying: A guess in one book becomes a fact in the next, and the source gets lost on the way.
+- Honest reasons: Often nobody lied. People found something beautiful and felt that it must be old.
+
+How to test it: Ask for the oldest witness, not for the best known one. Then look at the years between the event and the first text.
+
+Try it: Pick one saying you love that is credited to a famous person, and look for the first time it was printed.
+
+## The small inside the large
+
+A garden in every drop. A tower made of towers. The sky in a human being. Again and again people have felt that the part repeats the whole.
+
+- Every drop of a pond is a pond again, and every branch of a plant is a garden. Note: Written in 1714, more than 250 years before the word fractal. [Single witness. Taught or told] For: G. W. Leibniz, translated by Robert Latta, Monadology, sections 67 and 68.
+- In many temples of India a tower carries smaller towers, and these carry smaller ones again. Note: William Jackson reads it as an image of a universe with worlds inside worlds. The number of steps is limited, eight or a few more. [Single witness. About the past] For: Yale University, on William Jackson, Fractals in Indian Architecture.
+- Villages in Africa were laid out as circles made of circles. Note: Ron Eglash went there and asked. Often the builders could name the rule. Some Europeans had seen only disorder, since they looked for straight streets. [Repeated. About the past] For: American Physical Society, on Ron Eglash, Out of Africa: using fractals to teach; Yale University, on Ron Eglash, Fractals in African Architecture.
+- Skin is like the sky, flesh like the earth, bones like mountains, veins like rivers, blood like the sea and hair like plants. Note: A Zoroastrian book in Middle Persian, written down about the 9th century from older matter. [Single witness. Taught or told] For: Encyclopaedia Iranica, Microcosm and macrocosm, quoting the Bundahishn, ch. 28.
+- A human being has seven parts, from the body up to pure spirit. Note: It sounds Indian, and the names are Sanskrit. But Hindu teaching usually counts five. Goodrick-Clarke traces the seven to Western astrology, alchemy and Kabbalah. [Single witness. Taught or told] For: Nicholas Goodrick-Clarke, The Western Esoteric Traditions, chapters 11 and 12, ch. 11, table of 1881.
+- In music the rise and fall of loudness and pitch follows a pattern that is alike on short and long times. Note: It is called 1/f. It stands between pure chance and full order. Tunes made by it pleased listeners. Tunes of pure chance seemed too random, and those of the strict kind too predictable. You can hear all three on this page. [Repeated. Can be tested] For: Richard Voss and John Clarke, Nature 258, 1/f noise in music and speech; Richard Voss and John Clarke, 1/f noise in music: music from 1/f noise.
+
+Why it may be so:
+
+- Growth: One simple rule, used again on its own result, makes a shape of this kind. A tree does not need a plan for each twig. That is why it is common.
+- The mind: We understand new things by things we know. The body is the thing we know best, so we find it in houses, in countries and in the sky.
+- Belief: If one mind made everything, its mark should be on each part. Many of these sources say just that.
+
+How to test it: Ask what is really repeated: a shape, a rule or only a word? Then ask how many times. A fern does it about four times. If the answer is once, you have a comparison and no pattern.
+
+Try it: Look at a cauliflower, or better a Romanesco. Break off a piece, then a piece of the piece. Count how often it still looks the same.

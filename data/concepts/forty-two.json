@@ -51,7 +51,8 @@
         "numbers"
       ],
       "against": [],
-      "note": "The oldest written copies are from the New Kingdom, about 1550 to 1069 BCE."
+      "note": "The oldest written copies are from the New Kingdom, about 1550 to 1069 BCE.",
+      "sort": "taught"
     },
     {
       "text": "The forty-two judges stand for the forty-two provinces of Egypt.",
@@ -64,7 +65,8 @@
       "links": [
         "numbers"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Forty-two books of Hermes held all the wisdom of the Egyptian priests: thirty-six of philosophy and six of medicine.",
@@ -85,7 +87,8 @@
         "beyond-twelve"
       ],
       "against": [],
-      "note": "36 + 6 = 42. The books are lost."
+      "note": "36 + 6 = 42. The books are lost.",
+      "sort": "taught"
     },
     {
       "text": "God has a name of forty-two letters. With it the world was made.",
@@ -100,7 +103,8 @@
         "beyond-twelve"
       ],
       "against": [],
-      "note": "The Talmud, Kiddushin 71a, mentions the name but does not write it down. The making of the world with it is a later, Kabbalistic teaching."
+      "note": "The Talmud, Kiddushin 71a, mentions the name but does not write it down. The making of the world with it is a later, Kabbalistic teaching.",
+      "sort": "taught"
     },
     {
       "text": "A prayer hides that name: seven lines of six words. The first letters of the words spell it.",
@@ -116,7 +120,8 @@
         "gematria"
       ],
       "against": [],
-      "note": "7 x 6 = 42. The prayer in this form is known from the 13th century."
+      "note": "7 x 6 = 42. The prayer in this form is known from the 13th century.",
+      "sort": "taught"
     },
     {
       "text": "Israel went from Egypt to the promised land in forty-two stages.",
@@ -131,7 +136,8 @@
         "numbers"
       ],
       "against": [],
-      "note": "Later teachers match the stages with the letters of the name, and with the steps of a life."
+      "note": "Later teachers match the stages with the letters of the name, and with the steps of a life.",
+      "sort": "taught"
     },
     {
       "text": "From Abraham to Christ there are three times fourteen generations.",
@@ -147,7 +153,8 @@
         "seven"
       ],
       "against": [],
-      "note": "3 x 14 = 42. The names listed come to forty-one."
+      "note": "3 x 14 = 42. The names listed come to forty-one.",
+      "sort": "taught"
     },
     {
       "text": "For forty-two months the holy city is trodden down, and as long the beast has power.",
@@ -163,7 +170,8 @@
         "seven"
       ],
       "against": [],
-      "note": "42 x 30 = 1,260 days, the other measure in the same text. It is three and a half years, half of seven."
+      "note": "42 x 30 = 1,260 days, the other measure in the same text. It is three and a half years, half of seven.",
+      "sort": "taught"
     },
     {
       "text": "The rainbow stands forty-two degrees away from the point opposite the Sun.",
@@ -178,7 +186,8 @@
         "resonance"
       ],
       "against": [],
-      "note": "Red about 42 degrees, violet about 40. It depends on how water bends light, and on the choice of 360 degrees for a circle."
+      "note": "Red about 42 degrees, violet about 40. It depends on how water bends light, and on the choice of 360 degrees for a circle.",
+      "sort": "tested"
     },
     {
       "text": "Forty-two was the last number under a hundred to be written as a sum of three cubes. It took until 2019 and the spare time of 400,000 computers.",
@@ -193,7 +202,8 @@
         "three"
       ],
       "against": [],
-      "note": "(-80538738812075974)^3 + 80435758145817515^3 + 12602123297335631^3 = 42. Checked here."
+      "note": "(-80538738812075974)^3 + 80435758145817515^3 + 12602123297335631^3 = 42. Checked here.",
+      "sort": "worked"
     },
     {
       "text": "Ten can be split into whole numbers in exactly forty-two ways.",
@@ -207,7 +217,8 @@
         "ten"
       ],
       "against": [],
-      "note": "Counted again here. A figure with seven sides can also be cut into triangles in forty-two ways."
+      "note": "Counted again here. A figure with seven sides can also be cut into triangles in forty-two ways.",
+      "sort": "worked"
     },
     {
       "text": "Forty-two is the answer to life, the universe and everything.",
@@ -225,7 +236,8 @@
         "numbers"
       ],
       "against": [],
-      "note": "A joke by Douglas Adams, on radio in 1978. He said that he only wanted an ordinary, smallish number."
+      "note": "A joke by Douglas Adams, on radio in 1978. He said that he only wanted an ordinary, smallish number.",
+      "sort": "taught"
     },
     {
       "text": "Before Adams there was Alice: Rule Forty-two is the oldest rule in the book, says the King.",
@@ -239,7 +251,8 @@
         "numbers"
       ],
       "against": [],
-      "note": "Lewis Carroll, 1865. The post adds that the first Alice has forty-two pictures."
+      "note": "Lewis Carroll, 1865. The post adds that the first Alice has forty-two pictures.",
+      "sort": "past"
     }
   ]
 }

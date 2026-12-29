@@ -59,8 +59,12 @@
           "at": "5"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "western-esotericism",
+        "five"
+      ],
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "The crossing diagonals of a regular pentagon, which draw the pentagram, cut each other in extreme and mean ratio.",
@@ -73,19 +77,26 @@
       "links": [
         "golden-ratio"
       ],
-      "against": []
+      "against": [],
+      "sort": "worked"
     },
     {
-      "text": "A dying Pythagorean drew a sign on an inn door, and a year later a stranger of the same school saw it and paid his debt.",
+      "text": "A dying Pythagorean left a sign for the keeper of an inn. Later a stranger of the same school saw it and paid his debt.",
       "sources": [
         {
+          "id": "iamblichus-life",
+          "at": "33.237-238"
+        },
+        {
           "id": "hall-secret",
-          "at": "pdf p. 191"
+          "at": "pdf p. 191",
+          "witness": "iamblichus"
         }
       ],
       "links": [],
       "against": [],
-      "note": "Hall quotes Edouard Schuré, who says that the sign was no doubt the pentagram."
+      "note": "The oldest version we know does not say which sign it was. Iamblichus writes only of a certain symbol on a tablet. The pentagram comes from Edouard Schuré, whom Hall quotes.",
+      "sort": "taught"
     },
     {
       "text": "The Pythagoreans wrote the letters of the Greek word for health in the inner angles of the star.",
@@ -95,9 +106,13 @@
           "at": "pdf p. 303"
         }
       ],
-      "links": [],
+      "links": [
+        "five",
+        "gematria"
+      ],
       "against": [],
-      "note": "Hall quotes the Masonic writer Albert Mackey."
+      "note": "Hall quotes the Masonic writer Albert Mackey.",
+      "sort": "past"
     }
   ]
 }

@@ -47,7 +47,8 @@
       "links": [
         "macrocosm-and-microcosm"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Shaking and diluting raise the power of a remedy.",
@@ -65,7 +66,8 @@
           "id": "wiki-homeopathy-evidence",
           "at": ""
         }
-      ]
+      ],
+      "sort": "tested"
     },
     {
       "text": "Beyond the step called 12C it is unlikely that one molecule of the substance is left.",
@@ -79,8 +81,11 @@
           "at": ""
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "quantum"
+      ],
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "Water keeps an imprint of what was in it.",
@@ -102,7 +107,8 @@
           "id": "wiki-water-memory",
           "at": ""
         }
-      ]
+      ],
+      "sort": "tested"
     },
     {
       "text": "Molecules speak to each other by low electromagnetic frequencies.",
@@ -120,7 +126,8 @@
           "id": "wiki-benveniste",
           "at": "independent groups could not repeat the results"
         }
-      ]
+      ],
+      "sort": "tested"
     },
     {
       "text": "Remedies differ physically from plain water in some measurements.",
@@ -136,7 +143,8 @@
           "id": "wiki-homeopathy-evidence",
           "at": ""
         }
-      ]
+      ],
+      "sort": "tested"
     },
     {
       "text": "It works better than placebo.",
@@ -147,7 +155,8 @@
           "id": "nhmrc-2024",
           "at": "little to no benefit for most outcomes; a possible effect in a few, with low certainty"
         }
-      ]
+      ],
+      "sort": "tested"
     },
     {
       "text": "A sick person's trust in the physician sometimes helps more than the medicine.",
@@ -159,7 +168,8 @@
       ],
       "links": [],
       "against": [],
-      "note": "An old remark on what is now called the placebo effect. It was made about all medicine, long before homeopathy."
+      "note": "An old remark on what is now called the placebo effect. It was made about all medicine, long before homeopathy.",
+      "sort": "taught"
     }
   ]
 }

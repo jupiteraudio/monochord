@@ -2,6 +2,16 @@
 
 The first whole with a beginning, a middle and an end.
 
+## In plain words
+
+Three is the smallest number that has a middle. A story needs a beginning, a middle and an end, and a table stands steady on three legs.
+
+People use three to say that something is complete: three wishes, three times yes, three persons, three fates. In geometry three points make the first closed shape.
+
+Try it: Try to draw a closed figure with two straight lines. Then with three.
+
+A question: Why do jokes, prayers and fairy tales so often do things three times?
+
 Also called: 3, triad, trinity, ternary. Numbers: 3.
 
 ## The word
@@ -32,14 +42,14 @@ Etymology still to be read.
 
 ## What the sources say
 
-- Three is the number of the whole, because everything has a beginning, a middle and an end. Note: He gives it as a saying of the Pythagoreans. Of two things we say both. Of three we first say all. [Single witness] For: Aristotle, On the Heavens I.1, tr. J. L. Stocks (1922), I.1.
-- Three is justice, because it stands in the middle between doing wrong and suffering it. Note: Other lists give justice to four, five or eight. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 201, quoting Plutarch.
-- Three is the first true odd number, and one and two together make it. So the triangle is its sign. Note: Hall gathers the Pythagorean names from late authors. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 210-211.
-- Apollo spoke from a tripod, and offerings are poured three times. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 210.
-- Three is a holy number: three persons in God, three virtues, rites said three times. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. VI.
-- Three letters are mothers of the rest: Aleph, Mem and Shin, for air, water and fire. [Repeated] For: anonymous, tr. W. W. Westcott, Sepher Yetzirah, the Book of Formation, ch. II; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 352, his version.
-- Salt, sulphur and mercury: three principles make up all bodies. [Single witness] For: Cabinet, University of Oxford, Alchemy, the Four Elements, and the Tria Prima, on Paracelsus.
-- Three Norns live by the well under the world tree: Urth, Verthandi and Skuld. [Single witness] For: Poetic Edda, tr. H. A. Bellows (1923), Voluspo, the prophecy of the seeress, stanza 20.
+- Three is the number of the whole, because everything has a beginning, a middle and an end. Note: He gives it as a saying of the Pythagoreans. Of two things we say both. Of three we first say all. [Single witness. Taught or told] For: Aristotle, On the Heavens I.1, tr. J. L. Stocks (1922), I.1.
+- Three is justice, because it stands in the middle between doing wrong and suffering it. Note: Other lists give justice to four, five or eight. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 201, quoting Plutarch.
+- Three is the first true odd number, and one and two together make it. So the triangle is its sign. Note: Hall gathers the Pythagorean names from late authors. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 210-211.
+- Apollo spoke from a tripod, and offerings are poured three times. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 210.
+- Three is a holy number: three persons in God, three virtues, rites said three times. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. VI.
+- Three letters are mothers of the rest: Aleph, Mem and Shin, for air, water and fire. [Repeated. Taught or told] For: anonymous, tr. W. W. Westcott, Sepher Yetzirah, the Book of Formation, ch. II; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 352, his version.
+- Salt, sulphur and mercury: three principles make up all bodies. [Single witness. Taught or told] For: Cabinet, University of Oxford, Alchemy, the Four Elements, and the Tria Prima, on Paracelsus.
+- Three Norns live by the well under the world tree: Urth, Verthandi and Skuld. [Single witness. Taught or told] For: Poetic Edda, tr. H. A. Bellows (1923), Voluspo, the prophecy of the seeress, stanza 20.
 
 ## History
 
@@ -56,13 +66,17 @@ Number > Numbers and their meanings > The number three.
 - [The number five](five.md): Five is marriage, because it joins the first even number with the first odd one.
 - [The number forty-two](forty-two.md): From Abraham to Christ there are three times fourteen generations.
 - [The number four](four.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
+- [As above, so below](macrocosm-and-microcosm.md): There are three worlds, elementary, celestial and intellectual, and each lower one is ruled by the one above.
 - [The number nine](nine.md): The world tree carries nine worlds.
 - [Numbers and their meanings](numbers.md): Odd numbers are male and even ones female.
 - [The number one](one.md): The Way produced one, one produced two, two produced three, and three produced all things.
-- [The number seven](seven.md): Seven joins soul and body, because it is three and four together.
+- [The number seven](seven.md): Seven ages of life follow the planets: Moon, Mercury, Venus, Sun, Mars, Jupiter and, last, Saturn.
 - [The number six](six.md): Six joins male and female, because it is two times three.
+- [Solomon's temple](solomons-temple.md): The house was 60 cubits long, 20 wide and 30 high.
+- [The Theosophical Society](theosophy.md): It has three aims: a brotherhood of all people without distinction, the study of religions, philosophies and sciences, and the study of laws of nature that are not yet explained.
 - [The number eight](eight.md): Three is justice, because it stands in the middle between doing wrong and suffering it.
 - [Equilateral triangle](triangle.md): Three is the first true odd number, and one and two together make it. So the triangle is its sign.
 - [Western esotericism](western-esotericism.md): Apollo spoke from a tripod, and offerings are poured three times.
 - [Gematria](gematria.md): Three letters are mothers of the rest: Aleph, Mem and Shin, for air, water and fire.
-- [The number two](two.md): Two is the mother, as one is the father. Isis, Rhea and Ceres belong to it.
+- [The number two](two.md): Two stands for strife and boldness, because it was the first to step away from one.
+- [Vortex mathematics](vortex-mathematics.md): 3 and 6 turn into each other, and 9 stays 9. Rodin calls 9 the control, and spirit.

@@ -49,7 +49,8 @@
         "macrocosm-and-microcosm"
       ],
       "against": [],
-      "note": "He argues from herbs, fevers and the number of the beast."
+      "note": "He argues from herbs, fevers and the number of the beast.",
+      "sort": "taught"
     },
     {
       "text": "Numbers act on the soul, figures on the body, and harmony on the whole living being.",
@@ -63,7 +64,8 @@
         "quadrivium",
         "music-of-the-spheres"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Odd numbers are male and even ones female.",
@@ -86,7 +88,8 @@
         "three"
       ],
       "against": [],
-      "note": "All three hand on the Pythagoreans, so they may share one root."
+      "note": "All three hand on the Pythagoreans, so they may share one root.",
+      "sort": "taught"
     },
     {
       "text": "Add the digits of any number until one is left. So every number goes back to one of the first nine.",
@@ -105,7 +108,8 @@
         "gematria"
       ],
       "against": [],
-      "note": "The digit left over is the remainder after dividing by nine. It depends on counting in tens."
+      "note": "The digit left over is the remainder after dividing by nine. It depends on counting in tens.",
+      "sort": "worked"
     },
     {
       "text": "The old meanings of the numbers were passed on by mouth only, and the key was lost with Pythagoras.",
@@ -119,7 +123,8 @@
         "tetractys"
       ],
       "against": [],
-      "note": "He goes on to give a list of meanings, gathered from Nicomachus, Theon, Proclus, Plutarch and others."
+      "note": "He goes on to give a list of meanings, gathered from Nicomachus, Theon, Proclus, Plutarch and others.",
+      "sort": "past"
     },
     {
       "text": "Number is like measure in all God made. For that reason the science of numbers should not be despised.",
@@ -133,7 +138,8 @@
         "six"
       ],
       "against": [],
-      "note": "He leans on a verse of the Book of Wisdom, 11:20."
+      "note": "He leans on a verse of the Book of Wisdom, 11:20.",
+      "sort": "taught"
     },
     {
       "text": "Each number has a planet, and all schools agree on which.",
@@ -153,7 +159,8 @@
           "at": "table of planets and colours"
         }
       ],
-      "note": "They do not agree. The squares of Agrippa give 3 to Saturn, 8 to Mercury and 9 to the Moon. Sepharial gives 3 to Jupiter, 8 to Saturn and 9 to Mars."
+      "note": "They do not agree. The squares of Agrippa give 3 to Saturn, 8 to Mercury and 9 to the Moon. Sepharial gives 3 to Jupiter, 8 to Saturn and 9 to Mars.",
+      "sort": "past"
     },
     {
       "text": "Heaven gave a wise king a plan of rule in nine numbered parts.",
@@ -167,7 +174,8 @@
         "nine",
         "five"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     }
   ]
 }

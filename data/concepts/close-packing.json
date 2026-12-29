@@ -48,7 +48,8 @@
         "sphere",
         "crystals"
       ],
-      "against": []
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "In that stack each ball touches twelve others.",
@@ -63,7 +64,8 @@
         "platonic-solids"
       ],
       "against": [],
-      "note": "Their centres mark the corners of a cuboctahedron, a solid of eight triangles and six squares."
+      "note": "Their centres mark the corners of a cuboctahedron, a solid of eight triangles and six squares.",
+      "sort": "worked"
     }
   ]
 }

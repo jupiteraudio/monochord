@@ -215,8 +215,11 @@
           "at": ""
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "alchemy"
+      ],
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "The regular solids of Plato and the shapes of crystals share a principle: order fixes the form.",
@@ -230,7 +233,8 @@
         "platonic-solids",
         "cube"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Snow has six corners because small spheres pack in sixes.",
@@ -247,7 +251,8 @@
       "links": [
         "flower-of-life"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "No crystal can have fivefold symmetry.",
@@ -265,7 +270,8 @@
           "id": "wiki-quasicrystal",
           "at": "Shechtman's find of 1982 and the natural icosahedrite"
         }
-      ]
+      ],
+      "sort": "tested"
     },
     {
       "text": "Quartz keeps time because pressure and electricity turn into each other in it.",
@@ -278,7 +284,8 @@
       "links": [
         "cosmic-octave"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "Crystals heal.",
@@ -288,13 +295,17 @@
           "at": "what practitioners say"
         }
       ],
-      "links": [],
+      "links": [
+        "homeopathy",
+        "solfeggio-tones"
+      ],
       "against": [
         {
           "id": "wiki-crystal-healing",
           "at": "in a test of 1999 real and false stones were felt alike"
         }
-      ]
+      ],
+      "sort": "tested"
     },
     {
       "text": "In quasicrystals the distances between atoms are tied to the golden ratio, and the pattern never repeats.",
@@ -308,7 +319,8 @@
         "golden-ratio",
         "pentagram"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "Each planet and each sign of the zodiac has its own stones, but the old lists do not agree. The emerald, for one, goes to Jupiter and also to Venus.",
@@ -322,7 +334,8 @@
         "seven"
       ],
       "against": [],
-      "note": "Hall put his list together from Paracelsus, Agrippa, Kircher, Lilly and others."
+      "note": "Hall put his list together from Paracelsus, Agrippa, Kircher, Lilly and others.",
+      "sort": "taught"
     }
   ]
 }

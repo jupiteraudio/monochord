@@ -48,7 +48,8 @@
         "seven",
         "music-of-the-spheres"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "The Chemical Society did not print his paper, and one listener mocked it.",
@@ -62,8 +63,11 @@
           "at": ""
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "western-esotericism"
+      ],
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "The octave holds for all elements.",
@@ -81,7 +85,8 @@
           "at": "the noble gases were still unknown"
         }
       ],
-      "note": "The idea of a returning pattern was right. The fixed step of seven was not: the rows grow longer."
+      "note": "The idea of a returning pattern was right. The fixed step of seven was not: the rows grow longer.",
+      "sort": "tested"
     },
     {
       "text": "The repeating pattern of the chemical elements confirms the harmonic order that Pythagoras taught.",
@@ -95,7 +100,26 @@
         "music-of-the-spheres"
       ],
       "against": [],
-      "note": "Hall writes this in 1928, of Newlands and his law of octaves."
+      "note": "Hall writes this in 1928, of Newlands and his law of octaves.",
+      "sort": "taught"
+    },
+    {
+      "text": "The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number.",
+      "sources": [
+        {
+          "id": "openstax-pauli",
+          "at": ""
+        }
+      ],
+      "links": [
+        "two",
+        "four",
+        "quantum",
+        "eight"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Twice 1, twice 4, twice 9, twice 16. This is why Newlands saw eights among the light elements and lost them among the heavy ones: later rows are longer. His ear was right for the start of the song."
     }
   ]
 }

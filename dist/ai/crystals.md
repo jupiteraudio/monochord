@@ -2,6 +2,16 @@
 
 Matter in which one small pattern repeats without end.
 
+## In plain words
+
+A crystal is a pattern that repeats: the same small group of atoms, again and again, in every direction. The flat faces you see are the outside of that order.
+
+Because they grow, have clear forms and catch light, people gave them powers. One real power is hidden in millions of clocks: quartz bends when a voltage is put across it, and gives a voltage when it is pressed. That a stone heals has not been shown.
+
+Try it: Dissolve salt in warm water and let it dry slowly on a dark plate. Look at the small squares with a magnifying glass.
+
+A question: Order, growth, a form of its own. What does a crystal lack to be alive?
+
 Also called: quartz, crystal healing, snowflake, salt, ice, gemstone, mineral. Numbers: 2, 3, 4, 6, 7, 230.
 
 ## The word
@@ -14,14 +24,14 @@ The Greeks took clear quartz for water frozen for good. Source: Wikipedia, Cryst
 
 ## What the sources say
 
-- The clear quartz of the Greeks was thought to be ice that no longer melts. [Several witnesses] For: Wikipedia, Crystal; Wikipedia, Crystal healing.
-- The regular solids of Plato and the shapes of crystals share a principle: order fixes the form. [Single witness] For: Wikipedia, Crystal, salt and galena as cubes and octahedra.
-- Snow has six corners because small spheres pack in sixes. [Several witnesses] For: Philip Ball, Nature 480, On the Six-Cornered Snowflake; International Union of Crystallography, Johannes Kepler: the first scientific crystallographer.
-- No crystal can have fivefold symmetry. [Disputed] For: Wikipedia, Quasicrystal, the classical rule. Against: Wikipedia, Quasicrystal, Shechtman's find of 1982 and the natural icosahedrite.
-- Quartz keeps time because pressure and electricity turn into each other in it. [Single witness] For: Wikipedia, Crystal oscillator.
-- Crystals heal. [Disputed] For: Wikipedia, Crystal healing, what practitioners say. Against: Wikipedia, Crystal healing, in a test of 1999 real and false stones were felt alike.
-- In quasicrystals the distances between atoms are tied to the golden ratio, and the pattern never repeats. [Single witness] For: Royal Swedish Academy of Sciences, The Nobel Prize in Chemistry 2011, press release.
-- Each planet and each sign of the zodiac has its own stones, but the old lists do not agree. The emerald, for one, goes to Jupiter and also to Venus. Note: Hall put his list together from Paracelsus, Agrippa, Kircher, Lilly and others. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 304.
+- The clear quartz of the Greeks was thought to be ice that no longer melts. [Several witnesses. About the past] For: Wikipedia, Crystal; Wikipedia, Crystal healing.
+- The regular solids of Plato and the shapes of crystals share a principle: order fixes the form. [Single witness. Taught or told] For: Wikipedia, Crystal, salt and galena as cubes and octahedra.
+- Snow has six corners because small spheres pack in sixes. [Several witnesses. Can be tested] For: Philip Ball, Nature 480, On the Six-Cornered Snowflake; International Union of Crystallography, Johannes Kepler: the first scientific crystallographer.
+- No crystal can have fivefold symmetry. [Disputed. Can be tested] For: Wikipedia, Quasicrystal, the classical rule. Against: Wikipedia, Quasicrystal, Shechtman's find of 1982 and the natural icosahedrite.
+- Quartz keeps time because pressure and electricity turn into each other in it. [Single witness. Can be tested] For: Wikipedia, Crystal oscillator.
+- Crystals heal. [Disputed. Can be tested] For: Wikipedia, Crystal healing, what practitioners say. Against: Wikipedia, Crystal healing, in a test of 1999 real and false stones were felt alike.
+- In quasicrystals the distances between atoms are tied to the golden ratio, and the pattern never repeats. [Single witness. Can be tested] For: Royal Swedish Academy of Sciences, The Nobel Prize in Chemistry 2011, press release.
+- Each planet and each sign of the zodiac has its own stones, but the old lists do not agree. The emerald, for one, goes to Jupiter and also to Venus. Note: Hall put his list together from Paracelsus, Agrippa, Kircher, Lilly and others. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 304.
 
 ## Number makes the body
 
@@ -91,10 +101,14 @@ Matter > Crystals.
 - [Flower of life](flower-of-life.md): Snow has six corners because small spheres pack in sixes.
 - [Pentagram](pentagram.md): No crystal can have fivefold symmetry.
 - [Cosmic octave](cosmic-octave.md): Quartz keeps time because pressure and electricity turn into each other in it.
+- [Homeopathy](homeopathy.md): Crystals heal.
+- [Solfeggio tones](solfeggio-tones.md): Crystals heal.
 - [Golden ratio](golden-ratio.md): In quasicrystals the distances between atoms are tied to the golden ratio, and the pattern never repeats.
 - [The number seven](seven.md): Each planet and each sign of the zodiac has its own stones, but the old lists do not agree. The emerald, for one, goes to Jupiter and also to Venus.
+- [Fractals](fractals.md): Nature is fractal.
 - [Floating bodies](levitation.md): A magnet floats above a very cold superconductor, which pushes its field out.
 - [As above, so below](macrocosm-and-microcosm.md): Every compound body has a number, and without number nothing can be put together or dissolved.
+- [Patterns that make themselves](self-made-patterns.md): The patterns appeared in a real mixture, almost forty years after the paper.
 - [The number six](six.md): Small balls lie closest in sixes, six around one. Snow and honeycomb follow.
 - [Nikola Tesla](tesla.md): A crystal shows a life-principle that gives form. It is a living being, though we do not understand its life.
 - [Transduction](transduction.md): Quartz turns pressure into voltage and voltage into pressure.

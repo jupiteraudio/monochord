@@ -1,0 +1,165 @@
+{
+  "id": "phi-pi-four",
+  "name": "Phi, pi and four",
+  "also": [
+    "pi",
+    "phi",
+    "squaring the circle",
+    "circle and square",
+    "4 over root phi"
+  ],
+  "numbers": [
+    4
+  ],
+  "summary": "Two famous numbers and the square: one tie that is exact, and one that only looks exact.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Phi and pi are Greek letters. Mathematicians only began to use them for these two numbers in modern times.",
+  "timeline": [
+    {
+      "year": 1400,
+      "when": "c. 1400",
+      "text": "In Kerala, Madhava writes a quarter of pi as an endless sum of odd fractions.",
+      "source": "madhava-mt",
+      "lane": "wider"
+    },
+    {
+      "year": 1882,
+      "when": "1882",
+      "text": "Lindemann proves that no ruler and compass can turn a circle into a square of the same size.",
+      "source": "lindemann-mt",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Phi is twice the cosine of a fifth of pi. That is exact.",
+      "sources": [
+        {
+          "id": "mathworld-pentagon",
+          "at": "the cosine of 36 degrees"
+        },
+        {
+          "id": "knott-phi",
+          "at": ""
+        }
+      ],
+      "links": [
+        "golden-ratio",
+        "pentagram",
+        "five"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "A fifth of pi is 36 degrees, the angle in the point of the star. So the tie between phi and the circle runs through the number five."
+    },
+    {
+      "text": "Four divided by the square root of phi is 3.1446. Pi is 3.1416. They differ by less than one part in a thousand.",
+      "sources": [
+        {
+          "id": "meisner-relate",
+          "at": ""
+        }
+      ],
+      "links": [
+        "golden-ratio",
+        "circle",
+        "square"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "4 / 1.27202 = 3.14461. A near miss of this size is not rare. With a few famous numbers and simple steps you can find many."
+    },
+    {
+      "text": "The true value of pi is four divided by the square root of phi.",
+      "sources": [],
+      "links": [
+        "circle"
+      ],
+      "against": [
+        {
+          "id": "meisner-pi",
+          "at": ""
+        }
+      ],
+      "sort": "worked",
+      "note": "You can check it with your hands. Lay squares over a circle until it is covered: the squares already hold less than this value would give."
+    },
+    {
+      "text": "The slope of the Great Pyramid comes close to pi and to phi at the same time.",
+      "sources": [
+        {
+          "id": "petrie-gizeh",
+          "at": "height and base"
+        },
+        {
+          "id": "wiki-kepler-triangle",
+          "at": ""
+        }
+      ],
+      "links": [
+        "measured-temples",
+        "triangle"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "280 cubits up for 220 along is 1.2727. The root of phi is 1.2720, and four divided by pi is 1.2732. Because those two lie so close together, any building that hits one will hit the other. It cannot tell us which was meant, or if either was."
+    },
+    {
+      "text": "A square of the same size as a circle cannot be made with ruler and compass.",
+      "sources": [
+        {
+          "id": "lindemann-mt",
+          "at": ""
+        },
+        {
+          "id": "chu-circle",
+          "at": ""
+        }
+      ],
+      "links": [
+        "circle",
+        "square"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Phi can be drawn with them, since it needs only a square root. Pi cannot, since it solves no ordinary equation. This is why the tie through the root of phi can never be exact."
+    },
+    {
+      "text": "Four goes into pi in another way: 4 less 4/3, plus 4/5, less 4/7, and on without end.",
+      "sources": [
+        {
+          "id": "madhava-mt",
+          "at": ""
+        },
+        {
+          "id": "madhava-arxiv",
+          "at": ""
+        }
+      ],
+      "links": [
+        "four"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "It comes nearer very slowly. All the odd numbers take part."
+    },
+    {
+      "text": "A circle fills a little more than three quarters of the square around it: exactly pi divided by four.",
+      "sources": [
+        {
+          "id": "meisner-pi",
+          "at": "the quarter circle"
+        }
+      ],
+      "links": [
+        "circle",
+        "square",
+        "four"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Pi divided by four is 0.785. Drop rice on a circle drawn in a square and count: you will measure pi."
+    }
+  ]
+}

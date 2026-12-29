@@ -60,7 +60,8 @@
       "links": [
         "gematria"
       ],
-      "against": []
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "They are the notes of the old hymn to John the Baptist.",
@@ -74,13 +75,16 @@
           "at": ""
         }
       ],
-      "links": [],
+      "links": [
+        "music-of-the-spheres"
+      ],
       "against": [
         {
           "id": "leguillou-solfeggio",
           "at": "apart from the name, the two are unrelated"
         }
-      ]
+      ],
+      "sort": "past"
     },
     {
       "text": "The tones heal.",
@@ -90,13 +94,16 @@
           "at": ""
         }
       ],
-      "links": [],
+      "links": [
+        "resonance"
+      ],
       "against": [
         {
           "id": "leguillou-solfeggio",
           "at": "finds no evidence of an effect on the body; small studies on auditory beats are a different thing"
         }
-      ]
+      ],
+      "sort": "tested"
     },
     {
       "text": "All nine lead to 3, 6 or 9 when their digits are added, the numbers that stand apart in vortex mathematics.",
@@ -109,7 +116,8 @@
       "links": [
         "vortex-mathematics"
       ],
-      "against": []
+      "against": [],
+      "sort": "worked"
     }
   ]
 }

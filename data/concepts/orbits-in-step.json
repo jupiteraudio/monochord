@@ -40,7 +40,8 @@
         "music-of-the-spheres"
       ],
       "against": [],
-      "note": "The pull between the moons keeps the ratio in place."
+      "note": "The pull between the moons keeps the ratio in place.",
+      "sort": "tested"
     },
     {
       "text": "Six planets of TRAPPIST-1 have periods close to 8:5, 5:3, 3:2, 3:2 and 4:3. The last ones are fifths and a fourth.",
@@ -54,7 +55,8 @@
         "music-of-the-spheres",
         "resonance"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "In eight years Venus and Earth meet five times and draw a five-petalled figure.",
@@ -71,7 +73,8 @@
       "links": [
         "pentagram"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "Venus and Earth are locked in the exact ratio 13 to 8.",
@@ -85,7 +88,8 @@
           "at": "very close, but not a true resonance"
         }
       ],
-      "note": "The figure of the five petals turns slowly for this reason."
+      "note": "The figure of the five petals turns slowly for this reason.",
+      "sort": "tested"
     },
     {
       "text": "The Egyptian year of 365 days slips against the star Sirius by one day in four years. In the 1,461st year the two meet again, and that return is the phoenix.",
@@ -95,8 +99,11 @@
           "at": "pdf p. 93"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "counting-systems"
+      ],
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "After 600 years the Sun and the Moon stand together again at the same place.",
@@ -106,9 +113,12 @@
           "at": "pdf p. 236, after Cassini"
         }
       ],
-      "links": [],
+      "links": [
+        "beyond-twelve"
+      ],
       "against": [],
-      "note": "This can be checked: 7,421 moons are about one day longer than 600 years."
+      "note": "This can be checked: 7,421 moons are about one day longer than 600 years.",
+      "sort": "tested"
     }
   ]
 }

@@ -2,6 +2,16 @@
 
 Marriage of two and three: the hand, the senses, the living being.
 
+## In plain words
+
+Look at your hand. Five is the number we carry with us, and probably the reason why so many peoples count in fives and tens.
+
+It joins the first even number to the first odd one after it, so writers called it marriage. A star with five points can be drawn in one line, and a person with arms and legs apart fits inside it.
+
+Try it: Cut an apple across the middle. The core makes a star of five.
+
+A question: Five petals are common in flowers and five corners are missing in ordinary crystals. What can a living thing do that a crystal cannot?
+
 Also called: 5, pentad, quinary. Numbers: 5.
 
 ## The word
@@ -30,14 +40,14 @@ Etymology still to be read.
 
 ## What the sources say
 
-- Five is marriage, because it joins the first even number with the first odd one. [Several witnesses] For: Plutarch, tr. ed. W. W. Goodwin (1874), On the E at Delphi, ch. 8; Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. VIII; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212.
-- Five is the number of living beings, because they differ from dead things by their five senses. Note: Plutarch says it too: at four a body is solid, and with the fifth step comes a soul. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §62.
-- Five times five ends in five. So it is an image of nature, which turns back into its own seed. Note: 25, 125, 625. One and six do the same. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212.
-- Five holds the middle of ten and shares it in two equal halves. So it was called justice. [Several witnesses] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. VIII; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212.
-- Five powers make up the world: water, fire, wood, metal and earth. Note: Greek schools counted four, or added a fifth, the ether. [Single witness] For: Book of Documents, tr. J. Legge (1879), The Great Plan, the first division.
-- Wood overcomes earth, earth water, water fire, fire metal, and metal wood. Note: Draw the five on a circle in the order in which each feeds the next, and this order makes a five-pointed star. [Single witness] For: Paul Carus, Chinese Occultism: the five elements.
-- The five-pointed star was the sign of health for the Pythagoreans. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212 and 303; Lucian of Samosata, A Slip of the Tongue in Greeting, tr. Fowler & Fowler (1905), 5.
-- Two arms, two legs and a head: five is the sign of the human being. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 221.
+- Five is marriage, because it joins the first even number with the first odd one. [Several witnesses. Taught or told] For: Plutarch, tr. ed. W. W. Goodwin (1874), On the E at Delphi, ch. 8; Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. VIII; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212.
+- Five is the number of living beings, because they differ from dead things by their five senses. Note: Plutarch says it too: at four a body is solid, and with the fifth step comes a soul. [Single witness. Taught or told] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §62.
+- Five times five ends in five. So it is an image of nature, which turns back into its own seed. Note: 25, 125, 625. One and six do the same. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212.
+- Five holds the middle of ten and shares it in two equal halves. So it was called justice. [Several witnesses. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. VIII; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212.
+- Five powers make up the world: water, fire, wood, metal and earth. Note: Greek schools counted four, or added a fifth, the ether. [Single witness. Taught or told] For: Book of Documents, tr. J. Legge (1879), The Great Plan, the first division.
+- Wood overcomes earth, earth water, water fire, fire metal, and metal wood. Note: Draw the five on a circle in the order in which each feeds the next, and this order makes a five-pointed star. [Single witness. Taught or told] For: Paul Carus, Chinese Occultism: the five elements.
+- The five-pointed star was the sign of health for the Pythagoreans. [Several witnesses. About the past] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212 and 303; Lucian of Samosata, A Slip of the Tongue in Greeting, tr. Fowler & Fowler (1905), 5.
+- Two arms, two legs and a head: five is the sign of the human being. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 221.
 
 ## History
 
@@ -60,5 +70,6 @@ Number > Numbers and their meanings > The number five.
 - [As above, so below](macrocosm-and-microcosm.md): Two arms, two legs and a head: five is the sign of the human being.
 - [The number nine](nine.md): One to nine in a square give fifteen in every row, column and diagonal. A turtle brought the figure out of the river Luo.
 - [Numbers and their meanings](numbers.md): Heaven gave a wise king a plan of rule in nine numbered parts.
+- [Phi, pi and four](phi-pi-four.md): Phi is twice the cosine of a fifth of pi. That is exact.
 - [Squares of the planets](planetary-squares.md): The square of three rows is the oldest. In China it is the Lo Shu, with five in the middle.
 - [The number six](six.md): Six joins male and female, because it is two times three.

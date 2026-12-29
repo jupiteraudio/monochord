@@ -34,13 +34,19 @@
         {
           "id": "voluspo",
           "at": "stanza 2"
+        },
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 66-67",
+          "witness": "voluspo"
         }
       ],
       "links": [
         "nine"
       ],
       "against": [],
-      "note": "The translator's note names eight of the worlds and says the ninth is uncertain."
+      "note": "The translator's note names eight of the worlds and says the ninth is uncertain.",
+      "sort": "taught"
     },
     {
       "text": "An eternal tree grows upside down, with its roots above and its branches below. All worlds rest in it.",
@@ -54,7 +60,8 @@
         "one"
       ],
       "against": [],
-      "note": "An old commentary says the tree is the world and its root is Brahman. The translator objects that the verse makes the whole tree Brahman."
+      "note": "An old commentary says the tree is the world and its root is Brahman. The translator objects that the verse makes the whole tree Brahman.",
+      "sort": "taught"
     },
     {
       "text": "The human being is a plant of heaven, not of earth. The head is its root, and it hangs from the sky.",
@@ -68,7 +75,8 @@
         "macrocosm-and-microcosm"
       ],
       "against": [],
-      "note": "Plato adds that we set the turnings in our head right by learning the harmonies of the universe."
+      "note": "Plato adds that we set the turnings in our head right by learning the harmonies of the universe.",
+      "sort": "taught"
     },
     {
       "text": "Zoroaster sees a tree with four branches: gold, silver, steel and mixed iron. They are four ages still to come.",
@@ -82,7 +90,8 @@
         "four"
       ],
       "against": [],
-      "note": "The third chapter of the same text tells the vision again with seven branches and seven ages."
+      "note": "The third chapter of the same text tells the vision again with seven branches and seven ages.",
+      "sort": "taught"
     },
     {
       "text": "The ten Sefirot are drawn as a tree, which shows how the universe came into being.",
@@ -96,7 +105,8 @@
         "ten"
       ],
       "against": [],
-      "note": "The idea is in medieval Kabbalah. The drawing most people know took shape in the 14th century."
+      "note": "The idea is in medieval Kabbalah. The drawing most people know took shape in the 14th century.",
+      "sort": "taught"
     }
   ]
 }

@@ -36,7 +36,8 @@
         "numbers"
       ],
       "against": [],
-      "note": "He gives it as a saying of the Pythagoreans. Of two things we say both. Of three we first say all."
+      "note": "He gives it as a saying of the Pythagoreans. Of two things we say both. Of three we first say all.",
+      "sort": "taught"
     },
     {
       "text": "Three is justice, because it stands in the middle between doing wrong and suffering it.",
@@ -51,7 +52,8 @@
         "eight"
       ],
       "against": [],
-      "note": "Other lists give justice to four, five or eight."
+      "note": "Other lists give justice to four, five or eight.",
+      "sort": "taught"
     },
     {
       "text": "Three is the first true odd number, and one and two together make it. So the triangle is its sign.",
@@ -65,7 +67,8 @@
         "triangle"
       ],
       "against": [],
-      "note": "Hall gathers the Pythagorean names from late authors."
+      "note": "Hall gathers the Pythagorean names from late authors.",
+      "sort": "taught"
     },
     {
       "text": "Apollo spoke from a tripod, and offerings are poured three times.",
@@ -78,7 +81,8 @@
       "links": [
         "western-esotericism"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Three is a holy number: three persons in God, three virtues, rites said three times.",
@@ -91,7 +95,8 @@
       "links": [
         "four"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Three letters are mothers of the rest: Aleph, Mem and Shin, for air, water and fire.",
@@ -109,7 +114,8 @@
       "links": [
         "gematria"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Salt, sulphur and mercury: three principles make up all bodies.",
@@ -122,7 +128,8 @@
       "links": [
         "alchemy"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Three Norns live by the well under the world tree: Urth, Verthandi and Skuld.",
@@ -135,7 +142,8 @@
       "links": [
         "nine"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     }
   ]
 }

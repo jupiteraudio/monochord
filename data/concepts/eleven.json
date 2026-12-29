@@ -37,25 +37,32 @@
         "ten",
         "twelve"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Eleven curtains of goat hair covered the tent of Moses, a sign of penance.",
       "sources": [
+        {
+          "id": "exodus-26",
+          "at": "26:7"
+        },
         {
           "id": "agrippa-2",
           "at": "ch. XIIII"
         },
         {
           "id": "hall-secret",
-          "at": "pdf p. 414"
+          "at": "pdf p. 414",
+          "witness": "bible"
         }
       ],
       "links": [
         "cube"
       ],
       "against": [],
-      "note": "Hall gives the eleven curtains, Agrippa the meaning."
+      "note": "Hall gives the eleven curtains, Agrippa the meaning.",
+      "sort": "taught"
     },
     {
       "text": "Eleven has no scale of its own.",
@@ -69,7 +76,8 @@
         "numbers"
       ],
       "against": [],
-      "note": "He gives a table for every number from one to twelve, but not for eleven."
+      "note": "He gives a table for every number from one to twelve, but not for eleven.",
+      "sort": "taught"
     },
     {
       "text": "Eleven and twenty-two are master numbers and are not added up to one digit.",
@@ -84,11 +92,16 @@
         "beyond-twelve"
       ],
       "against": [],
-      "note": "Credited to L. Dow Balliett, early 20th century. Her own books are still to be read here."
+      "note": "Credited to L. Dow Balliett, early 20th century. Her own books are still to be read here.",
+      "sort": "taught"
     },
     {
       "text": "Ten and not eleven: the Sefer Yetzirah warns against one more Sefira.",
       "sources": [
+        {
+          "id": "yetzirah-1887",
+          "at": "ch. I"
+        },
         {
           "id": "hall-secret",
           "at": "pdf p. 351, his version",
@@ -99,7 +112,8 @@
         "ten",
         "gematria"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     }
   ]
 }

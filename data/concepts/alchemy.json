@@ -96,7 +96,8 @@
       "links": [
         "triangle"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The same three make up the human being. Salt is the body.",
@@ -110,7 +111,8 @@
         "macrocosm-and-microcosm",
         "crystals"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The Work has four colours: black, white, yellow, red.",
@@ -120,8 +122,11 @@
           "at": ""
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "four"
+      ],
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Alchemy and chemistry were one field until the 18th century.",
@@ -136,7 +141,8 @@
         }
       ],
       "links": [],
-      "against": []
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "The Work told as a wedding: king and queen die, are dissolved, become an egg, a bird and ash, and wake again.",
@@ -146,8 +152,11 @@
           "at": "days 4 to 6"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The bird that hatches is black, then white, then of many colours. The stages of the Work are its feathers.",
@@ -158,7 +167,8 @@
         }
       ],
       "links": [],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Making gold is part of the art, but not the best or most needed part.",
@@ -168,8 +178,11 @@
           "at": "day 6, p. 77"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "western-esotericism"
+      ],
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The art makes nothing out of nothing. It helps along what already grows, and does quickly what nature does slowly.",
@@ -181,7 +194,8 @@
       ],
       "links": [],
       "against": [],
-      "note": "He quotes a text by A. Dee: art should not ask for what nature refuses."
+      "note": "He quotes a text by A. Dee: art should not ask for what nature refuses.",
+      "sort": "taught"
     },
     {
       "text": "The elements must first die and turn black. Without that the Work cannot be done.",
@@ -192,7 +206,8 @@
         }
       ],
       "links": [],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The metals did not always have the same planets. An older list gives tin to Venus, iron to Mercury and copper to Jupiter. The later one gives copper to Venus, iron to Mars and tin to Jupiter.",
@@ -205,7 +220,8 @@
       "links": [
         "seven"
       ],
-      "against": []
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "The metals form a rising scale of purity that ends in gold.",
@@ -215,8 +231,11 @@
           "at": "pdf p. 242-243"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "seven"
+      ],
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "An alchemist dreams of an altar shaped like a bowl of boiling water. A priest tells him that he was cut apart by the rule of harmony, burned, and became spirit.",
@@ -231,7 +250,8 @@
         "four"
       ],
       "against": [],
-      "note": "Zosimos of Panopolis, about 300. On waking he takes the dream to be about the mixing of the waters in his craft. C. G. Jung read it in 1937 as a picture of inner change; other scholars read it through Egyptian temple rites."
+      "note": "Zosimos of Panopolis, about 300. On waking he takes the dream to be about the mixing of the waters in his craft. C. G. Jung read it in 1937 as a picture of inner change; other scholars read it through Egyptian temple rites.",
+      "sort": "taught"
     },
     {
       "text": "Nature delights in nature, nature conquers nature, nature rules nature.",
@@ -245,7 +265,8 @@
         "two"
       ],
       "against": [],
-      "note": "In the story a pupil finds this one sentence in a temple column that split open, and takes it as his master's whole teaching. The text is from the 1st century and only borrows the name of Democritus."
+      "note": "In the story a pupil finds this one sentence in a temple column that split open, and takes it as his master's whole teaching. The text is from the 1st century and only borrows the name of Democritus.",
+      "sort": "taught"
     },
     {
       "text": "The Work can be sung. Fifty pictures each carry a verse and a fugue for three voices.",
@@ -260,7 +281,8 @@
         "three"
       ],
       "against": [],
-      "note": "Michael Maier's Atalanta fugiens. The title and story come from Ovid's runner Atalanta. Modern recordings of the fugues are free to hear at the source."
+      "note": "Michael Maier's Atalanta fugiens. The title and story come from Ovid's runner Atalanta. Modern recordings of the fugues are free to hear at the source.",
+      "sort": "past"
     },
     {
       "text": "The human mind holds the signature of all things, like a well made instrument. It only needs the master who can play it.",
@@ -275,7 +297,8 @@
         "macrocosm-and-microcosm"
       ],
       "against": [],
-      "note": "By signature Boehme means the outer form that shows what a thing is within."
+      "note": "By signature Boehme means the outer form that shows what a thing is within.",
+      "sort": "taught"
     },
     {
       "text": "In the middle of the alchemist's workroom, between the place of prayer and the furnace, stands a table with musical instruments.",
@@ -294,7 +317,8 @@
         "music-of-the-spheres"
       ],
       "against": [],
-      "note": "The worn words on the tablecloth begin with \"Musica sancta\", sacred music, and speak of driving out sadness and bad spirits. A Princeton course page reads the instruments as the harmony of numbers behind nature."
+      "note": "The worn words on the tablecloth begin with \"Musica sancta\", sacred music, and speak of driving out sadness and bad spirits. A Princeton course page reads the instruments as the harmony of numbers behind nature.",
+      "sort": "past"
     }
   ]
 }

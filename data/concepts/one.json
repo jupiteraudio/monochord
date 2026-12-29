@@ -40,7 +40,8 @@
         "numbers"
       ],
       "against": [],
-      "note": "Hall gathers the Pythagorean names from late authors."
+      "note": "Hall gathers the Pythagorean names from late authors.",
+      "sort": "taught"
     },
     {
       "text": "One is both odd and even. Added to an even number it makes it odd, and added to an odd one it makes it even.",
@@ -57,7 +58,8 @@
       "links": [
         "two"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The Way produced one, one produced two, two produced three, and three produced all things.",
@@ -72,7 +74,8 @@
         "three"
       ],
       "against": [],
-      "note": "The translator reads the two as yin and yang, and does not dare to say what the three are."
+      "note": "The translator reads the two as yin and yang, and does not dare to say what the three are.",
+      "sort": "taught"
     },
     {
       "text": "One is the point, from which line, surface and body follow.",
@@ -86,7 +89,8 @@
         "tetractys",
         "circle"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Its Pythagorean names include mind, Apollo, the seed, the axis and the tower of Jupiter.",
@@ -100,7 +104,8 @@
         "western-esotericism"
       ],
       "against": [],
-      "note": "Hall gathers the Pythagorean names from late authors."
+      "note": "Hall gathers the Pythagorean names from late authors.",
+      "sort": "taught"
     },
     {
       "text": "In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements.",
@@ -114,11 +119,16 @@
         "alchemy",
         "macrocosm-and-microcosm"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The first of the ten Sefirot is the Spirit of the living God.",
       "sources": [
+        {
+          "id": "yetzirah-1887",
+          "at": "ch. I, 9"
+        },
         {
           "id": "hall-secret",
           "at": "pdf p. 352, his version",
@@ -130,7 +140,8 @@
         "ten"
       ],
       "against": [],
-      "note": "His version of the Sefer Yetzirah."
+      "note": "His version of the Sefer Yetzirah.",
+      "sort": "taught"
     },
     {
       "text": "The One is a harmony that holds all things: at peace and at war with itself, simple and made of parts at once.",
@@ -144,7 +155,8 @@
         "music-of-the-spheres"
       ],
       "against": [],
-      "note": "Reported by an opponent."
+      "note": "Reported by an opponent.",
+      "sort": "taught"
     }
   ]
 }

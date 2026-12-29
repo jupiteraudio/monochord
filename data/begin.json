@@ -1,0 +1,123 @@
+{
+  "lead": "In the old stories a seeker passes seven gates. These seven are made of what we have read, and they are open to anyone. You need a piece of string, a pencil, and a little time.",
+  "rules": [
+    "Nothing here asks you to believe. Try it, and keep what holds.",
+    "No oath, no secret, no payment and no master. If someone asks you for one of these, be careful.",
+    "Go at your own speed. One gate a day is plenty. If something weighs on you, leave it and talk to someone you trust."
+  ],
+  "end": "In several of the old texts an eighth step waits behind the seventh, and in music the eighth note is the first again. So go back to the first gate. It will not sound the same.",
+  "gates": [
+    {
+      "n": 1,
+      "name": "Listen",
+      "theme": "One",
+      "claim": {
+        "concept": "music-of-the-spheres",
+        "claim": "We do not notice"
+      },
+      "say": "Before any teaching comes attention. The Pythagoreans were said to keep silence before they spoke. Aristotle reports their answer to a good question: we do not hear the sky, because we have never known it silent.",
+      "do": "Sit for three minutes and count the sounds you can hear, near and far. Then name the one you had stopped hearing.",
+      "ask": "What is so constant in your life that you no longer notice it?",
+      "go": [
+        "Hear one tone",
+        "#monitor-110"
+      ]
+    },
+    {
+      "n": 2,
+      "name": "Measure",
+      "theme": "Two",
+      "claim": {
+        "concept": "two",
+        "claim": "Half a string sounds"
+      },
+      "say": "Now touch something. Half a string gives the octave, two thirds the fifth. Nobody decided this. You can find it yourself, and that is a different kind of knowing from being told.",
+      "do": "Stretch a string or a rubber band over a box. Press it in the middle, then at a third. Listen for the places where it sounds clean.",
+      "ask": "What do you know because you tried it, and what because you were told?",
+      "go": [
+        "Try the string",
+        "#home"
+      ]
+    },
+    {
+      "n": 3,
+      "name": "Draw",
+      "theme": "Three",
+      "claim": {
+        "concept": "circle",
+        "claim": "Two circles, each"
+      },
+      "say": "Geometry was a training of the eye and the hand. One rule is followed, and something appears that you did not put there.",
+      "do": "Draw a circle. With the same width, put the point on its edge and draw another. Join the crossing and the two centres. You have made a perfect triangle without measuring.",
+      "ask": "When something appears by itself, who made it?",
+      "go": [
+        "Follow the shapes",
+        "#vesica-piscis"
+      ]
+    },
+    {
+      "n": 4,
+      "name": "Compare",
+      "theme": "Four",
+      "claim": {
+        "concept": "macrocosm-and-microcosm",
+        "claim": "Skin is like the sky"
+      },
+      "say": "Now join things. As above, so below is the oldest tool in this almanac, and a strong one. It finds likeness everywhere. That is its gift and its danger.",
+      "do": "Choose two things that look alike, such as a river and a vein. Write down three ways in which they are alike, and then three in which they are not.",
+      "ask": "Which list was harder?",
+      "go": [
+        "See the patterns",
+        "#patterns"
+      ]
+    },
+    {
+      "n": 5,
+      "name": "Doubt",
+      "theme": "Five",
+      "claim": {
+        "concept": "ley-lines",
+        "claim": "Scatter enough points"
+      },
+      "say": "Here many paths stop, and this one goes on. The strongest feeling of meaning can come from pure chance. To see that is not a loss. It clears the ground for what is really there.",
+      "do": "Choose a number between 10 and 99 and look for it until tonight. You will find it. Tomorrow do the same with another number. You will find that one too. Then stop.",
+      "ask": "What would show you that you are wrong about something you love?",
+      "go": [
+        "Test a number",
+        "#patterns"
+      ]
+    },
+    {
+      "n": 6,
+      "name": "Let go",
+      "theme": "Six",
+      "claim": {
+        "concept": "alchemy",
+        "claim": "The elements must first"
+      },
+      "say": "The alchemists put a black stage at the beginning. What was solid has to come apart before it can become something else. It is an image. You do not have to suffer for it.",
+      "do": "Write down one thing you are sure of. Under it, write where you have it from. If you cannot say, draw a line through it. You may keep the paper.",
+      "ask": "What became lighter?",
+      "go": [
+        "Read about the Work",
+        "#alchemy"
+      ]
+    },
+    {
+      "n": 7,
+      "name": "Answer",
+      "theme": "Seven",
+      "claim": {
+        "concept": "resonance",
+        "claim": "Touch one string"
+      },
+      "say": "A tuned string does not push. It answers. This is where the almanac wants to lead: to make something, a room, a song, a table, a conversation, so that it can answer the ones it is for.",
+      "do": "Choose a real thing with measures, and tune it in Harmonise. Or explain one idea from here to somebody, in your own words, without the word energy.",
+      "ask": "Who, or what, are you in tune with?",
+      "go": [
+        "Tune something",
+        "#tune"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "id": "ley-lines",
+  "name": "Ley lines",
+  "also": [
+    "leys",
+    "the old straight track",
+    "earth energies",
+    "lines on the map"
+  ],
+  "numbers": [],
+  "summary": "Straight lines through old places: a walk in 1921, a movement in 1969, and a lesson about chance.",
+  "roots": [
+    {
+      "form": "ley",
+      "translit": "",
+      "lang": "English",
+      "gloss": "from old place names, says Watkins",
+      "reconstructed": false
+    }
+  ],
+  "roots_source": "wiki-ley",
+  "roots_note": "Watkins took the word from English place names. He meant tracks, and not energy.",
+  "timeline": [
+    {
+      "year": 1921,
+      "when": "1921",
+      "text": "Alfred Watkins sees old places fall into straight lines in Herefordshire.",
+      "source": "countryfile-ley",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1969,
+      "when": "1969",
+      "text": "John Michell turns the tracks into channels of earth energy.",
+      "source": "wiki-ley",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Old mounds, stones, churches and moats lie on straight lines. They were the tracks of early travellers.",
+      "sources": [
+        {
+          "id": "countryfile-ley",
+          "at": ""
+        }
+      ],
+      "links": [
+        "measured-temples"
+      ],
+      "against": [
+        {
+          "id": "wiki-ley",
+          "at": ""
+        }
+      ],
+      "sort": "past",
+      "note": "Many of the places on one line were built thousands of years apart, and a straight track over steep hills is hard to walk."
+    },
+    {
+      "text": "The lines carry an energy of the Earth.",
+      "sources": [
+        {
+          "id": "wiki-ley",
+          "at": "on John Michell, 1969"
+        }
+      ],
+      "links": [
+        "tesla",
+        "western-esotericism"
+      ],
+      "against": [
+        {
+          "id": "wiki-ley",
+          "at": "no measurement has shown it"
+        }
+      ],
+      "sort": "tested",
+      "note": "Watkins never said this. It was added almost fifty years later. Ley hunters looked for evidence themselves and did not find it."
+    },
+    {
+      "text": "Scatter enough points on a map, and straight lines through four, five or more appear by chance.",
+      "sources": [
+        {
+          "id": "wiki-alignments",
+          "at": ""
+        },
+        {
+          "id": "forrest-ley",
+          "at": "case histories"
+        }
+      ],
+      "links": [
+        "circle",
+        "numbers"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "In a trial with 269 random points there were 607 lines through four of them. So the lines are truly there. What they need no longer is a reason."
+    },
+    {
+      "text": "Around Cusco 41 or 42 lines ran out from the Temple of the Sun, with 328 shrines along them.",
+      "sources": [
+        {
+          "id": "bauer-ceque",
+          "at": ""
+        },
+        {
+          "id": "magli-cusco",
+          "at": ""
+        }
+      ],
+      "links": [
+        "measured-temples",
+        "world-tree"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Here people did plan lines, and families cared for them. The Spanish wrote the shrines down in the 17th century. The lines are not perfectly straight."
+    },
+    {
+      "text": "The Inca lines show that all sacred places of the world are joined.",
+      "sources": [],
+      "links": [
+        "measured-temples"
+      ],
+      "against": [
+        {
+          "id": "bauer-ceque",
+          "at": "describes one city and its families"
+        }
+      ],
+      "sort": "tested",
+      "note": "We have read no source that supports this step. One people drawing lines does not tell us that another did."
+    }
+  ]
+}

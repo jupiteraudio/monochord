@@ -43,7 +43,8 @@
       "links": [
         "music-of-the-spheres"
       ],
-      "against": []
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "The year, doubled 32 times, is a C sharp at 136.10 Hz.",
@@ -60,7 +61,8 @@
       "links": [
         "macrocosm-and-microcosm"
       ],
-      "against": []
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "The tone of the day works on the body.",
@@ -70,8 +72,11 @@
           "at": ""
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "solfeggio-tones"
+      ],
+      "against": [],
+      "sort": "tested"
     }
   ]
 }

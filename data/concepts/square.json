@@ -65,8 +65,11 @@
           "at": "Def. 22"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "circle"
+      ],
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "The square is the more stable face, which is why the cube is given to earth.",
@@ -79,7 +82,8 @@
       "links": [
         "cube"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     }
   ]
 }

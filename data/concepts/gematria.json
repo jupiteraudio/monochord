@@ -77,8 +77,11 @@
           "at": ""
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "measured-temples"
+      ],
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "Aristotle links the Greek practice with the Pythagoreans.",
@@ -91,7 +94,8 @@
       "links": [
         "tetractys"
       ],
-      "against": []
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "The Hebrew word for 'alive', chai, adds up to 18, and 18 became a lucky number.",
@@ -101,8 +105,11 @@
           "at": ""
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "nine"
+      ],
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The 318 servants of Abraham stand for one man, Eliezer, whose name has the number 318.",
@@ -118,7 +125,8 @@
           "id": "wiki-gematria",
           "at": "the Epistle of Barnabas reads 318 as the name of Jesus and the cross"
         }
-      ]
+      ],
+      "sort": "taught"
     },
     {
       "text": "666 is the emperor Nero, written in Hebrew letters.",
@@ -128,8 +136,11 @@
           "at": "view of some historians"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "six"
+      ],
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55.",
@@ -142,11 +153,16 @@
       "links": [
         "alchemy"
       ],
-      "against": []
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "The Hebrew letters mirror the sky: twelve simple ones for the signs, seven double ones for the planets and three mothers for fire, water and earth.",
       "sources": [
+        {
+          "id": "yetzirah-1887",
+          "at": "ch. III-V"
+        },
         {
           "id": "agrippa-1",
           "at": "ch. LXXIV"
@@ -156,7 +172,8 @@
         "seven"
       ],
       "against": [],
-      "note": "Agrippa carries the scheme over to Greek and Latin: vowels for the planets, most consonants for the signs. He counts air as the glue between the elements."
+      "note": "Agrippa carries the scheme over to Greek and Latin: vowels for the planets, most consonants for the signs. He counts air as the glue between the elements.",
+      "sort": "taught"
     },
     {
       "text": "The letters of Abraxas add up to 365, the days of the year, and so do those of Mithras.",
@@ -172,7 +189,8 @@
       ],
       "links": [],
       "against": [],
-      "note": "Hall takes this from Godfrey Higgins. The sum for Mithras depends on the spelling chosen. Irenaeus tells it of Abraxas only: 1 + 2 + 100 + 1 + 60 + 1 + 200 = 365."
+      "note": "Hall takes this from Godfrey Higgins. The sum for Mithras depends on the spelling chosen. Irenaeus tells it of Abraxas only: 1 + 2 + 100 + 1 + 60 + 1 + 200 = 365.",
+      "sort": "worked"
     },
     {
       "text": "The table that gives English letters the values 1 to 9 is modern. Nothing old supports the claim that it comes from Pythagoras.",
@@ -184,7 +202,8 @@
       ],
       "links": [],
       "against": [],
-      "note": "Pythagoras counted in tens, Hall argues, and this table counts in nines."
+      "note": "Pythagoras counted in tens, Hall argues, and this table counts in nines.",
+      "sort": "past"
     },
     {
       "text": "The measures of a building can be read like the letters of a word. They tell what it was made for.",
@@ -199,7 +218,8 @@
         "macrocosm-and-microcosm"
       ],
       "against": [],
-      "note": "Hall counts this as part of gematria. It is the old form of a question this almanac also asks: which measures suit which purpose?"
+      "note": "Hall counts this as part of gematria. It is the old form of a question this almanac also asks: which measures suit which purpose?",
+      "sort": "taught"
     },
     {
       "text": "God made the world with numbers, letters and sounds, and in him the three are one.",
@@ -213,34 +233,48 @@
         "resonance"
       ],
       "against": [],
-      "note": "Hall blended five English translations and rewrote passages. For exact wording use a scholarly edition."
+      "note": "Hall blended five English translations and rewrote passages. For exact wording use a scholarly edition.",
+      "sort": "taught"
     },
     {
       "text": "Twenty-two letters, joined two by two, open 231 gates. Two stones build two houses, three build six, and seven build 5,040.",
       "sources": [
         {
+          "id": "yetzirah-1887",
+          "at": "ch. II, 4-5 and ch. IV, 4"
+        },
+        {
           "id": "hall-secret",
-          "at": "pdf p. 354 and 357, his version of the Sefer Yetzirah"
+          "at": "pdf p. 354 and 357, his version of the Sefer Yetzirah",
+          "witness": "yetzirah"
         }
       ],
       "links": [
         "seven"
       ],
       "against": [],
-      "note": "The sums are right. The first counts pairs, the second counts orders in a row."
+      "note": "The sums are right. The first counts pairs, the second counts orders in a row.",
+      "sort": "worked"
     },
     {
       "text": "Adam is 46 in Greek letters, and the Temple was forty-six years in the building. So the first human being is an image of the Temple.",
       "sources": [
         {
+          "id": "augustine-john",
+          "at": "paragraph 12"
+        },
+        {
           "id": "hall-secret",
-          "at": "pdf p. 390, after Augustine"
+          "at": "pdf p. 390, after Augustine",
+          "witness": "augustine"
         }
       ],
       "links": [
         "macrocosm-and-microcosm"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught",
+      "note": "1 + 4 + 1 + 40 = 46. The four letters also begin the Greek names of east, west, north and south, so Adam stands for people everywhere."
     },
     {
       "text": "In Greek letters the name Jesus adds up to 888, and names proposed for the beast, such as Lateinos and Teitan, add up to 666.",
@@ -252,7 +286,8 @@
       ],
       "links": [],
       "against": [],
-      "note": "The sums are right. Many other names reach 666 as well, which is why the reading stays open."
+      "note": "The sums are right. Many other names reach 666 as well, which is why the reading stays open.",
+      "sort": "worked"
     },
     {
       "text": "The number 318 is a sign for Christ. It is also how wide a circle is that measures 1,000 around.",
@@ -266,7 +301,8 @@
         "circle"
       ],
       "against": [],
-      "note": "Both hold on their own: the first is an old Christian reading, and 1,000 divided by pi is 318.3. That the one explains the other is Skinner's idea."
+      "note": "Both hold on their own: the first is an old Christian reading, and 1,000 divided by pi is 318.3. That the one explains the other is Skinner's idea.",
+      "sort": "taught"
     },
     {
       "text": "The four letters over the cross, I N R I, name the elements in Hebrew: water, fire, air and earth.",
@@ -280,7 +316,8 @@
         "alchemy"
       ],
       "against": [],
-      "note": "The Gospel of John gives the plain meaning: Jesus of Nazareth, King of the Jews."
+      "note": "The Gospel of John gives the plain meaning: Jesus of Nazareth, King of the Jews.",
+      "sort": "taught"
     },
     {
       "text": "The Hebrew word for year adds up to 355, the days of a long year of twelve moons.",
@@ -294,7 +331,8 @@
         "orbits-in-step"
       ],
       "against": [],
-      "note": "The sum is right. Twelve moons take a little over 354 days, and the Hebrew calendar has years of 353, 354 and 355 days."
+      "note": "The sum is right. Twelve moons take a little over 354 days, and the Hebrew calendar has years of 353, 354 and 355 days.",
+      "sort": "worked"
     }
   ]
 }

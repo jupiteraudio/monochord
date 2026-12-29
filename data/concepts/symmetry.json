@@ -1,0 +1,74 @@
+{
+  "id": "symmetry",
+  "name": "Symmetry",
+  "also": [
+    "Noether",
+    "conservation law",
+    "invariance"
+  ],
+  "numbers": [],
+  "summary": "You turn something and it looks the same. Physics found that behind each such sameness stands something that is never lost.",
+  "roots": [
+    {
+      "form": "συμμετρία",
+      "translit": "symmetria",
+      "lang": "Greek",
+      "gloss": "measured together, in due proportion",
+      "reconstructed": false
+    }
+  ],
+  "roots_source": "vitruvius-3",
+  "roots_note": "For Vitruvius it was the agreement of all the parts in measure. Only later did it come to mean a mirror image.",
+  "timeline": [
+    {
+      "year": 1918,
+      "when": "1918",
+      "text": "Emmy Noether shows that symmetry and lasting quantities belong together.",
+      "source": "noether-culture",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "For each smooth symmetry in the laws of nature, something stays the same for ever.",
+      "sources": [
+        {
+          "id": "baez-noether",
+          "at": ""
+        },
+        {
+          "id": "noether-culture",
+          "at": ""
+        }
+      ],
+      "links": [
+        "circle",
+        "sphere",
+        "quantum"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Emmy Noether, 1918. The theorem has its conditions: it holds for systems without friction, described in a certain way."
+    },
+    {
+      "text": "Energy is never lost because the laws of today are the laws of tomorrow.",
+      "sources": [
+        {
+          "id": "baez-noether",
+          "at": ""
+        },
+        {
+          "id": "noether-culture",
+          "at": ""
+        }
+      ],
+      "links": [
+        "alchemy",
+        "transduction"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "That is what Noether says about time. In the same way, sameness from place to place gives momentum, and sameness in all directions gives spin."
+    }
+  ]
+}

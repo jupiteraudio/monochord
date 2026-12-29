@@ -75,7 +75,8 @@
         "circle",
         "triangle"
       ],
-      "against": []
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "Dürer did not use the name for a sacred form.",
@@ -85,8 +86,11 @@
           "at": "abstract"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "golden-ratio"
+      ],
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "In Christian art, some haloes around the whole body have this shape.",
@@ -96,8 +100,11 @@
           "at": ""
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "western-esotericism"
+      ],
+      "against": [],
+      "sort": "past"
     }
   ]
 }

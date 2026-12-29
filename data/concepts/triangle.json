@@ -39,7 +39,8 @@
         "circle",
         "vesica-piscis"
       ],
-      "against": []
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "Two half-equilateral triangles joined give the equilateral triangle; the faces of the solids of fire, air and water are made from them.",
@@ -52,7 +53,8 @@
       "links": [
         "platonic-solids"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The numbers 1, 2, 3 and 4 laid out in rows form a perfect triangle.",
@@ -70,7 +72,8 @@
       "links": [
         "tetractys"
       ],
-      "against": []
+      "against": [],
+      "sort": "worked"
     }
   ]
 }

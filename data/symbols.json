@@ -1,0 +1,405 @@
+{
+  "note": "A symbol does not have one true meaning. Each reading here has a place, a time and a source. This is the first part of a long search: nineteen signs, with many more to come.",
+  "list": [
+    {
+      "id": "ouroboros",
+      "name": "Snake that eats its tail",
+      "see": "A snake or dragon in a ring, with its tail in its mouth.",
+      "readings": [
+        {
+          "who": "Egypt, 14th century BCE",
+          "text": "Rings around the figure of the king on a shrine of Tutankhamun.",
+          "source": "wiki-ouroboros"
+        },
+        {
+          "who": "Greek alchemy",
+          "text": "Around the words: the all is one.",
+          "source": "wiki-ouroboros"
+        }
+      ],
+      "why": "A snake sheds its skin and seems to begin again. A ring has no end. Put together, they say return.",
+      "ask": "It feeds itself and eats itself. Is that wealth or hunger?",
+      "concept": "alchemy"
+    },
+    {
+      "id": "ankh",
+      "name": "Ankh",
+      "see": "A cross with a loop on top.",
+      "readings": [
+        {
+          "who": "Egypt",
+          "text": "The sign for life. Gods hold it to the nose of a king, as breath.",
+          "source": "whe-ankh"
+        },
+        {
+          "who": "Early Christians in Egypt",
+          "text": "A cross that already meant life.",
+          "source": "whe-ankh"
+        }
+      ],
+      "why": "Nobody knows what it first showed. A sandal strap, a knot and a mirror have been proposed.",
+      "ask": "A sign can live for five thousand years without anyone knowing what it is a picture of. What keeps it alive?",
+      "concept": null
+    },
+    {
+      "id": "swastika",
+      "name": "Swastika",
+      "see": "A cross with four bent arms.",
+      "readings": [
+        {
+          "who": "India",
+          "text": "From the Sanskrit for well-being. Hindus, Buddhists and Jains still use it as a holy sign.",
+          "source": "ushmm-swastika"
+        },
+        {
+          "who": "Many old cultures",
+          "text": "Used for at least five thousand years.",
+          "source": "ushmm-swastika"
+        },
+        {
+          "who": "Germany, 1920 to 1945",
+          "text": "The Nazis put it on their flag and murdered millions under it. For many people it means that and nothing else.",
+          "source": "ushmm-swastika"
+        }
+      ],
+      "why": "It turns. Any people that weaves or lays tiles can find it.",
+      "ask": "Can a sign be given back? Who would have to agree?",
+      "concept": null
+    },
+    {
+      "id": "caduceus",
+      "name": "Staff of Hermes",
+      "see": "A staff with two snakes and two wings.",
+      "readings": [
+        {
+          "who": "Greece",
+          "text": "The messenger parts two fighting snakes with his staff. It came to stand for peace and for trade.",
+          "source": "sciencemuseum-staff"
+        },
+        {
+          "who": "United States, 1902",
+          "text": "The army doctors took it as their badge, by mistake.",
+          "source": "pmc-caduceus"
+        }
+      ],
+      "why": "Two that fight and come to rest around one middle. It is the pattern of opposites in one drawing.",
+      "ask": "When everyone uses the wrong sign, does it become the right one?",
+      "concept": "two"
+    },
+    {
+      "id": "asclepius",
+      "name": "Staff of Asclepius",
+      "see": "A plain staff with one snake and no wings.",
+      "readings": [
+        {
+          "who": "Greece",
+          "text": "The god of healing carries it. Snakes that do not bite lived in his temples.",
+          "source": "sciencemuseum-staff"
+        },
+        {
+          "who": "Today",
+          "text": "The sign of most medical societies.",
+          "source": "pmc-caduceus"
+        }
+      ],
+      "why": "A snake can kill, and it renews its skin. A medicine can do harm or good.",
+      "ask": "Why would people choose an animal they feared as the sign of healing?",
+      "concept": null
+    },
+    {
+      "id": "labyrinth",
+      "name": "Labyrinth",
+      "see": "One winding path to a middle, and the same path back.",
+      "readings": [
+        {
+          "who": "Pylos, Greece, about 1200 BCE",
+          "text": "Scratched on the back of a clay tablet, perhaps by a bored clerk.",
+          "source": "ams-labyrinth"
+        },
+        {
+          "who": "The Greek story",
+          "text": "The house of the Minotaur. Theseus finds the way out with a thread.",
+          "source": "whe-labyrinth"
+        },
+        {
+          "who": "Chartres, about 1200",
+          "text": "Laid into the floor, with eleven rounds.",
+          "source": "ed-labyrinth"
+        }
+      ],
+      "why": "A maze has choices and a labyrinth has none. The first asks if you are clever, the second if you will go on.",
+      "ask": "You reach the middle and must turn around. What are you carrying back?",
+      "concept": "circle"
+    },
+    {
+      "id": "yinyang",
+      "name": "Yin and yang",
+      "see": "A circle in two halves, dark and light, each with a dot of the other.",
+      "readings": [
+        {
+          "who": "China, 11th century",
+          "text": "Zhou Dunyi draws the great extreme that moves and rests, and so makes two.",
+          "source": "wiki-taijitu"
+        },
+        {
+          "who": "China, 14th century and later",
+          "text": "Two swirling halves with dots.",
+          "source": "wiki-taijitu"
+        }
+      ],
+      "why": "It is a picture of change and not of war. Each half begins where the other is strongest.",
+      "ask": "Where in your day does one thing begin inside its opposite?",
+      "concept": "two"
+    },
+    {
+      "id": "hexagram",
+      "name": "Six-pointed star",
+      "see": "Two triangles set into each other.",
+      "readings": [
+        {
+          "who": "Synagogues and churches of late antiquity",
+          "text": "An ornament among others.",
+          "source": "nli-star"
+        },
+        {
+          "who": "Arab and Byzantine magic",
+          "text": "The seal of Solomon, with power over demons.",
+          "source": "jvl-magen"
+        },
+        {
+          "who": "Prague, 1354",
+          "text": "The Jews of the city are allowed a flag and choose the star. From here it slowly becomes the sign of a people.",
+          "source": "nli-star"
+        }
+      ],
+      "why": "It is easy to draw and it joins up with down. So it was free to mean many things, until history filled it.",
+      "ask": "When does an ornament become a name?",
+      "concept": "six"
+    },
+    {
+      "id": "pentagram",
+      "name": "Five-pointed star",
+      "see": "A star drawn in one line, with a pentagon inside.",
+      "readings": [
+        {
+          "who": "Pythagoreans",
+          "text": "Their sign for health.",
+          "source": "lucian-slip"
+        },
+        {
+          "who": "Agrippa and later",
+          "text": "The human being with arms and legs apart.",
+          "source": "hall-secret"
+        }
+      ],
+      "why": "One line, five points, and the golden ratio at every crossing. It looks simple and gives more the longer you look.",
+      "ask": "One line makes the whole star. Where does it begin?",
+      "concept": "pentagram"
+    },
+    {
+      "id": "eye",
+      "name": "Eye in a triangle",
+      "see": "An open eye in a triangle, with rays.",
+      "readings": [
+        {
+          "who": "Christian art of the Renaissance",
+          "text": "God who sees all, inside the Trinity.",
+          "source": "wiki-providence"
+        },
+        {
+          "who": "United States, 1782",
+          "text": "The eye of Providence over an unfinished pyramid, on the Great Seal.",
+          "source": "greatseal"
+        },
+        {
+          "who": "Freemasons",
+          "text": "In common use fourteen years after the seal.",
+          "source": "wiki-providence"
+        }
+      ],
+      "why": "Nothing draws our look like an eye. We feel seen even by a drawing.",
+      "ask": "Some feel protected by it and some feel watched. What decides?",
+      "concept": "three"
+    },
+    {
+      "id": "tree",
+      "name": "Tree of the world",
+      "see": "Roots, trunk and branches, with worlds in between.",
+      "readings": [
+        {
+          "who": "Norse poem",
+          "text": "Nine worlds in one tree.",
+          "source": "voluspo"
+        },
+        {
+          "who": "India",
+          "text": "An eternal tree with its roots above.",
+          "source": "katha-upanishad"
+        },
+        {
+          "who": "Kabbalah",
+          "text": "Ten Sefirot drawn as a tree.",
+          "source": "wiki-tree-kabbalah"
+        }
+      ],
+      "why": "A tree touches three realms, and it lives longer than we do.",
+      "ask": "Draw your own. What would you put at the root?",
+      "concept": "world-tree"
+    },
+    {
+      "id": "ladder",
+      "name": "Ladder",
+      "see": "Steps between below and above.",
+      "readings": [
+        {
+          "who": "Mithras",
+          "text": "Seven gates of seven metals, with an eighth on top.",
+          "source": "origen-celsus"
+        },
+        {
+          "who": "The Hermetic soul",
+          "text": "It gives back one fault at each sphere, and enters the eighth free.",
+          "source": "hermetica-it"
+        }
+      ],
+      "why": "You can stand on a step. A ladder says that the way is long and also that it is divided into parts you can manage.",
+      "ask": "Is there something that you can only reach by climbing down?",
+      "concept": "seven"
+    },
+    {
+      "id": "circle",
+      "name": "Circle and point",
+      "see": "A ring, often with a dot in the middle.",
+      "readings": [
+        {
+          "who": "Plato",
+          "text": "The world was made round, equal in every direction.",
+          "source": "plato-jowett"
+        },
+        {
+          "who": "Khunrath",
+          "text": "Truth stands at the centre, and falsehood on the rim.",
+          "source": "khunrath-amphitheatre"
+        }
+      ],
+      "why": "Sun, Moon, eye and horizon are all round. It may be the first shape we ever drew.",
+      "ask": "Cover the dot with a finger. What has changed?",
+      "concept": "circle"
+    },
+    {
+      "id": "triangle",
+      "name": "Triangle",
+      "see": "Three lines that hold each other.",
+      "readings": [
+        {
+          "who": "Plato",
+          "text": "The brick of fire, air and water.",
+          "source": "plato-bury"
+        },
+        {
+          "who": "Pythagoreans",
+          "text": "Ten dots in the shape of a triangle, by which they swore.",
+          "source": "lucian-sale"
+        }
+      ],
+      "why": "The smallest closed shape, and the stiffest.",
+      "ask": "Pointing up it seems to be fire, pointing down water. It is the same triangle. Who turned it?",
+      "concept": "triangle"
+    },
+    {
+      "id": "cross",
+      "name": "Unfolded cube",
+      "see": "A cross of six squares, or of two beams.",
+      "readings": [
+        {
+          "who": "Skinner and Hall",
+          "text": "Unfold a cube and it becomes a cross. So the cross stands for the earth.",
+          "source": "hall-secret"
+        }
+      ],
+      "why": "Two directions meet in one place: here. Long before Christianity people marked places like that.",
+      "ask": "A cross can mark a grave, a sum, a church or the place on a map. What do they have in common?",
+      "concept": "cube"
+    },
+    {
+      "id": "vesica",
+      "name": "Almond of two circles",
+      "see": "The space where two equal circles overlap.",
+      "readings": [
+        {
+          "who": "Euclid",
+          "text": "The first drawing in the first book.",
+          "source": "euclid-1"
+        },
+        {
+          "who": "Christian art",
+          "text": "A frame of light around a holy figure.",
+          "source": "wiki-vesica"
+        }
+      ],
+      "why": "It is what two have in common.",
+      "ask": "Draw two circles for two people you know. What stands in the almond?",
+      "concept": "vesica-piscis"
+    },
+    {
+      "id": "lyre",
+      "name": "Strings and lyre",
+      "see": "An instrument with strings between two arms.",
+      "readings": [
+        {
+          "who": "Philo",
+          "text": "Seven strings answer to seven planets.",
+          "source": "philo-creation"
+        },
+        {
+          "who": "Plotinus",
+          "text": "One lyre wakes another, and the universe is tuned as one.",
+          "source": "plotinus-4-4-41"
+        },
+        {
+          "who": "Boehme",
+          "text": "The human being is an instrument that waits for its player.",
+          "source": "boehme-signature"
+        }
+      ],
+      "why": "Tension that sounds well. A string that is slack is silent, and one too tight breaks.",
+      "ask": "Which of your strings is too tight?",
+      "concept": "resonance"
+    },
+    {
+      "id": "seven-sided",
+      "name": "Vault with seven walls",
+      "see": "A closed room with seven sides and a light of its own.",
+      "readings": [
+        {
+          "who": "The Rosicrucian story, 1614",
+          "text": "The brothers open the tomb of their founder after 120 years. Each wall is five feet wide and eight feet high.",
+          "source": "fama-1614"
+        }
+      ],
+      "why": "A hidden room that was always there is a picture for something you find in yourself.",
+      "ask": "What have you put away so well that you forgot it?",
+      "concept": "seven"
+    },
+    {
+      "id": "seal",
+      "name": "Seal of the Theosophists",
+      "see": "A snake in a ring around a six-pointed star, with an ankh in the middle, a small swastika in a circle, and the word Om above.",
+      "readings": [
+        {
+          "who": "The Society itself",
+          "text": "Old signs from many religions, set together to show that they share one truth.",
+          "source": "ts-emblem"
+        },
+        {
+          "who": "Theosophical Encyclopedia",
+          "text": "It grew from the personal seal of Helena Blavatsky.",
+          "source": "theosophy-world-emblem"
+        }
+      ],
+      "why": "Five signs on this page meet in one drawing. It is a collection and a claim at once: all of these belong together.",
+      "ask": "If you put five old signs into one, do you keep five meanings, or make a sixth?",
+      "concept": "theosophy"
+    }
+  ]
+}

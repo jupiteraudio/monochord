@@ -1,0 +1,613 @@
+{
+  "note": "A pattern is a question. For each one we show where it turns up, several reasons why it might, and how you could test it. The explanations are ours, the claims keep their sources.",
+  "list": [
+    {
+      "id": "triangles",
+      "name": "Numbers that make triangles",
+      "figure": "tetractys",
+      "lead": "Six, ten, twenty-eight, thirty-six, 666. Very different traditions singled them out. Lay each one out in pebbles, one in the first row, two in the next, and so on. All five make a perfect triangle.",
+      "see": [
+        {
+          "concept": "six",
+          "claim": "Six is perfect"
+        },
+        {
+          "concept": "tetractys",
+          "claim": "One, two, three and four"
+        },
+        {
+          "concept": "seven",
+          "claim": "One to seven add up"
+        },
+        {
+          "concept": "beyond-twelve",
+          "claim": "36: the first four"
+        },
+        {
+          "concept": "six",
+          "claim": "The square of the Sun"
+        }
+      ],
+      "why": [
+        {
+          "by": "Arithmetic",
+          "text": "Adding 1 + 2 + 3 and so on always gives a triangle. Every even perfect number is one, so 6 and 28 had to be. A magic square with six rows holds 1 to 36, and those add up to 666."
+        },
+        {
+          "by": "How people worked",
+          "text": "The Greeks learned number with pebbles. A number that made a neat figure on the table was a number to remember."
+        },
+        {
+          "by": "Chance",
+          "text": "Only 36 of the numbers up to 666 are triangles, about one in eighteen. Five hits look rare. But we picked five that fit."
+        }
+      ],
+      "test": "Write down famous numbers before you check them: 7, 12, 40, 42, 72, 108. None of them is a triangle. So the pattern is real for some, and it is no law.",
+      "try": "Take coins and build 6, then 10, then 28."
+    },
+    {
+      "id": "doubling",
+      "name": "Doubling",
+      "figure": "cosmic-octave",
+      "lead": "One, two, four, eight. The same step makes octaves, hexagrams, the orbits of moons and the circle of Rodin.",
+      "see": [
+        {
+          "concept": "two",
+          "claim": "Half a string sounds"
+        },
+        {
+          "concept": "counting-systems",
+          "claim": "The Book of Changes"
+        },
+        {
+          "concept": "cosmic-octave",
+          "claim": "A tone doubled"
+        },
+        {
+          "concept": "orbits-in-step",
+          "claim": "Three moons"
+        },
+        {
+          "concept": "seven",
+          "claim": "Keep doubling"
+        },
+        {
+          "concept": "vortex-mathematics",
+          "claim": "Double one again"
+        }
+      ],
+      "why": [
+        {
+          "by": "Nature",
+          "text": "A string swings in halves as easily as in one piece. So the octave is there before anyone counts it."
+        },
+        {
+          "by": "Arithmetic",
+          "text": "Asking yes or no several times always gives a power of two. Six lines, broken or whole, give 64 figures."
+        },
+        {
+          "by": "Limits",
+          "text": "Doubling grows very fast. After 24 steps one has become more than 16 million. Between a day and a tone lies a long way."
+        }
+      ],
+      "test": "Ask what is doubled each time: a length, a choice, a time or a figure on paper. If it is not the same kind of thing, the likeness is in the arithmetic only.",
+      "try": "Fold a sheet of paper in half as often as you can. Most people stop at six or seven."
+    },
+    {
+      "id": "edge",
+      "name": "One less, one more",
+      "figure": "nine",
+      "lead": "Many traditions pick one full number, and then judge its neighbours. Nine falls short, eleven goes too far, eight begins again.",
+      "see": [
+        {
+          "concept": "nine",
+          "claim": "Nine falls short"
+        },
+        {
+          "concept": "ten",
+          "claim": "Ten Sefirot"
+        },
+        {
+          "concept": "eleven",
+          "claim": "Eleven oversteps"
+        },
+        {
+          "concept": "eight",
+          "claim": "Above the seven"
+        },
+        {
+          "concept": "eight",
+          "claim": "Eight is the day after"
+        }
+      ],
+      "why": [
+        {
+          "by": "The mind",
+          "text": "We notice what is nearly complete. A missing tooth is more visible than a full row."
+        },
+        {
+          "by": "Teaching",
+          "text": "To say \"ten and not nine, ten and not eleven\" protects a list. Nobody can add to it or lose one."
+        },
+        {
+          "by": "Counting",
+          "text": "The full number depends on the system. Where ten is full, nine lacks. Where seven is full, eight is new."
+        }
+      ],
+      "test": "Find the full number first. If a tradition calls nine a lack, it should treat ten as complete. If it does not, the reading comes from somewhere else.",
+      "try": "Think of thirteen at a table, or of a day after the last day. Which full number stands behind it?"
+    },
+    {
+      "id": "ladder",
+      "name": "Seven steps up",
+      "figure": "seven",
+      "lead": "A soul, a goddess or a seeker goes through seven gates, and gives something up or gains something at each.",
+      "see": [
+        {
+          "concept": "seven",
+          "claim": "Ishtar goes down"
+        },
+        {
+          "concept": "seven",
+          "claim": "In the rites of Mithras"
+        },
+        {
+          "concept": "eight",
+          "claim": "Above the seven"
+        },
+        {
+          "concept": "seven",
+          "claim": "On the way up"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "The metals form"
+        }
+      ],
+      "why": [
+        {
+          "by": "The sky",
+          "text": "Seven lights wander at different speeds. Order them by speed, and you have a staircase to the fixed stars."
+        },
+        {
+          "by": "Copying",
+          "text": "Several of these texts come from the same Roman centuries and the same cities. Teachers met and borrowed."
+        },
+        {
+          "by": "The body",
+          "text": "Climbing is effort and gives a wider view. It is a natural picture for learning."
+        }
+      ],
+      "test": "Look at the oldest example. Ishtar goes down and not up, and her gates have no planets. So the seven gates may be older than the ladder of planets.",
+      "try": "Write down seven stages of something you have learned well. Did you need seven?"
+    },
+    {
+      "id": "centre",
+      "name": "The one in the middle",
+      "figure": "circle",
+      "lead": "The Sun between two octaves, five in the square of nine, fire among seven powers, the human being between beast and angel. The middle place holds the rest together.",
+      "see": [
+        {
+          "concept": "circle",
+          "claim": "Truth stands"
+        },
+        {
+          "concept": "music-of-the-spheres",
+          "claim": "From the Earth to the highest"
+        },
+        {
+          "concept": "planetary-squares",
+          "claim": "The square of three rows"
+        },
+        {
+          "concept": "seven",
+          "claim": "Nature works through"
+        },
+        {
+          "concept": "five",
+          "claim": "Five holds the middle"
+        },
+        {
+          "concept": "macrocosm-and-microcosm",
+          "claim": "The human being stands"
+        }
+      ],
+      "why": [
+        {
+          "by": "The body",
+          "text": "We live in the middle of what we see. The horizon is always a circle around us."
+        },
+        {
+          "by": "Arithmetic",
+          "text": "In the square with three rows, five must be in the middle. No other number works there."
+        },
+        {
+          "by": "Society",
+          "text": "A king, a fire or an altar in the middle can be reached by all. The picture also says who matters."
+        }
+      ],
+      "test": "Ask who stands in the middle, and who drew the picture. Often it is the same one.",
+      "try": "Balance a ruler on one finger. The point where it rests is the only one that needs no force."
+    },
+    {
+      "id": "opposites",
+      "name": "Two that need each other",
+      "figure": "two",
+      "lead": "Heavy and light, male and female, above and below. In many texts harmony is not sameness. It is a good tension.",
+      "see": [
+        {
+          "concept": "two",
+          "claim": "Nature loves opposites"
+        },
+        {
+          "concept": "four",
+          "claim": "The world lasts"
+        },
+        {
+          "concept": "two",
+          "claim": "The Great Extreme"
+        },
+        {
+          "concept": "gospel-of-thomas",
+          "claim": "Make the two one"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "The Work told as"
+        },
+        {
+          "concept": "one",
+          "claim": "The One is a harmony"
+        }
+      ],
+      "why": [
+        {
+          "by": "Nature",
+          "text": "A string sounds because two ends pull against each other. Without the pull there is no tone."
+        },
+        {
+          "by": "The mind",
+          "text": "We learn by contrast. A child understands hot when it knows cold."
+        },
+        {
+          "by": "Differences",
+          "text": "The texts do not want the same thing. One wants balance, one a marriage, one an end of all twoness."
+        }
+      ],
+      "test": "For each text ask: do the two stay two, or do they become one? That splits the pattern into two families.",
+      "try": "Hold your arm out and tense both sides of it. It stands still, and it is not at rest."
+    },
+    {
+      "id": "broken",
+      "name": "Taken apart to be made whole",
+      "figure": "alchemy",
+      "lead": "The dreamer is cut in pieces, the king dies in the flask, a giant becomes the world, round people are halved. Something must come apart before it can be complete.",
+      "see": [
+        {
+          "concept": "macrocosm-and-microcosm",
+          "claim": "The world was made from the body"
+        },
+        {
+          "concept": "sphere",
+          "claim": "The first human beings were round"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "An alchemist dreams"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "The elements must first"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "The Work told as"
+        }
+      ],
+      "why": [
+        {
+          "by": "Nature",
+          "text": "Seeds split, food is chewed, ore is crushed and melted. People saw it every day."
+        },
+        {
+          "by": "Craft",
+          "text": "You cannot clean a metal without melting it. The alchemists described what they saw in the fire."
+        },
+        {
+          "by": "The mind",
+          "text": "After a loss people often say they fell to pieces. The stories give that a direction."
+        }
+      ],
+      "test": "Look at what comes after. In some stories the old whole returns, in others something new appears. These are two different hopes.",
+      "try": "Take apart a pen and put it together again. What do you know now that you did not know before?"
+    },
+    {
+      "id": "body",
+      "name": "The body as a ruler",
+      "figure": "five",
+      "lead": "Ten fingers, two arms, one head. Long before there were rulers people measured with themselves, and their world came out in human size.",
+      "see": [
+        {
+          "concept": "ten",
+          "claim": "Counting in tens"
+        },
+        {
+          "concept": "counting-systems",
+          "claim": "The Maya counted"
+        },
+        {
+          "concept": "five",
+          "claim": "Two arms"
+        },
+        {
+          "concept": "macrocosm-and-microcosm",
+          "claim": "A temple needs exact"
+        },
+        {
+          "concept": "measured-temples",
+          "claim": "Noah's ark"
+        },
+        {
+          "concept": "macrocosm-and-microcosm",
+          "claim": "Skin is like"
+        }
+      ],
+      "why": [
+        {
+          "by": "The body",
+          "text": "A foot, a hand and a forearm are always with you. So the oldest units carry their names."
+        },
+        {
+          "by": "Building",
+          "text": "A door made to the measure of a person feels right to a person. The rule works, whatever its reason."
+        },
+        {
+          "by": "The mind",
+          "text": "We see faces in clouds. It is easy to see a body in a ship or a city as well."
+        }
+      ],
+      "test": "If a number comes from the body, animals with other bodies would count differently. Which numbers in this almanac would they still find? Try the ones from geometry.",
+      "try": "Compare your height with the width of your open arms. For most people they are close."
+    },
+    {
+      "id": "word",
+      "name": "Speaking makes it so",
+      "figure": "gematria",
+      "lead": "Letters build the world, a name holds power, a song raises walls. In many places creation is something said or sung.",
+      "see": [
+        {
+          "concept": "beyond-twelve",
+          "claim": "22: the letters"
+        },
+        {
+          "concept": "forty-two",
+          "claim": "God has a name"
+        },
+        {
+          "concept": "seven",
+          "claim": "Each of the seven heavens"
+        },
+        {
+          "concept": "gematria",
+          "claim": "God made the world"
+        },
+        {
+          "concept": "levitation",
+          "claim": "Amphion"
+        },
+        {
+          "concept": "resonance",
+          "claim": "Chanted names"
+        }
+      ],
+      "why": [
+        {
+          "by": "Society",
+          "text": "Words do make things: a promise, a verdict, a marriage. Nobody lifts a stone, and yet everything has changed."
+        },
+        {
+          "by": "Sound",
+          "text": "A voice in a stone hall comes back larger than it left. It feels like an answer."
+        },
+        {
+          "by": "Copying",
+          "text": "Hebrew, Greek and Egyptian teachings met in the same cities, above all in Alexandria."
+        }
+      ],
+      "test": "Keep two questions apart: does the word change people, or does it change stones? For the first there is evidence every day. For the second we have found none.",
+      "try": "Say a word aloud thirty times. At some point the meaning leaves and only sound is left."
+    },
+    {
+      "id": "fit",
+      "name": "Whole numbers that nobody put there",
+      "figure": "quantum",
+      "lead": "Strings, plates, rooms, the Sun and the atom all choose certain tones and refuse the others. Wherever a wave is shut in, whole numbers appear.",
+      "see": [
+        {
+          "concept": "two",
+          "claim": "Half a string sounds"
+        },
+        {
+          "concept": "cymatics",
+          "claim": "Sand on a sounding"
+        },
+        {
+          "concept": "resonant-room",
+          "claim": "Six ancient chambers"
+        },
+        {
+          "concept": "sounding-cosmos",
+          "claim": "The Sun rings"
+        },
+        {
+          "concept": "quantum",
+          "claim": "The whole numbers"
+        },
+        {
+          "concept": "quantum",
+          "claim": "The colours of glowing"
+        }
+      ],
+      "why": [
+        {
+          "by": "Nature",
+          "text": "A wave between two walls must fit: one bulge, two or three. What does not fit dies out."
+        },
+        {
+          "by": "Arithmetic",
+          "text": "The same equations describe very different things. So here the likeness goes deep."
+        },
+        {
+          "by": "Limits",
+          "text": "The same mathematics does not make them one thing. An atom is not a small guitar."
+        }
+      ],
+      "test": "This pattern makes predictions. Change the size of the room, and you can say beforehand how the tone will move. A symbol cannot do that.",
+      "try": "Blow across a bottle, drink a little, and blow again."
+    },
+    {
+      "id": "room",
+      "name": "Making the most of space",
+      "figure": "close-packing",
+      "lead": "Leaves, drops, oranges and honeycomb never met, and yet they arrive at the same few arrangements.",
+      "see": [
+        {
+          "concept": "leaf-spirals",
+          "claim": "New leaves often"
+        },
+        {
+          "concept": "leaf-spirals",
+          "claim": "Drops that push"
+        },
+        {
+          "concept": "close-packing",
+          "claim": "In that stack each ball"
+        },
+        {
+          "concept": "six",
+          "claim": "Small balls lie"
+        },
+        {
+          "concept": "circle",
+          "claim": "Of all figures"
+        },
+        {
+          "concept": "golden-ratio",
+          "claim": "Quite different things"
+        }
+      ],
+      "why": [
+        {
+          "by": "Nature",
+          "text": "There are only a few best ways to fill space. Things that push or grow find them without knowing."
+        },
+        {
+          "by": "Arithmetic",
+          "text": "The best answer to a packing question is the same for seeds and for atoms."
+        },
+        {
+          "by": "Limits",
+          "text": "Real plants and crystals make mistakes. The rule shows in most of them, not in every one."
+        }
+      ],
+      "test": "Look for a cause that you can switch off. In the laboratory the drops stop making spirals when they no longer push each other.",
+      "try": "Put peas in a jar, soak them overnight, and look at the shapes they press into each other."
+    },
+    {
+      "id": "young",
+      "name": "Young ideas in old clothes",
+      "figure": "flower-of-life",
+      "lead": "Some of the best known \"ancient\" ideas are younger than the railway. The thing may be old while its name or its story is new.",
+      "see": [
+        {
+          "concept": "golden-ratio",
+          "claim": "The name 'golden'"
+        },
+        {
+          "concept": "flower-of-life",
+          "claim": "The name is modern"
+        },
+        {
+          "concept": "gematria",
+          "claim": "The table that gives English"
+        },
+        {
+          "concept": "levitation",
+          "claim": "The Egyptian story"
+        },
+        {
+          "concept": "western-esotericism",
+          "claim": "The noun is young"
+        },
+        {
+          "concept": "solfeggio-tones",
+          "claim": "They are the notes"
+        }
+      ],
+      "why": [
+        {
+          "by": "Society",
+          "text": "Age gives weight. \"The ancients knew\" sounds stronger than \"I noticed\"."
+        },
+        {
+          "by": "Copying",
+          "text": "A guess in one book becomes a fact in the next, and the source gets lost on the way."
+        },
+        {
+          "by": "Honest reasons",
+          "text": "Often nobody lied. People found something beautiful and felt that it must be old."
+        }
+      ],
+      "test": "Ask for the oldest witness, not for the best known one. Then look at the years between the event and the first text.",
+      "try": "Pick one saying you love that is credited to a famous person, and look for the first time it was printed."
+    },
+    {
+      "id": "nested",
+      "name": "The small inside the large",
+      "figure": "fractals",
+      "lead": "A garden in every drop. A tower made of towers. The sky in a human being. Again and again people have felt that the part repeats the whole.",
+      "see": [
+        {
+          "concept": "fractals",
+          "claim": "Every drop of a pond"
+        },
+        {
+          "concept": "fractals",
+          "claim": "In many temples of India"
+        },
+        {
+          "concept": "fractals",
+          "claim": "Villages in Africa"
+        },
+        {
+          "concept": "macrocosm-and-microcosm",
+          "claim": "Skin is like the sky"
+        },
+        {
+          "concept": "theosophy",
+          "claim": "A human being has seven"
+        },
+        {
+          "concept": "fractals",
+          "claim": "In music the rise"
+        }
+      ],
+      "why": [
+        {
+          "by": "Growth",
+          "text": "One simple rule, used again on its own result, makes a shape of this kind. A tree does not need a plan for each twig. That is why it is common."
+        },
+        {
+          "by": "The mind",
+          "text": "We understand new things by things we know. The body is the thing we know best, so we find it in houses, in countries and in the sky."
+        },
+        {
+          "by": "Belief",
+          "text": "If one mind made everything, its mark should be on each part. Many of these sources say just that."
+        }
+      ],
+      "test": "Ask what is really repeated: a shape, a rule or only a word? Then ask how many times. A fern does it about four times. If the answer is once, you have a comparison and no pattern.",
+      "try": "Look at a cauliflower, or better a Romanesco. Break off a piece, then a piece of the piece. Count how often it still looks the same."
+    }
+  ]
+}

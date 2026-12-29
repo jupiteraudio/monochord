@@ -69,7 +69,8 @@
           "golden-ratio",
           [
             "pentagram",
-            "leaf-spirals"
+            "leaf-spirals",
+            "phi-pi-four"
           ]
         ],
         [
@@ -79,7 +80,14 @@
             "close-packing"
           ]
         ],
-        "measured-temples"
+        [
+          "measured-temples",
+          [
+            "solomons-temple",
+            "ley-lines"
+          ]
+        ],
+        "fractals"
       ]
     },
     {
@@ -131,6 +139,13 @@
       "summary": "What things are made of, and the forces that hold, lift and change them.",
       "holds": [
         [
+          "same-law",
+          [
+            "symmetry",
+            "self-made-patterns"
+          ]
+        ],
+        [
           "quantum",
           [
             "law-of-octaves"
@@ -158,6 +173,7 @@
           "western-esotericism",
           [
             "alchemy",
+            "theosophy",
             "gospel-of-thomas"
           ]
         ]

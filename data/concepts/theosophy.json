@@ -1,0 +1,261 @@
+{
+  "id": "theosophy",
+  "name": "The Theosophical Society",
+  "also": [
+    "Theosophy",
+    "Blavatsky",
+    "Besant",
+    "Leadbeater",
+    "Mahatmas",
+    "Thought-Forms"
+  ],
+  "numbers": [
+    3,
+    7
+  ],
+  "summary": "New York, 1875: a club that wanted to test the occult, and then brought karma, Masters and the number seven to the West.",
+  "roots": [
+    {
+      "form": "θεοσοφία",
+      "translit": "theosophia",
+      "lang": "Greek",
+      "gloss": "wisdom about God, or of God",
+      "reconstructed": false
+    }
+  ],
+  "roots_source": "gclarke-traditions",
+  "roots_note": "The word is much older than the Society. Neoplatonists used it, and it also names the Christian line of Jacob Boehme. The Society took the word and mostly left Boehme aside.",
+  "timeline": [
+    {
+      "year": 1875,
+      "when": "17 November 1875",
+      "text": "Helena Blavatsky, Henry Olcott, William Judge and others found the Theosophical Society in New York.",
+      "source": "enc-theosophical",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1888,
+      "when": "1888",
+      "text": "Blavatsky prints The Secret Doctrine.",
+      "source": "blavatsky-sd",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1912,
+      "when": "1912",
+      "text": "Rudolf Steiner breaks away and founds the Anthroposophical Society.",
+      "source": "gclarke-traditions",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1929,
+      "when": "3 August 1929",
+      "text": "At Ommen in the Netherlands, Krishnamurti dissolves the order that had been built around him.",
+      "source": "krishnamurti-star",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "The Society was born after a talk on the lost canon of proportion of the Egyptians.",
+      "sources": [
+        {
+          "id": "gclarke-traditions",
+          "at": "ch. 11, on 7 September 1875"
+        }
+      ],
+      "links": [
+        "measured-temples",
+        "quadrivium"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "George Felt gave the talk in the rooms of Blavatsky in New York. So measure and ratio stood at the very start. A summary of the time gives the talk another title: The Cabala."
+    },
+    {
+      "text": "It has three aims: a brotherhood of all people without distinction, the study of religions, philosophies and sciences, and the study of laws of nature that are not yet explained.",
+      "sources": [
+        {
+          "id": "gclarke-traditions",
+          "at": "ch. 11"
+        },
+        {
+          "id": "enc-theosophical",
+          "at": ""
+        }
+      ],
+      "links": [
+        "three",
+        "western-esotericism"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "No belief is required. The first aim was not there in the beginning. It came in 1878, with the turn to India."
+    },
+    {
+      "text": "All religions come from one ancient wisdom.",
+      "sources": [
+        {
+          "id": "gclarke-traditions",
+          "at": "ch. 11, on Isis Unveiled, 1877"
+        }
+      ],
+      "links": [
+        "western-esotericism",
+        "alchemy"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The Renaissance had the same idea, with Hermes and Plato. Blavatsky moved its home to India and Tibet."
+    },
+    {
+      "text": "A human being has seven parts, from the body up to pure spirit.",
+      "sources": [
+        {
+          "id": "gclarke-traditions",
+          "at": "ch. 11, table of 1881"
+        }
+      ],
+      "links": [
+        "seven",
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "It sounds Indian, and the names are Sanskrit. But Hindu teaching usually counts five. Goodrick-Clarke traces the seven to Western astrology, alchemy and Kabbalah."
+    },
+    {
+      "text": "The universe appears, grows, fades and rests, again and again.",
+      "sources": [
+        {
+          "id": "blavatsky-sd",
+          "at": "the second of three propositions"
+        },
+        {
+          "id": "gclarke-traditions",
+          "at": "ch. 11"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm",
+        "music-of-the-spheres"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The other two propositions are one reality behind everything, and one soul in which all souls share."
+    },
+    {
+      "text": "Souls return to life on earth.",
+      "sources": [
+        {
+          "id": "gclarke-traditions",
+          "at": "ch. 11, on the years after 1882"
+        }
+      ],
+      "links": [
+        "seven"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "In her first book Blavatsky had denied this. After some years in India she taught it, together with karma. Goodrick-Clarke sees it as an answer to Darwin: evolution, but for the soul."
+    },
+    {
+      "text": "Masters in Tibet wrote letters to members and sent them by unseen means.",
+      "sources": [
+        {
+          "id": "gclarke-traditions",
+          "at": "ch. 11, reports the claim"
+        }
+      ],
+      "links": [
+        "western-esotericism"
+      ],
+      "against": [
+        {
+          "id": "spr-hodgson",
+          "at": "the report of 1885"
+        }
+      ],
+      "sort": "past",
+      "note": "The report of 1885 by Richard Hodgson called it fraud, and said she wrote them herself. In 1986 Vernon Harrison, who had worked on forged documents, found the report unfair and full of guesses. He did not prove that the Masters exist."
+    },
+    {
+      "text": "Humanity moves through seven root races.",
+      "sources": [
+        {
+          "id": "blavatsky-sd2",
+          "at": "the whole volume"
+        }
+      ],
+      "links": [
+        "seven"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "We quote it as history. It places living peoples on a ladder of progress, and biology knows no such ladder."
+    },
+    {
+      "text": "A thought has a colour and a shape, and music builds forms in the air.",
+      "sources": [
+        {
+          "id": "gclarke-traditions",
+          "at": "ch. 12, on Besant and Leadbeater"
+        },
+        {
+          "id": "alderton-forms",
+          "at": ""
+        }
+      ],
+      "links": [
+        "cymatics",
+        "transduction"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The book Thought-Forms shows the music of Mendelssohn, Gounod and Wagner as coloured clouds. The authors said they saw it with an inner sight. Nobody has measured it. Chladni figures are something else: there the sand really moves."
+    },
+    {
+      "text": "Kandinsky and Mondrian took part of their way to abstract painting from Theosophy.",
+      "sources": [
+        {
+          "id": "smarthistory-theosophy",
+          "at": ""
+        },
+        {
+          "id": "alderton-forms",
+          "at": ""
+        },
+        {
+          "id": "gclarke-traditions",
+          "at": "ch. 12"
+        }
+      ],
+      "links": [
+        "cymatics",
+        "golden-ratio"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Mondrian joined in 1909. If form and colour can speak without showing a thing, a painting does not need a thing."
+    },
+    {
+      "text": "In 1929 the World Teacher sent his followers home. Krishnamurti said that truth is a land without paths.",
+      "sources": [
+        {
+          "id": "krishnamurti-star",
+          "at": ""
+        },
+        {
+          "id": "krishnamurti-muse",
+          "at": ""
+        }
+      ],
+      "links": [
+        "western-esotericism"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The leaders of the Society had chosen him as a boy. He gave back the money and the land. It is a rare event: the teacher closes the school."
+    }
+  ]
+}

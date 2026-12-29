@@ -37,7 +37,8 @@
         "music-of-the-spheres"
       ],
       "against": [],
-      "note": "Jupiter needs 11.86 years."
+      "note": "Jupiter needs 11.86 years.",
+      "sort": "taught"
     },
     {
       "text": "Twelve tribes, twelve prophets, twelve apostles: one twelvefold God shows himself in twelve ways.",
@@ -50,7 +51,8 @@
       "links": [
         "western-esotericism"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Twelve jewels on the breast of the high priest stand for the twelve signs.",
@@ -63,11 +65,16 @@
       "links": [
         "crystals"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Twelve simple letters made the signs, the months and the limbs of the body.",
       "sources": [
+        {
+          "id": "yetzirah-1887",
+          "at": "ch. V, 2"
+        },
         {
           "id": "hall-secret",
           "at": "pdf p. 356-357, his version",
@@ -82,7 +89,8 @@
         "gematria",
         "macrocosm-and-microcosm"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The Sun has six gates in the east and six in the west, and goes through them in the course of the year.",
@@ -95,7 +103,8 @@
       "links": [
         "seven"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Twelve torments of matter leave the soul when ten powers come.",
@@ -108,7 +117,8 @@
       "links": [
         "ten"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Twelve equal balls fit around one, each touching it.",
@@ -121,7 +131,8 @@
       "links": [
         "close-packing"
       ],
-      "against": []
+      "against": [],
+      "sort": "worked"
     }
   ]
 }

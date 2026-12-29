@@ -2,6 +2,16 @@
 
 The first division: pair, opposition, mother and strife.
 
+## In plain words
+
+With two, comparison begins. More and less, left and right, day and night all need a second thing to stand against the first.
+
+That is why two has a double name. It is marriage, and it is quarrel. Chinese, Greek and Christian texts all come back to the same thought: opposites need each other, and what we call harmony is their agreement.
+
+Try it: Hold a string at its middle and pluck one half. You hear the same note, only higher. Two to one is the octave.
+
+A question: Do opposites really exist in nature, or do we make them by naming only the two ends?
+
 Also called: 2, dyad, duad, pair, duality. Numbers: 2.
 
 ## The word
@@ -31,15 +41,15 @@ Etymology still to be read.
 
 ## What the sources say
 
-- Two stands for strife and boldness, because it was the first to step away from one. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 201, quoting Plutarch; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 210, quoting Westcott.
-- Two is the mother, as one is the father. Isis, Rhea and Ceres belong to it. Note: Hall gathers the Pythagorean names from late authors. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 210.
-- Two is the number of marriage and of company, and also of discord and confusion. Note: He gives both sides in one chapter. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. V.
-- Two is the line, drawn out from the point. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §49.
-- The Great Extreme produced two forms: a whole line and a broken one. [Single witness] For: Book of Changes, tr. J. Legge (1882), Yi King, the Great Appendix, section I, 70.
-- Sun and Moon in the sky, earth and water below, heart and brain in the body: the scale of two. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. V.
-- Make the two one. [Single witness] For: anonymous, Gospel of Thomas (Italian translation), saying 22.
-- Half a string sounds the octave. Two to one is the first interval of all. [Several witnesses] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §48; Nicomachus of Gerasa, Handbook of Harmonics, in Godwin, The Harmony of the Spheres (Google Books preview), VI.26-31.
-- Nature loves opposites and makes harmony out of them, not out of things that are alike. Note: The book compares it with paint (white and black), with music (high and low notes) and with writing (vowels and consonants), and quotes Heraclitus for it. [Single witness] For: Pseudo-Aristotle, translated by E. S. Forster, On the Universe (De mundo), ch. 5, 396b.
+- Two stands for strife and boldness, because it was the first to step away from one. [Several witnesses. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 201, quoting Plutarch; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 210, quoting Westcott.
+- Two is the mother, as one is the father. Isis, Rhea and Ceres belong to it. Note: Hall gathers the Pythagorean names from late authors. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 210.
+- Two is the number of marriage and of company, and also of discord and confusion. Note: He gives both sides in one chapter. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. V.
+- Two is the line, drawn out from the point. [Single witness. Taught or told] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §49.
+- The Great Extreme produced two forms: a whole line and a broken one. [Single witness. Taught or told] For: Book of Changes, tr. J. Legge (1882), Yi King, the Great Appendix, section I, 70.
+- Sun and Moon in the sky, earth and water below, heart and brain in the body: the scale of two. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. V.
+- Make the two one. [Single witness. Taught or told] For: anonymous, Gospel of Thomas (Italian translation), saying 22.
+- Half a string sounds the octave. Two to one is the first interval of all. [Several witnesses. Can be tested] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §48; Nicomachus of Gerasa, Handbook of Harmonics, in Godwin, The Harmony of the Spheres (Google Books preview), VI.26-31.
+- Nature loves opposites and makes harmony out of them, not out of things that are alike. Note: The book compares it with paint (white and black), with music (high and low notes) and with writing (vowels and consonants), and quotes Heraclitus for it. [Single witness. Taught or told] For: Pseudo-Aristotle, translated by E. S. Forster, On the Universe (De mundo), ch. 5, 396b.
 
 ## History
 
@@ -51,18 +61,23 @@ Number > Numbers and their meanings > The number two.
 
 ## Connected to
 
-- [Alchemy](alchemy.md): Nature delights in nature, nature conquers nature, nature rules nature.
+- [Alchemy](alchemy.md): The Work told as a wedding: king and queen die, are dissolved, become an egg, a bird and ash, and wake again.
 - [Ways of counting](counting-systems.md): The Book of Changes is built by doubling: 1, 2, 4, 8, and on to 64.
 - [The number eight](eight.md): Four symbols produced eight trigrams, and from them come 64 hexagrams.
 - [The number five](five.md): Five is marriage, because it joins the first even number with the first odd one.
 - [The number four](four.md): Two forms produced four symbols: the whole and the broken line, each set over both.
 - [Gospel of Thomas](gospel-of-thomas.md): The soul is a king's child sent to a far country for a pearl. It falls asleep there, and a letter from home wakes it.
+- [Law of octaves](law-of-octaves.md): The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number.
 - [Music of the spheres](music-of-the-spheres.md): God is like the leader of a choir: he gives the sign, and the whole sky moves and sings as one.
 - [Numbers and their meanings](numbers.md): Odd numbers are male and even ones female.
 - [The number one](one.md): One is both odd and even. Added to an even number it makes it odd, and added to an odd one it makes it even.
+- [One law, many bodies](same-law.md): Many chemical reactions and all radioactive atoms fade by halves: the same time for each half.
+- [Patterns that make themselves](self-made-patterns.md): Two chemicals that react and spread can make spots and stripes from an even mixture.
 - [The number six](six.md): Six joins male and female, because it is two times three.
+- [Solomon's temple](solomons-temple.md): Two bronze pillars stood at the entrance and had names: Jachin and Boaz.
 - [Sphere](sphere.md): The first human beings were round, with four arms, four legs and two faces. They were cut in half, and each half still looks for the other.
-- [The number three](three.md): Two is the mother, as one is the father. Isis, Rhea and Ceres belong to it.
+- [The number three](three.md): Two stands for strife and boldness, because it was the first to step away from one.
 - [Tetractys](tetractys.md): Two is the line, drawn out from the point.
 - [As above, so below](macrocosm-and-microcosm.md): Sun and Moon in the sky, earth and water below, heart and brain in the body: the scale of two.
 - [Cosmic octave](cosmic-octave.md): Half a string sounds the octave. Two to one is the first interval of all.
+- [Vortex mathematics](vortex-mathematics.md): Double one again and again, add the digits, and the result runs 1, 2, 4, 8, 7, 5 and starts anew.

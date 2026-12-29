@@ -66,7 +66,8 @@
       "links": [
         "macrocosm-and-microcosm"
       ],
-      "against": []
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "Each thing we perceive, though vanishingly small, is a world in itself, ruled by law like the whole universe.",
@@ -79,7 +80,8 @@
       "links": [
         "macrocosm-and-microcosm"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "A crystal shows a life-principle that gives form. It is a living being, though we do not understand its life.",
@@ -92,7 +94,8 @@
       "links": [
         "crystals"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "All movement in nature is periodic, from planets and tides to living things and generations.",
@@ -105,7 +108,8 @@
       "links": [
         "cosmic-octave"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The Earth can be set ringing like a wire. The slowest useful rhythm is six a second.",
@@ -115,8 +119,11 @@
           "at": ""
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "resonance"
+      ],
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "Tesla discovered the Earth's resonance that now bears Schumann's name.",
@@ -126,13 +133,16 @@
           "at": "ch. XXVIII, the lecture of 1893: he plans to look for the Earth's own period, and says the upper air conducts, so the period may be very low"
         }
       ],
-      "links": [],
+      "links": [
+        "sounding-cosmos"
+      ],
       "against": [
         {
           "id": "jackson-2007",
           "at": "FitzGerald described the resonance in 1893. The paper finds no evidence that Tesla observed it"
         }
-      ]
+      ],
+      "sort": "past"
     },
     {
       "text": "As a boy he counted his steps, and every repeated act had to be divisible by three.",
@@ -145,7 +155,8 @@
       "links": [
         "vortex-mathematics"
       ],
-      "against": []
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "He said: think in terms of energy, frequency and vibration.",
@@ -156,7 +167,8 @@
           "id": "libquotes-tesla",
           "at": "attributed by Ralph Bergstresser, no document known"
         }
-      ]
+      ],
+      "sort": "past"
     },
     {
       "text": "High-frequency currents can warm the human body. Whether they do good remains to be shown.",
@@ -166,8 +178,11 @@
           "at": "ch. XXXI"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "transduction"
+      ],
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "Resonance very likely plays a leading part in all of nature. Matter vibrates everywhere, from the lowest note to the highest rays, so each atom can find its match.",
@@ -180,7 +195,8 @@
       "against": [],
       "links": [
         "macrocosm-and-microcosm"
-      ]
+      ],
+      "sort": "taught"
     },
     {
       "text": "Frequency alone means nothing, unless the wave is pure and undisturbed. What counts is how fast the force changes.",
@@ -191,7 +207,10 @@
         }
       ],
       "against": [],
-      "links": []
+      "links": [
+        "resonance"
+      ],
+      "sort": "tested"
     },
     {
       "text": "Perfect resonance cannot exist in nature. As a vibration grows, its losses grow too and hold it back.",
@@ -202,7 +221,10 @@
         }
       ],
       "against": [],
-      "links": []
+      "links": [
+        "resonance"
+      ],
+      "sort": "tested"
     },
     {
       "text": "Matter never dies, because all things must move and vibrate, and that is to live.",
@@ -213,7 +235,10 @@
         }
       ],
       "against": [],
-      "links": []
+      "links": [
+        "alchemy"
+      ],
+      "sort": "taught"
     },
     {
       "text": "Colorado, July 1899: as a storm moved away, its signals faded and came back at regular steps. He read this as a standing wave in the Earth.",
@@ -223,8 +248,11 @@
           "at": ""
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "sounding-cosmos"
+      ],
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "Stars and planets act on every living being, by physical forces and not as astrology has it.",
@@ -237,7 +265,8 @@
       "links": [
         "macrocosm-and-microcosm"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Matter holds no energy except what it receives from around it. Here he disagrees with the physics of his day, and of ours.",
@@ -248,7 +277,8 @@
         }
       ],
       "links": [],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Energy moves through all space. One day machines will run on it at any point of the universe.",
@@ -262,7 +292,8 @@
         "transduction"
       ],
       "against": [],
-      "note": "He names his own condition: this works only if that energy moves. If it stands still, the hope is in vain."
+      "note": "He names his own condition: this works only if that energy moves. If it stands still, the hope is in vain.",
+      "sort": "taught"
     },
     {
       "text": "Messages will run through the Earth like a pulse through a living body.",
@@ -275,7 +306,8 @@
       "links": [
         "macrocosm-and-microcosm"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Gas that vibrates fast enough becomes stiff. Solid matter may have formed this way.",
@@ -289,7 +321,8 @@
         "cymatics"
       ],
       "against": [],
-      "note": "He calls it a possible way and asks for better experiments."
+      "note": "He calls it a possible way and asks for better experiments.",
+      "sort": "taught"
     }
   ]
 }

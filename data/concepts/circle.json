@@ -92,8 +92,11 @@
           "at": "Def. 15"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "sphere"
+      ],
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "Two circles, each centred on the end of the other's radius, give the equilateral triangle.",
@@ -107,7 +110,8 @@
         "triangle",
         "vesica-piscis"
       ],
-      "against": []
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this.",
@@ -122,7 +126,8 @@
         "resonance"
       ],
       "against": [],
-      "note": "This can be checked: the squares of a sine and a cosine always add up to one."
+      "note": "This can be checked: the squares of a sine and a cosine always add up to one.",
+      "sort": "worked"
     },
     {
       "text": "Take the height of the Great Pyramid as a radius: the circle has the same length as the four sides of the base.",
@@ -140,7 +145,8 @@
         "square"
       ],
       "against": [],
-      "note": "With Hall's round figures, 486 and 764 feet, the ratio comes to 3.144. Pi is 3.142. The match says nothing on whether the builders intended it."
+      "note": "With Hall's round figures, 486 and 764 feet, the ratio comes to 3.144. Pi is 3.142. The match says nothing on whether the builders intended it.",
+      "sort": "tested"
     },
     {
       "text": "Arthur gave his knights a round table, so that no seat stood above another.",
@@ -154,8 +160,11 @@
           "at": "pdf p. 179: a perfect figure, with no first and no last"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "twelve"
+      ],
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The stone temples of the Druids are round because the circle stands for the universe.",
@@ -168,7 +177,8 @@
       "links": [
         "macrocosm-and-microcosm"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Of all figures with the same outline length, the circle holds the most space. Of the regular ones, the triangle holds the least.",
@@ -182,7 +192,8 @@
         "triangle"
       ],
       "against": [],
-      "note": "This is a known result of geometry. Parker built his own value for the circle on it, and that value does not hold."
+      "note": "This is a known result of geometry. Parker built his own value for the circle on it, and that value does not hold.",
+      "sort": "worked"
     },
     {
       "text": "A circle 113 wide measures 355 around.",
@@ -192,9 +203,12 @@
           "at": "pdf p. 39 and 47, on Metius"
         }
       ],
-      "links": [],
+      "links": [
+        "measured-temples"
+      ],
       "against": [],
-      "note": "This is very close: 355 divided by 113 gives 3.1415929, and pi is 3.1415927. The same was known in China long before."
+      "note": "This is very close: 355 divided by 113 gives 3.1415929, and pi is 3.1415927. The same was known in China long before.",
+      "sort": "worked"
     },
     {
       "text": "The exact numbers of the circle are 6,561 across and 20,612 around, and the ancient measures grew from them.",
@@ -206,7 +220,8 @@
       ],
       "links": [],
       "against": [],
-      "note": "The numbers are not exact. They give 3.1415943, and pi is 3.1415927. Pi has no exact fraction at all, as Lambert showed in the 18th century. The whole book rests on this claim."
+      "note": "The numbers are not exact. They give 3.1415943, and pi is 3.1415927. Pi has no exact fraction at all, as Lambert showed in the 18th century. The whole book rests on this claim.",
+      "sort": "taught"
     },
     {
       "text": "Old Indian tables cut the circle into 21,600 parts and give its radius as 3,438 of the same parts.",
@@ -218,7 +233,8 @@
       ],
       "links": [],
       "against": [],
-      "note": "This can be checked: it makes pi 3.1414. The 21,600 parts are the minutes in 360 degrees."
+      "note": "This can be checked: it makes pi 3.1414. The 21,600 parts are the minutes in 360 degrees.",
+      "sort": "past"
     },
     {
       "text": "Truth stands at the centre, and falsehood on the rim.",
@@ -228,9 +244,12 @@
           "at": "p. 7, first step"
         }
       ],
-      "links": [],
+      "links": [
+        "western-esotericism"
+      ],
       "against": [],
-      "note": "Khunrath adds an old saying: in the middle you go most safely."
+      "note": "Khunrath adds an old saying: in the middle you go most safely.",
+      "sort": "taught"
     }
   ]
 }

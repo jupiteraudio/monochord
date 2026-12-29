@@ -79,3 +79,15 @@ What is still to do, in order inside each part. Move an item to the changelog of
 - Polygonal masonry and earthquakes: an engineering study.
 - The five solids: angle sums of 720, 1440, 2160, 3600 and 6480 degrees, and the claim that they match the miles of Moon, Earth and Sun.
 - The Tonnetz as a torus: Euler 1739, Riemann, and a figure for the Monitor.
+
+## Symbols, second part
+Cross, crescent, lotus, rose, lily, owl, scarab, eye of Horus, triskele, spiral, Celtic knot, runes, Om, dharma wheel, mandala, Sri Yantra, menorah, hamsa, phoenix, dragon, eagle with two heads, key, sword, cup, hourglass, skull, bee, dove, square and compass, seals of the planets, signs of the zodiac, alchemical signs, tarot. For each one: oldest witness, change of meaning, what it is not. Then compare: which signs appear in places that had no contact.
+
+## Monuments, second part
+Karnak, Abu Simbel, Dendera, the ziggurat of Ur, Delphi, Epidaurus, Petra, Nazca, Machu Picchu, Tiwanaku, Carnac, Malta, Orkney, Chaco, Cahokia, Easter Island, Konark, Ellora, Prambanan, the Temple of Heaven, Ise, Hagia Sophia, Dome of the Rock, Great Zimbabwe, Lalibela. For each one: measured directions and lengths, sound if measured, then what is said.
+
+## Theosophy and after
+Read The Secret Doctrine and Isis Unveiled at the source. Steiner, Bailey and the seven rays, Gurdjieff's enneagram and octaves, Mead, Thought-Forms on music. Who borrowed what from whom: Coleman on the sources of Blavatsky.
+
+## Mathematics, physics and chemistry
+Rules still to test for Shared laws: normal distribution and pi, power laws, phase transitions, diffusion, networks, chaos and period doubling, Fibonacci and Lucas, primes and energy levels, chirality, Fourier. Empty places in the table: music and least effort, life and small whole numbers, old teachings and doubling.

@@ -45,8 +45,11 @@
           "at": "rule for multiplication"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "3 and 6 turn into each other, and 9 stays 9. Rodin calls 9 the control, and spirit.",
@@ -60,8 +63,12 @@
           "at": ""
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "nine",
+        "three"
+      ],
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The circuit shows how energy moves, on a figure shaped like a ring: the torus.",
@@ -75,8 +82,11 @@
           "at": ""
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "tesla"
+      ],
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The pattern belongs to counting in tens. It is the remainder after dividing by nine, and another base gives another pattern.",
@@ -90,8 +100,11 @@
           "at": "opening"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "counting-systems"
+      ],
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "Rodin's search began with a name: Abha, a holy name of the Bahá'í Faith, whose Arabic letters add up to nine.",
@@ -104,7 +117,8 @@
       "links": [
         "gematria"
       ],
-      "against": []
+      "against": [],
+      "sort": "past"
     }
   ]
 }

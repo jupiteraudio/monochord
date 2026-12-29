@@ -2,6 +2,16 @@
 
 Every letter is also a number, so every word has a sum.
 
+## In plain words
+
+In Hebrew and Greek the letters were also the figures. So every word was already a number, whether you wanted it or not.
+
+Readers noticed when two words had the same sum, and asked if they belonged together. It could be prayer, play, code or proof. The sums can be checked by anyone. The meaning is up to the reader.
+
+Try it: Decode your own name, then a name you dislike. Compare the sums.
+
+A question: With thousands of words and only a few hundred common sums, how many matches would chance alone give you?
+
 Also called: isopsephy, numerology, letters as numbers, abjad, kabbalah. Numbers: 22, 27.
 
 ## The word
@@ -14,23 +24,23 @@ The path is debated: the same page also gives Greek grammatia and 'gamma tria', 
 
 ## What the sources say
 
-- The first known use is an Assyrian inscription: a wall of 16,283 cubits, to match the king's name. [Single witness] For: Wikipedia, Gematria.
-- Aristotle links the Greek practice with the Pythagoreans. [Single witness] For: Wikipedia, Gematria.
-- The Hebrew word for 'alive', chai, adds up to 18, and 18 became a lucky number. [Single witness] For: Wikipedia, Gematria.
-- The 318 servants of Abraham stand for one man, Eliezer, whose name has the number 318. [Disputed] For: Wikipedia, Gematria, on the Pesikta. Against: Wikipedia, Gematria, the Epistle of Barnabas reads 318 as the name of Jesus and the cross.
-- 666 is the emperor Nero, written in Hebrew letters. [Single witness] For: Wikipedia, Gematria, view of some historians.
-- A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 3, p. 41.
-- The Hebrew letters mirror the sky: twelve simple ones for the signs, seven double ones for the planets and three mothers for fire, water and earth. Note: Agrippa carries the scheme over to Greek and Latin: vowels for the planets, most consonants for the signs. He counts air as the glue between the elements. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. LXXIV.
-- The letters of Abraxas add up to 365, the days of the year, and so do those of Mithras. Note: Hall takes this from Godfrey Higgins. The sum for Mithras depends on the spelling chosen. Irenaeus tells it of Abraxas only: 1 + 2 + 100 + 1 + 60 + 1 + 200 = 365. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 58; Irenaeus of Lyon, Against Heresies, book I, book I, ch. 24, 7.
-- The table that gives English letters the values 1 to 9 is modern. Nothing old supports the claim that it comes from Pythagoras. Note: Pythagoras counted in tens, Hall argues, and this table counts in nines. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 204.
-- The measures of a building can be read like the letters of a word. They tell what it was made for. Note: Hall counts this as part of gematria. It is the old form of a question this almanac also asks: which measures suit which purpose? [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 383.
-- God made the world with numbers, letters and sounds, and in him the three are one. Note: Hall blended five English translations and rewrote passages. For exact wording use a scholarly edition. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 351, his version of the Sefer Yetzirah.
-- Twenty-two letters, joined two by two, open 231 gates. Two stones build two houses, three build six, and seven build 5,040. Note: The sums are right. The first counts pairs, the second counts orders in a row. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 354 and 357, his version of the Sefer Yetzirah.
-- Adam is 46 in Greek letters, and the Temple was forty-six years in the building. So the first human being is an image of the Temple. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 390, after Augustine.
-- In Greek letters the name Jesus adds up to 888, and names proposed for the beast, such as Lateinos and Teitan, add up to 666. Note: The sums are right. Many other names reach 666 as well, which is why the reading stays open. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 625, after Kircher and Pryse.
-- The number 318 is a sign for Christ. It is also how wide a circle is that measures 1,000 around. Note: Both hold on their own: the first is an old Christian reading, and 1,000 divided by pi is 318.3. That the one explains the other is Skinner's idea. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 85 and 233-234.
-- The four letters over the cross, I N R I, name the elements in Hebrew: water, fire, air and earth. Note: The Gospel of John gives the plain meaning: Jesus of Nazareth, King of the Jews. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 324.
-- The Hebrew word for year adds up to 355, the days of a long year of twelve moons. Note: The sum is right. Twelve moons take a little over 354 days, and the Hebrew calendar has years of 353, 354 and 355 days. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 208.
+- The first known use is an Assyrian inscription: a wall of 16,283 cubits, to match the king's name. [Single witness. About the past] For: Wikipedia, Gematria.
+- Aristotle links the Greek practice with the Pythagoreans. [Single witness. About the past] For: Wikipedia, Gematria.
+- The Hebrew word for 'alive', chai, adds up to 18, and 18 became a lucky number. [Single witness. Taught or told] For: Wikipedia, Gematria.
+- The 318 servants of Abraham stand for one man, Eliezer, whose name has the number 318. [Disputed. Taught or told] For: Wikipedia, Gematria, on the Pesikta. Against: Wikipedia, Gematria, the Epistle of Barnabas reads 318 as the name of Jesus and the cross.
+- 666 is the emperor Nero, written in Hebrew letters. [Single witness. About the past] For: Wikipedia, Gematria, view of some historians.
+- A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55. [Single witness. Can be worked out] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 3, p. 41.
+- The Hebrew letters mirror the sky: twelve simple ones for the signs, seven double ones for the planets and three mothers for fire, water and earth. Note: Agrippa carries the scheme over to Greek and Latin: vowels for the planets, most consonants for the signs. He counts air as the glue between the elements. [Several witnesses. Taught or told] For: anonymous, tr. W. W. Westcott (1887), Sepher Yetzirah, or the Book of Creation, ch. III-V; Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. LXXIV.
+- The letters of Abraxas add up to 365, the days of the year, and so do those of Mithras. Note: Hall takes this from Godfrey Higgins. The sum for Mithras depends on the spelling chosen. Irenaeus tells it of Abraxas only: 1 + 2 + 100 + 1 + 60 + 1 + 200 = 365. [Several witnesses. Can be worked out] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 58; Irenaeus of Lyon, Against Heresies, book I, book I, ch. 24, 7.
+- The table that gives English letters the values 1 to 9 is modern. Nothing old supports the claim that it comes from Pythagoras. Note: Pythagoras counted in tens, Hall argues, and this table counts in nines. [Single witness. About the past] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 204.
+- The measures of a building can be read like the letters of a word. They tell what it was made for. Note: Hall counts this as part of gematria. It is the old form of a question this almanac also asks: which measures suit which purpose? [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 383.
+- God made the world with numbers, letters and sounds, and in him the three are one. Note: Hall blended five English translations and rewrote passages. For exact wording use a scholarly edition. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 351, his version of the Sefer Yetzirah.
+- Twenty-two letters, joined two by two, open 231 gates. Two stones build two houses, three build six, and seven build 5,040. Note: The sums are right. The first counts pairs, the second counts orders in a row. [Repeated. Can be worked out] For: anonymous, tr. W. W. Westcott (1887), Sepher Yetzirah, or the Book of Creation, ch. II, 4-5 and ch. IV, 4; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 354 and 357, his version of the Sefer Yetzirah.
+- Adam is 46 in Greek letters, and the Temple was forty-six years in the building. So the first human being is an image of the Temple. Note: 1 + 4 + 1 + 40 = 46. The four letters also begin the Greek names of east, west, north and south, so Adam stands for people everywhere. [Repeated. Taught or told] For: Augustine, Tractates on the Gospel of John, tractate 10, paragraph 12; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 390, after Augustine.
+- In Greek letters the name Jesus adds up to 888, and names proposed for the beast, such as Lateinos and Teitan, add up to 666. Note: The sums are right. Many other names reach 666 as well, which is why the reading stays open. [Single witness. Can be worked out] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 625, after Kircher and Pryse.
+- The number 318 is a sign for Christ. It is also how wide a circle is that measures 1,000 around. Note: Both hold on their own: the first is an old Christian reading, and 1,000 divided by pi is 318.3. That the one explains the other is Skinner's idea. [Single witness. Taught or told] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 85 and 233-234.
+- The four letters over the cross, I N R I, name the elements in Hebrew: water, fire, air and earth. Note: The Gospel of John gives the plain meaning: Jesus of Nazareth, King of the Jews. [Single witness. Taught or told] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 324.
+- The Hebrew word for year adds up to 355, the days of a long year of twelve moons. Note: The sum is right. Twelve moons take a little over 354 days, and the Hebrew calendar has years of 353, 354 and 355 days. [Single witness. Can be worked out] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 208.
 
 ## History
 
@@ -50,7 +60,10 @@ Number > Gematria.
 - [The number eleven](eleven.md): Ten and not eleven: the Sefer Yetzirah warns against one more Sefira.
 - [The number forty-two](forty-two.md): God has a name of forty-two letters. With it the world was made.
 - [The number four](four.md): The holiest name of God has four letters.
+- [Measured temples](measured-temples.md): The first known use is an Assyrian inscription: a wall of 16,283 cubits, to match the king's name.
 - [Tetractys](tetractys.md): Aristotle links the Greek practice with the Pythagoreans.
+- [The number nine](nine.md): The Hebrew word for 'alive', chai, adds up to 18, and 18 became a lucky number.
+- [The number six](six.md): 666 is the emperor Nero, written in Hebrew letters.
 - [Alchemy](alchemy.md): A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55.
 - [The number seven](seven.md): The Hebrew letters mirror the sky: twelve simple ones for the signs, seven double ones for the planets and three mothers for fire, water and earth.
 - [The resonant room](resonant-room.md): The measures of a building can be read like the letters of a word. They tell what it was made for.
@@ -58,10 +71,9 @@ Number > Gematria.
 - [Resonance](resonance.md): God made the world with numbers, letters and sounds, and in him the three are one.
 - [Circle](circle.md): The number 318 is a sign for Christ. It is also how wide a circle is that measures 1,000 around.
 - [Orbits in step](orbits-in-step.md): The Hebrew word for year adds up to 355, the days of a long year of twelve moons.
-- [The number nine](nine.md): Both the beast, 666, and the saved, 144,000, lead to nine, the number of the human being.
 - [Numbers and their meanings](numbers.md): Add the digits of any number until one is left. So every number goes back to one of the first nine.
 - [The number one](one.md): The first of the ten Sefirot is the Spirit of the living God.
-- [The number six](six.md): The square of the Sun has six rows. Each adds up to 111, and all of it to 666.
+- [Pentagram](pentagram.md): The Pythagoreans wrote the letters of the Greek word for health in the inner angles of the star.
 - [Solfeggio tones](solfeggio-tones.md): Six of the tones come from the verse numbers of Numbers 7, reduced to one digit.
 - [The number ten](ten.md): Ten Sefirot out of nothing: ten and not nine, ten and not eleven.
 - [The number three](three.md): Three letters are mothers of the rest: Aleph, Mem and Shin, for air, water and fire.

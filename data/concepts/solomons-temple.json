@@ -1,0 +1,178 @@
+{
+  "id": "solomons-temple",
+  "name": "Solomon's temple",
+  "also": [
+    "Temple of Solomon",
+    "First Temple",
+    "Second Temple",
+    "Jachin and Boaz",
+    "Holy of Holies"
+  ],
+  "numbers": [
+    20,
+    30,
+    60
+  ],
+  "summary": "A house known almost only from words. Builders, prophets, Newton and Freemasons kept rebuilding it.",
+  "roots": [],
+  "roots_note": "The Hebrew text simply calls it the house. The name of the innermost room is devir.",
+  "timeline": [
+    {
+      "year": -586,
+      "when": "586 BCE",
+      "text": "The Babylonians destroy the first temple in Jerusalem.",
+      "source": "seely-herod",
+      "lane": "wider"
+    },
+    {
+      "year": 70,
+      "when": "70 CE",
+      "text": "The Romans destroy the temple that Herod had rebuilt.",
+      "source": "seely-herod",
+      "lane": "wider"
+    },
+    {
+      "year": 1604,
+      "when": "1604",
+      "text": "Villalpando draws the temple from the vision of Ezekiel, on the ratios of music.",
+      "source": "villalpando-morrison",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1728,
+      "when": "1728",
+      "text": "Newton's description and plan of the temple are printed, one year after his death.",
+      "source": "newton-temple",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "The house was 60 cubits long, 20 wide and 30 high.",
+      "sources": [
+        {
+          "id": "kings-6",
+          "at": "6:2"
+        },
+        {
+          "id": "skinner-measures",
+          "at": ""
+        }
+      ],
+      "links": [
+        "cube",
+        "three"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The lengths stand as 6 to 2 to 3. As tones, 60 to 30 is an octave, and 30 to 20 a fifth. The text does not say that this was meant."
+    },
+    {
+      "text": "Its innermost room was a cube of twenty cubits.",
+      "sources": [
+        {
+          "id": "kings-6",
+          "at": "6:20"
+        }
+      ],
+      "links": [
+        "cube"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The tent of Moses is given a cube of ten cubits, half as large in each direction. The city in Revelation is a cube too."
+    },
+    {
+      "text": "Two bronze pillars stood at the entrance and had names: Jachin and Boaz.",
+      "sources": [
+        {
+          "id": "mdpi-temple",
+          "at": ""
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Freemasons later put two pillars at the door of the lodge."
+    },
+    {
+      "text": "A temple at Ain Dara in Syria shares more than thirty features with the description.",
+      "sources": [
+        {
+          "id": "bas-aindara",
+          "at": ""
+        }
+      ],
+      "links": [
+        "measured-temples"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "It has the same three rooms in a row and similar carvings. This shows that the text describes a kind of building that existed. It does not show the temple itself."
+    },
+    {
+      "text": "Its remains have been found.",
+      "sources": [],
+      "links": [
+        "western-esotericism"
+      ],
+      "against": [
+        {
+          "id": "mdpi-temple",
+          "at": "no remains found"
+        }
+      ],
+      "sort": "past",
+      "note": "The place is holy to more than one faith and has not been dug. The two archaeologists say that there are no direct data on the building. What we know comes from texts and from similar temples nearby."
+    },
+    {
+      "text": "The temple was built on the harmonies of music.",
+      "sources": [
+        {
+          "id": "villalpando-morrison",
+          "at": "on Villalpando, 1604"
+        }
+      ],
+      "links": [
+        "music-of-the-spheres",
+        "quadrivium"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Villalpando was a Jesuit and an architect. He read the measures in Ezekiel through Plato."
+    },
+    {
+      "text": "Newton worked out the plan and measured it in a sacred cubit, longer than the common one by a sixth.",
+      "sources": [
+        {
+          "id": "newton-temple",
+          "at": "chapter V"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm",
+        "measured-temples"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "He took the human body as the root of all old measures."
+    },
+    {
+      "text": "There was not one temple. After the first came a second, which Herod made far larger.",
+      "sources": [
+        {
+          "id": "seely-herod",
+          "at": ""
+        }
+      ],
+      "links": [
+        "world-tree"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The prophet Ezekiel describes one more, in a vision. It was never built. Many later drawings of the temple of Solomon follow him."
+    }
+  ]
+}

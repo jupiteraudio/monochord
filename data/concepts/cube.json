@@ -70,7 +70,8 @@
         "square",
         "platonic-solids"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The cube can be constructed inside a sphere.",
@@ -83,7 +84,8 @@
       "links": [
         "sphere"
       ],
-      "against": []
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "Cutting the cube's side in extreme and mean ratio gives the side of the dodecahedron in the same sphere.",
@@ -97,7 +99,8 @@
         "golden-ratio",
         "platonic-solids"
       ],
-      "against": []
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "The holiest room in the tent of Moses was a cube, ten cubits each way.",
@@ -112,20 +115,27 @@
         "macrocosm-and-microcosm"
       ],
       "against": [],
-      "note": "For sound a cube is the hardest room of all, because its lowest tones fall on one another. This tent, though, had walls of cloth and boards."
+      "note": "For sound a cube is the hardest room of all, because its lowest tones fall on one another. This tent, though, had walls of cloth and boards.",
+      "sort": "taught"
     },
     {
       "text": "The New Jerusalem is a perfect cube: its length, breadth and height are equal.",
       "sources": [
         {
+          "id": "revelation-21",
+          "at": "21:16"
+        },
+        {
           "id": "hall-secret",
-          "at": "pdf p. 626-627, on Revelation 21"
+          "at": "pdf p. 626-627, on Revelation 21",
+          "witness": "bible"
         }
       ],
       "links": [
         "macrocosm-and-microcosm"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The Kaaba in Mecca is built close to a cube, though its sides are not quite equal.",
@@ -139,7 +149,8 @@
         "seven"
       ],
       "against": [],
-      "note": "Hall gives about 38 by 30 feet, and 35 feet high."
+      "note": "Hall gives about 38 by 30 feet, and 35 feet high.",
+      "sort": "tested"
     },
     {
       "text": "Unfold a cube and it becomes a cross. So the cross came to stand for the earth.",
@@ -156,7 +167,8 @@
       "links": [
         "square"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Eight equal cubes make the next cube, twice as wide. So eight stands for one that has become a new whole.",
@@ -170,7 +182,8 @@
         "square"
       ],
       "against": [],
-      "note": "Twice the width is also an octave lower for the same room shape."
+      "note": "Twice the width is also an octave lower for the same room shape.",
+      "sort": "taught"
     }
   ]
 }

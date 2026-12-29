@@ -44,7 +44,8 @@
         "music-of-the-spheres"
       ],
       "against": [],
-      "note": "The order is that of the old sky, from the slowest planet to the fastest."
+      "note": "The order is that of the old sky, from the slowest planet to the fastest.",
+      "sort": "taught"
     },
     {
       "text": "The rows add up to 15, 34, 65, 111, 175, 260 and 369.",
@@ -58,7 +59,8 @@
         "numbers"
       ],
       "against": [],
-      "note": "Checked: a square of n rows holds 1 to n x n, and each row gives n x (n x n + 1) / 2."
+      "note": "Checked: a square of n rows holds 1 to n x n, and each row gives n x (n x n + 1) / 2.",
+      "sort": "worked"
     },
     {
       "text": "The square of three rows is the oldest. In China it is the Lo Shu, with five in the middle.",
@@ -76,7 +78,8 @@
         "nine",
         "five"
       ],
-      "against": []
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "Apart from turning and mirroring there is only one such square with three rows.",
@@ -89,7 +92,8 @@
       "links": [
         "nine"
       ],
-      "against": []
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "The halls of ancient Chinese temples followed its nine fields.",
@@ -103,7 +107,8 @@
         "nine",
         "resonant-room"
       ],
-      "against": []
+      "against": [],
+      "sort": "past"
     }
   ]
 }

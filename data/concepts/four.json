@@ -39,7 +39,8 @@
         "tetractys",
         "ten"
       ],
-      "against": []
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "Four elements and four seasons make the world and its year.",
@@ -57,7 +58,8 @@
         "platonic-solids",
         "square"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Four is the first solid body: three points on the ground and one above.",
@@ -79,7 +81,8 @@
         "tetractys",
         "platonic-solids"
       ],
-      "against": []
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "Four carries all the harmonies of music: the fourth, the fifth, the octave and the double octave.",
@@ -94,7 +97,8 @@
         "tetractys"
       ],
       "against": [],
-      "note": "As ratios: 4:3, 3:2, 2:1 and 4:1."
+      "note": "As ratios: 4:3, 3:2, 2:1 and 4:1.",
+      "sort": "worked"
     },
     {
       "text": "Four is the measure of justice and equality, the first square, and the only number that two and two give by adding and by multiplying.",
@@ -108,7 +112,8 @@
         "square"
       ],
       "against": [],
-      "note": "2 + 2 = 4 and 2 x 2 = 4."
+      "note": "2 + 2 = 4 and 2 x 2 = 4.",
+      "sort": "taught"
     },
     {
       "text": "The holiest name of God has four letters.",
@@ -121,7 +126,8 @@
       "links": [
         "gematria"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The teaching of the Buddha rests on four noble truths.",
@@ -134,7 +140,8 @@
       "links": [
         "eight"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Two forms produced four symbols: the whole and the broken line, each set over both.",
@@ -148,7 +155,8 @@
         "two",
         "eight"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The world lasts because its four elements are equal: heavy balances light, hot balances cold, and none is stronger.",
@@ -161,7 +169,8 @@
       "links": [
         "two"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.",
@@ -177,7 +186,8 @@
         "three"
       ],
       "against": [],
-      "note": "Jung signed the text with the name of Basilides, a Gnostic teacher of the 2nd century, but wrote it himself. Most other sources on this page see four as solid and just."
+      "note": "Jung signed the text with the name of Basilides, a Gnostic teacher of the 2nd century, but wrote it himself. Most other sources on this page see four as solid and just.",
+      "sort": "taught"
     },
     {
       "text": "One becomes two, two becomes three, and out of the third comes the one as the fourth.",
@@ -192,7 +202,8 @@
         "three"
       ],
       "against": [],
-      "note": "Said to come from Maria, an early alchemist. Her own books are lost, and later writers quote the saying in more than one form."
+      "note": "Said to come from Maria, an early alchemist. Her own books are lost, and later writers quote the saying in more than one form.",
+      "sort": "taught"
     },
     {
       "text": "Put away the two, and through the four lead the three back to the one.",
@@ -208,7 +219,8 @@
         "three"
       ],
       "against": [],
-      "note": "The words run round a circle that holds a square, and in the square a triangle with the human being in it. The same steps are told for the soul and for the stone."
+      "note": "The words run round a circle that holds a square, and in the square a triangle with the human being in it. The same steps are told for the soul and for the stone.",
+      "sort": "taught"
     }
   ]
 }

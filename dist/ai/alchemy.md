@@ -2,6 +2,16 @@
 
 The art of changing matter, and with it the one who works on it.
 
+## In plain words
+
+Alchemists worked with fire, metals and patience. They wanted to finish what nature leaves unfinished: lead to gold, illness to health, and often the worker as well.
+
+They invented tools and methods that chemistry still uses, and they wrote in pictures, partly to hide and partly because they had no other words. Black, white, yellow, red: the colours happen in the flask, and readers also saw them in a life.
+
+Try it: Heat a little sugar in a pan. Watch it melt, turn gold and then black. You cannot go back. Take care, melted sugar burns.
+
+A question: Can you work on a thing for years without being changed by it?
+
 Also called: philosopher's stone, transmutation, sulphur, mercury, salt, chymistry, tria prima. Numbers: 3, 4, 7.
 
 ## The word
@@ -10,22 +20,22 @@ No etymology read yet.
 
 ## What the sources say
 
-- All things consist of three principles: sulphur burns, mercury flows, salt remains. [Single witness] For: Cabinet, University of Oxford, Alchemy, the Four Elements, and the Tria Prima, on Paracelsus.
-- The same three make up the human being. Salt is the body. [Single witness] For: Cabinet, University of Oxford, Alchemy, the Four Elements, and the Tria Prima.
-- The Work has four colours: black, white, yellow, red. [Single witness] For: Wikipedia, Alchemy.
-- Alchemy and chemistry were one field until the 18th century. [Several witnesses] For: Wikipedia, Alchemy; Indiana University, The Chymistry of Isaac Newton: Chymical Products, uses the word chymistry for both.
-- The Work told as a wedding: king and queen die, are dissolved, become an egg, a bird and ash, and wake again. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, days 4 to 6.
-- The bird that hatches is black, then white, then of many colours. The stages of the Work are its feathers. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 6, p. 72.
-- Making gold is part of the art, but not the best or most needed part. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 6, p. 77.
-- The art makes nothing out of nothing. It helps along what already grows, and does quickly what nature does slowly. Note: He quotes a text by A. Dee: art should not ask for what nature refuses. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 484 and 486.
-- The elements must first die and turn black. Without that the Work cannot be done. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 491.
-- The metals did not always have the same planets. An older list gives tin to Venus, iron to Mercury and copper to Jupiter. The later one gives copper to Venus, iron to Mars and tin to Jupiter. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 242-243.
-- The metals form a rising scale of purity that ends in gold. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 242-243.
-- An alchemist dreams of an altar shaped like a bowl of boiling water. A priest tells him that he was cut apart by the rule of harmony, burned, and became spirit. Note: Zosimos of Panopolis, about 300. On waking he takes the dream to be about the mixing of the waters in his craft. C. G. Jung read it in 1937 as a picture of inner change; other scholars read it through Egyptian temple rites. [Single witness] For: Wikipedia, Zosimos of Panopolis, on the Visions.
-- Nature delights in nature, nature conquers nature, nature rules nature. Note: In the story a pupil finds this one sentence in a temple column that split open, and takes it as his master's whole teaching. The text is from the 1st century and only borrows the name of Democritus. [Single witness] For: Wikipedia, Pseudo-Democritus, on the saying of Ostanes.
-- The Work can be sung. Fifty pictures each carry a verse and a fugue for three voices. Note: Michael Maier's Atalanta fugiens. The title and story come from Ovid's runner Atalanta. Modern recordings of the fugues are free to hear at the source. [Single witness] For: Tara Nummedal and Donna Bilak (eds), Furnace and Fugue: a digital edition of Michael Maier's Atalanta fugiens, overview.
-- The human mind holds the signature of all things, like a well made instrument. It only needs the master who can play it. Note: By signature Boehme means the outer form that shows what a thing is within. [Single witness] For: Jacob Boehme, The Signature of All Things, chapter I.
-- In the middle of the alchemist's workroom, between the place of prayer and the furnace, stands a table with musical instruments. Note: The worn words on the tablecloth begin with "Musica sancta", sacred music, and speak of driving out sadness and bad spirits. A Princeton course page reads the instruments as the harmony of numbers behind nature. [Several witnesses] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), circular plate of the oratory and laboratory; Princeton University, course HIS 291, Alchemy: Khunrath's laboratory, on the engraving.
+- All things consist of three principles: sulphur burns, mercury flows, salt remains. [Single witness. Taught or told] For: Cabinet, University of Oxford, Alchemy, the Four Elements, and the Tria Prima, on Paracelsus.
+- The same three make up the human being. Salt is the body. [Single witness. Taught or told] For: Cabinet, University of Oxford, Alchemy, the Four Elements, and the Tria Prima.
+- The Work has four colours: black, white, yellow, red. [Single witness. Taught or told] For: Wikipedia, Alchemy.
+- Alchemy and chemistry were one field until the 18th century. [Several witnesses. About the past] For: Wikipedia, Alchemy; Indiana University, The Chymistry of Isaac Newton: Chymical Products, uses the word chymistry for both.
+- The Work told as a wedding: king and queen die, are dissolved, become an egg, a bird and ash, and wake again. [Single witness. Taught or told] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, days 4 to 6.
+- The bird that hatches is black, then white, then of many colours. The stages of the Work are its feathers. [Single witness. Taught or told] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 6, p. 72.
+- Making gold is part of the art, but not the best or most needed part. [Single witness. Taught or told] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 6, p. 77.
+- The art makes nothing out of nothing. It helps along what already grows, and does quickly what nature does slowly. Note: He quotes a text by A. Dee: art should not ask for what nature refuses. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 484 and 486.
+- The elements must first die and turn black. Without that the Work cannot be done. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 491.
+- The metals did not always have the same planets. An older list gives tin to Venus, iron to Mercury and copper to Jupiter. The later one gives copper to Venus, iron to Mars and tin to Jupiter. [Single witness. About the past] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 242-243.
+- The metals form a rising scale of purity that ends in gold. [Single witness. Taught or told] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 242-243.
+- An alchemist dreams of an altar shaped like a bowl of boiling water. A priest tells him that he was cut apart by the rule of harmony, burned, and became spirit. Note: Zosimos of Panopolis, about 300. On waking he takes the dream to be about the mixing of the waters in his craft. C. G. Jung read it in 1937 as a picture of inner change; other scholars read it through Egyptian temple rites. [Single witness. Taught or told] For: Wikipedia, Zosimos of Panopolis, on the Visions.
+- Nature delights in nature, nature conquers nature, nature rules nature. Note: In the story a pupil finds this one sentence in a temple column that split open, and takes it as his master's whole teaching. The text is from the 1st century and only borrows the name of Democritus. [Single witness. Taught or told] For: Wikipedia, Pseudo-Democritus, on the saying of Ostanes.
+- The Work can be sung. Fifty pictures each carry a verse and a fugue for three voices. Note: Michael Maier's Atalanta fugiens. The title and story come from Ovid's runner Atalanta. Modern recordings of the fugues are free to hear at the source. [Single witness. About the past] For: Tara Nummedal and Donna Bilak (eds), Furnace and Fugue: a digital edition of Michael Maier's Atalanta fugiens, overview.
+- The human mind holds the signature of all things, like a well made instrument. It only needs the master who can play it. Note: By signature Boehme means the outer form that shows what a thing is within. [Single witness. Taught or told] For: Jacob Boehme, The Signature of All Things, chapter I.
+- In the middle of the alchemist's workroom, between the place of prayer and the furnace, stands a table with musical instruments. Note: The worn words on the tablecloth begin with "Musica sancta", sacred music, and speak of driving out sadness and bad spirits. A Princeton course page reads the instruments as the harmony of numbers behind nature. [Several witnesses. About the past] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), circular plate of the oratory and laboratory; Princeton University, course HIS 291, Alchemy: Khunrath's laboratory, on the engraving.
 
 ## History
 
@@ -48,12 +58,16 @@ Teachings > Western esotericism > Alchemy.
 - [Equilateral triangle](triangle.md): All things consist of three principles: sulphur burns, mercury flows, salt remains.
 - [As above, so below](macrocosm-and-microcosm.md): The same three make up the human being. Salt is the body.
 - [Crystals](crystals.md): The same three make up the human being. Salt is the body.
+- [The number four](four.md): The Work has four colours: black, white, yellow, red.
+- [The number two](two.md): The Work told as a wedding: king and queen die, are dissolved, become an egg, a bird and ash, and wake again.
+- [Western esotericism](western-esotericism.md): Making gold is part of the art, but not the best or most needed part.
 - [The number seven](seven.md): The metals did not always have the same planets. An older list gives tin to Venus, iron to Mercury and copper to Jupiter. The later one gives copper to Venus, iron to Mars and tin to Jupiter.
-- [The number four](four.md): An alchemist dreams of an altar shaped like a bowl of boiling water. A priest tells him that he was cut apart by the rule of harmony, burned, and became spirit.
-- [The number two](two.md): Nature delights in nature, nature conquers nature, nature rules nature.
 - [Music of the spheres](music-of-the-spheres.md): The Work can be sung. Fifty pictures each carry a verse and a fugue for three voices.
 - [The number three](three.md): The Work can be sung. Fifty pictures each carry a verse and a fugue for three voices.
 - [Resonance](resonance.md): The human mind holds the signature of all things, like a well made instrument. It only needs the master who can play it.
 - [Gematria](gematria.md): A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55.
 - [The number one](one.md): In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements.
 - [Platonic solids](platonic-solids.md): In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe.
+- [Symmetry](symmetry.md): Energy is never lost because the laws of today are the laws of tomorrow.
+- [Nikola Tesla](tesla.md): Matter never dies, because all things must move and vibrate, and that is to live.
+- [The Theosophical Society](theosophy.md): All religions come from one ancient wisdom.

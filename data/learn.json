@@ -1,0 +1,383 @@
+{
+  "note": "In plain words. Written for this almanac as a way in. The sources stand under the claims.",
+  "ideas": {
+    "one": {
+      "what": "One looks like the easiest number. For many old schools it was not a number at all. A number was a collection of things, and one was what you collect.",
+      "why": "This made one a good picture for a beginning: the point before the line, the seed before the plant, a god before the world. In sound it is the whole string, before anyone has touched it.",
+      "try": "Draw a point, then a second point, then the line between them. You have just told the oldest story about number.",
+      "ask": "If one is a number like the others, what was there before you started counting?"
+    },
+    "two": {
+      "what": "With two, comparison begins. More and less, left and right, day and night all need a second thing to stand against the first.",
+      "why": "That is why two has a double name. It is marriage, and it is quarrel. Chinese, Greek and Christian texts all come back to the same thought: opposites need each other, and what we call harmony is their agreement.",
+      "try": "Hold a string at its middle and pluck one half. You hear the same note, only higher. Two to one is the octave.",
+      "ask": "Do opposites really exist in nature, or do we make them by naming only the two ends?"
+    },
+    "three": {
+      "what": "Three is the smallest number that has a middle. A story needs a beginning, a middle and an end, and a table stands steady on three legs.",
+      "why": "People use three to say that something is complete: three wishes, three times yes, three persons, three fates. In geometry three points make the first closed shape.",
+      "try": "Try to draw a closed figure with two straight lines. Then with three.",
+      "ask": "Why do jokes, prayers and fairy tales so often do things three times?"
+    },
+    "four": {
+      "what": "Four belongs to the ground: four directions, four seasons, four walls. With a fourth point above a triangle you also leave the page, and the first solid appears.",
+      "why": "Greek thinkers built the world from four elements. The scheme worked for two thousand years, because it sorted everything a person can feel: hot, cold, wet and dry.",
+      "try": "Take ten coins and lay rows of one, two, three and four. You get a triangle, and the reason why four was said to hold ten.",
+      "ask": "Are there four directions, or do we count four because we have a front, a back and two sides?"
+    },
+    "five": {
+      "what": "Look at your hand. Five is the number we carry with us, and probably the reason why so many peoples count in fives and tens.",
+      "why": "It joins the first even number to the first odd one after it, so writers called it marriage. A star with five points can be drawn in one line, and a person with arms and legs apart fits inside it.",
+      "try": "Cut an apple across the middle. The core makes a star of five.",
+      "ask": "Five petals are common in flowers and five corners are missing in ordinary crystals. What can a living thing do that a crystal cannot?"
+    },
+    "six": {
+      "what": "Add up the numbers that divide six: one, two and three. You get six again. Such numbers are called perfect, and they are rare.",
+      "why": "Readers of the Bible saw in this a reason for the six days of making. Nature has a six of its own: lay equal coins flat, and exactly six fit around one. Honeycomb and snow come from that same fact.",
+      "try": "Put one coin on the table and push others against it. Count how many fit around it.",
+      "ask": "Two sixes, one from sums and one from coins. Are they the same six?"
+    },
+    "seven": {
+      "what": "Seven lights move against the fixed stars: the Sun, the Moon and five planets you can see without a telescope. They gave their names to the days of the week.",
+      "why": "After that seven could be anything complete: notes, heavens, metals, ages, gates. It also stands alone. Among the numbers up to ten, it is the only one from two on that neither divides nor is divided by another.",
+      "try": "Name the days in French or Italian, and look for the Moon, Mars, Mercury, Jupiter and Venus in them.",
+      "ask": "Did people find seven everywhere, or did they stop counting when they reached it?"
+    },
+    "eight": {
+      "what": "Two times two times two is eight. It is the first cube after one, and you can halve it again and again without a remainder. So it stood for justice.",
+      "why": "It is also what comes after seven. Past the seventh planet lies the sky of the fixed stars. After the seventh day a new week begins. On a piano, the eighth white key is the first note again.",
+      "try": "Sing do re mi fa sol la ti do, and count. The eighth step brings you home.",
+      "ask": "Is the octave the same note or a new one? Your ear says both. What does that tell you?"
+    },
+    "nine": {
+      "what": "Nine is as far as a single digit goes. After it comes the one again, with a nought beside it.",
+      "why": "So nine is an edge. Some call it almost perfect, others call it a lack. In our way of counting it also has a strange habit: multiply it by anything, add the digits, and nine returns.",
+      "try": "Take 9 x 47. Add the digits of the answer until one digit is left.",
+      "ask": "The trick works because we count in tens. In twelves it belongs to eleven. Does a number have a character of its own, then?"
+    },
+    "ten": {
+      "what": "Ten is what you have when you run out of fingers. Most peoples stop there and start again, and that is all our number system does.",
+      "why": "The Pythagoreans had another reason. One, two, three and four add up to ten, and those four hold the main intervals of music. For them ten was the world in short.",
+      "try": "Count to ten on your fingers, then to twenty. Notice where you begin again.",
+      "ask": "If we had six fingers on each hand, which number would the philosophers have called perfect?"
+    },
+    "eleven": {
+      "what": "Eleven lives between two famous neighbours, ten and twelve. Old writers judged it by them: one too many for the law, one too few for grace.",
+      "why": "Modern numerology turned this around. It calls eleven a master number and does not add its digits. The same number went from fault to gift within a few centuries.",
+      "try": "Multiply 11 by 11, then 111 by 111. The answers read the same both ways.",
+      "ask": "A meaning can turn into its opposite. Who decides when it does?"
+    },
+    "twelve": {
+      "what": "Twelve can be shared by two, three, four and six. That makes it the best small number for dividing things: hours, eggs, inches, months.",
+      "why": "The Moon helped too, since about twelve full moons fit into a year. From there twelve became the number of a full circle: signs, tribes, apostles, notes on a piano.",
+      "try": "Share twelve nuts among two, three, four and six people. Then try it with ten.",
+      "ask": "Is twelve holy because it is useful, or useful because it is holy?"
+    },
+    "beyond-twelve": {
+      "what": "Large numbers in old texts are seldom random. Many come from the sky: 365 days, 360 degrees, 72 years for one degree of slow drift.",
+      "why": "Others come from letters or from craft: 22 Hebrew letters, 108 beads on a string. Once a number is known, it gets reused. A writer who wants to say \"all\" picks 72 or 365, and the reader understands.",
+      "try": "Take any big number from an old story and divide it by 12, 7 and 360. See what you find, and how easily.",
+      "ask": "How many different readings can one number carry before it carries none?"
+    },
+    "forty-two": {
+      "what": "Forty-two has no obvious place in nature, yet it turns up among judges of the dead, stages of a journey, the letters of a hidden name and the angle of the rainbow.",
+      "why": "It is six times seven, so it can borrow from both. And since a famous comic novel made it the answer to everything, people look for it. That makes it a good number for learning about ourselves.",
+      "try": "Pick 41 or 43 and look for it for a week. You will find it too.",
+      "ask": "When a number keeps turning up, is it following you, or are you following it?"
+    },
+    "numbers": {
+      "what": "A number does two jobs. It counts, and it means something. When you say \"seven days\" you count. When you say \"seventh heaven\" you do not.",
+      "why": "This page puts the second job side by side: what several schools heard in each number from one to twelve. They agree less than you might expect, and the places where they agree are worth a closer look.",
+      "try": "Choose your favourite number and read its row. Which reading would you have guessed?",
+      "ask": "If two schools agree about a number, did they notice the same thing, or read the same book?"
+    },
+    "counting-systems": {
+      "what": "We count in tens, but nothing forces us to. Babylonians used sixties, the Maya twenties, computers use twos.",
+      "why": "The choice leaves traces. Our hours and degrees are Babylonian. And every rule about the digits of a number belongs to the system it is written in, not to the number.",
+      "try": "Write twelve in tens (12), in twelves (10) and in twos (1100). It is the same pile of nuts.",
+      "ask": "Which of the meanings we give to numbers would survive if we counted differently?"
+    },
+    "planetary-squares": {
+      "what": "Fill a square with numbers so that every row, column and diagonal gives the same sum. That is a magic square. The smallest one uses one to nine, and there is only one way to do it.",
+      "why": "China knew it as the Lo Shu. In Europe, squares of growing size were given to the seven planets and engraved on metal as talismans.",
+      "try": "Put 5 in the middle of nine boxes and try the rest yourself. Every line must give 15.",
+      "ask": "The order in the square is real and anyone can check it. Where does the planet come in?"
+    },
+    "tetractys": {
+      "what": "Ten dots in four rows: one, two, three, four. The Pythagoreans swore by this small drawing.",
+      "why": "It holds a whole course of study. The rows are point, line, surface and solid. Their ratios, 1:2, 2:3 and 3:4, are the octave, the fifth and the fourth. One picture joins number, space and sound.",
+      "try": "Lay it out in coins. Then look for smaller triangles inside it.",
+      "ask": "Can one image teach more than a page of text? What does it leave out?"
+    },
+    "gematria": {
+      "what": "In Hebrew and Greek the letters were also the figures. So every word was already a number, whether you wanted it or not.",
+      "why": "Readers noticed when two words had the same sum, and asked if they belonged together. It could be prayer, play, code or proof. The sums can be checked by anyone. The meaning is up to the reader.",
+      "try": "Decode your own name, then a name you dislike. Compare the sums.",
+      "ask": "With thousands of words and only a few hundred common sums, how many matches would chance alone give you?"
+    },
+    "vortex-mathematics": {
+      "what": "Start with one and keep doubling: 1, 2, 4, 8, 16, 32. Add the digits each time. You get 1, 2, 4, 8, 7, 5, and then it starts again. Three, six and nine never appear.",
+      "why": "Marko Rodin saw in this circle a map of energy. Mathematicians see what is left over when you divide by nine. Both look at the same six numbers.",
+      "try": "Do it on paper up to 1024. Then do it while counting in twelves, and watch the pattern change.",
+      "ask": "The pattern is real. What would have to be measured to show that it moves energy?"
+    },
+    "circle": {
+      "what": "Fix one end of a thread and walk around it. Every point of your path is equally far from the middle. That is all a circle is.",
+      "why": "From this simple rule follow its fame: no beginning, no end, no corner to prefer. It became the picture of the sky, of eternity, of equality at a table. It also holds more ground than any other shape with the same fence.",
+      "try": "Tie a string into a loop and lay out a square, a triangle and a circle. Which one holds the most rice?",
+      "ask": "No perfect circle exists in the world. How do we know so much about it?"
+    },
+    "sphere": {
+      "what": "Turn a circle around and you get a sphere. Drops, bubbles, planets and stars all come close to it, because a force that pulls equally from all sides leaves no other shape.",
+      "why": "Plato made the world a sphere because it is the most complete shape. He was close, for another reason than the one he gave.",
+      "try": "Blow a soap bubble through a square wire. It still comes out round.",
+      "ask": "When a beautiful idea and a law of nature meet, which one came first?"
+    },
+    "triangle": {
+      "what": "Join three rods at the ends and the frame is stiff. Join four and it folds. Bridges, roofs and cranes are full of triangles for this reason.",
+      "why": "Euclid begins his whole work with one. Plato builds fire, air and water from them. In teachings with three powers, the triangle is the natural drawing.",
+      "try": "Build a triangle and a square from straws and pins, and push at a corner.",
+      "ask": "Is the triangle strong because it means unity, or does it mean unity because it is strong?"
+    },
+    "square": {
+      "what": "A square is what people make. Fields, rooms, bricks and pages have right angles, while nature seldom does.",
+      "why": "So the square came to stand for the earth, order and what we build, and the circle for the sky. Fitting one to the other was an old dream. It cannot be done exactly with ruler and compass.",
+      "try": "Fold any torn piece of paper twice, edge on edge. You have made a right angle without a tool.",
+      "ask": "If the circle is heaven and the square is earth, what are we trying to do when we draw one inside the other?"
+    },
+    "cube": {
+      "what": "A cube sits. Push a ball and it rolls, push a cube and it stays. Plato gave it to earth for that reason.",
+      "why": "Holy rooms were built as cubes, and a holy city was imagined as one: equal in every direction, perfect and still. For sound it is a bad shape, since its three lowest tones fall on top of each other.",
+      "try": "Unfold a paper box. One of the shapes you can get is a cross.",
+      "ask": "A room that looks perfect can sound poor. Which sense should an architect trust?"
+    },
+    "pentagram": {
+      "what": "Draw a five-pointed star without lifting your pen. Inside it sits a small pentagon, and in that you can draw another star, and so on without end.",
+      "why": "Each line cuts the others in the golden ratio, every time. The Pythagoreans called it Health and used it to know each other. Much later it got other meanings, some of them dark.",
+      "try": "Draw one and measure a long piece and the next shorter one. Divide. You should get about 1.6.",
+      "ask": "The same star can mean health, a secret and danger. Which part of that is in the drawing?"
+    },
+    "golden-ratio": {
+      "what": "Cut a line so that the whole is to the long part as the long part is to the short one. There is only one such place, a little past the middle: 1.618 to 1.",
+      "why": "Euclid knew it and gave it no special praise. The name \"golden\" is from the 19th century, and most stories about temples and faces are younger still. In five-sided figures and in the way many plants grow, it is truly there.",
+      "try": "Measure your bank card: long side divided by short side. It is close to 1.6. Then measure ten other things and note them all.",
+      "ask": "Why do we remember the measurements that fit, and forget the rest?"
+    },
+    "platonic-solids": {
+      "what": "Make a solid from equal flat shapes, all with equal sides, so that every corner looks the same. You can do it in exactly five ways: with 4, 6, 8, 12 or 20 faces.",
+      "why": "That there are only five surprised the Greeks, and it still surprises. Plato gave four of them to the elements and the fifth to the universe. Kepler tried to fit them between the planets.",
+      "try": "Look at a set of dice for games. The ones with 4, 6, 8, 12 and 20 sides are Plato's solids.",
+      "ask": "A short list feels like a message. How do you tell a law from a message?"
+    },
+    "vesica-piscis": {
+      "what": "Draw two circles of the same size, each passing through the centre of the other. The almond where they overlap has this name, which means the bladder of a fish.",
+      "why": "It is the first thing that happens in Euclid: from the two circles comes the triangle. In Christian art an almond of light often stands around Christ or Mary.",
+      "try": "Draw it with a glass and a pencil. Join the two crossing points and the two centres, and find the triangles.",
+      "ask": "Is an old shape with a new name an old symbol?"
+    },
+    "flower-of-life": {
+      "what": "Draw a circle. Put the point of the compass on its edge and draw another of the same size. Go on, and petals appear by themselves.",
+      "why": "Because it draws itself, it was found again and again as an ornament. The name and most of the teaching around it are modern. That takes nothing from the pattern, only from its age.",
+      "try": "Take a compass, keep one width, and make nineteen circles. It takes five minutes.",
+      "ask": "If a pattern appears wherever people have a compass, do we need a lost civilisation to explain it?"
+    },
+    "close-packing": {
+      "what": "How do you stack oranges so that the least space is lost? Every greengrocer knows. Proving that nothing does better took four hundred years.",
+      "why": "It is a good lesson in knowing. Kepler guessed it, everyone believed it, and yet it was not certain. The answer also explains why so many metals and salts are built the way they are.",
+      "try": "Fill a jar with marbles, then with water. The water shows you the empty space.",
+      "ask": "What do you believe because everybody can see it, although nobody has shown it?"
+    },
+    "leaf-spirals": {
+      "what": "Look at a sunflower or a pine cone from above. The seeds form spirals, some turning left, some right. Count them, and you often get neighbours such as 21 and 34.",
+      "why": "No plan is needed for this. Each new bud grows where there is the most room. That one rule leads to the golden angle, and drops of liquid in a laboratory do the same.",
+      "try": "Mark the spirals on a pine cone with two colours and count them both.",
+      "ask": "A simple rule makes a pattern that looks designed. Where else could that be true?"
+    },
+    "measured-temples": {
+      "what": "People who build something holy choose its numbers with care. Sometimes they tell us so. Often we only have the ruins and a tape measure.",
+      "why": "Then the danger begins. A big building has hundreds of lengths, and with enough of them you can find any ratio you like. The best cases are those where the builders' own unit gives round numbers.",
+      "try": "Measure your room in feet, in metres and in your own steps. Which one gives the nicest numbers?",
+      "ask": "How would you show that a number was meant, and not only found?"
+    },
+    "quadrivium": {
+      "what": "Four subjects once made up the higher part of learning: arithmetic, geometry, music and astronomy. They look like four fields. For the old schools they were one.",
+      "why": "Arithmetic is number itself. Geometry is number in space. Music is number in time. Astronomy is number in space and time together. This almanac is built on that idea.",
+      "try": "Take the ratio 2 to 3. Write it, draw it as a rectangle, sing it as a fifth, and tap it as a rhythm.",
+      "ask": "What do we lose when we study music in one building and mathematics in another?"
+    },
+    "macrocosm-and-microcosm": {
+      "what": "The idea is short: a human being is a small world, and the world is a large human being. What happens in one shows in the other.",
+      "why": "It gave people a place in the universe and a way to think about medicine, building and fate. As a method it is an analogy: useful for asking questions, risky as an answer. Bones are not mountains, and yet both carry weight.",
+      "try": "Look at a river delta from the air, then at a leaf, then at a picture of the lungs.",
+      "ask": "When two things look alike, what would show you that they also work alike?"
+    },
+    "gospel-of-thomas": {
+      "what": "In 1945 farmers near Nag Hammadi in Egypt found a jar with old books. One of them holds 114 sayings of Jesus, with no story around them, no birth, no cross.",
+      "why": "Some sayings sound like those in the Bible, others do not. The Kingdom, it says, is inside you and outside you. Scholars still disagree about its age. For readers of our time it became a key to another Christianity.",
+      "try": "Read one saying in the morning, and look at the evening whether it changed what you noticed.",
+      "ask": "How would a teaching change if you had only the words and not the life?"
+    },
+    "music-of-the-spheres": {
+      "what": "If a string sounds because it moves, and the planets move, should they not sound too? The Pythagoreans thought so, and argued about why we do not hear it.",
+      "why": "The idea lived for two thousand years, because it joined what people loved most: number, sky and song. Kepler still wrote out the notes of the planets. Today we measure real waves in the Sun and in space, which is another story with the same title.",
+      "try": "Open the Monitor, enter 194.18 and listen. It is the turning of the Earth, doubled until you can hear it.",
+      "ask": "Can an idea be wrong about the facts and still lead people to the right questions?"
+    },
+    "cosmic-octave": {
+      "what": "Double a frequency and you get the same note, one octave higher. So take something slow, the turning of the Earth, and double it until it can be heard.",
+      "why": "Hans Cousto did this with the day, the year and the planets, and made tuning forks. The arithmetic is simple and right. That the tone of the day does something to your body is another claim, and it needs another kind of proof.",
+      "try": "Clap once a second. Double it: two a second. Eight doublings give 256 a second, close to the C in the middle of a piano.",
+      "ask": "Does a thing keep its nature when you double it 24 times?"
+    },
+    "orbits-in-step": {
+      "what": "Three of Jupiter's moons go round in the time one, two and four. While the slowest goes round once, the others go twice and four times. In music those are octaves.",
+      "why": "This is not chance and not design. Each passing gives a small pull, and over long ages the pulls settle into a rhythm. It works like pushing a swing at the right moment.",
+      "try": "Tap two against three with your hands. When they meet again, you have an orbit in step.",
+      "ask": "Is a ratio in the sky music if nobody hears it?"
+    },
+    "sounding-cosmos": {
+      "what": "Space is almost empty, but not quite. Gas can carry pressure waves, the Sun shakes in millions of tones, and even space itself can tremble when black holes meet.",
+      "why": "These sounds are far too deep for us, or not made of air at all. Scientists speed them up so that we can listen. What you hear is a translation, and a faithful one.",
+      "try": "Look for the recording of the first gravitational wave, made by LIGO. It lasts less than a second.",
+      "ask": "The old writers said that we cannot hear the sky. What would they say to an instrument that can?"
+    },
+    "world-tree": {
+      "what": "Many peoples told of one tree that holds the world: roots below, branches above, and people in between.",
+      "why": "A tree is a good teacher of this. It joins ground and sky, it dies and comes back, and it grows by dividing. In India it hangs from heaven with its roots up. In Kabbalah it became a map of how the many come from the one.",
+      "try": "Draw your family as a tree. Then turn the page upside down.",
+      "ask": "Why did we choose a tree, and not a river or a mountain, to explain how things hang together?"
+    },
+    "resonance": {
+      "what": "Push a child on a swing. If you push at the right moment, small pushes make a big swing. Push at any other moment and nothing much happens. That is resonance.",
+      "why": "Everything that can swing has such a moment: a glass, a bridge, a radio, an atom. For old writers it was also a picture for sympathy, the way one being answers another. This almanac takes its name and its aim from here.",
+      "try": "Hold down the right pedal of a piano and sing into it. The strings that share your notes will sing back.",
+      "ask": "People say \"that resonates with me\". Which part of that is physics, and which part is a very good image?"
+    },
+    "transduction": {
+      "what": "A microphone turns moving air into electricity. A loudspeaker turns it back. The rhythm stays, and the thing that carries it changes. That is transduction.",
+      "why": "Your ear does it, a leaf does it with light, quartz does it with pressure. For some healers thought does it too, which nobody has shown. The word helps to ask one clear question: what passes over, and by what means?",
+      "try": "Hold a balloon in front of a loudspeaker. Now you hear with your fingers.",
+      "ask": "When a poem moves you, what has passed from the page to your body?"
+    },
+    "cymatics": {
+      "what": "Spread sand on a metal plate and make it sound. The grains jump away from the places that shake, and gather where the plate is still. You see the shape of a tone.",
+      "why": "Ernst Chladni travelled through Europe with this around 1800. People still feel that a hidden order shows itself. What shows itself is the plate and the tone together: change the plate, and the same tone draws something else.",
+      "try": "Put a pan with a thin film of water on a loudspeaker and play a low note. Or use the Monitor on this site.",
+      "ask": "If the same tone gives different figures, what is the figure a picture of?"
+    },
+    "resonant-room": {
+      "what": "Sing in a bathroom and you sound better. The walls send your voice back, and some notes grow stronger than others. Every room has notes of its own.",
+      "why": "Builders have used this for a very long time, sometimes on purpose. Some old stone chambers favour a deep voice. Whether they were built for that is still open. New studies look at what light, wood, curves and quiet do to the body.",
+      "try": "Hum from low to high in a small room, slowly. At some notes the room joins in.",
+      "ask": "What would you build if you began with how it should feel, and not with how it should look?"
+    },
+    "solfeggio-tones": {
+      "what": "Six tones, later nine, are said to be an ancient scale with healing power. The best known is 528 Hz.",
+      "why": "The story is young. The numbers were found in the 1970s by adding up digits of verses in the Bible, and Hertz itself is a modern unit. Many people find the tones pleasant, and pleasant sound can calm. That is not the same as a special number that heals.",
+      "try": "Listen to 528 and then to 520 Hz without knowing which is which. Ask a friend to test you.",
+      "ask": "How could we find out if it is the number that helps, or the quiet, the time and the attention?"
+    },
+    "law-of-octaves": {
+      "what": "In 1865 John Newlands put the known elements in order of weight and saw that every eighth one was alike, as in a scale. One listener asked if he had also tried the alphabet.",
+      "why": "He was partly right. The order repeats, but not always after eight. Four years later Mendeleev found a better table and left gaps for elements nobody knew yet.",
+      "try": "Find lithium, sodium and potassium in a periodic table. They stand under each other, and all three react strongly with water.",
+      "ask": "How do you know if a pattern is a discovery or a joke, on the first day?"
+    },
+    "levitation": {
+      "what": "To hold something in the air you need a push that is as strong as its weight. Sound, light, magnets and moving air can all give one, for small or special things.",
+      "why": "Beside these stand the stories: walls that rose to a lyre, monks with drums, saints in prayer. We put them on one page on purpose, so that you can see what each of them rests on.",
+      "try": "Hold a hair dryer upwards and put a table tennis ball in the stream. It stays, even if you tilt the stream a little.",
+      "ask": "Why is it that almost every people tells of flying without wings?"
+    },
+    "flying-saucers": {
+      "what": "Could a craft fly without wings or a jet, by vibration or electric fields? Inventors have tried it for more than a century.",
+      "why": "Some effects are real and small: high voltage pushes air, and so a light frame can rise. Others vanished when the measurement got better. That is worth knowing in itself, since this is what careful testing looks like.",
+      "try": "Look up a video of an \"ionic lifter\". It really flies, quietly, on air that it pushes down.",
+      "ask": "What would you need to see to change your mind, in one direction or the other?"
+    },
+    "homeopathy": {
+      "what": "Samuel Hahnemann treated illness with tiny amounts of what causes similar signs in a healthy person. He diluted and shook the remedy many times, and believed it grew stronger.",
+      "why": "He worked when doctors bled their patients, and doing less was often kinder. After many steps nothing of the substance is left, and large reviews find no effect beyond placebo. Claims that water remembers have not held up. For anything serious, see a doctor.",
+      "try": "Put one drop of ink in a glass of water, then one drop of that in a new glass. Count the steps until the colour is gone.",
+      "ask": "If time, care and trust help people, how can medicine give more of them?"
+    },
+    "tesla": {
+      "what": "Nikola Tesla helped to give us the alternating current that runs through every wall. He thought in rhythms: a machine, a wire, the Earth itself, each with its own beat.",
+      "why": "Around him grew a second Tesla, with sayings he never said and machines nobody has seen. His real papers are stranger and better. He tests, he doubts, and now and then he dreams aloud.",
+      "try": "Read the claims below and mark which are measurements, which are hopes and which are legend.",
+      "ask": "Why do we make prophets out of engineers?"
+    },
+    "quantum": {
+      "what": "Inside an atom, only certain energies are allowed, as if a piano had no notes between its keys. Nobody put the whole numbers in. They come from waves that must fit.",
+      "why": "A string held at both ends does the same: it can swing in one part, two or three, but not in two and a half. This is a true likeness, since the mathematics is related. It does not make the mind steer the atom.",
+      "try": "Shake a rope that is tied to a door. At the right speeds you get one, two, then three bulges, and nothing steady in between.",
+      "ask": "Which other things in life only come in whole steps?"
+    },
+    "alchemy": {
+      "what": "Alchemists worked with fire, metals and patience. They wanted to finish what nature leaves unfinished: lead to gold, illness to health, and often the worker as well.",
+      "why": "They invented tools and methods that chemistry still uses, and they wrote in pictures, partly to hide and partly because they had no other words. Black, white, yellow, red: the colours happen in the flask, and readers also saw them in a life.",
+      "try": "Heat a little sugar in a pan. Watch it melt, turn gold and then black. You cannot go back. Take care, melted sugar burns.",
+      "ask": "Can you work on a thing for years without being changed by it?"
+    },
+    "crystals": {
+      "what": "A crystal is a pattern that repeats: the same small group of atoms, again and again, in every direction. The flat faces you see are the outside of that order.",
+      "why": "Because they grow, have clear forms and catch light, people gave them powers. One real power is hidden in millions of clocks: quartz bends when a voltage is put across it, and gives a voltage when it is pressed. That a stone heals has not been shown.",
+      "try": "Dissolve salt in warm water and let it dry slowly on a dark plate. Look at the small squares with a magnifying glass.",
+      "ask": "Order, growth, a form of its own. What does a crystal lack to be alive?"
+    },
+    "western-esotericism": {
+      "what": "Hermetic books, Kabbalah, alchemy, astrology, magic, Rosicrucians, Theosophy: scholars gather these under one modern name. The people themselves did not use it.",
+      "why": "What joins them is partly a way of seeing, in which everything answers everything else. Partly it is a shared fate, because universities and churches put them aside. So this is also a history of what we agreed not to study.",
+      "try": "Look up a book on chemistry or astronomy from before 1700, and see how much of it would now be called occult.",
+      "ask": "Who decides what counts as knowledge, and what would you like to have back?"
+    },
+    "phi-pi-four": {
+      "what": "Pi belongs to the circle: how many times the width goes around it. Phi belongs to the pentagon and to growth. Four belongs to the square. People have long hoped that the three are one secret.",
+      "why": "There are two ties, and it pays to keep them apart. Through the five-pointed star, phi and pi are joined exactly. Through four and a square root they come close, and then miss by a hair. The near miss is the famous one, since it seems to square the circle.",
+      "try": "Take a calculator. Four divided by the square root of 1.618034. Then 2 times the cosine of 36 degrees. One is almost pi, the other is phi itself.",
+      "ask": "A near miss can feel more mysterious than an exact law. Why?"
+    },
+    "ley-lines": {
+      "what": "Lay a ruler on a map of any old country. Soon it touches a church, a hill fort, a standing stone and a well, all in one line. Alfred Watkins saw this on a summer day in 1921 and called the lines leys.",
+      "why": "He thought of traders and footpaths. After 1969 others spoke of energy. Both felt that a landscape should have a plan. The test is simple and surprising: random dots make such lines as well. At Cusco, on the other hand, people did draw lines of shrines, and we know their names.",
+      "try": "Throw a handful of rice on a table. Look for four grains in a straight line. Use the machine below to do it with dots.",
+      "ask": "If a line is there by chance and you walk it with care, has it become a path?"
+    },
+    "solomons-temple": {
+      "what": "The Bible gives the measures of a house in Jerusalem down to the cubit: a porch, a hall, and a dark inner room as high as it is long and wide. No stone of it has been shown to us.",
+      "why": "That made it free. Prophets, rabbis, monks, Newton and the Freemasons each built it again in words and drawings, and put their idea of a perfect world into it. Few buildings have been built so often without a single brick.",
+      "try": "Mark out 60 by 20 small steps in a field or a yard. Stand in the last third. That was the inner room.",
+      "ask": "Is a temple stronger when it can be destroyed, or when it exists only in a text?"
+    },
+    "theosophy": {
+      "what": "In 1875 a Russian traveller, an American colonel and a young lawyer started a society in New York. They wanted to test the hidden powers of nature as others test electricity. Four years later the founders were in India, and the society was changing into something larger.",
+      "why": "Science had shaken the old faith, and many people wanted neither a church nor a machine. Theosophy offered a third way: one wisdom behind all religions, and a soul that grows through many lives. Much of what people today call spiritual came through this door: karma and chakras in everyday talk, auras, hidden Masters, Atlantis. That does not make it true or false. It helps to know when an old idea is about 150 years old.",
+      "try": "Take a word you know from yoga classes or from a crystal shop. Look up when it first appeared in your language.",
+      "ask": "Its motto says that no religion is higher than truth. What would the Society have to give up, if it took that at its word?"
+    },
+    "fractals": {
+      "what": "Break a twig from a fern and it looks like a small fern. Look at a stone and it could be a mountain. A fractal is a shape that keeps its character when you come closer. Mathematics can say how rough it is, with one number.",
+      "why": "The old saying \"as above, so below\" speaks of a likeness between large and small. Here is a place where such a likeness can be measured. It also shows the limit. In nature the likeness stops after a few steps, since a fern has no ferns inside its cells. To know where a pattern ends is part of knowing the pattern.",
+      "try": "Draw a line. In the middle third, put a small triangle without its base. Do the same on each of the four new lines, and once more. Or move the ruler below and watch the coast grow.",
+      "ask": "If a small part looks like the whole, does it also know the whole?"
+    },
+    "same-law": {
+      "what": "A child on a swing, a string, a radio and a glass of wine that hums seem to be four different things. Write down how they move, and you write the same line four times. Only the letters change.",
+      "why": "The old teachers felt that all things are related. Physics found relations of a very exact kind. Two things can be made of nothing in common and still follow one rule, so what you learn on a string helps you to build a radio. This is the kind of likeness that carries weight: it tells you what will happen next.",
+      "try": "Stand one step from a lamp or a loudspeaker outdoors, then two steps, then four. Each time you double the distance, a quarter is left.",
+      "ask": "If the same rule returns everywhere, does it live in the things or in our way of looking?"
+    },
+    "symmetry": {
+      "what": "Turn a square by a quarter and nobody can tell. Turn a circle by any amount and nobody can tell. That is symmetry: a change that changes nothing.",
+      "why": "In 1918 Emmy Noether found what hides behind this. If the laws of nature do not care what day it is, then energy cannot be lost. If they do not care where you are, then motion cannot be lost. The things that last in this world last because something else does not matter. Alchemists looked for what survives every change. Here is one answer.",
+      "try": "Spin on an office chair with your arms out. Then pull them in. You turn faster, since the amount of spin has to stay the same.",
+      "ask": "What in you stays the same when everything around you is turned?"
+    },
+    "self-made-patterns": {
+      "what": "Pour milk into coffee and everything becomes even. That is how mixing normally ends. Alan Turing found that sometimes the opposite happens: something even breaks up into spots and stripes, all by itself.",
+      "why": "It needs only two players. One wants more of itself, and one spreads fast and says stop. Out of their quarrel comes order. Many old teachings say that the world came from two opposites. Here is a small world where you can watch it, and it needs no designer inside the dish. Whether anyone made the rule is another question, and chemistry does not answer it.",
+      "try": "Start the dish below. Watch how a few accidents at the start become a coat of spots or stripes.",
+      "ask": "If nobody drew the pattern, where was it before?"
+    }
+  }
+}

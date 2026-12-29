@@ -2,6 +2,16 @@
 
 Tens, twelves, twenties, sixties. The base a people counts in shapes what its numbers seem to say.
 
+## In plain words
+
+We count in tens, but nothing forces us to. Babylonians used sixties, the Maya twenties, computers use twos.
+
+The choice leaves traces. Our hours and degrees are Babylonian. And every rule about the digits of a number belongs to the system it is written in, not to the number.
+
+Try it: Write twelve in tens (12), in twelves (10) and in twos (1100). It is the same pile of nuts.
+
+A question: Which of the meanings we give to numbers would survive if we counted differently?
+
 Also called: base, decimal, duodecimal, vigesimal, sexagesimal, binary, numerals. Numbers: 2, 5, 10, 12, 20, 60.
 
 ## The word
@@ -10,12 +20,12 @@ Etymology still to be read.
 
 ## What the sources say
 
-- The Babylonians counted in sixties. They had only two signs, one for a unit and one for ten. Note: Why sixty is not known. One proposal: it lets weights and measures be cut in thirds. [Single witness] For: J. J. O'Connor and E. F. Robertson, MacTutor, Babylonian numerals.
-- The Maya counted in twenties, on fingers and toes. Five has a sign of its own. [Single witness] For: J. J. O'Connor and E. F. Robertson, MacTutor, Mayan mathematics.
-- The Book of Changes is built by doubling: 1, 2, 4, 8, and on to 64. [Single witness] For: Book of Changes, tr. J. Legge (1882), Yi King, the Great Appendix, section I, 70.
-- Ifá, the oracle of the Yoruba, has 256 parts. Note: 256 is 2 doubled eight times, or 16 x 16. [Single witness] For: UNESCO Intangible Cultural Heritage, Ifa divination system.
-- Hebrew and Greek had no separate digits. Letters were numbers, so every word had a sum. [Several witnesses] For: Wikipedia, Gematria; Wikipedia, Isopsephy.
-- A digit sum belongs to counting in tens. Count in twelves, and the same number leads to another digit. Note: 666 leads to 9 in tens. In twelves it is written 4, 7, 6 and leads to 6. Try it in the decoder. [Single witness] For: Wikipedia, Digital root.
+- The Babylonians counted in sixties. They had only two signs, one for a unit and one for ten. Note: Why sixty is not known. One proposal: it lets weights and measures be cut in thirds. [Single witness. About the past] For: J. J. O'Connor and E. F. Robertson, MacTutor, Babylonian numerals.
+- The Maya counted in twenties, on fingers and toes. Five has a sign of its own. [Single witness. About the past] For: J. J. O'Connor and E. F. Robertson, MacTutor, Mayan mathematics.
+- The Book of Changes is built by doubling: 1, 2, 4, 8, and on to 64. [Single witness. About the past] For: Book of Changes, tr. J. Legge (1882), Yi King, the Great Appendix, section I, 70.
+- Ifá, the oracle of the Yoruba, has 256 parts. Note: 256 is 2 doubled eight times, or 16 x 16. [Single witness. About the past] For: UNESCO Intangible Cultural Heritage, Ifa divination system.
+- Hebrew and Greek had no separate digits. Letters were numbers, so every word had a sum. [Several witnesses. About the past] For: Wikipedia, Gematria; Wikipedia, Isopsephy.
+- A digit sum belongs to counting in tens. Count in twelves, and the same number leads to another digit. Note: 666 leads to 9 in tens. In twelves it is written 4, 7, 6 and leads to 6. Try it in the decoder. [Single witness. Can be worked out] For: Wikipedia, Digital root.
 
 ## History
 
@@ -36,3 +46,4 @@ Number > Ways of counting. Holds: Vortex mathematics.
 - [Vortex mathematics](vortex-mathematics.md): A digit sum belongs to counting in tens. Count in twelves, and the same number leads to another digit.
 - [The number nine](nine.md): A digit sum belongs to counting in tens. Count in twelves, and the same number leads to another digit.
 - [Measured temples](measured-temples.md): The pyramid of Kukulkan at Chichén Itzá has one step for each day of the year.
+- [Orbits in step](orbits-in-step.md): The Egyptian year of 365 days slips against the star Sirius by one day in four years. In the 1,461st year the two meet again, and that return is the phoenix.

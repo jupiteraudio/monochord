@@ -69,7 +69,8 @@
         "golden-ratio",
         "circle"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "Drops that push each other away make the same spirals without any life.",
@@ -84,7 +85,8 @@
         "golden-ratio"
       ],
       "against": [],
-      "note": "The authors explain it as a drift away from simple, repeating angles."
+      "note": "The authors explain it as a drift away from simple, repeating angles.",
+      "sort": "tested"
     },
     {
       "text": "All plants follow the Fibonacci numbers.",
@@ -97,7 +99,8 @@
           "id": "princeton-phyllo",
           "at": "pine trees in Norway: 95% Fibonacci, 4% Lucas numbers, 1% irregular"
         }
-      ]
+      ],
+      "sort": "tested"
     }
   ]
 }

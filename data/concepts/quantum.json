@@ -69,10 +69,12 @@
         }
       ],
       "links": [
-        "music-of-the-spheres"
+        "music-of-the-spheres",
+        "law-of-octaves"
       ],
       "against": [],
-      "note": "Balmer multiplied one basic length by 9/5, 4/3, 25/21 and 9/8 and met the four visible lines."
+      "note": "Balmer multiplied one basic length by 9/5, 4/3, 25/21 and 9/8 and met the four visible lines.",
+      "sort": "tested"
     },
     {
       "text": "The whole numbers of the atom arise as they do on a vibrating string, from the number of still points.",
@@ -86,7 +88,8 @@
         "resonance",
         "cymatics"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "In a magnet near absolute zero, the two lowest tones come close to the golden ratio.",
@@ -101,7 +104,8 @@
         "resonance"
       ],
       "against": [],
-      "note": "The ratio follows from a symmetry called E8. It was predicted before it was measured."
+      "note": "The ratio follows from a symmetry called E8. It was predicted before it was measured.",
+      "sort": "tested"
     }
   ]
 }

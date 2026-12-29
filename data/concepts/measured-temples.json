@@ -66,7 +66,8 @@
         "eleven"
       ],
       "against": [],
-      "note": "Checked: 280 to 440 is 7 to 11. Half a side goes 220 for a rise of 280, so the slope is 51.84 degrees."
+      "note": "Checked: 280 to 440 is 7 to 11. Half a side goes 220 for a rise of 280, so the slope is 51.84 degrees.",
+      "sort": "past"
     },
     {
       "text": "The Great Pyramid was built to hold the ratio of a circle to its width.",
@@ -89,7 +90,8 @@
           "at": "conclusion"
         }
       ],
-      "note": "The fit is real: four sides divided by the height give 6.2857, and a circle divided by its radius gives 6.2832. The objection is that the Egyptian way to set a slope, in palms and fingers, gives this fit without anyone looking for it."
+      "note": "The fit is real: four sides divided by the height give 6.2857, and a circle divided by its radius gives 6.2832. The objection is that the Egyptian way to set a slope, in palms and fingers, gives this fit without anyone looking for it.",
+      "sort": "past"
     },
     {
       "text": "The Great Pyramid was built on the golden ratio.",
@@ -112,7 +114,8 @@
           "at": "on Herodotus and on intention"
         }
       ],
-      "note": "With 280 and 440 cubits the sloping height divided by half a side is 1.6186; the golden ratio is 1.6180. The circle and the golden ratio come together here, because 4 divided by pi is nearly the square root of the golden ratio. A fit does not show a plan."
+      "note": "With 280 and 440 cubits the sloping height divided by half a side is 1.6186; the golden ratio is 1.6180. The circle and the golden ratio come together here, because 4 divided by pi is nearly the square root of the golden ratio. A fit does not show a plan.",
+      "sort": "past"
     },
     {
       "text": "Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep.",
@@ -128,7 +131,8 @@
         "ten"
       ],
       "against": [],
-      "note": "The ark is 300 cubits long, 50 wide and 30 high. Checked: 300 is 6 x 50 and 10 x 30."
+      "note": "The ark is 300 cubits long, 50 wide and 30 high. Checked: 300 is 6 x 50 and 10 x 30.",
+      "sort": "taught"
     },
     {
       "text": "The ark of the covenant was two and a half cubits long, one and a half wide and one and a half high.",
@@ -143,7 +147,8 @@
         "cube"
       ],
       "against": [],
-      "note": "That is 5 to 3 to 3. Modern books often call it a golden rectangle: 5 divided by 3 is 1.667, three parts in a hundred above the golden ratio."
+      "note": "That is 5 to 3 to 3. Modern books often call it a golden rectangle: 5 divided by 3 is 1.667, three parts in a hundred above the golden ratio.",
+      "sort": "taught"
     },
     {
       "text": "The pyramid of Kukulkan at Chichén Itzá has one step for each day of the year.",
@@ -161,7 +166,8 @@
         "counting-systems"
       ],
       "against": [],
-      "note": "Four stairs of 91 steps make 364, and the top platform or the last step makes 365."
+      "note": "Four stairs of 91 steps make 364, and the top platform or the last step makes 365.",
+      "sort": "tested"
     },
     {
       "text": "Borobudur held 504 figures of the Buddha. On the round terraces 72 of them sit inside bell-shaped stupas.",
@@ -176,7 +182,8 @@
         "macrocosm-and-microcosm"
       ],
       "against": [],
-      "note": "Checked: 504 less 72 leaves 432 for the square terraces, so the two groups stand as 6 to 1. Many modern books link 72 and 432 to the slow turning of the sky."
+      "note": "Checked: 504 less 72 leaves 432 for the square terraces, so the two groups stand as 6 to 1. Many modern books link 72 and 432 to the slow turning of the sky.",
+      "sort": "tested"
     }
   ]
 }

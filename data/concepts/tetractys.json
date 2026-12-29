@@ -75,7 +75,8 @@
       "links": [
         "triangle"
       ],
-      "against": []
+      "against": [],
+      "sort": "worked"
     },
     {
       "text": "The Pythagoreans swore their oath by it.",
@@ -90,8 +91,11 @@
           "witness": "golden-poem"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "western-esotericism"
+      ],
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "The numbers 6, 8, 9 and 12, the main musical intervals, are also called tetractys.",
@@ -109,8 +113,11 @@
           "at": "§107, without the word tetractys"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "music-of-the-spheres"
+      ],
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "One is the point, two the line, three the surface, four the solid. Four nuts show it: three on the floor and one on top.",
@@ -124,7 +131,8 @@
         "platonic-solids",
         "triangle"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "There is a second tetractys, 36: the first four odd numbers plus the first four even ones. It was called the world.",
@@ -134,9 +142,12 @@
           "at": "pdf p. 201 and 211"
         }
       ],
-      "links": [],
+      "links": [
+        "beyond-twelve"
+      ],
       "against": [],
-      "note": "Hall quotes Plutarch. 1+3+5+7 is 16, 2+4+6+8 is 20, and together they make 36."
+      "note": "Hall quotes Plutarch. 1+3+5+7 is 16, 2+4+6+8 is 20, and together they make 36.",
+      "sort": "taught"
     },
     {
       "text": "The four Hindu ages last 1,728,000, 1,296,000, 864,000 and 432,000 years. They stand to each other as 4, 3, 2 and 1.",
@@ -146,9 +157,12 @@
           "at": "pdf p. 302"
         }
       ],
-      "links": [],
+      "links": [
+        "world-tree"
+      ],
       "against": [],
-      "note": "Hall sees the tetractys in this, turned round. Each age is 21,600 times 80, 60, 40 or 20."
+      "note": "Hall sees the tetractys in this, turned round. Each age is 21,600 times 80, 60, 40 or 20.",
+      "sort": "taught"
     }
   ]
 }

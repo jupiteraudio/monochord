@@ -47,7 +47,8 @@
         "seven"
       ],
       "against": [],
-      "note": "1 + 2 + 3 = 6, and 1 x 2 x 3 = 6 as well."
+      "note": "1 + 2 + 3 = 6, and 1 x 2 x 3 = 6 as well.",
+      "sort": "worked"
     },
     {
       "text": "The world was made in six days because six is perfect, not because time was needed.",
@@ -64,7 +65,8 @@
       "links": [
         "seven"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Six joins male and female, because it is two times three.",
@@ -80,7 +82,8 @@
         "five"
       ],
       "against": [],
-      "note": "Five joins the same two numbers by adding."
+      "note": "Five joins the same two numbers by adding.",
+      "sort": "taught"
     },
     {
       "text": "Six is marriage: two triangles set into each other, one male and one female.",
@@ -94,7 +97,8 @@
         "triangle"
       ],
       "against": [],
-      "note": "Other lists give marriage to five."
+      "note": "Other lists give marriage to five.",
+      "sort": "taught"
     },
     {
       "text": "Six is the scale of the world. In six days it was finished, and on the sixth the human being was made.",
@@ -107,7 +111,8 @@
       "links": [
         "macrocosm-and-microcosm"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Six directions hold the world: up, down, east, west, north and south.",
@@ -125,13 +130,18 @@
         "cube",
         "seven"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Small balls lie closest in sixes, six around one. Snow and honeycomb follow.",
       "sources": [
         {
           "id": "ball-snowflake",
+          "at": ""
+        },
+        {
+          "id": "iucr-kepler",
           "at": ""
         }
       ],
@@ -140,7 +150,8 @@
         "crystals",
         "flower-of-life"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "The square of the Sun has six rows. Each adds up to 111, and all of it to 666.",
@@ -155,7 +166,33 @@
         "planetary-squares"
       ],
       "against": [],
-      "note": "6 x 111 = 666, and 1 to 36 add up to 666."
+      "note": "6 x 111 = 666, and 1 to 36 add up to 666.",
+      "sort": "worked"
+    },
+    {
+      "text": "Soap films always meet in threes, at 120 degrees. Cells of six sides cut a surface into equal parts with the least wall.",
+      "sources": [
+        {
+          "id": "tcd-plateau",
+          "at": ""
+        },
+        {
+          "id": "honeycomb-arxiv",
+          "at": ""
+        },
+        {
+          "id": "bubble-notes",
+          "at": ""
+        }
+      ],
+      "links": [
+        "close-packing",
+        "crystals",
+        "three"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Three equal angles share a full circle, and that is the corner of a hexagon. People guessed the second part since antiquity. Thomas Hales proved it in 1999."
     }
   ]
 }

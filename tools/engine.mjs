@@ -6,6 +6,13 @@ export const STATUS = {
   disputed: ["Disputed", "Sources contradict each other. Both sides are shown."],
   none:     ["No source found", "Often said, but no source read so far supports it."]
 };
+// What kind of statement a claim is. This says how one could find out, not what the answer is.
+export const SORTS = {
+  worked: ["Can be worked out", "Sums and geometry. You can check it yourself with pencil and paper."],
+  tested: ["Can be tested", "A statement about the world that a measurement can support or refute. The sources say how far that has been done."],
+  past:   ["About the past", "Who said, made or used something, and when. Historians weigh this."],
+  taught: ["Taught or told", "A teaching, a symbol or a story. The sources show that it was taught. No measurement decides it."]
+};
 // Counts witnesses, not books: sources that share a witness count once.
 export function status(claim, sources) {
   if (!claim.sources.length) return "none";
@@ -31,6 +38,7 @@ export function problems(concepts, sources) {
     for (const row of c.common || []) for (const x of row.cells) if (!sources[x.source]) at(`common ground, ${row.name}: unknown source ${x.source}`);
     for (const k of c.claims || []) {
       for (const s of [...k.sources, ...k.against]) if (!sources[s.id]) at(`unknown source ${s.id}`);
+      if (!SORTS[k.sort]) at(`claim without a sort: ${k.text}`);
       if (!k.sources.length && !k.against.length) at(`claim with no source at all: ${k.text}`);
       for (const l of k.links) if (!ids.has(l)) at(`unknown link ${l}`);
     }
@@ -84,7 +92,7 @@ export function frequencyProblems(d, sources) {
 }
 // The reading list: books to read, plus every source the almanac already cites, placed by where it is used.
 export function library(R, T, concepts, sources) {
-  const theme = { quadrivium: "Number and geometry", quantum: "Physics and chemistry", "orbits-in-step": "Physics and chemistry", "sounding-cosmos": "Physics and chemistry", "law-of-octaves": "Physics and chemistry", "gospel-of-thomas": "Hermetism and gnosis", transduction: "Frequency", resonance: "Frequency", "resonant-room": "Frequency", cymatics: "Frequency", levitation: "Frequency", homeopathy: "Frequency", "flying-saucers": "Frequency", tesla: "Tesla", alchemy: "Alchemy", crystals: "Crystals", gematria: "Kabbalah", "music-of-the-spheres": "Music and harmony", "western-esotericism": "Foundations", "macrocosm-and-microcosm": "Hermetism and gnosis", "cosmic-octave": "Frequency", "solfeggio-tones": "Frequency", "vortex-mathematics": "Frequency" };
+  const theme = { quadrivium: "Number and geometry", quantum: "Physics and chemistry", "orbits-in-step": "Physics and chemistry", "sounding-cosmos": "Physics and chemistry", "law-of-octaves": "Physics and chemistry", "gospel-of-thomas": "Hermetism and gnosis", transduction: "Frequency", resonance: "Frequency", "resonant-room": "Frequency", cymatics: "Frequency", levitation: "Frequency", homeopathy: "Frequency", "flying-saucers": "Frequency", tesla: "Tesla", alchemy: "Alchemy", crystals: "Crystals", gematria: "Kabbalah", "music-of-the-spheres": "Music and harmony", "western-esotericism": "Foundations", "macrocosm-and-microcosm": "Hermetism and gnosis", "cosmic-octave": "Frequency", "solfeggio-tones": "Frequency", "vortex-mathematics": "Frequency", "ley-lines": "Modern occultism", "theosophy": "Modern occultism" };
   const kind = { primary: "Original text", scholarship: "Scholarship" }, out = R.list.map(x => ({ ...x }));
   for (const s of Object.values(sources)) {
     if (s.author === "Wikipedia" || s.kind === "etymology" || out.some(x => x.title === s.title)) continue;
@@ -117,3 +125,34 @@ export function familyProblems(F, concepts, sources) {
   for (const t of F.themes) if (!t.name || !t.summary || !t.study || !ids.includes(t.figure)) out.push(`families: ${t.id} is not complete`);
   if (!sources[F.source]) out.push("families: unknown source"); return out;
 }
+
+// Paths: claims in an order that tells a story. Each step names a concept and the first words of one claim there.
+export function walk(P, concepts) {
+  return P.list.map(p => ({ ...p, steps: p.steps.map(x => ({ concept: x.concept, say: x.say, claim: (concepts.find(c => c.id === x.concept)?.claims ?? []).findIndex(k => k.text.startsWith(x.claim)) })) }));
+}
+export function pathProblems(P, concepts) {
+  const out = [], seen = new Set();
+  for (const p of P.list) {
+    if (seen.has(p.id)) out.push(`path ${p.id}: listed twice`); seen.add(p.id);
+    if (!p.name || !p.lead || !p.end || !concepts.some(c => c.id === p.figure)) out.push(`path ${p.id}: is not complete`);
+    for (const x of p.steps) { const n = (concepts.find(c => c.id === x.concept)?.claims ?? []).filter(k => k.text.startsWith(x.claim)).length; if (n !== 1) out.push(`path ${p.id}: ${n} claims in ${x.concept} start with "${x.claim}"`); }
+  }
+  return out;
+}
+
+// Resolves a pointer {concept, claim: "first words"} to the place of the claim. Returns -1 when it is missing or not unique.
+export function find(x, concepts) { const l = (concepts.find(c => c.id === x.concept)?.claims ?? []).map((k, i) => [k, i]).filter(([k]) => k.text.startsWith(x.claim)); return l.length === 1 ? l[0][1] : -1; }
+export function loreProblems({ learn, patterns, monuments, symbols, begin, crossing }, concepts, sources, regions) {
+  const ids = new Set(concepts.map(c => c.id)), out = [], src = (l, m) => l.forEach(i => { if (!sources[i]) out.push(`${m}: unknown source ${i}`); });
+  for (const id of ids) { const x = learn.ideas[id]; if (!x || !x.what || !x.why || !x.try || !x.ask) out.push(`learn: ${id} has no full explanation`); }
+  for (const id in learn.ideas) if (!ids.has(id)) out.push(`learn: unknown concept ${id}`);
+  for (const p of patterns.list) { if (!ids.has(p.figure) || !p.test || !p.try || p.why.length < 2) out.push(`pattern ${p.id}: is not complete`); for (const x of p.see) if (find(x, concepts) < 0) out.push(`pattern ${p.id}: no single claim in ${x.concept} starts with "${x.claim}"`); }
+  for (const m of monuments.list) { src(m.sources, `monument ${m.id}`); if (!ids.has(m.concept)) out.push(`monument ${m.id}: unknown concept`); if (!m.know || !m.said || !m.ask) out.push(`monument ${m.id}: is not complete`); }
+  for (const y of symbols.list) { src(y.readings.map(r => r.source), `symbol ${y.id}`); if (y.concept && !ids.has(y.concept)) out.push(`symbol ${y.id}: unknown concept`); }
+  for (const r of crossing?.rules ?? []) { if (r.cells.length < 4) out.push(`rule ${r.id}: needs at least four fields`); for (const x of r.cells) { if (!crossing.fields.some(f => f.id === x.field)) out.push(`rule ${r.id}: unknown field ${x.field}`); if (find(x, concepts) < 0) out.push(`rule ${r.id}: no single claim in ${x.concept} starts with "${x.claim}"`); } }
+  for (const g of begin.gates) if (find(g.claim, concepts) < 0) out.push(`gate ${g.n}: no single claim starts with "${g.claim.claim}"`);
+  return out;
+}
+
+// How many rules each pair of fields shares. This is a count of our own table, not of nature.
+export function bridges(crossing) { const f = crossing.fields.map(x => x.id), out = []; for (let i = 0; i < f.length; i++) for (let j = i + 1; j < f.length; j++) out.push({ a: f[i], b: f[j], rules: crossing.rules.filter(r => [f[i], f[j]].every(q => r.cells.some(c => c.field === q))).map(r => r.id) }); return out.sort((x, y) => y.rules.length - x.rules.length); }

@@ -41,7 +41,8 @@
         "counting-systems"
       ],
       "against": [],
-      "note": "Not all: the Maya counted in twenties, the Babylonians in sixties."
+      "note": "Not all: the Maya counted in twenties, the Babylonians in sixties.",
+      "sort": "taught"
     },
     {
       "text": "Ten is the limit around which the numbers turn like runners around a post.",
@@ -54,7 +55,8 @@
       "links": [
         "tetractys"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Ten Sefirot out of nothing: ten and not nine, ten and not eleven.",
@@ -74,7 +76,8 @@
         "eleven"
       ],
       "against": [],
-      "note": "Hall prints his own version of the text."
+      "note": "Hall prints his own version of the text.",
+      "sort": "taught"
     },
     {
       "text": "Ten holds every ratio of harmony within itself.",
@@ -88,7 +91,8 @@
         "tetractys",
         "music-of-the-spheres"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Ten powers come in the new birth and drive out twelve torments. The human being is then made divine.",
@@ -102,7 +106,8 @@
         "twelve",
         "western-esotericism"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Counting in tens comes from the fingers.",
@@ -116,7 +121,8 @@
         "counting-systems",
         "five"
       ],
-      "against": []
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "Atlas belongs to ten, because he carries all numbers on his shoulders.",
@@ -129,7 +135,8 @@
       "links": [
         "western-esotericism"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The first human is one, and his son is the letter iota, which means ten. All number lies in that one stroke.",
@@ -144,7 +151,8 @@
         "gematria"
       ],
       "against": [],
-      "note": "Monoimus, as his opponent reports him. In Greek numerals iota is 10."
+      "note": "Monoimus, as his opponent reports him. In Greek numerals iota is 10.",
+      "sort": "taught"
     }
   ]
 }

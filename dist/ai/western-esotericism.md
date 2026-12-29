@@ -2,6 +2,16 @@
 
 The modern name for a family of old currents, and the frame of this almanac.
 
+## In plain words
+
+Hermetic books, Kabbalah, alchemy, astrology, magic, Rosicrucians, Theosophy: scholars gather these under one modern name. The people themselves did not use it.
+
+What joins them is partly a way of seeing, in which everything answers everything else. Partly it is a shared fate, because universities and churches put them aside. So this is also a history of what we agreed not to study.
+
+Try it: Look up a book on chemistry or astronomy from before 1700, and see how much of it would now be called occult.
+
+A question: Who decides what counts as knowledge, and what would you like to have back?
+
 Also called: esotericism, esoteric, occultism, hermeticism, gnosis, rejected knowledge.
 
 ## The word
@@ -16,12 +26,12 @@ The order follows the first recorded uses. It does not show that each form was b
 
 ## What the sources say
 
-- Lucian, who reports the pentagram as a Pythagorean password, is also the first author known to use the word 'esoteric'. [Single witness] For: Wikipedia, Western esotericism, Etymology.
-- The noun is young: it was coined in the late 18th century, long after most of the currents it describes. [Repeated] For: Marco Pasi, Esotericism Emergent, Origin of the term; Wikipedia, Western esotericism, Etymology.
-- Faivre asks for four traits: correspondences, living nature, imagination with mediations, and transmutation. Two more are optional: concordance and transmission. [Repeated] For: Marco Pasi, Esotericism Emergent, On Faivre; Wikipedia, Western esotericism, Definitions.
-- Esotericism is a practical label chosen by scholars, not a thing with an essence of its own. [Single witness] For: Wouter J. Hanegraaff, Here, There & Everywhere, p. 304.
-- Esotericism is one hidden inner tradition behind all religions. [Disputed] For: Wikipedia, Western esotericism, Definitions, as the view of esotericists such as A. E. Waite. Against: Wouter J. Hanegraaff, Here, There & Everywhere, p. 304: no essence behind the label.
-- Agrippa says that he reports many things rather than affirms them, and that he later took back much of the book. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, To the Reader.
+- Lucian, who reports the pentagram as a Pythagorean password, is also the first author known to use the word 'esoteric'. [Single witness. About the past] For: Wikipedia, Western esotericism, Etymology.
+- The noun is young: it was coined in the late 18th century, long after most of the currents it describes. [Repeated. About the past] For: Marco Pasi, Esotericism Emergent, Origin of the term; Wikipedia, Western esotericism, Etymology.
+- Faivre asks for four traits: correspondences, living nature, imagination with mediations, and transmutation. Two more are optional: concordance and transmission. [Repeated. About the past] For: Marco Pasi, Esotericism Emergent, On Faivre; Wikipedia, Western esotericism, Definitions.
+- Esotericism is a practical label chosen by scholars, not a thing with an essence of its own. [Single witness. About the past] For: Wouter J. Hanegraaff, Here, There & Everywhere, p. 304.
+- Esotericism is one hidden inner tradition behind all religions. [Disputed. Taught or told] For: Wikipedia, Western esotericism, Definitions, as the view of esotericists such as A. E. Waite. Against: Wouter J. Hanegraaff, Here, There & Everywhere, p. 304: no essence behind the label.
+- Agrippa says that he reports many things rather than affirms them, and that he later took back much of the book. [Single witness. About the past] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, To the Reader.
 
 ## History
 
@@ -35,17 +45,27 @@ The order follows the first recorded uses. It does not show that each form was b
 
 ## Its place
 
-Teachings > Western esotericism. Holds: Alchemy, Gospel of Thomas.
+Teachings > Western esotericism. Holds: Alchemy, The Theosophical Society, Gospel of Thomas.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): Making gold is part of the art, but not the best or most needed part.
+- [Circle](circle.md): Truth stands at the centre, and falsehood on the rim.
 - [The number eight](eight.md): Orpheus swore by eight gods.
 - [The number forty-two](forty-two.md): Before forty-two judges the dead in Egypt declare that they are innocent, one fault before each judge.
+- [Law of octaves](law-of-octaves.md): The Chemical Society did not print his paper, and one listener mocked it.
+- [Ley lines](ley-lines.md): The lines carry an energy of the Earth.
 - [As above, so below](macrocosm-and-microcosm.md): The stars give signs, but they are not the first cause of what happens.
 - [Music of the spheres](music-of-the-spheres.md): Hidden groups of the Middle Ages matched each grade of their teaching to one of the spheres, and spoke in signs taken from that harmony.
 - [The number one](one.md): Its Pythagorean names include mind, Apollo, the seed, the axis and the tower of Jupiter.
+- [Pentagram](pentagram.md): The Pythagoreans used the pentagram as a password among themselves and called it Health.
 - [The number seven](seven.md): Seven is the birthday of the world: a feast for all the Earth, not for one city.
+- [Solomon's temple](solomons-temple.md): Its remains have been found.
 - [The number ten](ten.md): Ten powers come in the new birth and drive out twelve torments. The human being is then made divine.
+- [Tetractys](tetractys.md): The Pythagoreans swore their oath by it.
+- [The Theosophical Society](theosophy.md): It has three aims: a brotherhood of all people without distinction, the study of religions, philosophies and sciences, and the study of laws of nature that are not yet explained.
 - [The number three](three.md): Apollo spoke from a tripod, and offerings are poured three times.
 - [The number twelve](twelve.md): Twelve tribes, twelve prophets, twelve apostles: one twelvefold God shows himself in twelve ways.
-- [Pentagram](pentagram.md): Lucian, who reports the pentagram as a Pythagorean password, is also the first author known to use the word 'esoteric'.
+- [Vesica piscis](vesica-piscis.md): In Christian art, some haloes around the whole body have this shape.
+- [Gospel of Thomas](gospel-of-thomas.md): Esotericism is one hidden inner tradition behind all religions.
+- [Numbers and their meanings](numbers.md): Agrippa says that he reports many things rather than affirms them, and that he later took back much of the book.

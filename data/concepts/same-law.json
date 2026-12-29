@@ -1,0 +1,110 @@
+{
+  "id": "same-law",
+  "name": "One law, many bodies",
+  "also": [
+    "analogy in physics",
+    "harmonic oscillator",
+    "inverse square law",
+    "half-life",
+    "universal equations"
+  ],
+  "numbers": [
+    2,
+    4
+  ],
+  "summary": "The same equation returns in things that have nothing else in common. Here as above, so below can be written down and checked.",
+  "roots": [],
+  "roots_note": "In Greek, analogia meant first of all a proportion: this is to that as one thing is to another.",
+  "timeline": [
+    {
+      "year": 1960,
+      "when": "1960",
+      "text": "Eugene Wigner wonders why mathematics fits nature so well.",
+      "source": "wigner-1960",
+      "lane": "wider"
+    },
+    {
+      "year": 1963,
+      "when": "1963",
+      "text": "Feynman tells his students that the same equations have the same solutions.",
+      "source": "feynman-25",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "A weight on a spring and a current in a circuit obey the same equation.",
+      "sources": [
+        {
+          "id": "feynman-25",
+          "at": ""
+        },
+        {
+          "id": "quanta-rhyme",
+          "at": ""
+        }
+      ],
+      "links": [
+        "resonance",
+        "transduction"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Mass becomes the coil, the spring becomes the capacitor, friction becomes the resistor. Whoever knows one of them knows the other."
+    },
+    {
+      "text": "Light, sound, gravity and electric force from a point fade with the square of the distance.",
+      "sources": [
+        {
+          "id": "hyperphysics-isq",
+          "at": ""
+        }
+      ],
+      "links": [
+        "sphere",
+        "four",
+        "resonance"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Twice as far, a quarter as strong. The reason is a shape and not a force: the surface of a ball grows with the square of its size. In a room it holds only near the source."
+    },
+    {
+      "text": "Many chemical reactions and all radioactive atoms fade by halves: the same time for each half.",
+      "sources": [
+        {
+          "id": "averill-halflife",
+          "at": ""
+        }
+      ],
+      "links": [
+        "two",
+        "cosmic-octave"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "No atom knows how old it is. If each one has the same chance of falling apart in the next second, halves follow by themselves."
+    },
+    {
+      "text": "Mathematics made for one purpose turns out to describe quite another.",
+      "sources": [
+        {
+          "id": "wigner-1960",
+          "at": ""
+        },
+        {
+          "id": "quanta-rhyme",
+          "at": ""
+        }
+      ],
+      "links": [
+        "quadrivium",
+        "numbers",
+        "circle"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Wigner tells of a man who could not believe that pi, a number of the circle, belongs in the statistics of a population. Wigner called the fit close to a mystery. Others answer that we notice the cases that fit, and that we build mathematics from the world in the first place."
+    }
+  ]
+}

@@ -106,7 +106,8 @@
       "links": [
         "pentagram"
       ],
-      "against": []
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "The noun is young: it was coined in the late 18th century, long after most of the currents it describes.",
@@ -122,7 +123,8 @@
         }
       ],
       "links": [],
-      "against": []
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "Faivre asks for four traits: correspondences, living nature, imagination with mediations, and transmutation. Two more are optional: concordance and transmission.",
@@ -137,8 +139,11 @@
           "witness": "pasi"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "Esotericism is a practical label chosen by scholars, not a thing with an essence of its own.",
@@ -149,7 +154,8 @@
         }
       ],
       "links": [],
-      "against": []
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "Esotericism is one hidden inner tradition behind all religions.",
@@ -159,13 +165,16 @@
           "at": "Definitions, as the view of esotericists such as A. E. Waite"
         }
       ],
-      "links": [],
+      "links": [
+        "gospel-of-thomas"
+      ],
       "against": [
         {
           "id": "hanegraaff-2025",
           "at": "p. 304: no essence behind the label"
         }
-      ]
+      ],
+      "sort": "taught"
     },
     {
       "text": "Agrippa says that he reports many things rather than affirms them, and that he later took back much of the book.",
@@ -175,8 +184,11 @@
           "at": "To the Reader"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "numbers"
+      ],
+      "against": [],
+      "sort": "past"
     }
   ]
 }

@@ -36,7 +36,7 @@
 - A History of Magic and Experimental Science, 8 vols, Lynn Thorndike, 1923-58. Still to read.
 - Western Esotericism: A Concise History, Antoine Faivre, 2010. Still to read.
 - Dictionary of Gnosis and Western Esotericism, Hanegraaff, Faivre, van den Broek, Brach (eds), 2005. Still to read.
-- The Western Esoteric Traditions, Nicholas Goodrick-Clarke, 2008. Still to read.
+- The Western Esoteric Traditions, Nicholas Goodrick-Clarke, 2008. Read in part. Chapter 11 read whole, on the Theosophical Society, and the start of chapter 12.
 - Aries: Journal for the Study of Western Esotericism, Brill, 2001-. Still to read.
 - Histoire critique du gnosticisme, Jacques Matter, 1828. Still to read.
 - Unparteyische Kirchen- und Ketzer-Historie, Gottfried Arnold, 1699-1700. Still to read.
@@ -492,3 +492,91 @@
 - Alchemy: Khunrath's laboratory, Princeton University, course HIS 291, read 2026. Cited in the almanac. https://www.princeton.edu/~his291/Alchemy_1.html
 - Enneads IV.4.41, tr. Stephen MacKenna and B. S. Page, Plotinus, 3rd century. Cited in the almanac. https://sacred-texts.com/cla/plotenn/enn360.htm
 - Oration on the Dignity of Man (excerpt in English), Giovanni Pico della Mirandola, 1486. Cited in the almanac. https://home.ubalt.edu/NTYGFIT/ai_04_distinguishing_perspective/ai_04_tell/pico_dignity_man.htm
+- On Architecture, book III: symmetry in temples and in the human body, Vitruvius, tr. J. Gwilt, 1st century BCE. Cited in the almanac. https://penelope.uchicago.edu/thayer/e/roman/texts/vitruvius/3%2A.html
+- The Ten Books on Architecture, V.5: sounding vessels in the theatre, Vitruvius, tr. M. H. Morgan, 1st century BCE. Cited in the almanac. https://lexundria.com/vitr/5.5/mg
+- The Ten Books on Architecture, book I, chapter 2, Vitruvius, tr. M. H. Morgan, 1st century BCE. Cited in the almanac. https://gutenberg.org/files/20239/20239-h/20239-h.htm
+- Against Celsus VI.22, the ladder of Mithras, Celsus, quoted by Origen, c. 178, quoted c. 248. Cited in the almanac. https://ccel.org/ccel/schaff/anf04.vi.ix.vi.xxii.html
+- Tractates on the Gospel of John, tractate 10, Augustine, early 5th century. Cited in the almanac. https://www.newadvent.org/fathers/1701010.htm
+- Fama Fraternitatis, in The Real History of the Rosicrucians (1887), anonymous, in A. E. Waite, 1614. Cited in the almanac. https://sacred-texts.com/sro/rhr/rhr06.htm
+- The Life of Pythagoras, Iamblichus, tr. K. S. Guthrie, c. 300. Cited in the almanac. https://topostext.org/work/487
+- The Descent of Ishtar to the Netherworld, anonymous, Akkadian, copy of the 7th century BCE. Cited in the almanac. https://sacred-texts.com/ane/ishtar.htm
+- Exodus 26, the tent of meeting, The Bible, Hebrew Bible. Cited in the almanac. https://www.ccel.org/ccel/challoner/douayrheims/Exodus/26.html
+- Revelation 21:16, the city as long as it is wide and high, The Bible, c. 95. Cited in the almanac. https://www.esv.org/Revelation+21:16
+- Sepher Yetzirah, or the Book of Creation, anonymous, tr. W. W. Westcott (1887), 3rd to 6th century. Cited in the almanac. https://sacred-texts.com/jud/yetzirah.htm
+- Two-dimensional geometry and the golden section, Ron Knott, University of Surrey, online. Cited in the almanac. https://r-knott.surrey.ac.uk/Fibonacci/phi2DGeomTrig.html
+- Regular Pentagon, Eric Weisstein, MathWorld, online. Cited in the almanac. https://mathworld.wolfram.com/RegularPentagon.html
+- Is pi 3.1446? A simple solution, Gary B. Meisner, online. Cited in the almanac. https://www.goldennumber.net/pi-314159-vs-pi-31446-a-simple-solution
+- Pi, phi and Fibonacci, Gary B. Meisner, online. Cited in the almanac. https://www.goldennumber.net/pi-phi-fibonacci
+- Carl Louis Ferdinand von Lindemann, MacTutor, University of St Andrews, online. Cited in the almanac. https://mathshistory.st-andrews.ac.uk/Biographies/Lindemann.html
+- Madhava of Sangamagrama, MacTutor, University of St Andrews, online. Cited in the almanac. https://mathshistory.st-andrews.ac.uk/Biographies/Madhava.html
+- Sangamagrama Madhava: An Updated Biography, V. N. Krishnachandran, 2024. Cited in the almanac. https://arxiv.org/pdf/2408.12096
+- Squaring the Circle Revisited, Hùng Việt Chu, 2019, revised 2025. Cited in the almanac. https://arxiv.org/html/1908.01202v2
+- Ley lines, Countryfile, online. Cited in the almanac. https://www.countryfile.com/historic-places/ley-lines
+- Ley lines and chance: statistics and case histories, Bob Forrest, online. Cited in the almanac. https://www.cantab.net/users/michael.behrend/ley_stats/
+- The Sacred Landscape of the Inca: the Cusco ceque system (publisher page), Brian S. Bauer, 1998. Cited in the almanac. https://utpress.utexas.edu/9780292729018/the-sacred-landscape-of-the-inca/
+- On the astronomical content of the sacred landscape of Cusco, Giulio Magli, 2004. Cited in the almanac. https://arxiv.org/pdf/physics/0408037
+- 1 Kings 6, the house that Solomon built, The Bible, Hebrew Bible. Cited in the almanac. https://www.esv.org/verses/1+Kings+6:20/
+- Searching for the Temple of King Solomon, Biblical Archaeology Society, online. Cited in the almanac. https://www.biblicalarchaeology.org/daily/biblical-sites-places/temple-at-jerusalem/searching-for-the-temple-of-king-solomon/
+- The Temple of Solomon in Iron Age Context, Yosef Garfinkel and Madeleine Mumcuoglu, 2019. Cited in the almanac. https://mdpi.com/2077-1444/10/3/198
+- The Chronology of Ancient Kingdoms Amended, chapter V: the Temple of Solomon, Isaac Newton, 1728. Cited in the almanac. https://newtonproject.ox.ac.uk/view/texts/normalized/THEM00190
+- Villalpando's Sacred Architecture in the Light of Isaac Newton's Commentary (abstract), Tessa Morrison, 2008. Cited in the almanac. https://link.springer.com/chapter/10.1007/978-3-319-00143-2_12
+- The Temple of Herod, David Rolph Seely, Brigham Young University, 2019. Cited in the almanac. https://rsc.byu.edu/new-testament-history-culture-society/temple-herod
+- Understanding Stonehenge, English Heritage, online. Cited in the almanac. https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories/understanding-stonehenge/
+- Stonehenge, history and stories, English Heritage, online. Cited in the almanac. https://www.english-heritage.org.uk/visit/places/stonehenge/history-and-stories
+- The winter solstice at Newgrange, National Museum of Ireland, online. Cited in the almanac. https://museum.ie/en-IE/Collections-Research/Irish-Antiquities-Division-Collections/Irish-Antiquities-Articles/The-Winter-solstice-at-Newgrange
+- The winter solstice phenomenon at Newgrange: accident or design?, T. P. Ray, Nature 337, 1989. Cited in the almanac. https://ui.adsabs.harvard.edu/abs/1989Natur.337..343R/abstract
+- The Refinements on the Parthenon, K. S. Pendlebury, 2004. Cited in the almanac. https://akroterion.journals.ac.za/pub/article/view/94/106
+- The dome of the Pantheon, Massachusetts Institute of Technology, course page. Cited in the almanac. https://web.mit.edu/21h.405/www/Pantheon/Pantheon/Dome.html
+- Angkor Wat served two faiths, National Geographic, 2022. Cited in the almanac. https://www.nationalgeographic.com/history/history-magazine/article/angkor-wat-the-worlds-biggest-religious-complex-served-two-faiths
+- Astronomical Alignments at Teotihuacan, Mexico, Ivan Šprajc, 2000. Cited in the almanac. https://iaps.zrc-sazu.si/sites/default/files/Sprajc_AstronomicalAlignmentsTeotihuacan.pdf
+- Ankh, World History Encyclopedia, online. Cited in the almanac. https://www.worldhistory.org/Ankh/
+- The history of the swastika, United States Holocaust Memorial Museum, online. Cited in the almanac. https://encyclopedia.ushmm.org/content/en/article/history-of-the-swastika
+- The Caduceus vs. Staff of Aesculapius: One Snake or Two?, George Bohigian, 2019. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC6913859
+- The symbols of medicine, Science Museum Group, online. Cited in the almanac. https://blog.sciencemuseumgroup.org.uk/the-symbols-of-medicine/
+- Hidden Symmetries of Labyrinths from Antiquity and the Middle Ages, Tony Phillips, American Mathematical Society, October 2015. Cited in the almanac. https://www.ams.org/samplings/feature-column/fc-2015-10
+- Labyrinth, World History Encyclopedia, online. Cited in the almanac. https://www.worldhistory.org/Labyrinth/
+- The origins of the labyrinth, University of Edinburgh, online. Cited in the almanac. https://labyrinth.ed.ac.uk/historical/origins
+- The story of the Star of David, National Library of Israel, online. Cited in the almanac. https://blog.nli.org.il/en/?p=98034
+- Magen David, Encyclopaedia Judaica, Jewish Virtual Library, 2007. Cited in the almanac. https://jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0013_0_12997.html
+- The Eye of Providence on the Great Seal, greatseal.com, online. Cited in the almanac. https://www.greatseal.com/symbols/eye.html
+- The Western Esoteric Traditions, chapters 11 and 12, Nicholas Goodrick-Clarke, 2008. Cited in the almanac. https://academic.oup.com/book/9553
+- Theosophical Society, Encyclopedia of Religion, 2005. Cited in the almanac. https://www.encyclopedia.com/philosophy-and-religion/other-religious-beliefs-and-general-terms/miscellaneous-religion/theosophical-society
+- The Hodgson Report on Theosophy, Psi Encyclopedia, Society for Psychical Research, on the report of 1885. Cited in the almanac. https://psi-encyclopedia.spr.ac.uk/articles/hodgson-report-theosophy/
+- H. P. Blavatsky and the SPR: an examination of the Hodgson Report, Vernon Harrison, 1986 and 1997. Cited in the almanac. https://theosociety.org/pasadena/hpb-spr/hpbspr-h.htm
+- The Secret Doctrine, volume 1, H. P. Blavatsky, 1888, edition of 1893. Cited in the almanac. https://www.gutenberg.org/cache/epub/54824/pg54824.txt
+- The Secret Doctrine, volume 2, H. P. Blavatsky, 1888, edition of 1893. Cited in the almanac. https://gutenberg.org/ebooks/54488.html.images
+- The emblem, Theosophical Society, Adyar, online. Cited in the almanac. https://ts-adyar.org/emblem-or-seal
+- Emblem of the Theosophical Society, Theosophical Encyclopedia, online. Cited in the almanac. https://theosophy.world/encyclopedia/theosophical-society-emblem
+- Abstract art and Theosophy, Charles Cramer and Kim Grant, Smarthistory, 2019. Cited in the almanac. https://smarthistory.org/abstract-art-and-theosophy/
+- Colour, Shape, and Music: the presence of thought forms in abstract art, Zoe Alderton, 2011. Cited in the almanac. https://openjournals.library.sydney.edu.au/LA/article/view/5058/5763
+- Dissolution of the Order of the Star, J. Krishnamurti, 1929. Cited in the almanac. https://kfoundation.org/?p=48675
+- Divine Feminine, conclusion, Joy Dixon, 2001. Cited in the almanac. https://muse.jhu.edu/books/9780801875304/9780801875304-18.pdf
+- How Long Is the Coast of Britain?, Benoit Mandelbrot, 1967. Cited in the almanac. https://ui.adsabs.harvard.edu/abs/1967Sci...156..636M/abstract
+- Fractal geometry, IBM, online. Cited in the almanac. https://www.ibm.com/history/fractal-geometry
+- Fractal Theory and Benoit Mandelbrot, Science and Its Times, 2000. Cited in the almanac. https://encyclopedia.com/science/encyclopedias-almanacs-transcripts-and-maps/fractal-theory-and-benoit-mandelbrot
+- The Limited Scaling Range of Empirical Fractals, David Avnir and others, 1998. Cited in the almanac. https://arxiv.org/pdf/cond-mat/9801038
+- Fractal geometry is not the geometry of nature, Orly Shenker, 1994. Cited in the almanac. https://cris.huji.ac.il/en/publications/fractal-geometry-is-not-the-geometry-of-nature/
+- Is Nature Fractal? (letter to Science), Benoit Mandelbrot, 1998. Cited in the almanac. https://imechanica.org/sites/default/files/mandelbrot.pdf
+- Out of Africa: using fractals to teach, American Physical Society, on Ron Eglash, 2000. Cited in the almanac. https://aps.org/publications/apsnews/200005/fractals.cfm
+- Fractals in African Architecture, Yale University, on Ron Eglash, course page. Cited in the almanac. https://gauss.math.yale.edu/fractals/Panorama/Architecture/AfricanArch/AfricanArch.html
+- Fractals in Indian Architecture, Yale University, on William Jackson, course page. Cited in the almanac. https://gauss.math.yale.edu/fractals/Panorama/Architecture/IndianArch/IndianArch.html
+- 1/f noise in music and speech, Richard Voss and John Clarke, Nature 258, 1975. Cited in the almanac. https://www.nature.com/articles/258317a0
+- 1/f noise in music: music from 1/f noise, Richard Voss and John Clarke, 1978. Cited in the almanac. https://www.osti.gov/biblio/5333174-noise-music-music-from-noise
+- Computational models of airway branching morphogenesis, Victor Varner and Celeste Nelson, 2017. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC5136345
+- Smaller is better, but not too small, Bernard Sapoval, Marcel Filoche and Ewald Weibel, 2002. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC124928
+- Monadology, G. W. Leibniz, translated by Robert Latta, 1714, translation of 1898. Cited in the almanac. https://hume.ucdavis.edu/kant/MONADOLO.HTM
+- The Feynman Lectures on Physics I, chapter 25, Richard Feynman and others, 1963. Cited in the almanac. https://feynmanlectures.caltech.edu/I_25.html
+- Why does nature rhyme?, Natalie Wolchover, Quanta Magazine, 18 December 2026. Cited in the almanac. https://www.quantamagazine.org/why-does-nature-rhyme-20261218/
+- Inverse square law, R. Nave, Georgia State University, online. Cited in the almanac. https://hyperphysics.gsu.edu/hbase/forces/isq.html
+- Half-lives and radioactive decay kinetics, Bruce Averill and Patricia Eldredge, 2012. Cited in the almanac. https://saylordotorg.github.io/text_general-chemistry-principles-patterns-and-applications-v1.0/s18-05-half-lives-and-radioactive-dec.html
+- College Physics: the Pauli exclusion principle, OpenStax, textbook. Cited in the almanac. https://openstax.org/books/college-physics-2e/pages/30-9-the-pauli-exclusion-principle
+- The Unreasonable Effectiveness of Mathematics in the Natural Sciences, Eugene Wigner, 1960. Cited in the almanac. https://links.uwaterloo.ca/amath731docs/wigner_unreasonable_effectiveness_1960.pdf
+- Noether's theorem in a nutshell, John Baez, 2020. Cited in the almanac. https://math.ucr.edu/home/baez/noether.html
+- Symmetry: a bridge between nature and culture, arXiv 1503.01038, 2015. Cited in the almanac. https://arxiv.org/pdf/1503.01038
+- The Chemical Basis of Morphogenesis, Alan Turing, 1952. Cited in the almanac. https://www.mit.edu/~kardar/research/seminars/EPB/Turing.pdf
+- Forging patterns and making waves from biology to geology, Philip Ball, 2015. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC4360114
+- Chemical morphogenesis: Turing patterns in an experimental chemical system, E. Dulos and others, 1996. Cited in the almanac. https://api.philpapers.org/rec/DULCMT
+- Testing Turing's theory of morphogenesis in chemical cells, Nathan Tompkins and others, 2014. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC3970514
+- Plateau's rules, Trinity College Dublin, online. Cited in the almanac. https://tcd.ie/physics/research/groups/foams/intro-foams/plateau
+- Planar Clusters, on the theorem of Hales, Aladár Heppes and Frank Morgan, 2004. Cited in the almanac. https://web3.arxiv.org/pdf/math/0406031
+- Why is a soap bubble like a railway?, David Wakeham, 2020. Cited in the almanac. https://arxiv.org/pdf/2008.09611v1

@@ -70,7 +70,8 @@
       ],
       "links": [],
       "against": [],
-      "note": "Berry says this of magnets. It holds for every tested way on this page."
+      "note": "Berry says this of magnets. It holds for every tested way on this page.",
+      "sort": "tested"
     },
     {
       "text": "Strong sound pushes. In a standing wave it holds small things at the quiet points.",
@@ -88,7 +89,8 @@
         "resonance",
         "cymatics"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "The gap between source and mirror must be tuned to the wave. Then the force rises steeply.",
@@ -101,7 +103,8 @@
       "links": [
         "resonance"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "Usual tones for this lie between about 17,000 and 40,000 Hz, above hearing.",
@@ -111,8 +114,11 @@
           "at": ""
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "cymatics"
+      ],
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "The reach is short: a few milligrams in a standing wave. Kilograms float only a hair above a vibrating plate.",
@@ -123,7 +129,8 @@
         }
       ],
       "links": [],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "The object need not vibrate at a note of its own. It is the space around it that is tuned.",
@@ -136,7 +143,8 @@
       "links": [
         "resonance"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "Tibetan monks raised stones with drums, trumpets and chant.",
@@ -147,14 +155,16 @@
         }
       ],
       "links": [
-        "music-of-the-spheres"
+        "music-of-the-spheres",
+        "resonance"
       ],
       "against": [
         {
           "id": "svahn-jarl",
           "at": "Clas Svahn asked the widow of the only witness, who described a man of lively imagination"
         }
-      ]
+      ],
+      "sort": "past"
     },
     {
       "text": "Keely made weights rise by sympathetic vibration.",
@@ -177,7 +187,8 @@
           "id": "wiki-keely",
           "at": "signs of fraud were found after his death"
         }
-      ]
+      ],
+      "sort": "tested"
     },
     {
       "text": "No fixed set of magnets or charges can hold a still body in the air.",
@@ -189,7 +200,8 @@
       ],
       "links": [],
       "against": [],
-      "note": "This is Earnshaw's theorem. Every real method finds a way around it: motion, control, cold, or matter that magnets repel."
+      "note": "This is Earnshaw's theorem. Every real method finds a way around it: motion, control, cold, or matter that magnets repel.",
+      "sort": "worked"
     },
     {
       "text": "A strong magnet lifts a living frog, drops of water and hazelnuts, because almost all matter is weakly pushed away by magnets.",
@@ -207,7 +219,8 @@
         "transduction"
       ],
       "against": [],
-      "note": "The field was about 16 tesla."
+      "note": "The field was about 16 tesla.",
+      "sort": "tested"
     },
     {
       "text": "A magnet floats above a very cold superconductor, which pushes its field out.",
@@ -220,7 +233,8 @@
       "links": [
         "crystals"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "Light pushes too. A beam of a quarter of a watt held up a glass ball 20 thousandths of a millimetre wide.",
@@ -233,7 +247,8 @@
       "links": [
         "transduction"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "Amphion played the lyre, and the stones followed the music and became the walls of Thebes.",
@@ -252,7 +267,8 @@
         "resonance"
       ],
       "against": [],
-      "note": "Pausanias also notes that Homer says nothing of the song."
+      "note": "Pausanias also notes that Homer says nothing of the song.",
+      "sort": "taught"
     },
     {
       "text": "In Egypt a stone with a written sheet on it was struck, and moved off out of sight.",
@@ -262,9 +278,12 @@
           "at": "on the Arabic Akhbar al-zaman"
         }
       ],
-      "links": [],
+      "links": [
+        "measured-temples"
+      ],
       "against": [],
-      "note": "The text says the stones moved. It does not say they floated."
+      "note": "The text says the stones moved. It does not say they floated.",
+      "sort": "taught"
     },
     {
       "text": "The Egyptian story is as old as the pyramids.",
@@ -276,7 +295,8 @@
           "at": ""
         }
       ],
-      "note": "The version written before 871 tells of the building without moving stones. They appear only in the later one."
+      "note": "The version written before 871 tells of the building without moving stones. They appear only in the later one.",
+      "sort": "past"
     },
     {
       "text": "Whoever holds the mind on the bond of body and space, or on the lightness of cotton, passes through space.",
@@ -289,7 +309,8 @@
       "links": [
         "macrocosm-and-microcosm"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Joseph of Cupertino rose into the air in prayer, before many witnesses.",
@@ -310,7 +331,8 @@
           "at": "which reports that such claims are disputed"
         }
       ],
-      "note": "There is much testimony and no measurement. Judge the witnesses, and remember that they expected a miracle."
+      "note": "There is much testimony and no measurement. Judge the witnesses, and remember that they expected a miracle.",
+      "sort": "past"
     },
     {
       "text": "Leedskalnin moved the stones of Coral Castle by magnetism or by singing.",
@@ -320,7 +342,9 @@
           "at": "reports the stories"
         }
       ],
-      "links": [],
+      "links": [
+        "resonance"
+      ],
       "against": [
         {
           "id": "skeptoid-149",
@@ -331,7 +355,8 @@
           "at": "photographs and eyewitnesses"
         }
       ],
-      "note": "He said only that he knew the secret of the pyramids."
+      "note": "He said only that he knew the secret of the pyramids.",
+      "sort": "past"
     },
     {
       "text": "A spinning superconductor makes things above it a little lighter.",
@@ -350,7 +375,8 @@
           "at": "an attempt of 2001 did not find it"
         }
       ],
-      "note": "The teams could not rebuild his disc exactly, so the question was never fully closed."
+      "note": "The teams could not rebuild his disc exactly, so the question was never fully closed.",
+      "sort": "tested"
     },
     {
       "text": "Gravitation pulls toward the centre of matter. Levitation pulls toward the centre of spirit. That is why birds and feathers stand for the divine.",
@@ -362,7 +388,8 @@
       ],
       "links": [],
       "against": [],
-      "note": "Hall speaks here of symbols, and does not claim that a body floats."
+      "note": "Hall speaks here of symbols, and does not claim that a body floats.",
+      "sort": "taught"
     }
   ],
   "common": [

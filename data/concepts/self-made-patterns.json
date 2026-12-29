@@ -1,0 +1,96 @@
+{
+  "id": "self-made-patterns",
+  "name": "Patterns that make themselves",
+  "also": [
+    "Turing patterns",
+    "Belousov-Zhabotinsky",
+    "reaction and diffusion",
+    "morphogenesis"
+  ],
+  "numbers": [],
+  "summary": "Two substances spread at different speeds, and out of an even mix come spots and stripes. Nobody has drawn them.",
+  "roots": [
+    {
+      "form": "μορφή + γένεσις",
+      "translit": "morphe + genesis",
+      "lang": "Greek",
+      "gloss": "birth of form",
+      "reconstructed": false
+    }
+  ],
+  "roots_source": "turing-1952",
+  "roots_note": "Turing used the word morphogenesis in the title of his paper.",
+  "timeline": [
+    {
+      "year": 1952,
+      "when": "1952",
+      "text": "Alan Turing, who had broken codes in the war, writes about how a body gets its form.",
+      "source": "turing-1952",
+      "lane": "wider"
+    },
+    {
+      "year": 1990,
+      "when": "1990",
+      "text": "A laboratory in Bordeaux sees his patterns in a real chemical mixture.",
+      "source": "dulos-turing",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Two chemicals that react and spread can make spots and stripes from an even mixture.",
+      "sources": [
+        {
+          "id": "turing-1952",
+          "at": ""
+        },
+        {
+          "id": "ball-turing",
+          "at": ""
+        }
+      ],
+      "links": [
+        "cymatics",
+        "two"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "One feeds itself and moves slowly. The other holds it back and moves fast. Near by there is growth, and further away a brake. Tiny accidents do the rest."
+    },
+    {
+      "text": "The patterns appeared in a real mixture, almost forty years after the paper.",
+      "sources": [
+        {
+          "id": "dulos-turing",
+          "at": ""
+        },
+        {
+          "id": "bz-drops",
+          "at": ""
+        }
+      ],
+      "links": [
+        "crystals"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Spots in a grid of six, or parallel stripes, always at a distance that the mixture itself sets."
+    },
+    {
+      "text": "Ripples in sand and stripes of a zebra follow the same kind of rule.",
+      "sources": [
+        {
+          "id": "ball-turing",
+          "at": ""
+        }
+      ],
+      "links": [
+        "leaf-spirals",
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Something grows near by and is held back further away. For sand this is well understood. For the zebra it is a strong idea, and the substances are still being looked for."
+    }
+  ]
+}

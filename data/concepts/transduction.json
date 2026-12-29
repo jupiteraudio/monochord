@@ -170,7 +170,8 @@
       "links": [
         "tesla"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "Many transducers work both ways. What listens can also speak.",
@@ -184,8 +185,11 @@
           "at": ""
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "resonance"
+      ],
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "The ear turns movement into an electrical signal and keeps the rhythm of the sound.",
@@ -198,7 +202,8 @@
       "links": [
         "resonance"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "Quartz turns pressure into voltage and voltage into pressure.",
@@ -215,7 +220,8 @@
       "links": [
         "crystals"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "Living cells hand on information through water by electromagnetic signals.",
@@ -233,7 +239,8 @@
           "id": "wiki-water-memory",
           "at": "on the lack of confirmed water memory"
         }
-      ]
+      ],
+      "sort": "tested"
     },
     {
       "text": "A healer's thought crosses space like Marconi's waves and reaches the person tuned to it.",
@@ -247,7 +254,8 @@
         "resonance"
       ],
       "against": [],
-      "note": "A teaching of its time, told by one author. No test of it has been read for this almanac."
+      "note": "A teaching of its time, told by one author. No test of it has been read for this almanac.",
+      "sort": "tested"
     },
     {
       "text": "All schools of mind healing cure about equally often, whatever they believe. So one common power must be at work.",
@@ -261,7 +269,8 @@
         "homeopathy"
       ],
       "against": [],
-      "note": "He gives no figures."
+      "note": "He gives no figures.",
+      "sort": "tested"
     },
     {
       "text": "Iron rings hang from a magnet in a chain, and each holds more weakly than the one before. So every copy is fainter than its model.",
@@ -274,7 +283,8 @@
       "links": [
         "macrocosm-and-microcosm"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "Iron loses its magnetism when it glows and finds it again when it cools. So a flame can keep a piece of iron swinging, or make a current.",
@@ -288,7 +298,8 @@
         "resonance"
       ],
       "against": [],
-      "note": "In one small test the iron swung 400 to 500 times a minute."
+      "note": "In one small test the iron swung 400 to 500 times a minute.",
+      "sort": "tested"
     },
     {
       "text": "A turning magnetic field spins copper balls and eggs without touching them.",
@@ -303,7 +314,8 @@
         "levitation"
       ],
       "against": [],
-      "note": "It spins them. It does not lift them."
+      "note": "It spins them. It does not lift them.",
+      "sort": "tested"
     },
     {
       "text": "Give each letter its own note, and two musicians can talk through their instruments.",
@@ -316,7 +328,8 @@
       "links": [
         "gematria"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     }
   ]
 }

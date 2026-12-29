@@ -1,0 +1,419 @@
+{
+  "note": "We went through every idea here and asked which rule works in it. In five fields a cell stands for the same rule, found in another body. In the field of old teachings it stands only for a likeness: the text says something similar, and nobody measured.",
+  "fields": [
+    {
+      "id": "maths",
+      "name": "Mathematics"
+    },
+    {
+      "id": "physics",
+      "name": "Physics"
+    },
+    {
+      "id": "chemistry",
+      "name": "Chemistry"
+    },
+    {
+      "id": "life",
+      "name": "Life"
+    },
+    {
+      "id": "music",
+      "name": "Music"
+    },
+    {
+      "id": "old",
+      "name": "Old teachings"
+    }
+  ],
+  "rules": [
+    {
+      "id": "swing",
+      "name": "Swinging",
+      "rule": "Pull it away from rest and something pulls it back.",
+      "why": "Near a point of rest almost every force acts like a spring. So almost everything swings, if you push it gently.",
+      "cells": [
+        {
+          "field": "maths",
+          "text": "One equation for a spring and for a circuit",
+          "concept": "same-law",
+          "claim": "A weight on a spring"
+        },
+        {
+          "field": "physics",
+          "text": "Each body answers most to its own rhythm",
+          "concept": "resonance",
+          "claim": "Every body has"
+        },
+        {
+          "field": "chemistry",
+          "text": "Quartz turns pressure into voltage and keeps time",
+          "concept": "crystals",
+          "claim": "Quartz keeps time"
+        },
+        {
+          "field": "life",
+          "text": "The ear keeps the rhythm of the sound",
+          "concept": "transduction",
+          "claim": "The ear turns"
+        },
+        {
+          "field": "music",
+          "text": "A tuned string wakes its neighbour",
+          "concept": "resonance",
+          "claim": "Touch one string, and"
+        },
+        {
+          "field": "old",
+          "text": "Plotinus: the universe is tuned as one",
+          "concept": "resonance",
+          "claim": "A lyre can stir"
+        }
+      ]
+    },
+    {
+      "id": "whole",
+      "name": "Small whole numbers",
+      "rule": "Only certain steps are allowed.",
+      "why": "Fix both ends of a string and only whole waves fit. An electron in an atom is held in a similar way.",
+      "cells": [
+        {
+          "field": "maths",
+          "text": "Ten dots: one, two, three, four",
+          "concept": "tetractys",
+          "claim": "One, two, three and four"
+        },
+        {
+          "field": "physics",
+          "text": "The colours of hydrogen",
+          "concept": "quantum",
+          "claim": "The colours of"
+        },
+        {
+          "field": "chemistry",
+          "text": "Shells of 2, 8, 18 and 32",
+          "concept": "law-of-octaves",
+          "claim": "The shells of"
+        },
+        {
+          "field": "music",
+          "text": "Half a string, two thirds of a string",
+          "concept": "two",
+          "claim": "Half a string sounds"
+        },
+        {
+          "field": "old",
+          "text": "The elements prove the harmony of Pythagoras",
+          "concept": "law-of-octaves",
+          "claim": "The repeating pattern"
+        }
+      ]
+    },
+    {
+      "id": "double",
+      "name": "Doubling and halving",
+      "rule": "The same step, again and again.",
+      "why": "When a thing changes in proportion to itself, equal times multiply it by equal amounts.",
+      "cells": [
+        {
+          "field": "maths",
+          "text": "Six lines, each whole or broken, make 64 signs",
+          "concept": "counting-systems",
+          "claim": "The Book of Changes"
+        },
+        {
+          "field": "physics",
+          "text": "Three moons in the ratio 1 to 2 to 4",
+          "concept": "orbits-in-step",
+          "claim": "Three moons"
+        },
+        {
+          "field": "chemistry",
+          "text": "A reaction fades by halves",
+          "concept": "same-law",
+          "claim": "Many chemical reactions"
+        },
+        {
+          "field": "life",
+          "text": "The lung branches in two, 23 times",
+          "concept": "fractals",
+          "claim": "The airways"
+        },
+        {
+          "field": "music",
+          "text": "The octave",
+          "concept": "cosmic-octave",
+          "claim": "A tone doubled"
+        }
+      ]
+    },
+    {
+      "id": "spread",
+      "name": "Spreading out",
+      "rule": "Twice as far, a quarter as strong.",
+      "why": "The surface of a ball grows with the square of its radius. What spreads evenly must thin out in the same way.",
+      "cells": [
+        {
+          "field": "maths",
+          "text": "The surface of a ball",
+          "concept": "same-law",
+          "claim": "Light, sound"
+        },
+        {
+          "field": "physics",
+          "text": "Light, gravity, electric force",
+          "concept": "same-law",
+          "claim": "Light, sound"
+        },
+        {
+          "field": "music",
+          "text": "A loudspeaker outdoors",
+          "concept": "same-law",
+          "claim": "Light, sound"
+        },
+        {
+          "field": "old",
+          "text": "Philo: each copy is fainter than its model",
+          "concept": "transduction",
+          "claim": "Iron rings"
+        }
+      ]
+    },
+    {
+      "id": "least",
+      "name": "The least effort",
+      "rule": "Nature stops where less is not possible.",
+      "why": "A soap film pulls itself together until it can no longer shrink. Shapes of rest are shapes of least cost.",
+      "cells": [
+        {
+          "field": "maths",
+          "text": "Six sides need the least wall",
+          "concept": "six",
+          "claim": "Soap films"
+        },
+        {
+          "field": "physics",
+          "text": "Soap films meet at 120 degrees",
+          "concept": "six",
+          "claim": "Soap films"
+        },
+        {
+          "field": "chemistry",
+          "text": "Snow has six corners",
+          "concept": "crystals",
+          "claim": "Snow has six"
+        },
+        {
+          "field": "life",
+          "text": "New leaves stand where there is most room",
+          "concept": "leaf-spirals",
+          "claim": "New leaves"
+        }
+      ]
+    },
+    {
+      "id": "gold",
+      "name": "The golden ratio",
+      "rule": "The part is to the rest as the rest is to the whole.",
+      "why": "It is the ratio that is hardest to express by a fraction. Where things must not line up, it wins. Elsewhere it is often only believed to be there.",
+      "cells": [
+        {
+          "field": "maths",
+          "text": "Tied to pi through the pentagon",
+          "concept": "phi-pi-four",
+          "claim": "Phi is twice"
+        },
+        {
+          "field": "physics",
+          "text": "Two tones of a magnet near absolute zero",
+          "concept": "quantum",
+          "claim": "In a magnet"
+        },
+        {
+          "field": "chemistry",
+          "text": "Distances in quasicrystals",
+          "concept": "crystals",
+          "claim": "In quasicrystals"
+        },
+        {
+          "field": "life",
+          "text": "The angle between leaves",
+          "concept": "leaf-spirals",
+          "claim": "New leaves"
+        }
+      ]
+    },
+    {
+      "id": "same",
+      "name": "What stays the same",
+      "rule": "Change it, and it does not change.",
+      "why": "Every smooth symmetry protects something. That is a theorem of 1918.",
+      "cells": [
+        {
+          "field": "maths",
+          "text": "Five regular solids, and no more",
+          "concept": "platonic-solids",
+          "claim": "There are constructions"
+        },
+        {
+          "field": "physics",
+          "text": "Energy is never lost",
+          "concept": "symmetry",
+          "claim": "Energy is never"
+        },
+        {
+          "field": "chemistry",
+          "text": "The order inside fixes the crystal",
+          "concept": "crystals",
+          "claim": "The regular solids"
+        },
+        {
+          "field": "old",
+          "text": "Plato gives four of the solids to the elements",
+          "concept": "platonic-solids",
+          "claim": "Fire is"
+        }
+      ]
+    },
+    {
+      "id": "near",
+      "name": "Alike near and far",
+      "rule": "The part looks like the whole.",
+      "why": "One rule, used again on its own result.",
+      "cells": [
+        {
+          "field": "maths",
+          "text": "The curve of Koch",
+          "concept": "fractals",
+          "claim": "A shape can have"
+        },
+        {
+          "field": "physics",
+          "text": "The coast and the ruler",
+          "concept": "fractals",
+          "claim": "A coast has"
+        },
+        {
+          "field": "life",
+          "text": "The tree of the lung",
+          "concept": "fractals",
+          "claim": "The airways"
+        },
+        {
+          "field": "music",
+          "text": "Loudness and pitch, short and long",
+          "concept": "fractals",
+          "claim": "In music the rise"
+        },
+        {
+          "field": "old",
+          "text": "Leibniz: a pond in every drop",
+          "concept": "fractals",
+          "claim": "Every drop"
+        }
+      ]
+    },
+    {
+      "id": "quarrel",
+      "name": "Two against each other",
+      "rule": "One grows, one holds back.",
+      "why": "Near by a push, further away a brake. That is enough to turn an even field into spots.",
+      "cells": [
+        {
+          "field": "maths",
+          "text": "The equations of Turing",
+          "concept": "self-made-patterns",
+          "claim": "Two chemicals"
+        },
+        {
+          "field": "physics",
+          "text": "Ripples in sand",
+          "concept": "self-made-patterns",
+          "claim": "Ripples in sand"
+        },
+        {
+          "field": "chemistry",
+          "text": "Spots and stripes in a dish",
+          "concept": "self-made-patterns",
+          "claim": "The patterns appeared"
+        },
+        {
+          "field": "life",
+          "text": "The coat of the zebra",
+          "concept": "self-made-patterns",
+          "claim": "Ripples in sand"
+        },
+        {
+          "field": "old",
+          "text": "Harmony is made of opposites",
+          "concept": "two",
+          "claim": "Nature loves opposites"
+        }
+      ]
+    },
+    {
+      "id": "return",
+      "name": "Return",
+      "rule": "After some steps you are back, and not quite in the same place.",
+      "why": "Circles meet again when their times share a common multiple. They rarely fit exactly, and the small rest drives the next round.",
+      "cells": [
+        {
+          "field": "physics",
+          "text": "Venus and Earth meet five times in eight years",
+          "concept": "orbits-in-step",
+          "claim": "In eight years"
+        },
+        {
+          "field": "chemistry",
+          "text": "Every eighth element is like the first",
+          "concept": "law-of-octaves",
+          "claim": "Put the elements"
+        },
+        {
+          "field": "music",
+          "text": "The eighth note is the first again",
+          "concept": "cosmic-octave",
+          "claim": "A tone doubled"
+        },
+        {
+          "field": "old",
+          "text": "Theosophy: the universe appears, rests and returns",
+          "concept": "theosophy",
+          "claim": "The universe appears"
+        }
+      ]
+    },
+    {
+      "id": "turn",
+      "name": "Turning into something else",
+      "rule": "One thing takes another form, and the amount stays.",
+      "why": "Energy changes its dress and keeps its sum. The alchemists had the image, and physics found the bookkeeping.",
+      "cells": [
+        {
+          "field": "physics",
+          "text": "One current gives heat, light, movement or chemistry",
+          "concept": "transduction",
+          "claim": "The energy of"
+        },
+        {
+          "field": "chemistry",
+          "text": "Pressure to voltage and back in quartz",
+          "concept": "transduction",
+          "claim": "Quartz turns"
+        },
+        {
+          "field": "life",
+          "text": "Movement to nerve signal in the ear",
+          "concept": "transduction",
+          "claim": "The ear turns"
+        },
+        {
+          "field": "old",
+          "text": "Alchemy: what was solid must first come apart",
+          "concept": "alchemy",
+          "claim": "The elements must first"
+        }
+      ]
+    }
+  ]
+}

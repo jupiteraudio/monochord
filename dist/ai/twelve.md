@@ -2,6 +2,16 @@
 
 The circle of the year: months, signs, tribes and hours.
 
+## In plain words
+
+Twelve can be shared by two, three, four and six. That makes it the best small number for dividing things: hours, eggs, inches, months.
+
+The Moon helped too, since about twelve full moons fit into a year. From there twelve became the number of a full circle: signs, tribes, apostles, notes on a piano.
+
+Try it: Share twelve nuts among two, three, four and six people. Then try it with ten.
+
+A question: Is twelve holy because it is useful, or useful because it is holy?
+
 Also called: 12, dodecad, dozen, duodecimal. Numbers: 12.
 
 ## The word
@@ -27,13 +37,13 @@ Etymology still to be read.
 
 ## What the sources say
 
-- Twelve is the measure of the sky: twelve signs, twelve months, and twelve years for one round of Jupiter. Note: Jupiter needs 11.86 years. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XIIII.
-- Twelve tribes, twelve prophets, twelve apostles: one twelvefold God shows himself in twelve ways. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 419.
-- Twelve jewels on the breast of the high priest stand for the twelve signs. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 419.
-- Twelve simple letters made the signs, the months and the limbs of the body. [Several witnesses] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 356-357, his version; Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. LXXIV.
-- The Sun has six gates in the east and six in the west, and goes through them in the course of the year. [Single witness] For: Book of Enoch, tr. R. H. Charles, The Book of Enoch, part III: the heavenly luminaries, ch. 72, v. 2-6.
-- Twelve torments of matter leave the soul when ten powers come. [Single witness] For: Corpus Hermeticum, Books I and XIII (Italian edition), XIII, 7-10.
-- Twelve equal balls fit around one, each touching it. [Single witness] For: Wikipedia, Sphere packing.
+- Twelve is the measure of the sky: twelve signs, twelve months, and twelve years for one round of Jupiter. Note: Jupiter needs 11.86 years. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XIIII.
+- Twelve tribes, twelve prophets, twelve apostles: one twelvefold God shows himself in twelve ways. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 419.
+- Twelve jewels on the breast of the high priest stand for the twelve signs. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 419.
+- Twelve simple letters made the signs, the months and the limbs of the body. [Several witnesses. Taught or told] For: anonymous, tr. W. W. Westcott (1887), Sepher Yetzirah, or the Book of Creation, ch. V, 2; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 356-357, his version; Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. LXXIV.
+- The Sun has six gates in the east and six in the west, and goes through them in the course of the year. [Single witness. Taught or told] For: Book of Enoch, tr. R. H. Charles, The Book of Enoch, part III: the heavenly luminaries, ch. 72, v. 2-6.
+- Twelve torments of matter leave the soul when ten powers come. [Single witness. Taught or told] For: Corpus Hermeticum, Books I and XIII (Italian edition), XIII, 7-10.
+- Twelve equal balls fit around one, each touching it. [Single witness. Can be worked out] For: Wikipedia, Sphere packing.
 
 ## History
 
@@ -46,7 +56,9 @@ Number > Numbers and their meanings > The number twelve.
 ## Connected to
 
 - [Numbers beyond twelve](beyond-twelve.md): 108: twelve parts of the sky times nine planets. So the number stands for the universe.
+- [Circle](circle.md): Arthur gave his knights a round table, so that no seat stood above another.
 - [The number eleven](eleven.md): Eleven oversteps ten, the number of the commandments, and does not reach twelve, the number of grace. So it stands for sin and penance.
+- [The number seven](seven.md): Samson is the Sun, and his seven locks are the seven warm months. When they are cut, his strength is gone until spring.
 - [The number ten](ten.md): Ten powers come in the new birth and drive out twelve torments. The human being is then made divine.
 - [Orbits in step](orbits-in-step.md): Twelve is the measure of the sky: twelve signs, twelve months, and twelve years for one round of Jupiter.
 - [Music of the spheres](music-of-the-spheres.md): Twelve is the measure of the sky: twelve signs, twelve months, and twelve years for one round of Jupiter.
@@ -54,5 +66,4 @@ Number > Numbers and their meanings > The number twelve.
 - [Crystals](crystals.md): Twelve jewels on the breast of the high priest stand for the twelve signs.
 - [Gematria](gematria.md): Twelve simple letters made the signs, the months and the limbs of the body.
 - [As above, so below](macrocosm-and-microcosm.md): Twelve simple letters made the signs, the months and the limbs of the body.
-- [The number seven](seven.md): The Sun has six gates in the east and six in the west, and goes through them in the course of the year.
 - [Close packing](close-packing.md): Twelve equal balls fit around one, each touching it.

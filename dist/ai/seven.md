@@ -2,6 +2,16 @@
 
 The number of the week, the wandering stars and the strings of the lyre.
 
+## In plain words
+
+Seven lights move against the fixed stars: the Sun, the Moon and five planets you can see without a telescope. They gave their names to the days of the week.
+
+After that seven could be anything complete: notes, heavens, metals, ages, gates. It also stands alone. Among the numbers up to ten, it is the only one from two on that neither divides nor is divided by another.
+
+Try it: Name the days in French or Italian, and look for the Moon, Mars, Mercury, Jupiter and Venus in them.
+
+A question: Did people find seven everywhere, or did they stop counting when they reached it?
+
 Also called: 7, heptad, sabbath, week. Numbers: 7, 28, 64.
 
 ## The word
@@ -30,27 +40,27 @@ Etymology still to be read.
 
 ## What the sources say
 
-- Seven is the birthday of the world: a feast for all the Earth, not for one city. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §89.
-- Within ten, seven neither makes another number nor is made by one. So it was called motherless, and likened to the ruler of all. Note: He names the Pythagoreans and quotes Philolaus. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §99–100.
-- One to seven add up to 28, and the Moon runs its course in four times seven days. Note: He counts the days in which the Moon is seen. From new moon to new moon it takes about 29.5. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §101.
-- Human life moves in steps of seven years. Note: He gives two versions: Solon with ten steps, Hippocrates with seven ages. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §103–105.
-- Seven strings of the lyre answer to seven planets. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §126.
-- Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729. Note: This can be checked: 64 is 8 × 8 and 4 × 4 × 4. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §91–94.
-- The Latin word septem comes from the Greek for venerable. Note: A wordplay by Philo. No dictionary has been read on it for this almanac. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §127.
-- Apollonius wore seven rings, one for each day and its planet. Note: Agrippa retells it from Philostratus. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XLVII.
-- Ishtar goes down through seven gates and gives up one piece of her dress at each. On the way back she gets them all again. Note: Hall sets it beside the soul in the Hermetic Poimandres, which hands back one power at each of seven planetary rings. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 87-88.
-- Each of the seven heavens sounds one of the seven Greek vowels, and together they make one harmony. Note: Hall cites Irenaeus, who wrote against the people who taught this. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 247.
-- Seven ages of life follow the planets: Moon, Mercury, Venus, Sun, Mars, Jupiter and, last, Saturn. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 159.
-- Twenty-eight is a perfect number: its parts 14, 7, 4, 2 and 1 add up to 28 again. The one before it is 6, the next is 496. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 208.
-- The tomb of Christian Rosenkreutz had seven sides, each five feet wide and eight feet high. Note: Five and eight also follow each other in the row of Fibonacci. The text itself does not say so. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 427, retelling the Fama of 1614.
-- In the rites of Mithras a ladder of seven steps leads up from the cave to the place of joy. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 73.
-- Nature works through seven properties: drawing in, pushing back, circling, fire, light, sound and body. Fire stands in the middle, and body holds the other six at rest. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 39-40.
-- Four weeks of seven days make 28. Thirteen times 28 make 364, a year of 52 whole weeks. Note: One day is left over against the year of 365 days. Enoch and Jubilees both hold to 364, so that every feast keeps its day of the week. [Several witnesses] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 229 and 255; Book of Enoch, tr. R. H. Charles, The Book of Enoch, part III: the heavenly luminaries, ch. 72, v. 32; Book of Jubilees, tr. R. H. Charles, The Book of Jubilees, ch. 6, v. 30-32.
-- Samson is the Sun, and his seven locks are the seven warm months. When they are cut, his strength is gone until spring. Note: The name Samson does come from the Hebrew word for sun. The rest is Skinner's reading. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 215.
-- On the way up to the highest god, the seeker greets seven maidens of fate with the faces of snakes, then seven young lords of the pole with the faces of bulls, each by name. Note: The usual name is Mithras Liturgy. Many scholars now doubt that it belonged to the cult of Mithras. [Single witness] For: Paris magical papyrus, tr. G. R. S. Mead, A Mithriac Ritual (the Mithras Liturgy), lines 657-692 of the papyrus.
-- The year has four parts of three months, and one extra day stands at the head of each part: 360 and 4 make 364. Note: 364 is 4 times 91, and 91 is 13 weeks. The Sun takes about 365.24 days, so such a year drifts by a month in some 24 years. [Single witness] For: Book of Enoch, tr. R. H. Charles, The Book of Enoch, part III: the heavenly luminaries, ch. 82, v. 4-11.
-- Seven joins soul and body, because it is three and four together. Note: Three for the soul, four for the body. [Several witnesses] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. X; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 213.
-- Seven letters are double: they can be said hard or soft. With them the planets, the days and the gates of the head were made. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 355-356, his version.
+- Seven is the birthday of the world: a feast for all the Earth, not for one city. [Single witness. Taught or told] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §89.
+- Within ten, seven neither makes another number nor is made by one. So it was called motherless, and likened to the ruler of all. Note: He names the Pythagoreans and quotes Philolaus. [Single witness. Taught or told] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §99–100.
+- One to seven add up to 28, and the Moon runs its course in four times seven days. Note: He counts the days in which the Moon is seen. From new moon to new moon it takes about 29.5. [Single witness. Taught or told] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §101.
+- Human life moves in steps of seven years. Note: He gives two versions: Solon with ten steps, Hippocrates with seven ages. [Single witness. Taught or told] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §103–105.
+- Seven strings of the lyre answer to seven planets. [Single witness. Taught or told] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §126.
+- Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729. Note: This can be checked: 64 is 8 × 8 and 4 × 4 × 4. [Single witness. Can be worked out] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §91–94.
+- The Latin word septem comes from the Greek for venerable. Note: A wordplay by Philo. No dictionary has been read on it for this almanac. [Single witness. About the past] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §127.
+- Apollonius wore seven rings, one for each day and its planet. Note: Agrippa retells it from Philostratus. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XLVII.
+- Ishtar goes down through seven gates and gives up one piece of her dress at each. On the way back she gets them all again. Note: Hall sets it beside the soul in the Hermetic Poimandres, which hands back one power at each of seven planetary rings. [Repeated. Taught or told] For: anonymous, Akkadian, The Descent of Ishtar to the Netherworld, the seven gates; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 87-88.
+- Each of the seven heavens sounds one of the seven Greek vowels, and together they make one harmony. Note: Hall cites Irenaeus, who wrote against the people who taught this. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 247.
+- Seven ages of life follow the planets: Moon, Mercury, Venus, Sun, Mars, Jupiter and, last, Saturn. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 159.
+- Twenty-eight is a perfect number: its parts 14, 7, 4, 2 and 1 add up to 28 again. The one before it is 6, the next is 496. [Single witness. Can be worked out] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 208.
+- The tomb of Christian Rosenkreutz had seven sides, each five feet wide and eight feet high. Note: Five and eight also follow each other in the row of Fibonacci. The text itself does not say so. [Repeated. Taught or told] For: anonymous, in A. E. Waite, Fama Fraternitatis, in The Real History of the Rosicrucians (1887), p. 77; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 427, retelling the Fama of 1614.
+- In the rites of Mithras a ladder of seven steps leads up from the cave to the place of joy. Note: Celsus gives each gate its metal: lead, tin, copper, iron, mixed metal, silver and gold. An eighth gate stands on top. [Repeated. Taught or told] For: Celsus, quoted by Origen, Against Celsus VI.22, the ladder of Mithras, VI.22; Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 73.
+- Nature works through seven properties: drawing in, pushing back, circling, fire, light, sound and body. Fire stands in the middle, and body holds the other six at rest. [Single witness. Taught or told] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 39-40.
+- Four weeks of seven days make 28. Thirteen times 28 make 364, a year of 52 whole weeks. Note: One day is left over against the year of 365 days. Enoch and Jubilees both hold to 364, so that every feast keeps its day of the week. [Several witnesses. Can be worked out] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 229 and 255; Book of Enoch, tr. R. H. Charles, The Book of Enoch, part III: the heavenly luminaries, ch. 72, v. 32; Book of Jubilees, tr. R. H. Charles, The Book of Jubilees, ch. 6, v. 30-32.
+- Samson is the Sun, and his seven locks are the seven warm months. When they are cut, his strength is gone until spring. Note: The name Samson does come from the Hebrew word for sun. The rest is Skinner's reading. [Single witness. Taught or told] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 215.
+- On the way up to the highest god, the seeker greets seven maidens of fate with the faces of snakes, then seven young lords of the pole with the faces of bulls, each by name. Note: The usual name is Mithras Liturgy. Many scholars now doubt that it belonged to the cult of Mithras. [Single witness. Taught or told] For: Paris magical papyrus, tr. G. R. S. Mead, A Mithriac Ritual (the Mithras Liturgy), lines 657-692 of the papyrus.
+- The year has four parts of three months, and one extra day stands at the head of each part: 360 and 4 make 364. Note: 364 is 4 times 91, and 91 is 13 weeks. The Sun takes about 365.24 days, so such a year drifts by a month in some 24 years. [Single witness. Taught or told] For: Book of Enoch, tr. R. H. Charles, The Book of Enoch, part III: the heavenly luminaries, ch. 82, v. 4-11.
+- Seven joins soul and body, because it is three and four together. Note: Three for the soul, four for the body. [Several witnesses. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. X; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 213.
+- Seven letters are double: they can be said hard or soft. With them the planets, the days and the gates of the head were made. [Repeated. Taught or told] For: anonymous, tr. W. W. Westcott (1887), Sepher Yetzirah, or the Book of Creation, ch. IV, 1-4; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 355-356, his version.
 
 ## History
 
@@ -77,9 +87,11 @@ Number > Numbers and their meanings > The number seven.
 - [Music of the spheres](music-of-the-spheres.md): Seven strings of the lyre answer to seven planets.
 - [Square](square.md): Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729.
 - [Vortex mathematics](vortex-mathematics.md): Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729.
+- [The number three](three.md): Seven ages of life follow the planets: Moon, Mercury, Venus, Sun, Mars, Jupiter and, last, Saturn.
+- [The number six](six.md): Twenty-eight is a perfect number: its parts 14, 7, 4, 2 and 1 add up to 28 again. The one before it is 6, the next is 496.
 - [Golden ratio](golden-ratio.md): The tomb of Christian Rosenkreutz had seven sides, each five feet wide and eight feet high.
-- [The number three](three.md): Seven joins soul and body, because it is three and four together.
-- [The number four](four.md): Seven joins soul and body, because it is three and four together.
+- [Numbers beyond twelve](beyond-twelve.md): Four weeks of seven days make 28. Thirteen times 28 make 364, a year of 52 whole weeks.
+- [The number twelve](twelve.md): Samson is the Sun, and his seven locks are the seven warm months. When they are cut, his strength is gone until spring.
+- [The number four](four.md): The year has four parts of three months, and one extra day stands at the head of each part: 360 and 4 make 364.
 - [Numbers and their meanings](numbers.md): Seven letters are double: they can be said hard or soft. With them the planets, the days and the gates of the head were made.
-- [The number six](six.md): Six is perfect, because its parts one, two and three add up to six again.
-- [The number twelve](twelve.md): The Sun has six gates in the east and six in the west, and goes through them in the course of the year.
+- [The Theosophical Society](theosophy.md): A human being has seven parts, from the body up to pure spirit.

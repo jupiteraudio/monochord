@@ -35,7 +35,8 @@
       "links": [
         "macrocosm-and-microcosm"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Make the two one: the inside like the outside, the above like the below.",
@@ -49,7 +50,8 @@
         "macrocosm-and-microcosm"
       ],
       "against": [],
-      "note": "The words stand close to 'as above, so below'. No link between the two texts has been shown here."
+      "note": "The words stand close to 'as above, so below'. No link between the two texts has been shown here.",
+      "sort": "taught"
     },
     {
       "text": "Light is in all things: in split wood and under a lifted stone.",
@@ -66,7 +68,8 @@
       "links": [
         "transduction"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "The sign of the Father in you is movement and rest.",
@@ -81,7 +84,8 @@
         "cymatics"
       ],
       "against": [],
-      "note": "Beside sand figures, where movement leaves still lines, this is a likeness and nothing more."
+      "note": "Beside sand figures, where movement leaves still lines, this is a likeness and nothing more.",
+      "sort": "taught"
     },
     {
       "text": "It was written down while Jesus was still speaking.",
@@ -98,7 +102,8 @@
           "at": "on the date"
         }
       ],
-      "note": "Proposed dates run from about 60 to 250. Most scholars choose the 2nd century."
+      "note": "Proposed dates run from about 60 to 250. Most scholars choose the 2nd century.",
+      "sort": "past"
     },
     {
       "text": "The soul is a king's child sent to a far country for a pearl. It falls asleep there, and a letter from home wakes it.",
@@ -112,7 +117,8 @@
         "two"
       ],
       "against": [],
-      "note": "From a different book under the name of Thomas. The child is met on the way home by its own robe, which looks back at it like a mirror. That the child stands for the soul is the usual reading, not a statement in the poem."
+      "note": "From a different book under the name of Thomas. The child is met on the way home by its own robe, which looks back at it like a mirror. That the child stands for the soul is the usual reading, not a statement in the poem.",
+      "sort": "taught"
     }
   ]
 }

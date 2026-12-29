@@ -66,7 +66,8 @@
         }
       ],
       "links": [],
-      "against": []
+      "against": [],
+      "sort": "past"
     },
     {
       "text": "The oldest known example is an Assyrian threshold of the 7th or 6th century BCE.",
@@ -76,13 +77,16 @@
           "at": ""
         }
       ],
-      "links": [],
+      "links": [
+        "measured-temples"
+      ],
       "against": [
         {
           "id": "mathworld",
           "at": "dates a Phoenician ivory to about 900 BCE"
         }
-      ]
+      ],
+      "sort": "past"
     },
     {
       "text": "The drawings at Abydos are as old as the temple.",
@@ -93,7 +97,8 @@
           "id": "wiki-circles",
           "at": "graffiti, mostly dated to the early centuries CE"
         }
-      ]
+      ],
+      "sort": "past"
     },
     {
       "text": "The pattern is built from circles whose radius equals the distance between their centres.",
@@ -107,7 +112,8 @@
         "circle",
         "vesica-piscis"
       ],
-      "against": []
+      "against": [],
+      "sort": "worked"
     }
   ]
 }

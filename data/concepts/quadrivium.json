@@ -61,7 +61,8 @@
         "music-of-the-spheres"
       ],
       "against": [],
-      "note": "Both call it the teaching of the Pythagoreans."
+      "note": "Both call it the teaching of the Pythagoreans.",
+      "sort": "taught"
     },
     {
       "text": "In a shorter form: number alone, number in space, number in time, and number in space and time.",
@@ -76,7 +77,8 @@
         "resonance",
         "orbits-in-step"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "Arithmetic comes first. Take it away and the other three fall. Take one of them away and it still stands.",
@@ -99,7 +101,8 @@
           "at": "on Calcidius and Martianus Capella"
         }
       ],
-      "note": "Calcidius put geometry first instead, and Martianus Capella ranked music highest."
+      "note": "Calcidius put geometry first instead, and Martianus Capella ranked music highest.",
+      "sort": "taught"
     }
   ]
 }

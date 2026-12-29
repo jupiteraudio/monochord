@@ -40,7 +40,8 @@
         "tesla",
         "cymatics"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "A glass can be burst by singing its note.",
@@ -51,9 +52,11 @@
         }
       ],
       "links": [
-        "levitation"
+        "levitation",
+        "transduction"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "Losses always hold resonance back. It cannot grow without end.",
@@ -63,8 +66,11 @@
           "at": "ch. XXVIII, the lecture of 1893"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "tesla"
+      ],
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "Soldiers break step on a bridge, so that their rhythm does not bring it down.",
@@ -74,8 +80,11 @@
           "at": "ch. XIII, p. 47"
         }
       ],
-      "links": [],
-      "against": []
+      "links": [
+        "tesla"
+      ],
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "The Tacoma Narrows bridge fell through resonance.",
@@ -86,7 +95,8 @@
           "id": "green-unruh",
           "at": "the wind had no matching rhythm: the movement of the bridge fed itself"
         }
-      ]
+      ],
+      "sort": "tested"
     },
     {
       "text": "The heartbeat is the measure for breathing: six beats in, three held, six out, three empty.",
@@ -99,7 +109,8 @@
       "links": [
         "macrocosm-and-microcosm"
       ],
-      "against": []
+      "against": [],
+      "sort": "taught"
     },
     {
       "text": "In a tuned cavity sound grows strong enough to hold a small object in the air.",
@@ -113,7 +124,8 @@
         "levitation",
         "transduction"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "Many light taps keep a bell sounding with less energy than a few heavy blows. Light should be made the same way.",
@@ -126,7 +138,8 @@
       "links": [
         "transduction"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "A well made vibrator keeps its own time. A stronger push makes the swing longer, not faster.",
@@ -140,7 +153,8 @@
         "tesla"
       ],
       "against": [],
-      "note": "As told by the editor. Tesla compares it with a stretched string and a heavy pendulum."
+      "note": "As told by the editor. Tesla compares it with a stretched string and a heavy pendulum.",
+      "sort": "tested"
     },
     {
       "text": "Give a machine and its electric circuit the same period, and they fall into step.",
@@ -153,7 +167,8 @@
       "links": [
         "transduction"
       ],
-      "against": []
+      "against": [],
+      "sort": "tested"
     },
     {
       "text": "The ear could notice tones far above its usual limit, if they were strong enough. The eye could not do the same with light.",
@@ -167,7 +182,8 @@
         "transduction"
       ],
       "against": [],
-      "note": "A conviction he drew from his own tests, not a measured limit. Loud sound can harm hearing, even where it is hard to hear."
+      "note": "A conviction he drew from his own tests, not a measured limit. Loud sound can harm hearing, even where it is hard to hear.",
+      "sort": "tested"
     },
     {
       "text": "At Dodona brass vases stood in a row. Strike one, and the sound passed on to all the others.",
@@ -177,12 +193,39 @@
           "at": "pdf p. 183"
         }
       ],
-      "links": [],
+      "links": [
+        "resonant-room"
+      ],
       "against": [],
-      "note": "Hall gives this as what some writers say. Others describe a single vase, struck by small metal balls when the wind blew."
+      "note": "Hall gives this as what some writers say. Others describe a single vase, struck by small metal balls when the wind blew.",
+      "sort": "past"
     },
     {
-      "text": "Touch one string and its neighbours answer without being touched. In the same way, a rite was thought to bring the mind into accord with the god.",
+      "text": "Touch one string, and another that is tuned alike answers without being touched.",
+      "sources": [
+        {
+          "id": "plotinus-4-4-41",
+          "at": "IV.4.41"
+        },
+        {
+          "id": "agrippa-1",
+          "at": "ch. XXXVII"
+        },
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 162, quoting Kircher"
+        }
+      ],
+      "links": [
+        "music-of-the-spheres",
+        "transduction"
+      ],
+      "against": [],
+      "note": "You can try it: hold down the pedal of a piano and sing.",
+      "sort": "tested"
+    },
+    {
+      "text": "A rite brings the mind into accord with the god, as one string wakes its neighbour.",
       "sources": [
         {
           "id": "hall-secret",
@@ -193,7 +236,8 @@
         "macrocosm-and-microcosm"
       ],
       "against": [],
-      "note": "Kircher on the Table of Isis, quoted by Hall."
+      "note": "Kircher on the Table of Isis, quoted by Hall.",
+      "sort": "taught"
     },
     {
       "text": "Chanted names, songs and instruments were a way of healing: sound was to undo the discord of the body.",
@@ -208,7 +252,8 @@
         "resonant-room"
       ],
       "against": [],
-      "note": "Hall reports this as the second of seven Hermetic ways. He names no ancient text for it, and it is not proof of an effect."
+      "note": "Hall reports this as the second of seven Hermetic ways. He names no ancient text for it, and it is not proof of an effect.",
+      "sort": "taught"
     },
     {
       "text": "A lyre can stir another lyre, because they share one tuning. The universe is tuned as one too, even though it is made of opposites.",
@@ -223,7 +268,8 @@
         "music-of-the-spheres"
       ],
       "against": [],
-      "note": "The answering string is a real effect, and easy to try. That the whole universe works this way is Plotinus' step, made to explain how a prayer is answered."
+      "note": "The answering string is a real effect, and easy to try. That the whole universe works this way is Plotinus' step, made to explain how a prayer is answered.",
+      "sort": "taught"
     }
   ]
 }

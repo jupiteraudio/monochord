@@ -1,0 +1,205 @@
+{
+  "id": "fractals",
+  "name": "Fractals",
+  "also": [
+    "self-similarity",
+    "fractal geometry",
+    "Mandelbrot",
+    "Koch curve",
+    "1/f noise",
+    "pink noise"
+  ],
+  "numbers": [],
+  "summary": "Shapes that look alike near and far. You can measure how rough they are, and even a melody can have the property.",
+  "roots": [
+    {
+      "form": "fractus",
+      "translit": "",
+      "lang": "Latin",
+      "gloss": "broken",
+      "reconstructed": false
+    }
+  ],
+  "roots_source": "ibm-fractal",
+  "roots_note": "Benoit Mandelbrot made the word in 1975, with the help of the Latin dictionary of his son.",
+  "timeline": [
+    {
+      "year": 1714,
+      "when": "1714",
+      "text": "Leibniz writes that every drop in a pond is a pond again.",
+      "source": "leibniz-monadology",
+      "lane": "wider"
+    },
+    {
+      "year": 1967,
+      "when": "1967",
+      "text": "Mandelbrot asks how long the coast of Britain is, and finds no single answer.",
+      "source": "mandelbrot-coast",
+      "lane": "wider"
+    },
+    {
+      "year": 1975,
+      "when": "1975",
+      "text": "The word fractal appears. In the same year Voss and Clarke find the pattern in music.",
+      "source": "enc-fractal",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "A coast has no fixed length. The shorter your ruler, the longer the coast.",
+      "sources": [
+        {
+          "id": "mandelbrot-coast",
+          "at": ""
+        },
+        {
+          "id": "ibm-fractal",
+          "at": ""
+        }
+      ],
+      "links": [
+        "numbers"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Every bay has smaller bays. For the west coast of Britain Mandelbrot found the number 1.25: more than a line, and less than a surface."
+    },
+    {
+      "text": "A shape can have a dimension between one and two.",
+      "sources": [
+        {
+          "id": "enc-fractal",
+          "at": "the Koch curve"
+        }
+      ],
+      "links": [
+        "triangle",
+        "numbers"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Take a line. Replace its middle third by two sides of a triangle. Do this again on every piece, for ever. The curve of Koch has the dimension 1.262, which is the logarithm of 4 divided by the logarithm of 3."
+    },
+    {
+      "text": "Every drop of a pond is a pond again, and every branch of a plant is a garden.",
+      "sources": [
+        {
+          "id": "leibniz-monadology",
+          "at": "sections 67 and 68"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Written in 1714, more than 250 years before the word fractal."
+    },
+    {
+      "text": "Villages in Africa were laid out as circles made of circles.",
+      "sources": [
+        {
+          "id": "eglash-aps",
+          "at": ""
+        },
+        {
+          "id": "eglash-yale",
+          "at": ""
+        }
+      ],
+      "links": [
+        "circle",
+        "measured-temples"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Ron Eglash went there and asked. Often the builders could name the rule. Some Europeans had seen only disorder, since they looked for straight streets."
+    },
+    {
+      "text": "In many temples of India a tower carries smaller towers, and these carry smaller ones again.",
+      "sources": [
+        {
+          "id": "jackson-temples",
+          "at": ""
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm",
+        "measured-temples"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "William Jackson reads it as an image of a universe with worlds inside worlds. The number of steps is limited, eight or a few more."
+    },
+    {
+      "text": "The airways of the lung branch about 23 times. That is how a surface almost as large as a tennis court fits into your chest.",
+      "sources": [
+        {
+          "id": "lung-tree",
+          "at": ""
+        },
+        {
+          "id": "lung-area",
+          "at": ""
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm",
+        "world-tree"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "This is why fractal shapes are useful: much surface in little room."
+    },
+    {
+      "text": "Nature is fractal.",
+      "sources": [
+        {
+          "id": "ibm-fractal",
+          "at": ""
+        },
+        {
+          "id": "mandelbrot-reply",
+          "at": ""
+        }
+      ],
+      "links": [
+        "leaf-spirals",
+        "crystals"
+      ],
+      "against": [
+        {
+          "id": "avnir-fractal",
+          "at": "a survey of seven years of papers"
+        },
+        {
+          "id": "shenker-fractal",
+          "at": ""
+        }
+      ],
+      "sort": "tested",
+      "note": "In many studies the pattern was followed only from one size to about twenty times that size. A true fractal goes on without end. So a cloud is like a fractal for a while. Mandelbrot answered that the number of steps is not the whole test."
+    },
+    {
+      "text": "In music the rise and fall of loudness and pitch follows a pattern that is alike on short and long times.",
+      "sources": [
+        {
+          "id": "voss-clarke",
+          "at": ""
+        },
+        {
+          "id": "voss-clarke-2",
+          "at": ""
+        }
+      ],
+      "links": [
+        "resonance",
+        "music-of-the-spheres"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "It is called 1/f. It stands between pure chance and full order. Tunes made by it pleased listeners. Tunes of pure chance seemed too random, and those of the strict kind too predictable. You can hear all three on this page."
+    }
+  ]
+}
