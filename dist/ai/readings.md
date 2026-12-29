@@ -281,7 +281,7 @@
 - Philosophies for Sale 4, tr. A. M. Harmon (1915), Lucian of Samosata, 2nd century CE. Cited in the almanac. https://cts.perseids.org/read/greekLit/tlg0062/tlg024/perseus-eng2/4-6
 - The Theology of Arithmetic, Excursus B, Joel Kalvesmaki, 2013. Cited in the almanac. https://www-current.chs.harvard.edu/?p=228922
 - A Generalization of the Golden Section, Fibonacci Quarterly 20, D. H. Fowler, 1982. Cited in the almanac. https://www.mathstat.dal.ca/FQ/Scanned/20-2/fowler.pdf
-- Paper on the term 'golden section', Schoot, undated here. Cited in the almanac. https://www.scribd.com/document/695308551/44-SCHOOT
+- Paper on the term 'golden section', Schoot, undated here. Cited in the almanac. https://scholar.google.com/scholar?q=Schoot+goldener+Schnitt
 - The Golden ratio, MacTutor, University of St Andrews, web article. Cited in the almanac. https://mathshistory.st-andrews.ac.uk/HistTopics/Golden_ratio/
 - A discussion of a geometric shape ... mandorla or vesica piscis (working paper), Amelia Carolina Sparavigna, 2020. Cited in the almanac. https://zenodo.org/record/4298852
 - Overlapping circles grid, Wikipedia (via Wikiwand), web article. Cited in the almanac. https://www.wikiwand.com/en/Overlapping_circles_grid
