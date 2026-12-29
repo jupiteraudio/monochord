@@ -30,6 +30,7 @@ Form > Measured temples.
 
 ## Connected to
 
+- [Numbers beyond twelve](beyond-twelve.md): 365: a year has 365 days, so a book of wisdom gets 365 verses, one to think over each day.
 - [The number seven](seven.md): The Great Pyramid was planned 280 cubits high on a side of 440: seven parts up for eleven along each side.
 - [The number eleven](eleven.md): The Great Pyramid was planned 280 cubits high on a side of 440: seven parts up for eleven along each side.
 - [Circle](circle.md): The Great Pyramid was built to hold the ratio of a circle to its width.
@@ -39,4 +40,3 @@ Form > Measured temples.
 - [The number ten](ten.md): Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep.
 - [Cube](cube.md): The ark of the covenant was two and a half cubits long, one and a half wide and one and a half high.
 - [Ways of counting](counting-systems.md): The pyramid of Kukulkan at Chichén Itzá has one step for each day of the year.
-- [Numbers beyond twelve](beyond-twelve.md): Borobudur held 504 figures of the Buddha. On the round terraces 72 of them sit inside bell-shaped stupas.

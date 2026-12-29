@@ -228,6 +228,20 @@
       ],
       "against": [],
       "note": "1 + 2 + 100 + 1 + 60 + 1 + 200 = 365."
+    },
+    {
+      "text": "365: a year has 365 days, so a book of wisdom gets 365 verses, one to think over each day.",
+      "sources": [
+        {
+          "id": "khunrath-amphitheatre",
+          "at": "p. 19, opening of the prologue"
+        }
+      ],
+      "links": [
+        "measured-temples"
+      ],
+      "against": [],
+      "note": "The verses come from the Bible, in two Latin versions side by side, and climb a ladder of seven steps."
     }
   ]
 }

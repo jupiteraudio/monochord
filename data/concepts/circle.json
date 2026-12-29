@@ -219,6 +219,18 @@
       "links": [],
       "against": [],
       "note": "This can be checked: it makes pi 3.1414. The 21,600 parts are the minutes in 360 degrees."
+    },
+    {
+      "text": "Truth stands at the centre, and falsehood on the rim.",
+      "sources": [
+        {
+          "id": "khunrath-amphitheatre",
+          "at": "p. 7, first step"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "note": "Khunrath adds an old saying: in the middle you go most safely."
     }
   ]
 }

@@ -147,6 +147,7 @@ From thirteen to 365: calendars, letters, names and beads.
 - 108: twelve parts of the sky times nine planets. So the number stands for the universe. Note: The Hindu reading, one of several. 12 x 9 = 108. [Single witness] For: Trinidad and Tobago Guardian, Importance of the rosary in Hinduism.
 - 360: the degrees of the circle come from Babylonian astronomy. Note: The article adds that it does not simply follow from counting in sixties. [Single witness] For: History Today, Why a Circle Has 360 Degrees.
 - 365: the letters of Abraxas add up to the days of the year. Note: 1 + 2 + 100 + 1 + 60 + 1 + 200 = 365. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 202.
+- 365: a year has 365 days, so a book of wisdom gets 365 verses, one to think over each day. Note: The verses come from the Bible, in two Latin versions side by side, and climb a ladder of seven steps. [Single witness] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), p. 19, opening of the prologue.
 
 ## Circle
 
@@ -162,6 +163,7 @@ One line, every point equally far from a centre.
 - A circle 113 wide measures 355 around. Note: This is very close: 355 divided by 113 gives 3.1415929, and pi is 3.1415927. The same was known in China long before. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 39 and 47, on Metius.
 - The exact numbers of the circle are 6,561 across and 20,612 around, and the ancient measures grew from them. Note: The numbers are not exact. They give 3.1415943, and pi is 3.1415927. Pi has no exact fraction at all, as Lambert showed in the 18th century. The whole book rests on this claim. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 28-32, after John A. Parker.
 - Old Indian tables cut the circle into 21,600 parts and give its radius as 3,438 of the same parts. Note: This can be checked: it makes pi 3.1414. The 21,600 parts are the minutes in 360 degrees. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 112, after John Bentley.
+- Truth stands at the centre, and falsehood on the rim. Note: Khunrath adds an old saying: in the middle you go most safely. [Single witness] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), p. 7, first step.
 
 ## Close packing
 

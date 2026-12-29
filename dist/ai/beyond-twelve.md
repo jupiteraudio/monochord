@@ -22,6 +22,7 @@ Etymology still to be read.
 - 108: twelve parts of the sky times nine planets. So the number stands for the universe. Note: The Hindu reading, one of several. 12 x 9 = 108. [Single witness] For: Trinidad and Tobago Guardian, Importance of the rosary in Hinduism.
 - 360: the degrees of the circle come from Babylonian astronomy. Note: The article adds that it does not simply follow from counting in sixties. [Single witness] For: History Today, Why a Circle Has 360 Degrees.
 - 365: the letters of Abraxas add up to the days of the year. Note: 1 + 2 + 100 + 1 + 60 + 1 + 200 = 365. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 202.
+- 365: a year has 365 days, so a book of wisdom gets 365 verses, one to think over each day. Note: The verses come from the Bible, in two Latin versions side by side, and climb a ladder of seven steps. [Single witness] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), p. 19, opening of the prologue.
 
 ## History
 
@@ -44,6 +45,6 @@ Number > Numbers and their meanings > Numbers beyond twelve.
 - [The number twelve](twelve.md): 108: twelve parts of the sky times nine planets. So the number stands for the universe.
 - [The number nine](nine.md): 108: twelve parts of the sky times nine planets. So the number stands for the universe.
 - [Circle](circle.md): 360: the degrees of the circle come from Babylonian astronomy.
+- [Measured temples](measured-temples.md): 365: a year has 365 days, so a book of wisdom gets 365 verses, one to think over each day.
 - [The number eleven](eleven.md): Eleven and twenty-two are master numbers and are not added up to one digit.
 - [The number forty-two](forty-two.md): Forty-two books of Hermes held all the wisdom of the Egyptian priests: thirty-six of philosophy and six of medicine.
-- [Measured temples](measured-temples.md): Borobudur held 504 figures of the Buddha. On the round terraces 72 of them sit inside bell-shaped stupas.
