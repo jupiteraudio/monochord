@@ -67,6 +67,10 @@ Code: AGPL-3.0-or-later (`LICENSE`). Content in `data/`: CC BY-SA 4.0 (`data/LIC
 
 The page also has a timeline: 12 periods and 151 dated events, from the first drawings to today, in two lanes (the wider world and esoteric currents). General events are in `data/timeline.json`; the history of every concept joins in by itself. Every period has a definition, an overview and up to four people, ideas and things made, from all parts of the world. The build refuses a fifth. The dates of the periods are ours.
 
+## The site
+
+GitHub Pages serves the branch `gh-pages`. `sh tools/publish.sh` builds, tests and updates it.
+
 ## Monitor
 
 `src/monitor.js` is the live part, `tools/transduce.mjs` the arithmetic. A tone, a word, a sound file or the microphone draws a figure on a model plate. The table below it keeps three things apart: what physics carries, what octaves move, and what a tradition reads as meaning. The figures are a model of an ideal plate, and the round one is simplified. The microphone and the phone's motor need the page to have its own address. iPhones do not let any website use the motor.
