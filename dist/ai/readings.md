@@ -265,7 +265,7 @@
 - Alchemical Studies (Collected Works 13), C. G. Jung, 1929-1954. Searched, every page. With the essay on Paracelsus. By Jung, not by Paracelsus.
 - Psychology and Alchemy (Collected Works 12), C. G. Jung, 1944. Searched, every page. Dreams and alchemical images side by side.
 - The Herbal Healer, J. Dilhan, 21st century. Read whole. A popular guide without sources for its claims. Read as a sign of its time, not as medical advice.
-- Cryptex: Divergent Science of the Ancient World, Tyler Engle, 2025. Read in part. Resonance, sound figures and temples. The full book behind the shorter Map of Consciousness; the first 49 of 251 pages read.
+- Cryptex: Divergent Science of the Ancient World, Tyler Engle, 2025. Read in part. Resonance, sound figures and temples. The full book behind the shorter Map of Consciousness; the first 83 of 251 pages read.
 - The Hindu-Yogi Science of Breath, Yogi Ramacharaka, 1903. Read whole. Breathing in the rhythm of the heart, told to Western readers.
 - The Inventions, Researches and Writings of Nikola Tesla, Nikola Tesla, ed. T. C. Martin, 1894. Read whole. All 43 chapters. The three great lectures hold most of what matters here. The rest describes motors and lamps. https://www.gutenberg.org/ebooks/39272
 - On the Creation of the World (De opificio mundi), Philo of Alexandria, tr. C. D. Yonge, 1st century. Read whole. All 172 sections. Genesis read with Plato and with number. https://cts.perseids.org/read/greekLit/tlg0018/tlg001/1st1K-eng1/1-20

@@ -71,3 +71,11 @@ What is still to do, in order inside each part. Move an item to the changelog of
 - The name of the platform. Making the repository and the site public.
 - Which videos of The Planetary System matter, or their transcripts.
 - Tesla books to borrow: *Colorado Springs Notes*, *Lectures, Patents, Articles*, *Notebook from the Edison Machine Works*, *Tesla Said*.
+
+## Earth and temples
+
+- The global electric circuit and the Schumann resonances: measured values from a geophysics source, then the claims made for temples beside them.
+- Echo and lowest tones of the Barabar caves and of the King's Chamber: only from a published measurement.
+- Polygonal masonry and earthquakes: an engineering study.
+- The five solids: angle sums of 720, 1440, 2160, 3600 and 6480 degrees, and the claim that they match the miles of Moon, Earth and Sun.
+- The Tonnetz as a torus: Euler 1739, Riemann, and a figure for the Monitor.
