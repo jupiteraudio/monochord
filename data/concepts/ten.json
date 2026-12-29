@@ -130,6 +130,21 @@
         "western-esotericism"
       ],
       "against": []
+    },
+    {
+      "text": "The first human is one, and his son is the letter iota, which means ten. All number lies in that one stroke.",
+      "sources": [
+        {
+          "id": "hippolytus-8",
+          "at": "book VIII, and again in the summary of book X"
+        }
+      ],
+      "links": [
+        "one",
+        "gematria"
+      ],
+      "against": [],
+      "note": "Monoimus, as his opponent reports him. In Greek numerals iota is 10."
     }
   ]
 }

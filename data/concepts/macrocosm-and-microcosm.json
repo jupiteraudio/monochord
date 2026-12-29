@@ -244,6 +244,36 @@
       ],
       "against": [],
       "note": "These are the figures of one ideal man. Real bodies differ."
+    },
+    {
+      "text": "Do not look for God in the made world. Look in yourself, and ask who there says: my mind, my soul, my body.",
+      "sources": [
+        {
+          "id": "hippolytus-8",
+          "at": "ch. 8, letter to Theophrastus"
+        }
+      ],
+      "links": [
+        "gospel-of-thomas",
+        "western-esotericism"
+      ],
+      "against": [],
+      "note": "A letter of the Gnostic Monoimus. It survives only because his opponent copied it."
+    },
+    {
+      "text": "Skin is like the sky, flesh like the earth, bones like mountains, veins like rivers, blood like the sea and hair like plants.",
+      "sources": [
+        {
+          "id": "iranica-microcosm",
+          "at": "quoting the Bundahishn, ch. 28"
+        }
+      ],
+      "links": [
+        "sphere",
+        "numbers"
+      ],
+      "against": [],
+      "note": "A Zoroastrian book in Middle Persian, written down about the 9th century from older matter."
     }
   ]
 }

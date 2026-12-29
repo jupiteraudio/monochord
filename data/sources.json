@@ -2913,5 +2913,27 @@
     "url": "https://blog.oup.com/?p=754",
     "id": "oup-42",
     "witness": "oup-42"
+  },
+  {
+    "author": "Hippolytus of Rome, tr. J. H. Macmahon",
+    "title": "The Refutation of All Heresies, book VIII: Monoimus the Arabian",
+    "year": 225,
+    "when": "early 3rd century; tr. 19th century",
+    "kind": "primary",
+    "rights": "Public domain",
+    "url": "https://bkv.unifr.ch/en/works/cpg-1899/versions/the-refutation-of-all-heresies/divisions/196",
+    "id": "hippolytus-8",
+    "witness": "hippolytus"
+  },
+  {
+    "author": "Encyclopaedia Iranica",
+    "title": "Microcosm and macrocosm",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "Free to read online",
+    "url": "https://www.iranicaonline.org/?p=2009",
+    "id": "iranica-microcosm",
+    "witness": "bundahishn"
   }
 ]

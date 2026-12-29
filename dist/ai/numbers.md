@@ -45,8 +45,8 @@ Number > Numbers and their meanings. Holds: The number one, The number two, The 
 - [Numbers beyond twelve](beyond-twelve.md): 108: the beads of the mala, one for each delusion of the human mind.
 - [The number eleven](eleven.md): Eleven has no scale of its own.
 - [The number forty-two](forty-two.md): Before forty-two judges the dead in Egypt declare that they are innocent, one fault before each judge.
+- [As above, so below](macrocosm-and-microcosm.md): Skin is like the sky, flesh like the earth, bones like mountains, veins like rivers, blood like the sea and hair like plants.
 - [The number one](one.md): Numbers have powers of their own, hidden in things and at work in nature.
-- [As above, so below](macrocosm-and-microcosm.md): Numbers have powers of their own, hidden in things and at work in nature.
 - [Quadrivium](quadrivium.md): Numbers act on the soul, figures on the body, and harmony on the whole living being.
 - [Music of the spheres](music-of-the-spheres.md): Numbers act on the soul, figures on the body, and harmony on the whole living being.
 - [The number two](two.md): Odd numbers are male and even ones female.

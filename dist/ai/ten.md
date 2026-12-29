@@ -35,6 +35,7 @@ Etymology still to be read.
 - Ten powers come in the new birth and drive out twelve torments. The human being is then made divine. [Single witness] For: Corpus Hermeticum, Books I and XIII (Italian edition), XIII, 7-10.
 - Counting in tens comes from the fingers. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 214.
 - Atlas belongs to ten, because he carries all numbers on his shoulders. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 214.
+- The first human is one, and his son is the letter iota, which means ten. All number lies in that one stroke. Note: Monoimus, as his opponent reports him. In Greek numerals iota is 10. [Single witness] For: Hippolytus of Rome, tr. J. H. Macmahon, The Refutation of All Heresies, book VIII: Monoimus the Arabian, book VIII, and again in the summary of book X.
 
 ## History
 

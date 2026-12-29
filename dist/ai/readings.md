@@ -270,7 +270,7 @@
 - The Inventions, Researches and Writings of Nikola Tesla, Nikola Tesla, ed. T. C. Martin, 1894. Read whole. All 43 chapters. The three great lectures hold most of what matters here. The rest describes motors and lamps. https://www.gutenberg.org/ebooks/39272
 - On the Creation of the World (De opificio mundi), Philo of Alexandria, tr. C. D. Yonge, 1st century. Read whole. All 172 sections. Genesis read with Plato and with number. https://cts.perseids.org/read/greekLit/tlg0018/tlg001/1st1K-eng1/1-20
 - Gospel of Thomas (Italian translation), anonymous, 2nd century. Read whole. All 114 sayings. The page beside it adds free modern retellings, which are not part of the ancient text. http://usderviese.it/varie/bibbia/05_07.htm
-- Il ritorno dello gnosticismo, not named in the opening pages, PDF of 2015. Read in part. From a lecture in Turin, 386 pages. A wide survey stitched together from other scholars, mostly without saying whose words they are. Some slips: it places Qumran in Egypt, and it cites verses of Genesis as Exodus.
+- Il ritorno dello gnosticismo, not named in the opening pages, PDF of 2015. Read in part. From a lecture in Turin, 386 pages; the first 14 of 23 parts read. A wide survey stitched together from Jonas, Reale, Eliade, Saxl, Corbin, Volpi, Ehrman and others, mostly without marking whose words they are. Some slips: it places Qumran in Egypt, and it cites verses of Genesis as Exodus.
 - The Planetary System (video channel), The Planetary System, read 2026. Still to read. Takes the solar system as a model for thought and cooperation. Only its description has been read. https://www.youtube.com/@theplanetarysystem
 - Three Books of Occult Philosophy, book I: Natural Magic, Heinrich Cornelius Agrippa, 1533, English of 1651, edition of 1898. Read whole. How things below answer to the stars above. With a life of Agrippa and texts by the editor. http://www.archive.org/details/cu31924028928236
 - The Secret Teachings of All Ages, Manly P. Hall, 1928. Read whole. A wide tour through symbols, mysteries and secret orders. Often leans on older compilers, so check its sources. The chapters on Bacon and Shakespeare are the author's own theory.
@@ -467,3 +467,5 @@
 - Why are rainbows curved?, Scientific American, 1999. Cited in the almanac. https://www.scientificamerican.com/article/why-are-rainbows-curved-i/
 - 42, John Baez, read 2026. Cited in the almanac. https://math.ucr.edu/home/baez/42/42_web.pdf
 - On Alice and forty-two, Oxford University Press blog, read 2026. Cited in the almanac. https://blog.oup.com/?p=754
+- The Refutation of All Heresies, book VIII: Monoimus the Arabian, Hippolytus of Rome, tr. J. H. Macmahon, early 3rd century; tr. 19th century. Cited in the almanac. https://bkv.unifr.ch/en/works/cpg-1899/versions/the-refutation-of-all-heresies/divisions/196
+- Microcosm and macrocosm, Encyclopaedia Iranica, read 2026. Cited in the almanac. https://www.iranicaonline.org/?p=2009
