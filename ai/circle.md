@@ -19,6 +19,7 @@ Whether Latin circus comes from Greek kirkos or is only related to it is left op
 
 - A circle is a plane figure bounded by one line, with all straight lines from one inner point to that line equal. [Single witness] For: Euclid, Elements, Book I, Def. 15.
 - Two circles, each centred on the end of the other's radius, give the equilateral triangle. [Single witness] For: Euclid, Elements, Book I, Prop. 1.
+- Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this. Note: This can be checked: the squares of a sine and a cosine always add up to one. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. III, his paper of May 1888.
 
 ## History
 
@@ -31,6 +32,8 @@ Whether Latin circus comes from Greek kirkos or is only related to it is left op
 
 - [Equilateral triangle](triangle.md): Two circles, each centred on the end of the other's radius, give the equilateral triangle.
 - [Vesica piscis](vesica-piscis.md): Two circles, each centred on the end of the other's radius, give the equilateral triangle.
+- [Nikola Tesla](tesla.md): Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this.
+- [Resonance](resonance.md): Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this.
 - [Cymatics](cymatics.md): The shape of the plate decides which figures can appear. The tone only picks one of them.
 - [Flower of life](flower-of-life.md): The pattern is built from circles whose radius equals the distance between their centres.
 - [Music of the spheres](music-of-the-spheres.md): On each of eight circles a Siren sings one note, and the eight make one harmony.

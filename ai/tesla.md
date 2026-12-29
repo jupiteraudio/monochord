@@ -40,6 +40,7 @@ A name, not a concept. He stands here because so many later ideas about frequenc
 
 ## Connected to
 
+- [Circle](circle.md): Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this.
 - [Cymatics](cymatics.md): A thread of light in thin gas can swing like a string, with points that stay still.
 - [Resonance](resonance.md): Every body has a rhythm of its own and answers most to that one.
 - [As above, so below](macrocosm-and-microcosm.md): Atoms and molecules spin and move in orbits, much as the heavenly bodies do. He said this in 1891, 22 years before Bohr's model.

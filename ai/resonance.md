@@ -29,6 +29,7 @@ Etymology still to be read.
 
 ## Connected to
 
+- [Circle](circle.md): Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this.
 - [Cymatics](cymatics.md): Sand on a sounding plate moves to the lines that stay still.
 - [Flying saucers](flying-saucers.md): A closed cavity in resonance can push itself forward.
 - [Gospel of Thomas](gospel-of-thomas.md): The sign of the Father in you is movement and rest.
