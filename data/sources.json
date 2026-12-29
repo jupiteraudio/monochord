@@ -427,5 +427,60 @@
     "url": "https://goobi.tib.eu/viewer/!fulltext/1004724942/259",
     "id": "heath-2",
     "witness": "heath"
+  },
+  {
+    "author": "Boethius",
+    "title": "De institutione musica, ed. and tr. Jurij Snoj (Latin and Slovene)",
+    "year": 510,
+    "when": "early 6th century",
+    "kind": "primary",
+    "rights": "Open access edition, CC BY-NC-ND 4.0",
+    "url": "https://doi.org/10.3986/9789612546595",
+    "id": "boethius-music",
+    "witness": "boethius"
+  },
+  {
+    "author": "John MacInnis",
+    "title": "The Harmony of All Things: Music, Soul, and Cosmos in the Writings of John Scottus Eriugena",
+    "year": 2014,
+    "when": "2014",
+    "kind": "scholarship",
+    "rights": "Open access dissertation, CC BY-NC-ND 4.0",
+    "url": "https://digitalcollections.dordt.edu/faculty_work/70",
+    "id": "macinnis",
+    "witness": "macinnis"
+  },
+  {
+    "author": "Moses Maimonides",
+    "title": "Guide for the Perplexed, tr. M. Friedländer",
+    "year": 1190,
+    "when": "c. 1190",
+    "kind": "primary",
+    "rights": "Public domain translation (1904)",
+    "url": "https://ccel.org/ccel/maimonides/guide.vi.ix.html",
+    "id": "maimonides-guide",
+    "witness": "maimonides"
+  },
+  {
+    "author": "J. E. McGuire and P. M. Rattansi",
+    "title": "Newton y las 'Flautas de Pan' (Spanish version of the 1966 article)",
+    "year": 2007,
+    "when": "1966, Spanish 2007",
+    "kind": "scholarship",
+    "rights": "Free to read at Redalyc; no licence stated",
+    "url": "https://www.redalyc.org/pdf/3798/379837159006.pdf",
+    "id": "mcguire-rattansi",
+    "witness": "mcguire-rattansi"
+  },
+  {
+    "author": "Yalçın Çetinkaya",
+    "title": "Relationship of music and cosmos in the thought of the Ikhwan es-Safa",
+    "year": 2020,
+    "when": "2020",
+    "kind": "scholarship",
+    "rights": "Free to read at DergiPark, abstract used; no licence stated",
+    "url": "https://dergipark.org.tr/en/pub/rastmd/article/813599",
+    "id": "cetinkaya",
+    "witness": "cetinkaya"
   }
 ]

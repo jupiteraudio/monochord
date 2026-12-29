@@ -16,7 +16,13 @@
     "hammers",
     "blacksmith",
     "monochord",
-    "tone"
+    "tone",
+    "Boethius",
+    "Eriugena",
+    "Newton",
+    "Maimonides",
+    "oud",
+    "Brethren of Purity"
   ],
   "numbers": [
     7,
@@ -106,6 +112,24 @@
       "source": "haar"
     },
     {
+      "year": 860,
+      "when": "9th century",
+      "text": "Eriugena lets the intervals between the planets change.",
+      "source": "macinnis"
+    },
+    {
+      "year": 960,
+      "when": "10th century",
+      "text": "The Brethren of Purity in Basra link the strings of the oud with the elements.",
+      "source": "cetinkaya"
+    },
+    {
+      "year": 1190,
+      "when": "c. 1190",
+      "text": "Maimonides says the idea was common among his people, and that proof should decide.",
+      "source": "maimonides-guide"
+    },
+    {
       "year": 1503,
       "when": "1503",
       "text": "Reisch still teaches the three musics of Boethius to students.",
@@ -122,6 +146,12 @@
       "when": "1619",
       "text": "Kepler gives each planet a voice, and says the sky is silent.",
       "source": "kepler-harmony"
+    },
+    {
+      "year": 1694,
+      "when": "1690s",
+      "text": "Newton drafts notes saying Pythagoras knew the law of gravity. He does not print them.",
+      "source": "mcguire-rattansi"
     }
   ],
   "claims": [
@@ -152,6 +182,11 @@
         {
           "id": "kepler-harmony",
           "at": "ch. 8: no voices or sounds exist in the heavens"
+        },
+        {
+          "id": "maimonides-guide",
+          "at": "II.8: reports Aristotle's denial, and approves the Sages for giving up their own view",
+          "witness": "aristotle"
         }
       ]
     },
@@ -200,6 +235,11 @@
           "id": "theon",
           "at": "II.15, verses of an Alexander: Theon says of Aetolia, scholars say probably of Ephesus: Earth low, stars high",
           "witness": "alexander-of-ephesus"
+        },
+        {
+          "id": "boethius-music",
+          "at": "I.27, p. 70, reporting Cicero",
+          "witness": "cicero"
         }
       ],
       "links": [],
@@ -211,6 +251,16 @@
         {
           "id": "kepler-harmony",
           "at": "ch. 8: the outer planets Saturn and Jupiter are the bass, the inner planet Mercury the soprano"
+        },
+        {
+          "id": "boethius-music",
+          "at": "I.27, p. 70: first gives the other order, Saturn on the lowest string and the Moon on the highest",
+          "witness": "nicomachus"
+        },
+        {
+          "id": "macinnis",
+          "at": "p. 68, on Eriugena: the stars are highest, but Saturn is the lowest and the Sun is in the middle",
+          "witness": "eriugena"
         }
       ]
     },
@@ -315,6 +365,49 @@
         "platonic-solids"
       ],
       "against": []
+    },
+    {
+      "text": "The interval between two planets is not fixed: the Sun and Saturn can sound an octave, a fifth or a fourth, as their places change.",
+      "sources": [
+        {
+          "id": "macinnis",
+          "at": "p. 69, on Eriugena, 9th century",
+          "witness": "eriugena"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "The four strings of the oud answer to the four elements: fire, air, water and earth.",
+      "sources": [
+        {
+          "id": "cetinkaya",
+          "at": "abstract, on the Brethren of Purity, 10th century",
+          "witness": "brethren-of-purity"
+        }
+      ],
+      "links": [
+        "platonic-solids"
+      ],
+      "against": []
+    },
+    {
+      "text": "Pythagoras already knew the law of gravity and hid it in the harmony of the spheres.",
+      "sources": [
+        {
+          "id": "mcguire-rattansi",
+          "at": "pp. 157-160, on Newton's drafts of the 1690s",
+          "witness": "newton"
+        }
+      ],
+      "links": [],
+      "against": [
+        {
+          "id": "arxiv-music",
+          "at": "credits the true rule for weights on strings to Vincenzo Galilei, not Pythagoras"
+        }
+      ]
     }
   ]
 }
