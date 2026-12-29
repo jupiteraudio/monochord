@@ -1,0 +1,168 @@
+{
+  "id": "tesla",
+  "name": "Nikola Tesla",
+  "also": [
+    "tesla",
+    "resonance",
+    "high frequency",
+    "tesla coil",
+    "wireless",
+    "colorado springs"
+  ],
+  "numbers": [
+    3,
+    6
+  ],
+  "summary": "Inventor who looked for one rhythm behind electricity, light and matter.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "A name, not a concept. He stands here because so many later ideas about frequency call on him.",
+  "timeline": [
+    {
+      "year": 1891,
+      "when": "1891",
+      "text": "In New York he describes atoms as small worlds, turning in orbits like the heavenly bodies.",
+      "source": "tesla-1894",
+      "lane": "wider"
+    },
+    {
+      "year": 1893,
+      "when": "1893",
+      "text": "In Philadelphia he calls each thing, however small, a world like the whole universe.",
+      "source": "tesla-1894",
+      "lane": "wider"
+    },
+    {
+      "year": 1900,
+      "when": "1900",
+      "text": "He writes that every movement in nature is rhythmic, and that a crystal is alive.",
+      "source": "tesla-1900",
+      "lane": "wider"
+    },
+    {
+      "year": 1905.1,
+      "when": "1905",
+      "text": "His patent treats the Earth as a body that can be made to ring.",
+      "source": "tesla-787412",
+      "lane": "wider"
+    },
+    {
+      "year": 1919.1,
+      "when": "1919",
+      "text": "He tells his life in six magazine articles.",
+      "source": "tesla-1919",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Atoms and molecules spin and move in orbits, much as the heavenly bodies do. He said this in 1891, 22 years before Bohr's model.",
+      "sources": [
+        {
+          "id": "tesla-1894",
+          "at": "ch. XXVI, the New York lecture"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": []
+    },
+    {
+      "text": "Each thing we perceive, though vanishingly small, is a world in itself, ruled by law like the whole universe.",
+      "sources": [
+        {
+          "id": "tesla-1894",
+          "at": "ch. XXVIII, opening of the lecture of 1893"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": []
+    },
+    {
+      "text": "A crystal shows a life-principle that gives form. It is a living being, though we do not understand its life.",
+      "sources": [
+        {
+          "id": "tesla-1900",
+          "at": "introduction"
+        }
+      ],
+      "links": [
+        "crystals"
+      ],
+      "against": []
+    },
+    {
+      "text": "All movement in nature is periodic, from planets and tides to living things and generations.",
+      "sources": [
+        {
+          "id": "tesla-1900",
+          "at": "introduction"
+        }
+      ],
+      "links": [
+        "cosmic-octave"
+      ],
+      "against": []
+    },
+    {
+      "text": "The Earth can be set ringing like a wire. The slowest useful rhythm is six a second.",
+      "sources": [
+        {
+          "id": "tesla-787412",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "Tesla discovered the Earth's resonance that now bears Schumann's name.",
+      "sources": [],
+      "links": [],
+      "against": [
+        {
+          "id": "jackson-2007",
+          "at": "FitzGerald came first, in 1893. Tesla's Earth stood in empty space, without the upper layer of air that the resonance needs"
+        }
+      ]
+    },
+    {
+      "text": "As a boy he counted his steps, and every repeated act had to be divisible by three.",
+      "sources": [
+        {
+          "id": "tesla-1919",
+          "at": "ch. 1"
+        }
+      ],
+      "links": [
+        "vortex-mathematics"
+      ],
+      "against": []
+    },
+    {
+      "text": "He said: think in terms of energy, frequency and vibration.",
+      "sources": [],
+      "links": [],
+      "against": [
+        {
+          "id": "libquotes-tesla",
+          "at": "attributed by Ralph Bergstresser, no document known"
+        }
+      ]
+    },
+    {
+      "text": "High-frequency currents can warm the human body. Whether they do good remains to be shown.",
+      "sources": [
+        {
+          "id": "tesla-1894",
+          "at": "ch. XXXI"
+        }
+      ],
+      "links": [],
+      "against": []
+    }
+  ]
+}

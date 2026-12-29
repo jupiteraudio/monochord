@@ -1362,5 +1362,71 @@
     "url": "https://www.iucr.org/news/newsletter/volume-32/number-1/johannes-kepler-the-first-scientific-crystallographer",
     "id": "iucr-kepler",
     "witness": "iucr-kepler"
+  },
+  {
+    "author": "Nikola Tesla, ed. T. C. Martin",
+    "title": "The Inventions, Researches and Writings of Nikola Tesla",
+    "year": 1894,
+    "when": "1894",
+    "kind": "primary",
+    "rights": "Public domain",
+    "url": "https://www.gutenberg.org/ebooks/39272",
+    "id": "tesla-1894",
+    "witness": "tesla"
+  },
+  {
+    "author": "Nikola Tesla",
+    "title": "The Problem of Increasing Human Energy, Century Magazine",
+    "year": 1900,
+    "when": "June 1900",
+    "kind": "primary",
+    "rights": "Free to read online",
+    "url": "https://teslaresearch.jimdofree.com/articles-interviews/the-problem-of-increasing-human-energy-with-special-reference-to-the-harnessing-of-the-sun-s-energy-by-nikola-tesla-century-illustrated-magazine-june-1900/",
+    "id": "tesla-1900",
+    "witness": "tesla"
+  },
+  {
+    "author": "Nikola Tesla",
+    "title": "US Patent 787,412: Art of Transmitting Electrical Energy Through the Natural Mediums",
+    "year": 1905,
+    "when": "filed 1900, granted 1905",
+    "kind": "primary",
+    "rights": "Public domain",
+    "url": "https://patents.google.com/patent/US787412A/en",
+    "id": "tesla-787412",
+    "witness": "tesla"
+  },
+  {
+    "author": "Nikola Tesla",
+    "title": "My Inventions, Electrical Experimenter",
+    "year": 1919,
+    "when": "1919",
+    "kind": "primary",
+    "rights": "Free to read online",
+    "url": "https://ubnt.ni.ac.rs/legacy/images/pdf/Tesla/pdf/1_Autobiografije/1_1_Autobiografije/1919_My_Inventions.pdf",
+    "id": "tesla-1919",
+    "witness": "tesla"
+  },
+  {
+    "author": "J. D. Jackson",
+    "title": "Examples of the Zeroth Theorem of the History of Physics",
+    "year": 2007,
+    "when": "2007",
+    "kind": "scholarship",
+    "rights": "Free to read online",
+    "url": "https://arxiv.org/abs/0708.4249",
+    "id": "jackson-2007",
+    "witness": "jackson-2007"
+  },
+  {
+    "author": "LibQuotes",
+    "title": "Entry on 'energy, frequency and vibration'",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "reference",
+    "rights": "Free to read online",
+    "url": "https://libquotes.com/anonymous/quote/lbr3a3i",
+    "id": "libquotes-tesla",
+    "witness": "libquotes-tesla"
   }
 ]

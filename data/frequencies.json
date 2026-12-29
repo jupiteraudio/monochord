@@ -205,6 +205,14 @@
       "rough": true
     },
     {
+      "lane": "idea",
+      "name": "Tesla's slowest wave",
+      "hz": 6,
+      "text": "The lowest rate he gives for making the whole Earth ring, in a patent filed in 1900.",
+      "source": "tesla-787412",
+      "rough": true
+    },
+    {
       "lane": "body",
       "name": "Gamma",
       "from": 30,
@@ -436,10 +444,11 @@
       "kind": "sign",
       "above": "Planets round the Sun",
       "below": "Electrons round the nucleus",
-      "share": "Bohr's model of 1913 pictured the atom as a small solar system.",
+      "share": "Bohr's model of 1913 pictured the atom as a small solar system. Tesla had used the image in a lecture of 1891.",
       "limit": "In the 1920s fixed orbits were given up. The electron is now drawn as a cloud of probability.",
       "sources": [
-        "wiki-bohr"
+        "wiki-bohr",
+        "tesla-1894"
       ]
     },
     {

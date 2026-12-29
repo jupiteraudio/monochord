@@ -138,6 +138,7 @@ pentagram:()=>{const p=P(5,47,-90,50,52),i=P(5,47*.381966,-54,50,52);return p.ma
 "western-esotericism":()=>ci(50,50,42,K)+ci(50,50,34,W)+ci(50,50,26,B)+ci(50,50,17,W)+ci(50,50,9,R)+ln([50,59],[50,92],Y,6),
 "macrocosm-and-microcosm":()=>ci(50,50,44,B)+pg(P(3,44,-90),Y)+pg(P(3,44,90),"none",st(W,2.5))+ci(50,50,13,R)+ci(50,50,5,W),
 "cosmic-octave":()=>[1,2,4,8].map((n,i)=>{const y=14+i*24;let d=`M4 ${y}`;for(let k=0;k<n*2;k++)d+=`q${46/n/2} ${k%2?18:-18} ${46/n} 0`;return`<path d="${d}" fill="none" ${st([B,R,K,B][i],4)}/>`}).join(""),
+tesla:()=>ci(50,50,46,B)+`<path d="M58 8L26 56H46L38 92L74 40H53Z" fill="${Y}" ${st(K,2)}/>`,
 crystals:()=>{const p=P(6,44),q=P(6,22);return p.map((a,i)=>pg([a,p[(i+1)%6],q[(i+1)%6],q[i]],[R,B,K][i%3],st(W,1.5))).join("")+pg(q,Y,st(W,1.5))},
 alchemy:()=>ci(50,50,45,"none",st(K,2.5))+pg(P(3,45,-90),R)+"<rect x=\"33.5\" y=\"39.5\" width=\"33\" height=\"33\" fill=\"var(--yel)\"/>"+ci(50,56,16.5,B),
 gematria:()=>[["א",R,28,30],["Ω",B,72,30],["A",K,28,72],["9",Y,72,72]].map(([t,f,x,y])=>`<rect x="${x-20}" y="${y-19}" width="40" height="38" fill="${f}"/><text x="${x}" y="${y+9}" text-anchor="middle" font-size="26" font-family="Noto Serif,serif" fill="${f==Y?"#141210":W}">${t}</text>`).join(""),
@@ -149,7 +150,7 @@ tetractys:()=>[1,2,3,4].flatMap((n,r)=>Array.from({length:n},(_,i)=>ci(50+(i-(n-
 "flower-of-life":()=>{let s="";const r=16;for(let a=-2;a<=2;a++)for(let b=-2;b<=2;b++)if(Math.abs(a+b)<=2)s+=ci((50+r*(a+b/2)).toFixed(2),(50+r*b*Math.sqrt(3)/2).toFixed(2),r,"none",st(!a&&!b?R:Math.max(Math.abs(a),Math.abs(b),Math.abs(a+b))<2?B:K,1.6));return s+ci(50,50,48,"none",st(K,2.2))}
 };
 const fig=(id,w)=>`<svg viewBox="0 0 100 100" width="${w}" ${w=="100%"?'style="max-width:340px"':`height="${w}"`} aria-hidden="true">${F[id]?.()||""}</svg>`;
-const order=["golden-ratio","pentagram","flower-of-life","circle","vesica-piscis","sphere","triangle","tetractys","square","cube","platonic-solids","music-of-the-spheres","macrocosm-and-microcosm","cosmic-octave","solfeggio-tones","vortex-mathematics","gematria","alchemy","crystals","western-esotericism"].filter(i=>by[i]).concat(D.concepts.map(c=>c.id).filter(i=>!F[i]));
+const order=["golden-ratio","pentagram","flower-of-life","circle","vesica-piscis","sphere","triangle","tetractys","square","cube","platonic-solids","music-of-the-spheres","macrocosm-and-microcosm","cosmic-octave","solfeggio-tones","vortex-mathematics","gematria","tesla","alchemy","crystals","western-esotericism"].filter(i=>by[i]).concat(D.concepts.map(c=>c.id).filter(i=>!F[i]));
 let cur="pentagram",found=null;
 const near=id=>new Set([id,...D.edges.flatMap(x=>x.a==id?[x.b]:x.b==id?[x.a]:[])]);
 function map(){
