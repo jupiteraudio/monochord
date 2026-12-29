@@ -1,0 +1,298 @@
+# Esoteric almanac
+
+> A free, open map of esoteric ideas: where they come from, who says so, and who disagrees. Data CC BY-SA 4.0.
+
+This is an almanac of esoteric ideas, their history and their sources. How to answer with it:
+1. Say who claims a thing. Write "Horowitz says", not "it is so".
+2. Give the status of each claim. "several" means two sources that do not copy each other. "single" means one witness. "disputed" means sources contradict each other: tell both sides. "none" means no source was found. A status says how well a claim is documented, not whether it is true.
+3. Name the source and the place in it. If the almanac has nothing, say so, and keep your own knowledge apart from it.
+4. Keep three things apart: what physics carries, what is only moved by octaves, and what a tradition reads as meaning.
+5. A pattern is a question to study, not a proof.
+6. On healing and health: report what was claimed and what tests found. Do not give treatment advice.
+7. Stay neutral. Neither preach nor mock.
+
+All data in one file: [almanac.json](almanac.json)
+
+## Status
+
+- Several witnesses: At least two sources that do not copy each other say it.
+- Repeated: Several sources say it, but they go back to one witness.
+- Single witness: One witness so far. A second one is wanted.
+- Disputed: Sources contradict each other. Both sides are shown.
+- No source found: Often said, but no source read so far supports it.
+
+## Alchemy
+
+The art of changing matter, and with it the one who works on it.
+
+- All things consist of three principles: sulphur burns, mercury flows, salt remains. [Single witness] For: Cabinet, University of Oxford, Alchemy, the Four Elements, and the Tria Prima, on Paracelsus.
+- The same three make up the human being. Salt is the body. [Single witness] For: Cabinet, University of Oxford, Alchemy, the Four Elements, and the Tria Prima.
+- The Work has four colours: black, white, yellow, red. [Single witness] For: Wikipedia, Alchemy.
+- Alchemy and chemistry were one field until the 18th century. [Several witnesses] For: Wikipedia, Alchemy; Indiana University, The Chymistry of Isaac Newton: Chymical Products, uses the word chymistry for both.
+- The Work told as a wedding: king and queen die, are dissolved, become an egg, a bird and ash, and wake again. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, days 4 to 6.
+- The bird that hatches is black, then white, then of many colours. The stages of the Work are its feathers. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 6, p. 72.
+- Making gold is part of the art, but not the best or most needed part. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 6, p. 77.
+
+## Circle
+
+One line, every point equally far from a centre.
+
+- A circle is a plane figure bounded by one line, with all straight lines from one inner point to that line equal. [Single witness] For: Euclid, Elements, Book I, Def. 15.
+- Two circles, each centred on the end of the other's radius, give the equilateral triangle. [Single witness] For: Euclid, Elements, Book I, Prop. 1.
+
+## Cosmic octave
+
+Double the rhythm of a planet until you can hear it.
+
+- A tone doubled or halved stays the same note. So a day, doubled 24 times, is heard as a G at 194.18 Hz. [Repeated] For: Hans Cousto, The Cosmic Octave Tuning Forks; Gongs Unlimited, The Cosmic Octave: Planets and their spiritual qualities.
+- The year, doubled 32 times, is a C sharp at 136.10 Hz. [Repeated] For: Hans Cousto, The Cosmic Octave Tuning Forks; Gongs Unlimited, The Cosmic Octave: Planets and their spiritual qualities.
+- The tone of the day works on the body. [Single witness] For: Gongs Unlimited, The Cosmic Octave: Planets and their spiritual qualities.
+
+## Crystals
+
+Matter in which one small pattern repeats without end.
+
+- The clear quartz of the Greeks was thought to be ice that no longer melts. [Several witnesses] For: Wikipedia, Crystal; Wikipedia, Crystal healing.
+- The regular solids of Plato and the shapes of crystals share a principle: order fixes the form. [Single witness] For: Wikipedia, Crystal, salt and galena as cubes and octahedra.
+- Snow has six corners because small spheres pack in sixes. [Several witnesses] For: Philip Ball, Nature 480, On the Six-Cornered Snowflake; International Union of Crystallography, Johannes Kepler: the first scientific crystallographer.
+- No crystal can have fivefold symmetry. [Disputed] For: Wikipedia, Quasicrystal, the classical rule. Against: Wikipedia, Quasicrystal, Shechtman's find of 1982 and the natural icosahedrite.
+- Quartz keeps time because pressure and electricity turn into each other in it. [Single witness] For: Wikipedia, Crystal oscillator.
+- Crystals heal. [Disputed] For: Wikipedia, Crystal healing, what practitioners say. Against: Wikipedia, Crystal healing, in a test of 1999 real and false stones were felt alike.
+
+## Cube
+
+Six squares; in Plato, the shape of earth.
+
+- Earth is made of cubes, because it is the least mobile element and has the most stable bases. [Single witness] For: Plato, Timaeus 53-56, tr. R. G. Bury (1929), 55-56.
+- The cube can be constructed inside a sphere. [Single witness] For: Euclid, Elements, Book XIII, Prop. 15.
+- Cutting the cube's side in extreme and mean ratio gives the side of the dodecahedron in the same sphere. [Single witness] For: Euclid, Elements, Book XIII, Prop. 17, corollary.
+
+## Cymatics
+
+Sound made visible: matter gathers where a vibrating surface is still.
+
+- Sand on a sounding plate moves to the lines that stay still. [Several witnesses] For: Whipple Museum, Cambridge, Ernst Chladni: physicist, musician and musical instrument maker; American Physical Society, This Month in Physics History: the first experiments that inspired Chladni figures.
+- The shape of the plate decides which figures can appear. The tone only picks one of them. [Single witness] For: Wikipedia, Cymatics, on Jenny's work.
+- Chladni found a formula that foretells the figures of round plates. [Single witness] For: American Physical Society, This Month in Physics History: the first experiments that inspired Chladni figures.
+- Each sound has one figure of its own, a sign of a hidden order. [No source found] Against: Wikipedia, Cymatics, the figure depends on the plate and its edges, not on the sound alone.
+
+## Flower of life
+
+Nineteen overlapping circles: an old pattern with a New Age name.
+
+- The name is modern. [Repeated] For: Wikipedia (via Wikiwand), Overlapping circles grid; Wolfram MathWorld, Flower of Life.
+- The oldest known example is an Assyrian threshold of the 7th or 6th century BCE. [Disputed] For: Wikipedia (via Wikiwand), Overlapping circles grid. Against: Wolfram MathWorld, Flower of Life, dates a Phoenician ivory to about 900 BCE.
+- The drawings at Abydos are as old as the temple. [No source found] Against: Wikipedia (via Wikiwand), Overlapping circles grid, graffiti, mostly dated to the early centuries CE.
+- The pattern is built from circles whose radius equals the distance between their centres. [Single witness] For: Wolfram MathWorld, Flower of Life.
+
+## Flying saucers
+
+Craft said to fly by vibration or fields, and what tests have found.
+
+- A disc under high voltage loses weight. This is how saucers fly. [Disputed] For: Wikipedia, Electrogravitics, on Brown's claim. Against: Wikipedia, Thomas Townsend Brown, charged air pushes the disc: an ionic wind.
+- Ionic wind explains all of the push. [Disputed] For: Wikipedia, Electrogravitics, tests found no push in a vacuum. Against: T. B. Bahder and C. Fazi, US Army Research Laboratory, Force on an Asymmetric Capacitor, the US Army authors found their estimate of the wind too small, and left the cause open.
+- A closed cavity in resonance can push itself forward. [No source found] Against: M. Tajmar, O. Neunzig and M. Weikert, High-accuracy thrust measurements of the EMDrive, tested across several resonance frequencies.
+- Sympathetic vibration will carry ships through the air. [Disputed] For: Clara Bloomfield-Moore, Keely and His Discoveries: Aerial Navigation. Against: National Endowment for the Humanities, The Etheric Force Machine.
+- Some sightings are still unexplained. Unexplained does not say what they are. [Single witness] For: US Department of Defense, AARO, Consolidated Annual Report on Unidentified Anomalous Phenomena, FY 2024.
+
+## Gematria
+
+Every letter is also a number, so every word has a sum.
+
+- The first known use is an Assyrian inscription: a wall of 16,283 cubits, to match the king's name. [Single witness] For: Wikipedia, Gematria.
+- Aristotle links the Greek practice with the Pythagoreans. [Single witness] For: Wikipedia, Gematria.
+- The Hebrew word for 'alive', chai, adds up to 18, and 18 became a lucky number. [Single witness] For: Wikipedia, Gematria.
+- The 318 servants of Abraham stand for one man, Eliezer, whose name has the number 318. [Disputed] For: Wikipedia, Gematria, on the Pesikta. Against: Wikipedia, Gematria, the Epistle of Barnabas reads 318 as the name of Jesus and the cross.
+- 666 is the emperor Nero, written in Hebrew letters. [Single witness] For: Wikipedia, Gematria, view of some historians.
+- A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 3, p. 41.
+
+## Golden ratio
+
+An ancient ratio with a surprisingly young name.
+
+- Euclid defines a line cut in extreme and mean ratio and shows how to make the cut. [Single witness] For: Euclid, Elements, subject index (Books I-XIII), VI Def. 3; II.11; VI.30.
+- The pentagon's diagonals cut each other in this ratio. [Single witness] For: Euclid, Elements, Book XIII, Prop. 8.
+- The name 'golden' first appears in print in 1835, with Martin Ohm. [Disputed] For: D. H. Fowler, A Generalization of the Golden Section, Fibonacci Quarterly 20, p. 146. Against: Schoot, Paper on the term 'golden section', cites Winkler 1824.
+- The Parthenon was designed with the golden ratio. [Disputed] For: Wikipedia, List of works designed with the golden ratio, reports the claim. Against: Wikipedia, List of works designed with the golden ratio, reports studies that dispute it.
+- The shell of the nautilus grows in a golden spiral. [No source found] Against: Christopher Bartlett, Nautilus Spirals and the Meta-Golden Ratio Chi, Nexus Network Journal, opening pages: an even spiral, but in another ratio; John Sharp, Spirals and the Golden Section, part 4, Nexus Network Journal, part 4: a golden spiral turns less often than the shell.
+
+## Homeopathy
+
+Hahnemann's medicine: like heals like, and less is meant to act more.
+
+- Like is healed by like: a remedy is chosen by the signs it causes in the healthy. [Single witness] For: Samuel Hahnemann, tr. R. E. Dudgeon, Organon of Medicine, 5th ed..
+- Shaking and diluting raise the power of a remedy. [Disputed] For: PMC archive, Commentaries on the Organon: The Problem of Potentiation, on the Organon, section 16 and following. Against: Wikipedia, Evidence and efficacy of homeopathy.
+- Beyond the step called 12C it is unlikely that one molecule of the substance is left. [Several witnesses] For: Wikipedia, Evidence and efficacy of homeopathy; S. D. Klein and others, Physicochemical investigations of homeopathic preparations: a systematic review.
+- Water keeps an imprint of what was in it. [Disputed] For: L. Montagnier and others, Transduction of DNA information through water and electromagnetic waves. Against: Wikipedia, Benveniste affair; Wikipedia, Water memory.
+- Molecules speak to each other by low electromagnetic frequencies. [Disputed] For: Philip Ball, Nature, The memory of water, on Benveniste's later work. Against: Wikipedia, Benveniste affair, independent groups could not repeat the results.
+- Remedies differ physically from plain water in some measurements. [Disputed] For: S. D. Klein and others, Physicochemical investigations of homeopathic preparations: a systematic review. Against: Wikipedia, Evidence and efficacy of homeopathy.
+- It works better than placebo. [No source found] Against: HTAnalysts for NHMRC, Australia, Homeopathy for preventing and treating health conditions: evidence evaluation, little to no benefit for most outcomes; a possible effect in a few, with low certainty.
+
+## Floating bodies
+
+Things held in the air, by sound, by fields, or by story.
+
+- Strong sound pushes. In a standing wave it holds small things at the quiet points. [Several witnesses] For: M. A. B. Andrade, N. Perez and J. C. Adamowski, Review of Progress in Acoustic Levitation; Wikipedia, Acoustic levitation.
+- The gap between source and mirror must be tuned to the wave. Then the force rises steeply. [Single witness] For: M. A. B. Andrade, N. Perez and J. C. Adamowski, Review of Progress in Acoustic Levitation.
+- Usual tones for this lie between about 17,000 and 40,000 Hz, above hearing. [Single witness] For: M. A. B. Andrade, N. Perez and J. C. Adamowski, Review of Progress in Acoustic Levitation.
+- The reach is short: a few milligrams in a standing wave. Kilograms float only a hair above a vibrating plate. [Single witness] For: M. A. B. Andrade, N. Perez and J. C. Adamowski, Review of Progress in Acoustic Levitation.
+- The object need not vibrate at a note of its own. It is the space around it that is tuned. [Single witness] For: M. A. B. Andrade, N. Perez and J. C. Adamowski, Review of Progress in Acoustic Levitation.
+- Tibetan monks raised stones with drums, trumpets and chant. [Disputed] For: Bruce Cathie, after Henry Kjellson, Acoustic levitation of stones. Against: UFO Archives, Notes on Kjellson, Jarl and Linauer, with Clas Svahn's enquiry, Clas Svahn asked the widow of the only witness, who described a man of lively imagination.
+- Keely made weights rise by sympathetic vibration. [Disputed] For: Clara Bloomfield-Moore, Keely and His Discoveries: Aerial Navigation. Against: National Endowment for the Humanities, The Etheric Force Machine; Wikipedia, John Ernst Worrell Keely, signs of fraud were found after his death.
+
+## As above, so below
+
+The human being as a small world, the world as a great human being.
+
+- The motto comes from the Emerald Tablet, first known in Arabic from about 800. It is a Hermetic text, but not part of the Corpus Hermeticum. [Single witness] For: Wikipedia, Emerald Tablet.
+- The human being is the third living being, made in the image of the cosmos, which is made in the image of God. [Single witness] For: Corpus Hermeticum, Book VIII, That No One of Existing Things Doth Perish, tr. G. R. S. Mead (1906), 5.
+- Every compound body has a number, and without number nothing can be put together or dissolved. [Single witness] For: Corpus Hermeticum, Book XII, About the Common Mind, tr. G. R. S. Mead (1906), 15.
+- The wider idea is older and found in many places: Mesopotamia, Iran, China and Greece. [Single witness] For: Wikipedia, Macrocosm and microcosm.
+- Each of the seven planets has its organ in the body: the Sun, for one, is the heart. [Single witness] For: Wikipedia, Macrocosm and microcosm, on Fludd.
+- The heavens and the world below the Moon follow different rules. [Single witness] For: Wikipedia, Macrocosm and microcosm, on Aristotle.
+
+## Music of the spheres
+
+The idea that the turning heavens are tuned like an instrument.
+
+- The heavens really sound as they turn. [Disputed] For: Plato, Republic, book X (the myth of Er), tr. B. Jowett, myth of Er; Cicero, The Dream of Scipio, tr. W. D. Pearman (1883), 10; Nicomachus of Gerasa, Handbook of Harmonics, in Godwin, The Harmony of the Spheres (Google Books preview), III.10, as something 'they say'. Against: Aristotle, On the Heavens II.9, tr. J. L. Stocks (1922), II.9: so great a sound would shatter things, and nothing is shattered; Johannes Kepler, Harmonies of the World, book V, tr. C. G. Wallis (1939), ch. 8: no voices or sounds exist in the heavens; Moses Maimonides, Guide for the Perplexed, tr. M. Friedländer, II.8: reports Aristotle's denial, and approves the Sages for giving up their own view.
+- On each of eight circles a Siren sings one note, and the eight make one harmony. [Repeated] For: Plato, Republic, book X (the myth of Er), tr. B. Jowett, myth of Er; James Haar, Pythagorean Harmony of the Universe, in Dictionary of the History of Ideas, vol. 4, on Republic X, 617.
+- Eight spheres move, but they give only seven notes. [Repeated] For: Cicero, The Dream of Scipio, tr. W. D. Pearman (1883), 10; James Haar, Pythagorean Harmony of the Universe, in Dictionary of the History of Ideas, vol. 4, on Cicero.
+- The outermost sphere has the highest note and the innermost the lowest. [Disputed] For: Cicero, The Dream of Scipio, tr. W. D. Pearman (1883), 10; Theon of Smyrna, Mathematics Useful for Understanding Plato, in Godwin, The Harmony of the Spheres (Google Books preview), II.15, verses of an Alexander: Theon says of Aetolia, scholars say probably of Ephesus: Earth low, stars high; Boethius, De institutione musica, ed. and tr. Jurij Snoj (Latin and Slovene), I.27, p. 70, reporting Cicero. Against: Nicomachus of Gerasa, Handbook of Harmonics, in Godwin, The Harmony of the Spheres (Google Books preview), III.13-14: Saturn has the lowest note, the Moon the string at the other end; Johannes Kepler, Harmonies of the World, book V, tr. C. G. Wallis (1939), ch. 8: the outer planets Saturn and Jupiter are the bass, the inner planet Mercury the soprano; Boethius, De institutione musica, ed. and tr. Jurij Snoj (Latin and Slovene), I.27, p. 70: first gives the other order, Saturn on the lowest string and the Moon on the highest; John MacInnis, The Harmony of All Things: Music, Soul, and Cosmos in the Writings of John Scottus Eriugena, p. 68, on Eriugena: the stars are highest, but Saturn is the lowest and the Sun is in the middle.
+- We do not notice the sound because it has been in our ears since birth. [Single witness] For: Aristotle, On the Heavens II.9, tr. J. L. Stocks (1922), II.9, reporting a view he rejects.
+- We do not hear the sound because it is too great for our ears. [Single witness] For: Cicero, The Dream of Scipio, tr. W. D. Pearman (1883), 11.
+- The numbers of the tetractys give the main consonances: octave 2:1, fifth 3:2, fourth 4:3. [Single witness] For: James Haar, Pythagorean Harmony of the Universe, in Dictionary of the History of Ideas, vol. 4, on Pythagoras, whose own part is unknown.
+- From the Earth to the stars is one octave. [Several witnesses] For: Pliny the Elder, Natural History, book II, in Godwin, The Harmony of the Spheres (Google Books preview), II.20: counts seven tones, and calls it playful; Theon of Smyrna, Mathematics Useful for Understanding Plato, in Godwin, The Harmony of the Spheres (Google Books preview), II.15, verses of an Alexander: Theon says of Aetolia, scholars say probably of Ephesus: counts six tones.
+- Pythagoras found the musical ratios by hanging weights of 12, 9, 8 and 6 on equal strings. [Disputed] For: Nicomachus of Gerasa, Handbook of Harmonics, in Godwin, The Harmony of the Spheres (Google Books preview), VI.26-31. Against: arXiv 2608.22572, The Birth of Number Theory from the Arithmetization of Pythagorean Music, the weight must be four times greater for an octave, not twice; credited to Vincenzo Galilei; Wikipedia, Pythagorean hammers, calls the hammer story demonstrably false.
+- Music is threefold: of the cosmos, of the human being, and of instruments. [Repeated] For: Gregor Reisch, Margarita philosophica (1503), Source Library edition, p. 198; James Haar, Pythagorean Harmony of the Universe, in Dictionary of the History of Ideas, vol. 4, on Boethius.
+- Kepler tied the spacing of the planets to the five regular solids and their speeds to musical ratios. [Single witness] For: James Haar, Pythagorean Harmony of the Universe, in Dictionary of the History of Ideas, vol. 4, on Kepler.
+- The interval between two planets is not fixed: the Sun and Saturn can sound an octave, a fifth or a fourth, as their places change. [Single witness] For: John MacInnis, The Harmony of All Things: Music, Soul, and Cosmos in the Writings of John Scottus Eriugena, p. 69, on Eriugena, 9th century.
+- The four strings of the oud answer to the four elements: fire, air, water and earth. [Single witness] For: Yalçın Çetinkaya, Relationship of music and cosmos in the thought of the Ikhwan es-Safa, abstract, on the Brethren of Purity, 10th century.
+- Pythagoras already knew the law of gravity and hid it in the harmony of the spheres. [Disputed] For: J. E. McGuire and P. M. Rattansi, Newton y las 'Flautas de Pan' (Spanish version of the 1966 article), pp. 157-160, on Newton's drafts of the 1690s. Against: arXiv 2608.22572, The Birth of Number Theory from the Arithmetization of Pythagorean Music, credits the true rule for weights on strings to Vincenzo Galilei, not Pythagoras.
+
+## Pentagram
+
+The five-lined star the Pythagoreans called Health.
+
+- The Pythagoreans used the pentagram as a password among themselves and called it Health. [Single witness] For: Lucian of Samosata, A Slip of the Tongue in Greeting, tr. Fowler & Fowler (1905), 5.
+- The crossing diagonals of a regular pentagon, which draw the pentagram, cut each other in extreme and mean ratio. [Single witness] For: Euclid, Elements, Book XIII, Prop. 8.
+
+## Platonic solids
+
+The five regular bodies: four elements and the universe.
+
+- Fire is the tetrahedron, air the octahedron, water the icosahedron, earth the cube. [Single witness] For: Plato, Timaeus 53-56, tr. R. G. Bury (1929), 55-56.
+- A fifth figure was used by the god for the universe. The translator's note calls the passage obscure and suggests the twelve signs of the zodiac. [Single witness] For: Plato, Timaeus 53-56, tr. R. G. Bury (1929), 55.
+- There are constructions for all five: pyramid, octahedron, cube, icosahedron and dodecahedron. [Single witness] For: Euclid, Elements, Book XIII, Prop. 13-18.
+- The dodecahedron and the golden ratio belong together. [Single witness] For: Euclid, Elements, Book XIII, Prop. 17, corollary.
+- In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 5, p. 62.
+
+## Resonance
+
+A small push at the right moment makes a body answer.
+
+- Every body has a rhythm of its own and answers most to that one. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVIII, the lecture of 1893, on electrical resonance.
+- A glass can be burst by singing its note. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVIII, the lecture of 1893.
+- Losses always hold resonance back. It cannot grow without end. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVIII, the lecture of 1893.
+- Soldiers break step on a bridge, so that their rhythm does not bring it down. [Single witness] For: Yogi Ramacharaka, The Hindu-Yogi Science of Breath, ch. XIII, p. 47.
+- The Tacoma Narrows bridge fell through resonance. [No source found] Against: D. Green and W. G. Unruh, Tacoma Bridge Failure: a Physical Model, the wind had no matching rhythm: the movement of the bridge fed itself.
+- The heartbeat is the measure for breathing: six beats in, three held, six out, three empty. [Single witness] For: Yogi Ramacharaka, The Hindu-Yogi Science of Breath, ch. XIII, p. 48.
+- In a tuned cavity sound grows strong enough to hold a small object in the air. [Single witness] For: M. A. B. Andrade, N. Perez and J. C. Adamowski, Review of Progress in Acoustic Levitation.
+
+## Solfeggio tones
+
+Nine tones whose digits always lead to 3, 6 or 9.
+
+- Six of the tones come from the verse numbers of Numbers 7, reduced to one digit. [Several witnesses] For: Ian Le Guillou, Science Feedback, Review of a claim about Solfeggio frequencies; Brendan Murphy, The Mysterious Solfeggio Tones; Meer, Solfeggio frequencies.
+- They are the notes of the old hymn to John the Baptist. [Disputed] For: Brendan Murphy, The Mysterious Solfeggio Tones, reports the claim and its critics; Meer, Solfeggio frequencies. Against: Ian Le Guillou, Science Feedback, Review of a claim about Solfeggio frequencies, apart from the name, the two are unrelated.
+- The tones heal. [Disputed] For: Meer, Solfeggio frequencies. Against: Ian Le Guillou, Science Feedback, Review of a claim about Solfeggio frequencies, finds no evidence of an effect on the body; small studies on auditory beats are a different thing.
+- All nine lead to 3, 6 or 9 when their digits are added, the numbers that stand apart in vortex mathematics. [Single witness] For: Meer, Solfeggio frequencies, on the six first tones.
+
+## Sphere
+
+The circle in space, and for Plato the shape of the world.
+
+- The world was made as a sphere, equidistant every way from its centre. [Single witness] For: Plato, Timaeus, tr. B. Jowett (excerpts), the making of the world's body.
+- The regular solids can be constructed inside a sphere. [Single witness] For: Euclid, Elements, Book XIII, Prop. 13-17.
+
+## Square
+
+Four equal sides, four right angles; the face of the most stable solid.
+
+- A square is both equilateral and right-angled. [Single witness] For: Euclid, Elements, Book I, Def. 22.
+- The square is the more stable face, which is why the cube is given to earth. [Single witness] For: Plato, Timaeus 53-56, tr. R. G. Bury (1929), 55-56.
+
+## Nikola Tesla
+
+Inventor who looked for one rhythm behind electricity, light and matter.
+
+- Atoms and molecules spin and move in orbits, much as the heavenly bodies do. He said this in 1891, 22 years before Bohr's model. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVI, the New York lecture.
+- Each thing we perceive, though vanishingly small, is a world in itself, ruled by law like the whole universe. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVIII, opening of the lecture of 1893.
+- A crystal shows a life-principle that gives form. It is a living being, though we do not understand its life. [Single witness] For: Nikola Tesla, The Problem of Increasing Human Energy, Century Magazine, introduction.
+- All movement in nature is periodic, from planets and tides to living things and generations. [Single witness] For: Nikola Tesla, The Problem of Increasing Human Energy, Century Magazine, introduction.
+- The Earth can be set ringing like a wire. The slowest useful rhythm is six a second. [Single witness] For: Nikola Tesla, US Patent 787,412: Art of Transmitting Electrical Energy Through the Natural Mediums.
+- Tesla discovered the Earth's resonance that now bears Schumann's name. [Disputed] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVIII, the lecture of 1893: he plans to look for the Earth's own period, and says the upper air conducts, so the period may be very low. Against: J. D. Jackson, Examples of the Zeroth Theorem of the History of Physics, FitzGerald described the resonance in 1893. The paper finds no evidence that Tesla observed it.
+- As a boy he counted his steps, and every repeated act had to be divisible by three. [Single witness] For: Nikola Tesla, My Inventions, Electrical Experimenter, ch. 1.
+- He said: think in terms of energy, frequency and vibration. [No source found] Against: LibQuotes, Entry on 'energy, frequency and vibration', attributed by Ralph Bergstresser, no document known.
+- High-frequency currents can warm the human body. Whether they do good remains to be shown. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXXI.
+- Resonance very likely plays a leading part in all of nature. Matter vibrates everywhere, from the lowest note to the highest rays, so each atom can find its match. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVIII, the lecture of 1893, on light.
+- Frequency alone means nothing, unless the wave is pure and undisturbed. What counts is how fast the force changes. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVIII, the lecture of 1893, on apparatus.
+- Perfect resonance cannot exist in nature. As a vibration grows, its losses grow too and hold it back. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVIII, the lecture of 1893, on electrical resonance.
+- Matter never dies, because all things must move and vibrate, and that is to live. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVIII, the lecture of 1893, on the eye.
+- Colorado, July 1899: as a storm moved away, its signals faded and came back at regular steps. He read this as a standing wave in the Earth. [Single witness] For: Nikola Tesla, The Transmission of Electrical Energy Without Wires.
+- Stars and planets act on every living being, by physical forces and not as astrology has it. [Single witness] For: Nikola Tesla, How Cosmic Forces Shape Our Destinies.
+- Matter holds no energy except what it receives from around it. Here he disagrees with the physics of his day, and of ours. [Single witness] For: Nikola Tesla, Prepared Statement.
+
+## Tetractys
+
+Ten points in four rows; the Pythagorean oath.
+
+- One, two, three and four make ten, and ten is a perfect triangle. [Repeated] For: Lucian of Samosata, Philosophies for Sale 4, tr. A. M. Harmon (1915), 4; Joel Kalvesmaki, The Theology of Arithmetic, Excursus B, Excursus B.
+- The Pythagoreans swore their oath by it. [Several witnesses] For: Lucian of Samosata, Philosophies for Sale 4, tr. A. M. Harmon (1915), 4; Joel Kalvesmaki, The Theology of Arithmetic, Excursus B, Excursus B, on the Golden Poem.
+- The numbers 6, 8, 9 and 12, the main musical intervals, are also called tetractys. [Several witnesses] For: Wiktionary, τετρακτύς, sense 2; Joscelyn Godwin, The Harmony of the Spheres, editor's introductions (Google Books preview), introduction to Nicomachus.
+
+## Transduction
+
+One signal passes from one body to another and stays recognisable.
+
+- The energy of one alternating current can show itself as heat, light, movement or chemical change. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVII, the London lecture of 1892.
+- Many transducers work both ways. What listens can also speak. [Several witnesses] For: IEEE, Transducers, topic page; Wikipedia, Transducer.
+- The ear turns movement into an electrical signal and keeps the rhythm of the sound. [Single witness] For: D. Purves and others, Neuroscience, 2nd ed.: Hair cells and the mechanoelectrical transduction of sound waves.
+- Quartz turns pressure into voltage and voltage into pressure. [Several witnesses] For: Wikipedia, Crystal oscillator; IEEE, Transducers, topic page.
+- Living cells hand on information through water by electromagnetic signals. [Disputed] For: L. Montagnier and others, Transduction of DNA information through water and electromagnetic waves. Against: Wikipedia, Water memory, on the lack of confirmed water memory.
+
+## Equilateral triangle
+
+The first figure Euclid builds, and Plato's brick for three elements.
+
+- An equilateral triangle can be constructed on any given straight line. [Single witness] For: Euclid, Elements, Book I, Prop. 1.
+- Two half-equilateral triangles joined give the equilateral triangle; the faces of the solids of fire, air and water are made from them. [Single witness] For: Plato, Timaeus 53-56, tr. R. G. Bury (1929), 53-55.
+- The numbers 1, 2, 3 and 4 laid out in rows form a perfect triangle. [Repeated] For: Lucian of Samosata, Philosophies for Sale 4, tr. A. M. Harmon (1915), 4; Joel Kalvesmaki, The Theology of Arithmetic, Excursus B, Excursus B.
+
+## Vesica piscis
+
+Two circles through each other's centres. The shape is old; the Latin name is not.
+
+- The two circles of Euclid's first proposition form this shape. [Repeated] For: Euclid, Elements, Book I, Prop. 1; Wikipedia, Vesica piscis.
+- Dürer did not use the name for a sacred form. [Single witness] For: Amelia Carolina Sparavigna, A discussion of a geometric shape ... mandorla or vesica piscis (working paper), abstract.
+- In Christian art, some haloes around the whole body have this shape. [Single witness] For: Wikipedia, Vesica piscis.
+
+## Vortex mathematics
+
+Marko Rodin's reading of what numbers do when you double them and add their digits.
+
+- Double one again and again, add the digits, and the result runs 1, 2, 4, 8, 7, 5 and starts anew. [Several witnesses] For: Rodin Aerodynamics, Vortex Based Mathematics; Paper on Academia.edu, author still to be noted, Vortex-Based Mathematics is Modular Arithmetic; Wikipedia, Digital root, rule for multiplication.
+- 3 and 6 turn into each other, and 9 stays 9. Rodin calls 9 the control, and spirit. [Repeated] For: Rodin Aerodynamics, Vortex Based Mathematics; Marko Rodin, The Rodin Number Map and Rodin Coil.
+- The circuit shows how energy moves, on a figure shaped like a ring: the torus. [Repeated] For: Rodin Aerodynamics, Vortex Based Mathematics; Marko Rodin, The Rodin Number Map and Rodin Coil.
+- The pattern belongs to counting in tens. It is the remainder after dividing by nine, and another base gives another pattern. [Several witnesses] For: Wikipedia, Digital root, base dependence; Paper on Academia.edu, author still to be noted, Vortex-Based Mathematics is Modular Arithmetic, opening.
+- Rodin's search began with a name: Abha, a holy name of the Bahá'í Faith, whose Arabic letters add up to nine. [Single witness] For: Rodin Aerodynamics, Vortex Based Mathematics.
+
+## Western esotericism
+
+The modern name for a family of old currents, and the frame of this almanac.
+
+- Lucian, who reports the pentagram as a Pythagorean password, is also the first author known to use the word 'esoteric'. [Single witness] For: Wikipedia, Western esotericism, Etymology.
+- The noun is young: it was coined in the late 18th century, long after most of the currents it describes. [Repeated] For: Marco Pasi, Esotericism Emergent, Origin of the term; Wikipedia, Western esotericism, Etymology.
+- Faivre asks for four traits: correspondences, living nature, imagination with mediations, and transmutation. Two more are optional: concordance and transmission. [Repeated] For: Marco Pasi, Esotericism Emergent, On Faivre; Wikipedia, Western esotericism, Definitions.
+- Esotericism is a practical label chosen by scholars, not a thing with an essence of its own. [Single witness] For: Wouter J. Hanegraaff, Here, There & Everywhere, p. 304.
+- Esotericism is one hidden inner tradition behind all religions. [Disputed] For: Wikipedia, Western esotericism, Definitions, as the view of esotericists such as A. E. Waite. Against: Wouter J. Hanegraaff, Here, There & Everywhere, p. 304: no essence behind the label.
