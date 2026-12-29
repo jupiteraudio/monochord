@@ -53,6 +53,7 @@ Form > Circle. Holds: Vesica piscis.
 - [The number forty-two](forty-two.md): The rainbow stands forty-two degrees away from the point opposite the Sun.
 - [Gematria](gematria.md): The number 318 is a sign for Christ. It is also how wide a circle is that measures 1,000 around.
 - [Leaf spirals](leaf-spirals.md): New leaves often stand about 137.5 degrees from the last one: the circle cut in the golden ratio.
+- [Measured temples](measured-temples.md): The Great Pyramid was built to hold the ratio of a circle to its width.
 - [Music of the spheres](music-of-the-spheres.md): On each of eight circles a Siren sings one note, and the eight make one harmony.
 - [The number one](one.md): One is the point, from which line, surface and body follow.
 - [Quadrivium](quadrivium.md): Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion.

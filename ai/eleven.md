@@ -47,3 +47,4 @@ Number > Numbers and their meanings > The number eleven.
 - [Numbers and their meanings](numbers.md): Eleven has no scale of its own.
 - [Numbers beyond twelve](beyond-twelve.md): Eleven and twenty-two are master numbers and are not added up to one digit.
 - [Gematria](gematria.md): Ten and not eleven: the Sefer Yetzirah warns against one more Sefira.
+- [Measured temples](measured-temples.md): The Great Pyramid was planned 280 cubits high on a side of 440: seven parts up for eleven along each side.

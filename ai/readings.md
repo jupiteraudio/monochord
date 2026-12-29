@@ -265,7 +265,7 @@
 - Alchemical Studies (Collected Works 13), C. G. Jung, 1929-1954. Searched, every page. With the essay on Paracelsus. By Jung, not by Paracelsus.
 - Psychology and Alchemy (Collected Works 12), C. G. Jung, 1944. Searched, every page. Dreams and alchemical images side by side.
 - The Herbal Healer, J. Dilhan, 21st century. Read whole. A popular guide without sources for its claims. Read as a sign of its time, not as medical advice.
-- Cryptex: Divergent Science of the Ancient World, Tyler Engle, 2025. Read in part. Resonance, sound figures and temples. The full book behind the shorter Map of Consciousness; the first 83 of 251 pages read.
+- Cryptex: Divergent Science of the Ancient World, Tyler Engle, 2025. Read whole. Temples, numbers and frequencies read as one lost science. The full book behind the shorter Map of Consciousness. It gives almost no sources, and some sums do not hold: it equates 12 x 12 with 144,000, and it takes 144,000 Hz doubled 21 times as visible light, which gives 0.3 THz and not 400.
 - The Hindu-Yogi Science of Breath, Yogi Ramacharaka, 1903. Read whole. Breathing in the rhythm of the heart, told to Western readers.
 - The Inventions, Researches and Writings of Nikola Tesla, Nikola Tesla, ed. T. C. Martin, 1894. Read whole. All 43 chapters. The three great lectures hold most of what matters here. The rest describes motors and lamps. https://www.gutenberg.org/ebooks/39272
 - On the Creation of the World (De opificio mundi), Philo of Alexandria, tr. C. D. Yonge, 1st century. Read whole. All 172 sections. Genesis read with Plato and with number. https://cts.perseids.org/read/greekLit/tlg0018/tlg001/1st1K-eng1/1-20
@@ -472,3 +472,10 @@
 - On the Universe (De mundo), Pseudo-Aristotle, translated by E. S. Forster, date debated, about 300 BCE to 100 CE; translation 1914. Cited in the almanac. https://topostext.org/work/807
 - The Hymn of the Soul, or of the Pearl, Acts of Thomas, translated by M. R. James, about the 3rd century; translation 1924. Cited in the almanac. https://ccat.sas.upenn.edu/rak/courses/535/Texts/hymnsoul.html
 - Seven Sermons to the Dead, C. G. Jung, 1916, privately printed. Cited in the almanac. https://origin-production.wikiwand.com/en/The_Seven_Sermons_To_The_Dead
+- The Pyramids and Temples of Gizeh, W. M. Flinders Petrie, 1883. Cited in the almanac. https://www.rombergintegrali.org/gizapiramitleri/Pyramids_and_Temples_of_Gizeh/c21.html
+- Pi and the Great Pyramid, Ralph Greenberg, University of Washington, read 2026. Cited in the almanac. https://sites.math.washington.edu/~greenber/PiPyr.html
+- The Design of the Great Pyramid of Khufu, Nexus Network Journal, 2014. Cited in the almanac. https://link.springer.com/article/10.1007/s00004-014-0193-9
+- Exodus 25, the ark of the covenant, The Bible, 1st millennium BCE. Cited in the almanac. https://biblehub.com/kjv/exodus/25-10.htm
+- The City of God, book XV, Augustine of Hippo, tr. M. Dods, early 5th century; tr. 1871. Cited in the almanac. https://bkv.unifr.ch/works/cpl-313/versions/the-city-of-god/divisions/445/
+- Chichén Itzá: Maya temples in the Yucatán, Live Science, read 2026. Cited in the almanac. https://www.livescience.com/23262-chichen-itza.html
+- Chichén Itzá, National Geographic, 2010. Cited in the almanac. https://www.nationalgeographic.com/travel/world-heritage/chichen-itza/

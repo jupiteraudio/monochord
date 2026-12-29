@@ -46,4 +46,5 @@ Form > Square > Cube.
 - [The number eight](eight.md): Eight is the first cube.
 - [The number eleven](eleven.md): Eleven curtains of goat hair covered the tent of Moses, a sign of penance.
 - [The number forty-two](forty-two.md): Forty-two was the last number under a hundred to be written as a sum of three cubes. It took until 2019 and the spare time of 400,000 computers.
+- [Measured temples](measured-temples.md): The ark of the covenant was two and a half cubits long, one and a half wide and one and a half high.
 - [The number six](six.md): Six directions hold the world: up, down, east, west, north and south.
