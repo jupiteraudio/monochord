@@ -27,6 +27,7 @@ Whether Latin circus comes from Greek kirkos or is only related to it is left op
 - A circle 113 wide measures 355 around. Note: This is very close: 355 divided by 113 gives 3.1415929, and pi is 3.1415927. The same was known in China long before. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 39 and 47, on Metius.
 - The exact numbers of the circle are 6,561 across and 20,612 around, and the ancient measures grew from them. Note: The numbers are not exact. They give 3.1415943, and pi is 3.1415927. Pi has no exact fraction at all, as Lambert showed in the 18th century. The whole book rests on this claim. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 28-32, after John A. Parker.
 - Old Indian tables cut the circle into 21,600 parts and give its radius as 3,438 of the same parts. Note: This can be checked: it makes pi 3.1414. The 21,600 parts are the minutes in 360 degrees. [Single witness] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 112, after John Bentley.
+- Truth stands at the centre, and falsehood on the rim. Note: Khunrath adds an old saying: in the middle you go most safely. [Single witness] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), p. 7, first step.
 
 ## History
 
