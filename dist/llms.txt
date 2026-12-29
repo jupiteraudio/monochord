@@ -42,6 +42,7 @@ One line, every point equally far from a centre.
 - A circle is a plane figure bounded by one line, with all straight lines from one inner point to that line equal. [Single witness] For: Euclid, Elements, Book I, Def. 15.
 - Two circles, each centred on the end of the other's radius, give the equilateral triangle. [Single witness] For: Euclid, Elements, Book I, Prop. 1.
 - Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this. Note: This can be checked: the squares of a sine and a cosine always add up to one. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. III, his paper of May 1888.
+- Take the height of the Great Pyramid as a radius: the circle has the same length as the four sides of the base. Note: With Hall's round figures, 486 and 764 feet, the ratio comes to 3.144. Pi is 3.142. The match says nothing on whether the builders intended it. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 111.
 
 ## Close packing
 
@@ -120,6 +121,7 @@ Every letter is also a number, so every word has a sum.
 - 666 is the emperor Nero, written in Hebrew letters. [Single witness] For: Wikipedia, Gematria, view of some historians.
 - A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 3, p. 41.
 - The Hebrew letters mirror the sky: twelve simple ones for the signs, seven double ones for the planets and three mothers for fire, water and earth. Note: Agrippa carries the scheme over to Greek and Latin: vowels for the planets, most consonants for the signs. He counts air as the glue between the elements. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. LXXIV.
+- The letters of Abraxas add up to 365, the days of the year, and so do those of Mithras. Note: Hall takes this from Godfrey Higgins. The sum for Mithras depends on the spelling chosen. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 58.
 
 ## Golden ratio
 
@@ -296,6 +298,7 @@ The number of the week, the wandering stars and the strings of the lyre.
 - Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729. Note: This can be checked: 64 is 8 × 8 and 4 × 4 × 4. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §91–94.
 - The Latin word septem comes from the Greek for venerable. Note: A wordplay by Philo. No dictionary has been read on it for this almanac. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §127.
 - Apollonius wore seven rings, one for each day and its planet. Note: Agrippa retells it from Philostratus. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XLVII.
+- Ishtar goes down through seven gates and gives up one piece of her dress at each. On the way back she gets them all again. Note: Hall sets it beside the soul in the Hermetic Poimandres, which hands back one power at each of seven planetary rings. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 87-88.
 
 ## Solfeggio tones
 

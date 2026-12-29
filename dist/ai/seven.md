@@ -18,6 +18,7 @@ Etymology still to be read.
 - Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729. Note: This can be checked: 64 is 8 × 8 and 4 × 4 × 4. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §91–94.
 - The Latin word septem comes from the Greek for venerable. Note: A wordplay by Philo. No dictionary has been read on it for this almanac. [Single witness] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §127.
 - Apollonius wore seven rings, one for each day and its planet. Note: Agrippa retells it from Philostratus. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XLVII.
+- Ishtar goes down through seven gates and gives up one piece of her dress at each. On the way back she gets them all again. Note: Hall sets it beside the soul in the Hermetic Poimandres, which hands back one power at each of seven planetary rings. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 87-88.
 
 ## History
 

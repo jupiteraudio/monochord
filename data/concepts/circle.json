@@ -123,6 +123,20 @@
       ],
       "against": [],
       "note": "This can be checked: the squares of a sine and a cosine always add up to one."
+    },
+    {
+      "text": "Take the height of the Great Pyramid as a radius: the circle has the same length as the four sides of the base.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 111"
+        }
+      ],
+      "links": [
+        "square"
+      ],
+      "against": [],
+      "note": "With Hall's round figures, 486 and 764 feet, the ratio comes to 3.144. Pi is 3.142. The match says nothing on whether the builders intended it."
     }
   ]
 }

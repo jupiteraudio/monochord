@@ -2330,5 +2330,16 @@
     "url": "http://www.archive.org/details/cu31924028928236",
     "id": "agrippa-1",
     "witness": "agrippa"
+  },
+  {
+    "author": "Manly P. Hall",
+    "title": "The Secret Teachings of All Ages",
+    "year": 1928,
+    "when": "1928",
+    "kind": "secondary",
+    "rights": "Public domain in the United States, by its web edition (1928, no renewal)",
+    "url": "",
+    "id": "hall-secret",
+    "witness": "hall-secret"
   }
 ]
