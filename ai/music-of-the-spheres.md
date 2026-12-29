@@ -35,6 +35,7 @@ This is the root of 'harmony'. Before it was music it was carpentry: the joint t
 - Hammers on metal do not give the tones of the old story. Pythagoras more likely worked with a single string and movable frets. Note: This weighs against the tale of the smithy and the weights. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 241.
 - The turning dance of the Mevlevi dervishes follows the movements of the heavens. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 588.
 - Hidden groups of the Middle Ages matched each grade of their teaching to one of the spheres, and spoke in signs taken from that harmony. Note: The author gives no source for this. The Manichaeans themselves are well attested; this use of the harmony is his reading. [Single witness] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 164, on the Manichaeans.
+- God is like the leader of a choir: he gives the sign, and the whole sky moves and sings as one. [Single witness] For: Pseudo-Aristotle, translated by E. S. Forster, On the Universe (De mundo), ch. 6, 399a.
 
 ## History
 
@@ -72,6 +73,7 @@ Cosmos > Music of the spheres. Holds: Orbits in step, Sounding cosmos.
 - [Platonic solids](platonic-solids.md): Kepler tied the spacing of the planets to the five regular solids and their speeds to musical ratios.
 - [Resonance](resonance.md): The universe is a monochord: one string, fixed above to spirit and below to matter.
 - [Western esotericism](western-esotericism.md): Hidden groups of the Middle Ages matched each grade of their teaching to one of the spheres, and spoke in signs taken from that harmony.
+- [The number two](two.md): God is like the leader of a choir: he gives the sign, and the whole sky moves and sings as one.
 - [The number nine](nine.md): Nine Muses answer to the nine spheres.
 - [Numbers and their meanings](numbers.md): Numbers act on the soul, figures on the body, and harmony on the whole living being.
 - [The number one](one.md): The One is a harmony that holds all things: at peace and at war with itself, simple and made of parts at once.
@@ -83,4 +85,3 @@ Cosmos > Music of the spheres. Holds: Orbits in step, Sounding cosmos.
 - [Sounding cosmos](sounding-cosmos.md): The Sun rings like a bell, in millions of tones at once.
 - [The number ten](ten.md): Ten holds every ratio of harmony within itself.
 - [The number twelve](twelve.md): Twelve is the measure of the sky: twelve signs, twelve months, and twelve years for one round of Jupiter.
-- [The number two](two.md): Half a string sounds the octave. Two to one is the first interval of all.

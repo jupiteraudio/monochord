@@ -39,6 +39,7 @@ Etymology still to be read.
 - Sun and Moon in the sky, earth and water below, heart and brain in the body: the scale of two. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. V.
 - Make the two one. [Single witness] For: anonymous, Gospel of Thomas (Italian translation), saying 22.
 - Half a string sounds the octave. Two to one is the first interval of all. [Several witnesses] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §48; Nicomachus of Gerasa, Handbook of Harmonics, in Godwin, The Harmony of the Spheres (Google Books preview), VI.26-31.
+- Nature loves opposites and makes harmony out of them, not out of things that are alike. Note: The book compares it with paint (white and black), with music (high and low notes) and with writing (vowels and consonants), and quotes Heraclitus for it. [Single witness] For: Pseudo-Aristotle, translated by E. S. Forster, On the Universe (De mundo), ch. 5, 396b.
 
 ## History
 
@@ -54,12 +55,12 @@ Number > Numbers and their meanings > The number two.
 - [The number eight](eight.md): Four symbols produced eight trigrams, and from them come 64 hexagrams.
 - [The number five](five.md): Five is marriage, because it joins the first even number with the first odd one.
 - [The number four](four.md): Two forms produced four symbols: the whole and the broken line, each set over both.
+- [Gospel of Thomas](gospel-of-thomas.md): The soul is a king's child sent to a far country for a pearl. It falls asleep there, and a letter from home wakes it.
+- [Music of the spheres](music-of-the-spheres.md): God is like the leader of a choir: he gives the sign, and the whole sky moves and sings as one.
 - [Numbers and their meanings](numbers.md): Odd numbers are male and even ones female.
 - [The number one](one.md): One is both odd and even. Added to an even number it makes it odd, and added to an odd one it makes it even.
 - [The number six](six.md): Six joins male and female, because it is two times three.
 - [The number three](three.md): Two is the mother, as one is the father. Isis, Rhea and Ceres belong to it.
 - [Tetractys](tetractys.md): Two is the line, drawn out from the point.
 - [As above, so below](macrocosm-and-microcosm.md): Sun and Moon in the sky, earth and water below, heart and brain in the body: the scale of two.
-- [Gospel of Thomas](gospel-of-thomas.md): Make the two one.
 - [Cosmic octave](cosmic-octave.md): Half a string sounds the octave. Two to one is the first interval of all.
-- [Music of the spheres](music-of-the-spheres.md): Half a string sounds the octave. Two to one is the first interval of all.

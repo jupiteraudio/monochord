@@ -54,6 +54,7 @@ Number > Numbers and their meanings > The number three.
 - [Numbers beyond twelve](beyond-twelve.md): 40: Moses stayed forty days on the mountain, three times over: for the law, its soul and the soul of its soul.
 - [The number five](five.md): Five is marriage, because it joins the first even number with the first odd one.
 - [The number forty-two](forty-two.md): From Abraham to Christ there are three times fourteen generations.
+- [The number four](four.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
 - [The number nine](nine.md): The world tree carries nine worlds.
 - [Numbers and their meanings](numbers.md): Odd numbers are male and even ones female.
 - [The number one](one.md): The Way produced one, one produced two, two produced three, and three produced all things.
@@ -62,7 +63,6 @@ Number > Numbers and their meanings > The number three.
 - [The number eight](eight.md): Three is justice, because it stands in the middle between doing wrong and suffering it.
 - [Equilateral triangle](triangle.md): Three is the first true odd number, and one and two together make it. So the triangle is its sign.
 - [Western esotericism](western-esotericism.md): Apollo spoke from a tripod, and offerings are poured three times.
-- [The number four](four.md): Three is a holy number: three persons in God, three virtues, rites said three times.
 - [Gematria](gematria.md): Three letters are mothers of the rest: Aleph, Mem and Shin, for air, water and fire.
 - [Alchemy](alchemy.md): Salt, sulphur and mercury: three principles make up all bodies.
 - [The number two](two.md): Two is the mother, as one is the father. Isis, Rhea and Ceres belong to it.
