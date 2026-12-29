@@ -1,0 +1,25 @@
+# Close packing
+
+How equal balls fill space best, asked by Kepler and proved four centuries later.
+
+Also called: sphere packing, kepler conjecture, cannonballs, cuboctahedron, twelve around one. Numbers: 12, 13.
+
+## The word
+
+Plain English. No older root is claimed here.
+
+## What the sources say
+
+- Equal balls fill at most about 74 percent of space, as in a pile of oranges. [Several witnesses] For: Thomas Hales and others, A formal proof of the Kepler conjecture; Wikipedia, Sphere packing.
+- In that stack each ball touches twelve others. Note: Their centres mark the corners of a cuboctahedron, a solid of eight triangles and six squares. [Single witness] For: Wikipedia, Sphere packing.
+
+## History
+
+- 1611: Kepler writes that no stack of equal balls is denser than the one now called cubic close packing. (Thomas Hales and others, A formal proof of the Kepler conjecture)
+- 2017: The proof is published, checked by computer step by step. (Thomas Hales and others, A formal proof of the Kepler conjecture)
+
+## Connected to
+
+- [Sphere](sphere.md): Equal balls fill at most about 74 percent of space, as in a pile of oranges.
+- [Crystals](crystals.md): Equal balls fill at most about 74 percent of space, as in a pile of oranges.
+- [Platonic solids](platonic-solids.md): In that stack each ball touches twelve others.

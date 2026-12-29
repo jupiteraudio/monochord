@@ -1,0 +1,103 @@
+{
+  "id": "leaf-spirals",
+  "name": "Leaf spirals",
+  "also": [
+    "phyllotaxis",
+    "fibonacci",
+    "sunflower",
+    "golden angle",
+    "137.5",
+    "pine cone"
+  ],
+  "numbers": [
+    1,
+    2,
+    3,
+    5,
+    8,
+    13,
+    21,
+    34,
+    55,
+    89
+  ],
+  "summary": "Why sunflowers and pine cones count in Fibonacci numbers.",
+  "roots": [
+    {
+      "form": "φύλλον",
+      "lang": "Greek",
+      "gloss": "leaf",
+      "translit": "phullon",
+      "reconstructed": false
+    },
+    {
+      "form": "τάξις",
+      "lang": "Greek",
+      "gloss": "order",
+      "translit": "taxis",
+      "reconstructed": false
+    },
+    {
+      "form": "phyllotaxis",
+      "lang": "New Latin",
+      "gloss": "order of the leaves, in English since 1845",
+      "translit": "",
+      "reconstructed": false
+    }
+  ],
+  "roots_source": "mw-phyllotaxis",
+  "roots_note": "A new word made from two old Greek ones.",
+  "timeline": [
+    {
+      "year": 1992,
+      "when": "1992",
+      "text": "Magnetic drops in a dish settle into the spirals of plants.",
+      "source": "douady-couder",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "New leaves often stand about 137.5 degrees from the last one: the circle cut in the golden ratio.",
+      "sources": [
+        {
+          "id": "princeton-phyllo",
+          "at": ""
+        }
+      ],
+      "links": [
+        "golden-ratio",
+        "circle"
+      ],
+      "against": []
+    },
+    {
+      "text": "Drops that push each other away make the same spirals without any life.",
+      "sources": [
+        {
+          "id": "douady-couder",
+          "at": "abstract"
+        }
+      ],
+      "links": [
+        "cymatics",
+        "golden-ratio"
+      ],
+      "against": [],
+      "note": "The authors explain it as a drift away from simple, repeating angles."
+    },
+    {
+      "text": "All plants follow the Fibonacci numbers.",
+      "sources": [],
+      "links": [
+        "golden-ratio"
+      ],
+      "against": [
+        {
+          "id": "princeton-phyllo",
+          "at": "pine trees in Norway: 95% Fibonacci, 4% Lucas numbers, 1% irregular"
+        }
+      ]
+    }
+  ]
+}

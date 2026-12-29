@@ -51,10 +51,14 @@ This is the root of 'harmony'. Before it was music it was carpentry: the joint t
 ## Connected to
 
 - [Cosmic octave](cosmic-octave.md): A tone doubled or halved stays the same note. So a day, doubled 24 times, is heard as a G at 194.18 Hz.
+- [Law of octaves](law-of-octaves.md): Put the elements in order of weight, and every eighth one is like the first, as in a scale.
 - [Floating bodies](levitation.md): Tibetan monks raised stones with drums, trumpets and chant.
 - [As above, so below](macrocosm-and-microcosm.md): Each of the seven planets has its organ in the body: the Sun, for one, is the heart.
 - [Sphere](sphere.md): The heavens really sound as they turn.
 - [Circle](circle.md): On each of eight circles a Siren sings one note, and the eight make one harmony.
 - [Tetractys](tetractys.md): The numbers of the tetractys give the main consonances: octave 2:1, fifth 3:2, fourth 4:3.
 - [Platonic solids](platonic-solids.md): Kepler tied the spacing of the planets to the five regular solids and their speeds to musical ratios.
+- [Orbits in step](orbits-in-step.md): Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves.
+- [Quantum](quantum.md): The colours of glowing hydrogen follow a simple rule of whole numbers.
 - [The number seven](seven.md): Seven strings of the lyre answer to seven planets.
+- [Sounding cosmos](sounding-cosmos.md): The Sun rings like a bell, in millions of tones at once.

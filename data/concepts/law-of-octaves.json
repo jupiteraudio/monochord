@@ -1,0 +1,87 @@
+{
+  "id": "law-of-octaves",
+  "name": "Law of octaves",
+  "also": [
+    "periodic table",
+    "newlands",
+    "chemistry",
+    "elements",
+    "periodic law"
+  ],
+  "numbers": [
+    7,
+    8
+  ],
+  "summary": "A chemist heard the scale in the elements, was laughed at, and was partly right.",
+  "roots": [],
+  "roots_note": "Newlands took the name from music. The word octave still has to be looked up here.",
+  "timeline": [
+    {
+      "year": 1865,
+      "when": "1865",
+      "text": "Newlands calls the pattern of the elements the law of octaves.",
+      "source": "giunta-newlands",
+      "lane": "wider"
+    },
+    {
+      "year": 1884,
+      "when": "1884",
+      "text": "Newlands defends his claim in a booklet, On the Discovery of the Periodic Law.",
+      "source": "giunta-newlands",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Put the elements in order of weight, and every eighth one is like the first, as in a scale.",
+      "sources": [
+        {
+          "id": "rsc-newlands",
+          "at": ""
+        },
+        {
+          "id": "giunta-newlands",
+          "at": ""
+        }
+      ],
+      "links": [
+        "seven",
+        "music-of-the-spheres"
+      ],
+      "against": []
+    },
+    {
+      "text": "The Chemical Society did not print his paper, and one listener mocked it.",
+      "sources": [
+        {
+          "id": "rsc-newlands",
+          "at": ""
+        },
+        {
+          "id": "giunta-newlands",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "The octave holds for all elements.",
+      "sources": [],
+      "links": [
+        "cosmic-octave"
+      ],
+      "against": [
+        {
+          "id": "purdue-newlands",
+          "at": "he forced elements into the pattern"
+        },
+        {
+          "id": "rsc-newlands",
+          "at": "the noble gases were still unknown"
+        }
+      ],
+      "note": "The idea of a returning pattern was right. The fixed step of seven was not: the rows grow longer."
+    }
+  ]
+}

@@ -88,6 +88,7 @@ No instrument has measured this one. It is told.
 - [Homeopathy](homeopathy.md): Shaking and diluting raise the power of a remedy.
 - [Floating bodies](levitation.md): A strong magnet lifts a living frog, drops of water and hazelnuts, because almost all matter is weakly pushed away by magnets.
 - [Resonance](resonance.md): In a tuned cavity sound grows strong enough to hold a small object in the air.
+- [Sounding cosmos](sounding-cosmos.md): Two black holes that fell together gave a rising tone from 35 to 250 Hz, inside the range of hearing.
 - [Nikola Tesla](tesla.md): Energy moves through all space. One day machines will run on it at any point of the universe.
 - [Crystals](crystals.md): Quartz turns pressure into voltage and voltage into pressure.
 - [As above, so below](macrocosm-and-microcosm.md): Iron rings hang from a magnet in a chain, and each holds more weakly than the one before. So every copy is fainter than its model.

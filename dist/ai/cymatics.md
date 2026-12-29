@@ -36,4 +36,7 @@ The word was made by Hans Jenny, a Swiss doctor, in the 20th century. Source: Wi
 - [Flower of life](flower-of-life.md): Each sound has one figure of its own, a sign of a hidden order.
 - [Nikola Tesla](tesla.md): A thread of light in thin gas can swing like a string, with points that stay still.
 - [Gospel of Thomas](gospel-of-thomas.md): The sign of the Father in you is movement and rest.
+- [Leaf spirals](leaf-spirals.md): Drops that push each other away make the same spirals without any life.
 - [Floating bodies](levitation.md): Strong sound pushes. In a standing wave it holds small things at the quiet points.
+- [Quantum](quantum.md): The whole numbers of the atom arise as they do on a vibrating string, from the number of still points.
+- [Sounding cosmos](sounding-cosmos.md): Sound in the young universe left its measure in the galaxies: they stand about 500 million light years apart more often than chance.

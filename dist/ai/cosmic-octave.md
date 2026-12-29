@@ -23,4 +23,7 @@ No etymology read yet.
 - [Music of the spheres](music-of-the-spheres.md): A tone doubled or halved stays the same note. So a day, doubled 24 times, is heard as a G at 194.18 Hz.
 - [As above, so below](macrocosm-and-microcosm.md): The year, doubled 32 times, is a C sharp at 136.10 Hz.
 - [Crystals](crystals.md): Quartz keeps time because pressure and electricity turn into each other in it.
+- [Law of octaves](law-of-octaves.md): The octave holds for all elements.
+- [Orbits in step](orbits-in-step.md): Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves.
+- [Sounding cosmos](sounding-cosmos.md): A black hole in Perseus sounds a B flat, 57 octaves below the middle of the piano.
 - [Nikola Tesla](tesla.md): All movement in nature is periodic, from planets and tides to living things and generations.

@@ -40,6 +40,9 @@
 - Quartz in a watch, 32768 Hz: A tiny fork of crystal. One second, doubled 15 times. (Wikipedia, Crystal oscillator)
 - Sound that holds a drop in the air, 40000 Hz: A common tone for small acoustic levitators. (M. A. B. Andrade, N. Perez and J. C. Adamowski, Review of Progress in Acoustic Levitation)
 - Yogic breath, 18 heartbeats, 0.06481481481481483 Hz: Six beats in, three held, six out, three empty, at 70 beats a minute. (Yogi Ramacharaka, The Hindu-Yogi Science of Breath)
+- Black hole in Perseus, 3.3e-15 Hz: Sound in the hot gas of a galaxy cluster, about 57 octaves below middle C. (NASA, Chandra X-ray Observatory, Chandra 'Hears' A Black Hole For The First Time)
+- The Sun's own ringing, 0.003 Hz: The surface rises and falls about every five minutes. (Stanford Solar Center, L-NU Diagrams)
+- Two black holes merging, 35 to 250 Hz: The first gravitational wave ever measured, a tone that climbs within 0.2 seconds. (LIGO Scientific and Virgo Collaborations, Observation of Gravitational Waves from a Binary Black Hole Merger)
 
 ## As above, so below
 
@@ -52,3 +55,4 @@
 - Planets round the Sun / Electrons round the nucleus (Told as a likeness): Bohr's model of 1913 pictured the atom as a small solar system. Tesla had used the image in a lecture of 1891. Where it ends: In the 1920s fixed orbits were given up. The electron is now drawn as a cloud of probability.
 - The seven planets / The organs of the body (Told as a likeness): The Sun is the heart. Paracelsus built a medicine on such pairs. Where it ends: The pairs are read as meaning. No rhythm is measured.
 - The Earth's resonance, 7.83 Hz / Brain rhythms, 4 to 12 Hz (Told as a likeness): The numbers lie close together. Where it ends: One is a field round the planet, the other comes from nerve cells. We have not yet read a source that joins them.
+- Moons of Jupiter, 1:2:4 / The octaves of a string (Same mathematics): Whole-number ratios keep returning, because a push at the right moment adds up. Where it ends: On a string the ratios come from its two fixed ends. Among moons they come from their pull on each other.

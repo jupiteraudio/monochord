@@ -147,8 +147,8 @@
 - Aurora (Morgen-Röte im Aufgangk), Jacob Böhme, 1612. Still to read.
 - The Occult Roots of Nazism; Black Sun, Nicholas Goodrick-Clarke, 1985; 2002. Still to read.
 - The Power of Limits, György Doczi, 1981. Read in part. Proportion in plants, crafts, music and the human hand, East and West.
-- The Geometry of Art and Life, Matila Ghyka, 1946. Read in part. Proportion from Plato to crystals and living forms.
-- Order in Space, Keith Critchlow, 1969. Read in part. A design book on how solids and circles fill space.
+- The Geometry of Art and Life, Matila Ghyka, 1946. Read whole. Warns against mixing root 2, root 3 and golden proportions in one design. Says crystals can never show the pentagon: quasicrystals, found in 1982, do.
+- Order in Space, Keith Critchlow, 1969. Read whole. Builds all regular shapes from touching balls. Three families of proportion: root 2, root 3 and the golden ratio.
 - The Dimensions of Paradise, John Michell, 1988; new ed. 2008. Read in part. Argues for one ancient canon of number behind temples and texts.
 - Implosion's Grand Attractor, Dan Winter, c. 2005. Read in part. Links golden ratio, waves and emotion. The author's own theory.
 - Sacred Geometry: Philosophy and Practice, Robert Lawlor, 1982. Read whole. Geometry as an exercise in contemplation, with drawings to follow.
@@ -395,3 +395,24 @@
 - Interaction between macroscopic quantum systems and gravity, arXiv 2206.07574, 2022. Cited in the almanac. https://arxiv.org/pdf/2206.07574
 - Coral Castle, episode 149, Brian Dunning, Skeptoid, podcast. Cited in the almanac. https://skeptoid.com/episodes/149
 - Mystery of the Coral Castle Explained, Live Science, 2013. Cited in the almanac. https://www.livescience.com/41075-coral-castle.html
+- Note on the Spectral Lines of Hydrogen, tr. Boorse and Motz, Johann Jacob Balmer, 1885. Cited in the almanac. https://www.ub.edu/hcub/hfq/sites/default/files/Balmer_1885.pdf
+- Quantisation as an eigenvalue problem, in M. Longair, Quantum Concepts in Physics, ch. 14, Erwin Schrödinger, 1926. Cited in the almanac. https://www.cambridge.org/core/books/quantum-concepts-in-physics/schrodinger-and-wave-mechanics/517DA4713B42367BAD51B6FA55021566
+- Quantum Criticality in an Ising Chain: Experimental Evidence for Emergent E8 Symmetry, R. Coldea and others, 2010. Cited in the almanac. https://arxiv.org/abs/1103.3694
+- The Nobel Prize in Chemistry 2011, press release, Royal Swedish Academy of Sciences, 2011. Cited in the almanac. https://www.nobelprize.org/prizes/chemistry/2011/press-release/
+- Periodic Table: development of the table, Royal Society of Chemistry, read 2026. Cited in the almanac. https://periodic-table.rsc.org/about
+- Elements and Atoms, chapter 11: Newlands' papers, with notes, Carmen Giunta, Le Moyne College, papers of 1863 to 1866. Cited in the almanac. https://web.lemoyne.edu/GIUNTA/ea/NEWLANDSann.HTML
+- John Newlands, Purdue University, read 2026. Cited in the almanac. https://chemed.chem.purdue.edu/genchem/history/newlands.html
+- Seven temperate terrestrial planets around the nearby ultracool dwarf star TRAPPIST-1, M. Gillon and others, 2017. Cited in the almanac. https://arxiv.org/abs/1703.01424
+- The orbits of the Galilean moons, European Space Agency, 2021. Cited in the almanac. https://www.esa.int/ESA_Multimedia/Videos/2021/07/The_orbits_of_the_Galilean_moons
+- Some Details About Transits of Venus, David Shortt, The Planetary Society, 2012. Cited in the almanac. https://www.planetary.org/articles/some-details-about-transits-of-venus
+- The 5 petals of Venus and its 8-year cycle, Guy Ottewell, EarthSky, read 2026. Cited in the almanac. https://earthsky.org/astronomy-essentials/five-petals-of-venus/
+- Echoes of the Universe's Creation, NASA, 2020. Cited in the almanac. https://science.nasa.gov/resource/echoes-of-the-universes-creation
+- L-NU Diagrams, Stanford Solar Center, read 2026. Cited in the almanac. https://solar-center.stanford.edu/art/explainlnu.html
+- The sound of the Sun, Max Planck Institute for Solar System Research, 2021. Cited in the almanac. https://www.mpg.de/17219563/the-sound-of-the-sun
+- Chandra 'Hears' A Black Hole For The First Time, NASA, Chandra X-ray Observatory, 2003. Cited in the almanac. https://chandra.harvard.edu/press/03_releases/press_090903.html
+- Observation of Gravitational Waves from a Binary Black Hole Merger, LIGO Scientific and Virgo Collaborations, 2016. Cited in the almanac. https://arxiv.org/abs/1602.03837
+- Phyllotaxis as a Physical Self-Organized Growth Process, S. Douady and Y. Couder, 1992. Cited in the almanac. https://doi.org/10.1103/PhysRevLett.68.2098
+- MAE 545, lecture 12: phyllotaxis, A. Košmrlj, Princeton University, 2017. Cited in the almanac. https://swh.princeton.edu/~akosmrlj/MAE545_S2017/lecture12_slides.pdf
+- A formal proof of the Kepler conjecture, Thomas Hales and others, 2017. Cited in the almanac. https://arxiv.org/abs/1501.02155
+- Misconceptions about the Golden Ratio, College Mathematics Journal 23, George Markowsky, 1992. Cited in the almanac. https://www.jstor.org/stable/2686193
+- Review of the golden ratio and idealized human proportions, Maxillofacial Plastic and Reconstructive Surgery, 2024. Cited in the almanac. https://link.springer.com/article/10.1186/s40902-024-00411-2

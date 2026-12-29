@@ -20,6 +20,7 @@ The Greeks took clear quartz for water frozen for good. Source: Wikipedia, Cryst
 - No crystal can have fivefold symmetry. [Disputed] For: Wikipedia, Quasicrystal, the classical rule. Against: Wikipedia, Quasicrystal, Shechtman's find of 1982 and the natural icosahedrite.
 - Quartz keeps time because pressure and electricity turn into each other in it. [Single witness] For: Wikipedia, Crystal oscillator.
 - Crystals heal. [Disputed] For: Wikipedia, Crystal healing, what practitioners say. Against: Wikipedia, Crystal healing, in a test of 1999 real and false stones were felt alike.
+- In quasicrystals the distances between atoms are tied to the golden ratio, and the pattern never repeats. [Single witness] For: Royal Swedish Academy of Sciences, The Nobel Prize in Chemistry 2011, press release.
 
 ## Number makes the body
 
@@ -79,11 +80,13 @@ Six fills the plane. Five does not, and that made it special.
 ## Connected to
 
 - [Alchemy](alchemy.md): The same three make up the human being. Salt is the body.
+- [Close packing](close-packing.md): Equal balls fill at most about 74 percent of space, as in a pile of oranges.
 - [Platonic solids](platonic-solids.md): The regular solids of Plato and the shapes of crystals share a principle: order fixes the form.
 - [Cube](cube.md): The regular solids of Plato and the shapes of crystals share a principle: order fixes the form.
 - [Flower of life](flower-of-life.md): Snow has six corners because small spheres pack in sixes.
 - [Pentagram](pentagram.md): No crystal can have fivefold symmetry.
 - [Cosmic octave](cosmic-octave.md): Quartz keeps time because pressure and electricity turn into each other in it.
+- [Golden ratio](golden-ratio.md): In quasicrystals the distances between atoms are tied to the golden ratio, and the pattern never repeats.
 - [Floating bodies](levitation.md): A magnet floats above a very cold superconductor, which pushes its field out.
 - [As above, so below](macrocosm-and-microcosm.md): Every compound body has a number, and without number nothing can be put together or dissolved.
 - [Nikola Tesla](tesla.md): A crystal shows a life-principle that gives form. It is a living being, though we do not understand its life.

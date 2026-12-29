@@ -2781,11 +2781,13 @@
       "concepts": [
         "golden-ratio",
         "pentagram",
-        "crystals"
+        "crystals",
+        "close-packing",
+        "leaf-spirals"
       ],
       "url": "",
-      "read": "part",
-      "note": "Proportion from Plato to crystals and living forms.",
+      "read": "whole",
+      "note": "Warns against mixing root 2, root 3 and golden proportions in one design. Says crystals can never show the pentagon: quasicrystals, found in 1982, do.",
       "pages": 206,
       "find": {
         "crystals": [
@@ -2891,11 +2893,12 @@
       ],
       "concepts": [
         "platonic-solids",
-        "crystals"
+        "crystals",
+        "close-packing"
       ],
       "url": "",
-      "read": "part",
-      "note": "A design book on how solids and circles fill space.",
+      "read": "whole",
+      "note": "Builds all regular shapes from touching balls. Three families of proportion: root 2, root 3 and the golden ratio.",
       "pages": 117,
       "find": {
         "macrocosm-and-microcosm": [

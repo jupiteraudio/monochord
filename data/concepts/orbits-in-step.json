@@ -1,0 +1,91 @@
+{
+  "id": "orbits-in-step",
+  "name": "Orbits in step",
+  "also": [
+    "orbital resonance",
+    "laplace resonance",
+    "petals of venus",
+    "pentagram of venus",
+    "trappist-1",
+    "planets"
+  ],
+  "numbers": [
+    5,
+    8,
+    13
+  ],
+  "summary": "Some moons and planets go round in the ratios of music.",
+  "roots": [],
+  "roots_note": "The word orbit still has to be looked up here.",
+  "timeline": [
+    {
+      "year": 2017,
+      "when": "2017",
+      "text": "Seven planets of the star TRAPPIST-1 are found, close to a chain of small ratios.",
+      "source": "gillon-2017",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves.",
+      "sources": [
+        {
+          "id": "esa-galilean",
+          "at": ""
+        }
+      ],
+      "links": [
+        "cosmic-octave",
+        "music-of-the-spheres"
+      ],
+      "against": [],
+      "note": "The pull between the moons keeps the ratio in place."
+    },
+    {
+      "text": "Six planets of TRAPPIST-1 have periods close to 8:5, 5:3, 3:2, 3:2 and 4:3. The last ones are fifths and a fourth.",
+      "sources": [
+        {
+          "id": "gillon-2017",
+          "at": "abstract and text"
+        }
+      ],
+      "links": [
+        "music-of-the-spheres",
+        "resonance"
+      ],
+      "against": []
+    },
+    {
+      "text": "In eight years Venus and Earth meet five times and draw a five-petalled figure.",
+      "sources": [
+        {
+          "id": "ottewell-venus",
+          "at": ""
+        },
+        {
+          "id": "shortt-venus",
+          "at": ""
+        }
+      ],
+      "links": [
+        "pentagram"
+      ],
+      "against": []
+    },
+    {
+      "text": "Venus and Earth are locked in the exact ratio 13 to 8.",
+      "sources": [],
+      "links": [
+        "golden-ratio"
+      ],
+      "against": [
+        {
+          "id": "shortt-venus",
+          "at": "very close, but not a true resonance"
+        }
+      ],
+      "note": "The figure of the five petals turns slowly for this reason."
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+# Queue
+
+What is still to do, in order inside each part. Move an item to the changelog of the commit when it is done.
+
+## Read
+
+1. Doczi, *The Power of Limits*; Michell, *The Dimensions of Paradise*; *The Geomatrix*. They come first, because the new design rests on them.
+2. *Il ritorno dello gnosticismo*, *Cryptex* (full book), Jung, *Alchemical Studies* and *Psychology and Alchemy*.
+3. Crystal Bible, Winter, Ramacharaka's *Fourteen Lessons*, Tablets of Thoth, Angelic Lightwork, Nag Hammadi Library, Laitman (3), Zohar volumes 2, 3, 4, 6, 9 and 12.
+4. Tesla's articles that are online, word for word.
+
+## Design
+
+- A new page design built on the proportions in the books. After part 1 of the reading.
+- Rule from Vitruvius, by way of Ghyka: every part in proportion to every other part and to the whole.
+- Rule from Alberti and Hambidge, by way of Ghyka: do not mix root 2, root 3 and the golden ratio in one flat design. The square goes with all of them.
+- One theme for the page frame. The three families of Critchlow (root 3, root 2, golden) could mark three kinds of content instead.
+- Test: a new visitor finds an idea, its sources and its sound in three steps, on a phone.
+
+## Monitor
+
+- Test on a real phone: sound, touch, tilt.
+- Waves on water and Faraday patterns. Sound figures on a ball, as on the Sun.
+- Light and colour: polarisation, prism, soap film.
+- Tuning: compare Pythagorean, just and equal tuning by ear. Draw the scale on a circle.
+- The five solids, turning, with their duals. Twelve balls closing around one (Critchlow).
+- Rotating magnetic field with iron filings (Tesla, 1888). Two coupled circuits.
+- A ringing black hole after the merger. Orbits as ellipses.
+- Oscillating reactions in chemistry. Crystal growth and snowflakes.
+- Entangled pairs: a Bell test against chance.
+
+## Study, with primary sources
+
+- Mathematics: continued fractions, group theory of patterns, Fourier, Penrose tilings, E8, knots, fractals.
+- Physics: Noether on symmetry and conservation, Maxwell, coupled oscillators (Huygens' clocks), chaos.
+- Chemistry: shapes of molecules, carbon-60, chirality, Turing's paper on pattern of 1952, clathrates of water.
+- Quantum physics: Planck 1900, de Broglie, Bell and its tests, Casimir effect, quantum Hall steps.
+- Astrophysics: Kepler's three laws in the text, Titius-Bode and its failure at Neptune, pulsars, the overtones of the microwave background, black hole ringing.
+- Where esoteric authors use these words, and whether the science says the same.
+
+## Data
+
+- Older words behind orbit, octave, element, chemistry.
+- Second witnesses for the claims marked single. Better sources than Wikipedia.
+- Letter values in Arabic and in Agrippa. A page on gnosis.
+
+## Waiting for a person
+
+- The name of the platform. Making the repository and the site public.
+- Which videos of The Planetary System matter, or their transcripts.
+- Tesla books to borrow: *Colorado Springs Notes*, *Lectures, Patents, Articles*, *Notebook from the Edison Machine Works*, *Tesla Said*.

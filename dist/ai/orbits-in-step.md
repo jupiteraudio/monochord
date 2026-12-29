@@ -1,0 +1,28 @@
+# Orbits in step
+
+Some moons and planets go round in the ratios of music.
+
+Also called: orbital resonance, laplace resonance, petals of venus, pentagram of venus, trappist-1, planets. Numbers: 5, 8, 13.
+
+## The word
+
+The word orbit still has to be looked up here.
+
+## What the sources say
+
+- Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves. Note: The pull between the moons keeps the ratio in place. [Single witness] For: European Space Agency, The orbits of the Galilean moons.
+- Six planets of TRAPPIST-1 have periods close to 8:5, 5:3, 3:2, 3:2 and 4:3. The last ones are fifths and a fourth. [Single witness] For: M. Gillon and others, Seven temperate terrestrial planets around the nearby ultracool dwarf star TRAPPIST-1, abstract and text.
+- In eight years Venus and Earth meet five times and draw a five-petalled figure. [Several witnesses] For: Guy Ottewell, EarthSky, The 5 petals of Venus and its 8-year cycle; David Shortt, The Planetary Society, Some Details About Transits of Venus.
+- Venus and Earth are locked in the exact ratio 13 to 8. Note: The figure of the five petals turns slowly for this reason. [No source found] Against: David Shortt, The Planetary Society, Some Details About Transits of Venus, very close, but not a true resonance.
+
+## History
+
+- 2017: Seven planets of the star TRAPPIST-1 are found, close to a chain of small ratios. (M. Gillon and others, Seven temperate terrestrial planets around the nearby ultracool dwarf star TRAPPIST-1)
+
+## Connected to
+
+- [Cosmic octave](cosmic-octave.md): Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves.
+- [Music of the spheres](music-of-the-spheres.md): Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves.
+- [Resonance](resonance.md): Six planets of TRAPPIST-1 have periods close to 8:5, 5:3, 3:2, 3:2 and 4:3. The last ones are fifths and a fourth.
+- [Pentagram](pentagram.md): In eight years Venus and Earth meet five times and draw a five-petalled figure.
+- [Golden ratio](golden-ratio.md): Venus and Earth are locked in the exact ratio 13 to 8.

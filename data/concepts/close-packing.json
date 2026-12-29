@@ -1,0 +1,69 @@
+{
+  "id": "close-packing",
+  "name": "Close packing",
+  "also": [
+    "sphere packing",
+    "kepler conjecture",
+    "cannonballs",
+    "cuboctahedron",
+    "twelve around one"
+  ],
+  "numbers": [
+    12,
+    13
+  ],
+  "summary": "How equal balls fill space best, asked by Kepler and proved four centuries later.",
+  "roots": [],
+  "roots_note": "Plain English. No older root is claimed here.",
+  "timeline": [
+    {
+      "year": 1611,
+      "when": "1611",
+      "text": "Kepler writes that no stack of equal balls is denser than the one now called cubic close packing.",
+      "source": "hales-2017",
+      "lane": "wider"
+    },
+    {
+      "year": 2017,
+      "when": "2017",
+      "text": "The proof is published, checked by computer step by step.",
+      "source": "hales-2017",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Equal balls fill at most about 74 percent of space, as in a pile of oranges.",
+      "sources": [
+        {
+          "id": "hales-2017",
+          "at": ""
+        },
+        {
+          "id": "wiki-packing",
+          "at": ""
+        }
+      ],
+      "links": [
+        "sphere",
+        "crystals"
+      ],
+      "against": []
+    },
+    {
+      "text": "In that stack each ball touches twelve others.",
+      "sources": [
+        {
+          "id": "wiki-packing",
+          "at": ""
+        }
+      ],
+      "links": [
+        "sphere",
+        "platonic-solids"
+      ],
+      "against": [],
+      "note": "Their centres mark the corners of a cuboctahedron, a solid of eight triangles and six squares."
+    }
+  ]
+}

@@ -377,6 +377,30 @@
       "text": "Six beats in, three held, six out, three empty, at 70 beats a minute.",
       "source": "ramacharaka-1903",
       "rough": true
+    },
+    {
+      "lane": "world",
+      "name": "Black hole in Perseus",
+      "hz": 3.3e-15,
+      "text": "Sound in the hot gas of a galaxy cluster, about 57 octaves below middle C.",
+      "source": "chandra-perseus",
+      "rough": true
+    },
+    {
+      "lane": "world",
+      "name": "The Sun's own ringing",
+      "hz": 0.003,
+      "text": "The surface rises and falls about every five minutes.",
+      "source": "stanford-sun",
+      "rough": true
+    },
+    {
+      "lane": "world",
+      "name": "Two black holes merging",
+      "from": 35,
+      "to": 250,
+      "text": "The first gravitational wave ever measured, a tone that climbs within 0.2 seconds.",
+      "source": "ligo-2016"
     }
   ],
   "kinds": {
@@ -486,6 +510,16 @@
       "sources": [
         "wiki-schumann",
         "wiki-brain"
+      ]
+    },
+    {
+      "kind": "law",
+      "above": "Moons of Jupiter, 1:2:4",
+      "below": "The octaves of a string",
+      "share": "Whole-number ratios keep returning, because a push at the right moment adds up.",
+      "limit": "On a string the ratios come from its two fixed ends. Among moons they come from their pull on each other.",
+      "sources": [
+        "esa-galilean"
       ]
     }
   ]

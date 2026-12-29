@@ -1,0 +1,107 @@
+{
+  "id": "quantum",
+  "name": "Quantum",
+  "also": [
+    "quantum physics",
+    "quantum mechanics",
+    "hydrogen spectrum",
+    "wave function",
+    "electron cloud",
+    "atom"
+  ],
+  "numbers": [],
+  "summary": "Inside the atom, whole numbers appear by themselves, as on a string.",
+  "roots": [
+    {
+      "form": "quantum",
+      "lang": "Latin",
+      "gloss": "how much",
+      "translit": "",
+      "reconstructed": false
+    },
+    {
+      "form": "quantum",
+      "lang": "English",
+      "gloss": "the smallest amount that can exist, in physics since 1900",
+      "translit": "",
+      "reconstructed": false
+    }
+  ],
+  "roots_source": "etym-quantum",
+  "roots_note": "An everyday Latin question, how much, became the name of the smallest step.",
+  "timeline": [
+    {
+      "year": 1885,
+      "when": "1885",
+      "text": "Balmer finds the whole numbers behind the light of hydrogen.",
+      "source": "balmer-1885",
+      "lane": "wider"
+    },
+    {
+      "year": 1900,
+      "when": "1900",
+      "text": "Max Planck brings the word quantum into physics.",
+      "source": "etym-quantum",
+      "lane": "wider"
+    },
+    {
+      "year": 1926,
+      "when": "1926",
+      "text": "Schrödinger describes the electron as a wave.",
+      "source": "schrodinger-1926",
+      "lane": "wider"
+    },
+    {
+      "year": 2010,
+      "when": "2010",
+      "text": "The golden ratio is measured between two tones of a quantum magnet.",
+      "source": "coldea-2010",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "The colours of glowing hydrogen follow a simple rule of whole numbers.",
+      "sources": [
+        {
+          "id": "balmer-1885",
+          "at": ""
+        }
+      ],
+      "links": [
+        "music-of-the-spheres"
+      ],
+      "against": [],
+      "note": "Balmer multiplied one basic length by 9/5, 4/3, 25/21 and 9/8 and met the four visible lines."
+    },
+    {
+      "text": "The whole numbers of the atom arise as they do on a vibrating string, from the number of still points.",
+      "sources": [
+        {
+          "id": "schrodinger-1926",
+          "at": "first paragraph"
+        }
+      ],
+      "links": [
+        "resonance",
+        "cymatics"
+      ],
+      "against": []
+    },
+    {
+      "text": "In a magnet near absolute zero, the two lowest tones come close to the golden ratio.",
+      "sources": [
+        {
+          "id": "coldea-2010",
+          "at": "abstract"
+        }
+      ],
+      "links": [
+        "golden-ratio",
+        "resonance"
+      ],
+      "against": [],
+      "note": "The ratio follows from a symmetry called E8. It was predicted before it was measured."
+    }
+  ]
+}

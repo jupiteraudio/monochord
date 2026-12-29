@@ -153,6 +153,43 @@
           "at": "part 4: a golden spiral turns less often than the shell"
         }
       ]
+    },
+    {
+      "text": "The ideal human face and body are built on the golden ratio.",
+      "sources": [],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [
+        {
+          "id": "golden-face-2024",
+          "at": "finds no convincing evidence"
+        },
+        {
+          "id": "markowsky-1992",
+          "at": ""
+        }
+      ],
+      "note": "The claim goes back to Adolf Zeising, in the 1850s."
+    },
+    {
+      "text": "Quite different things that avoid repeating themselves arrive at this ratio: leaves on a stem, atoms in a quasicrystal.",
+      "sources": [
+        {
+          "id": "douady-couder",
+          "at": "leaves"
+        },
+        {
+          "id": "nobel-2011",
+          "at": "quasicrystals"
+        }
+      ],
+      "links": [
+        "leaf-spirals",
+        "crystals"
+      ],
+      "against": [],
+      "note": "This is a pattern found by comparing sources. No single source here says it of both."
     }
   ]
 }

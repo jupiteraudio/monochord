@@ -295,6 +295,20 @@
           "at": "in a test of 1999 real and false stones were felt alike"
         }
       ]
+    },
+    {
+      "text": "In quasicrystals the distances between atoms are tied to the golden ratio, and the pattern never repeats.",
+      "sources": [
+        {
+          "id": "nobel-2011",
+          "at": ""
+        }
+      ],
+      "links": [
+        "golden-ratio",
+        "pentagram"
+      ],
+      "against": []
     }
   ]
 }

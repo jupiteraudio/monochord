@@ -23,6 +23,7 @@ Named after Plato, whose Timaeus matches them to the elements. Etymologies of th
 
 ## Connected to
 
+- [Close packing](close-packing.md): In that stack each ball touches twelve others.
 - [Crystals](crystals.md): The regular solids of Plato and the shapes of crystals share a principle: order fixes the form.
 - [Cube](cube.md): Earth is made of cubes, because it is the least mobile element and has the most stable bases.
 - [As above, so below](macrocosm-and-microcosm.md): The world was first a plan in the mind of God, as a city is first a plan in its architect.
