@@ -19,6 +19,9 @@ The source gives the chain without meanings for the older forms. Source: Wiktion
 - The cube can be constructed inside a sphere. [Single witness] For: Euclid, Elements, Book XIII, Prop. 15.
 - Cutting the cube's side in extreme and mean ratio gives the side of the dodecahedron in the same sphere. [Single witness] For: Euclid, Elements, Book XIII, Prop. 17, corollary.
 - The holiest room in the tent of Moses was a cube, ten cubits each way. Note: For sound a cube is the hardest room of all, because its lowest tones fall on one another. This tent, though, had walls of cloth and boards. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 414, after Josephus.
+- The New Jerusalem is a perfect cube: its length, breadth and height are equal. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 626-627, on Revelation 21.
+- The Kaaba in Mecca is built close to a cube, though its sides are not quite equal. Note: Hall gives about 38 by 30 feet, and 35 feet high. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 636.
+- Unfold a cube and it becomes a cross. So the cross came to stand for the earth. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 608.
 
 ## History
 
@@ -38,4 +41,4 @@ Form > Square > Cube.
 - [Golden ratio](golden-ratio.md): Cutting the cube's side in extreme and mean ratio gives the side of the dodecahedron in the same sphere.
 - [The resonant room](resonant-room.md): The holiest room in the tent of Moses was a cube, ten cubits each way.
 - [As above, so below](macrocosm-and-microcosm.md): The holiest room in the tent of Moses was a cube, ten cubits each way.
-- [The number seven](seven.md): Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729.
+- [The number seven](seven.md): The Kaaba in Mecca is built close to a cube, though its sides are not quite equal.

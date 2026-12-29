@@ -27,6 +27,7 @@ The path is debated: the same page also gives Greek grammatia and 'gamma tria', 
 - God made the world with numbers, letters and sounds, and in him the three are one. Note: Hall blended five English translations and rewrote passages. For exact wording use a scholarly edition. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 351, his version of the Sefer Yetzirah.
 - Twenty-two letters, joined two by two, open 231 gates. Two stones build two houses, three build six, and seven build 5,040. Note: The sums are right. The first counts pairs, the second counts orders in a row. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 354 and 357, his version of the Sefer Yetzirah.
 - Adam is 46 in Greek letters, and the Temple was forty-six years in the building. So the first human being is an image of the Temple. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 390, after Augustine.
+- In Greek letters the name Jesus adds up to 888, and names proposed for the beast, such as Lateinos and Teitan, add up to 666. Note: The sums are right. Many other names reach 666 as well, which is why the reading stays open. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 625, after Kircher and Pryse.
 
 ## History
 
@@ -48,4 +49,5 @@ Number > Gematria.
 - [As above, so below](macrocosm-and-microcosm.md): The measures of a building can be read like the letters of a word. They tell what it was made for.
 - [Resonance](resonance.md): God made the world with numbers, letters and sounds, and in him the three are one.
 - [Solfeggio tones](solfeggio-tones.md): Six of the tones come from the verse numbers of Numbers 7, reduced to one digit.
+- [Transduction](transduction.md): Give each letter its own note, and two musicians can talk through their instruments.
 - [Vortex mathematics](vortex-mathematics.md): Rodin's search began with a name: Abha, a holy name of the Bahá'í Faith, whose Arabic letters add up to nine.

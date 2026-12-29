@@ -229,6 +229,21 @@
         "resonant-room"
       ],
       "against": []
+    },
+    {
+      "text": "A temple needs exact proportion between its parts, as a well made body has: the face is a tenth of the height, the head an eighth, the foot a sixth, the forearm a quarter.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 580-581, quoting Vitruvius"
+        }
+      ],
+      "links": [
+        "resonant-room",
+        "golden-ratio"
+      ],
+      "against": [],
+      "note": "These are the figures of one ideal man. Real bodies differ."
     }
   ]
 }

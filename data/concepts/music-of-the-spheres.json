@@ -455,6 +455,19 @@
       "links": [],
       "against": [],
       "note": "This weighs against the tale of the smithy and the weights."
+    },
+    {
+      "text": "The turning dance of the Mevlevi dervishes follows the movements of the heavens.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 588"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": []
     }
   ]
 }

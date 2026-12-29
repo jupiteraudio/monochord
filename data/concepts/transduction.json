@@ -14,6 +14,13 @@
   "roots_note": "Etymology still to be read.",
   "timeline": [
     {
+      "year": 1641,
+      "when": "1641",
+      "text": "John Wilkins describes a language of musical notes, one note for each letter.",
+      "source": "hall-secret",
+      "lane": "wider"
+    },
+    {
       "year": 1892,
       "when": "1892",
       "text": "Tesla lists the forms one current can take: heat, light, movement, chemical action.",
@@ -297,6 +304,19 @@
       ],
       "against": [],
       "note": "It spins them. It does not lift them."
+    },
+    {
+      "text": "Give each letter its own note, and two musicians can talk through their instruments.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 573-574, on John Wilkins"
+        }
+      ],
+      "links": [
+        "gematria"
+      ],
+      "against": []
     }
   ]
 }

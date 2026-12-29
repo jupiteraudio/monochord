@@ -8,6 +8,8 @@ What is still to do, in order inside each part. Move an item to the changelog of
 - Test with a real model of Tommy's and on a real phone.
 - For every rule in the almanac that could steer it, note: what it acts on, for what purpose, and its kind (measured, arithmetic, tradition).
 
+- Vitruvius as a goal: choose one part as the standard and set all others as simple fractions of it (Hall, pdf p. 580-581). Good for furniture, clothing, handles and rooms, starting from the body of the person who will use them.
+- Vitruvius on fitness: ask first who or what the thing is for, then choose the family (pdf p. 582-583).
 - The room: done are floor plans, ringing time, soft surface needed, and the evidence on rooms and bodies. Next: furniture, windows and doors; height and curved ceilings; a measurement with the phone (clap, read the ringing time, compare); check against real rooms measured with Smaart; an own shape drawn by hand.
 
 ## Read

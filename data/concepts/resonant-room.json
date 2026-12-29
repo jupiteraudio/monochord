@@ -154,6 +154,47 @@
       ],
       "links": [],
       "against": []
+    },
+    {
+      "text": "Bronze vases, set around a room in the right places, change the tone of the voice.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 582, after Vitruvius"
+        }
+      ],
+      "links": [
+        "resonance"
+      ],
+      "against": []
+    },
+    {
+      "text": "By size, material, line and curve a builder can call up a chosen feeling in the person who looks.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 582, on the builders of Dionysos"
+        }
+      ],
+      "links": [
+        "golden-ratio"
+      ],
+      "against": [],
+      "note": "Hall describes a guild of ancient temple builders. He gives no ancient text for this rule."
+    },
+    {
+      "text": "A building should suit the one it is for: strong plain columns for Mars, slender ones with leaves for Venus.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 582-583, quoting Vitruvius"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "note": "An old rule for fitting form to purpose. It rests on custom and meaning, not on measurement."
     }
   ]
 }

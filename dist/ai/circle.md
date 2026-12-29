@@ -21,6 +21,7 @@ Whether Latin circus comes from Greek kirkos or is only related to it is left op
 - Two circles, each centred on the end of the other's radius, give the equilateral triangle. [Single witness] For: Euclid, Elements, Book I, Prop. 1.
 - Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this. Note: This can be checked: the squares of a sine and a cosine always add up to one. [Single witness] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. III, his paper of May 1888.
 - Take the height of the Great Pyramid as a radius: the circle has the same length as the four sides of the base. Note: With Hall's round figures, 486 and 764 feet, the ratio comes to 3.144. Pi is 3.142. The match says nothing on whether the builders intended it. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 111.
+- Arthur gave his knights a round table, so that no seat stood above another. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 597, after Hargrave Jennings.
 
 ## History
 
