@@ -262,7 +262,7 @@
 - Lectures, Patents, Articles, Nikola Tesla, Nikola Tesla Museum, Belgrade, 1956. Still to read. Published by the museum that keeps his papers. To buy or borrow.
 - Notebook from the Edison Machine Works, Nikola Tesla, Nikola Tesla Museum, Belgrade, 2003. Still to read. Published by the museum that keeps his papers. To buy or borrow.
 - The Science of Psychic Healing, Yogi Ramacharaka, 1906. Read whole. Three kinds of healing by breath, thought and spirit. Its core is suggestion: the mind orders the cells.
-- Alchemical Studies (Collected Works 13), C. G. Jung, 1929-1954. Searched, every page. With the essay on Paracelsus. By Jung, not by Paracelsus.
+- Alchemical Studies (Collected Works 13), C. G. Jung, 1929-1954. Read in part. With the essay on Paracelsus. By Jung, not by Paracelsus.
 - Psychology and Alchemy (Collected Works 12), C. G. Jung, 1944. Searched, every page. Dreams and alchemical images side by side.
 - The Herbal Healer, J. Dilhan, 21st century. Read whole. A popular guide without sources for its claims. Read as a sign of its time, not as medical advice.
 - Cryptex: Divergent Science of the Ancient World, Tyler Engle, 2025. Read whole. Temples, numbers and frequencies read as one lost science. The full book behind the shorter Map of Consciousness. It gives almost no sources, and some sums do not hold: it equates 12 x 12 with 144,000, and it takes 144,000 Hz doubled 21 times as visible light, which gives 0.3 THz and not 400.
@@ -479,3 +479,4 @@
 - The City of God, book XV, Augustine of Hippo, tr. M. Dods, early 5th century; tr. 1871. Cited in the almanac. https://bkv.unifr.ch/works/cpl-313/versions/the-city-of-god/divisions/445/
 - Chichén Itzá: Maya temples in the Yucatán, Live Science, read 2026. Cited in the almanac. https://www.livescience.com/23262-chichen-itza.html
 - Chichén Itzá, National Geographic, 2010. Cited in the almanac. https://www.nationalgeographic.com/travel/world-heritage/chichen-itza/
+- Symposium, Plato, tr. B. Jowett, about 380 BCE; tr. 1871. Cited in the almanac. https://www.ellopos.net/elpenor/greek-texts/ancient-greece/plato/plato-symposium.asp?pg=14

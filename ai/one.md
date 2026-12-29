@@ -60,3 +60,4 @@ Number > Numbers and their meanings > The number one.
 - [Gematria](gematria.md): The first of the ten Sefirot is the Spirit of the living God.
 - [The number ten](ten.md): The first of the ten Sefirot is the Spirit of the living God.
 - [Music of the spheres](music-of-the-spheres.md): The One is a harmony that holds all things: at peace and at war with itself, simple and made of parts at once.
+- [Sphere](sphere.md): The first human beings were round, with four arms, four legs and two faces. They were cut in half, and each half still looks for the other.
