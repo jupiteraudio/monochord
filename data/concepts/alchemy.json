@@ -42,6 +42,13 @@
       "lane": "esoteric"
     },
     {
+      "year": 1689,
+      "when": "1689",
+      "text": "England lifts its old ban on multiplying gold. All gold so made must go to the mint in the Tower.",
+      "source": "hall-secret",
+      "lane": "wider"
+    },
+    {
       "year": 1720,
       "when": "from about 1720",
       "text": "Alchemy and chemistry are now kept apart.",
@@ -131,6 +138,29 @@
         {
           "id": "wedding-1616",
           "at": "day 6, p. 77"
+        }
+      ],
+      "links": [],
+      "against": []
+    },
+    {
+      "text": "The art makes nothing out of nothing. It helps along what already grows, and does quickly what nature does slowly.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 484 and 486"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "note": "He quotes a text by A. Dee: art should not ask for what nature refuses."
+    },
+    {
+      "text": "The elements must first die and turn black. Without that the Work cannot be done.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 491"
         }
       ],
       "links": [],

@@ -18,6 +18,7 @@ Origin unknown before Greek: no certain relatives outside it. The root stops her
 
 - The world was made as a sphere, equidistant every way from its centre. [Single witness] For: Plato, Timaeus, tr. B. Jowett (excerpts), the making of the world's body.
 - The regular solids can be constructed inside a sphere. [Single witness] For: Euclid, Elements, Book XIII, Prop. 13-17.
+- A ball rests on a point and a cube on a face. So the ball stands for spirit and movement, the cube for matter and weight. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 453, on the plates of Georg von Welling, 1735.
 
 ## History
 

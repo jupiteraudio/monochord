@@ -17,12 +17,15 @@ No etymology read yet.
 - The Work told as a wedding: king and queen die, are dissolved, become an egg, a bird and ash, and wake again. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, days 4 to 6.
 - The bird that hatches is black, then white, then of many colours. The stages of the Work are its feathers. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 6, p. 72.
 - Making gold is part of the art, but not the best or most needed part. [Single witness] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, day 6, p. 77.
+- The art makes nothing out of nothing. It helps along what already grows, and does quickly what nature does slowly. Note: He quotes a text by A. Dee: art should not ask for what nature refuses. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 484 and 486.
+- The elements must first die and turn black. Without that the Work cannot be done. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 491.
 
 ## History
 
 - c. 300: Zosimos of Panopolis writes in Egypt, the first alchemist we know as a person. (Wikipedia, Alchemy)
 - 317: Ge Hong writes on alchemy and medicine in China. (Wikipedia, Alchemy)
 - c. 1530: Paracelsus adds salt to the older pair of sulphur and mercury. (Cabinet, University of Oxford, Alchemy, the Four Elements, and the Tria Prima)
+- 1689: England lifts its old ban on multiplying gold. All gold so made must go to the mint in the Tower. (Manly P. Hall, The Secret Teachings of All Ages)
 - from about 1720: Alchemy and chemistry are now kept apart. (Wikipedia, Alchemy)
 
 ## Its place

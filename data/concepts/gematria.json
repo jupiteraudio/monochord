@@ -181,6 +181,62 @@
       "links": [],
       "against": [],
       "note": "Pythagoras counted in tens, Hall argues, and this table counts in nines."
+    },
+    {
+      "text": "The measures of a building can be read like the letters of a word. They tell what it was made for.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 383"
+        }
+      ],
+      "links": [
+        "resonant-room",
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "note": "Hall counts this as part of gematria. It is the old form of a question this almanac also asks: which measures suit which purpose?"
+    },
+    {
+      "text": "God made the world with numbers, letters and sounds, and in him the three are one.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 351, his version of the Sefer Yetzirah"
+        }
+      ],
+      "links": [
+        "resonance"
+      ],
+      "against": [],
+      "note": "Hall blended five English translations and rewrote passages. For exact wording use a scholarly edition."
+    },
+    {
+      "text": "Twenty-two letters, joined two by two, open 231 gates. Two stones build two houses, three build six, and seven build 5,040.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 354 and 357, his version of the Sefer Yetzirah"
+        }
+      ],
+      "links": [
+        "seven"
+      ],
+      "against": [],
+      "note": "The sums are right. The first counts pairs, the second counts orders in a row."
+    },
+    {
+      "text": "Adam is 46 in Greek letters, and the Temple was forty-six years in the building. So the first human being is an image of the Temple.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 390, after Augustine"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": []
     }
   ]
 }

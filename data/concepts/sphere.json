@@ -106,6 +106,20 @@
         "platonic-solids"
       ],
       "against": []
+    },
+    {
+      "text": "A ball rests on a point and a cube on a face. So the ball stands for spirit and movement, the cube for matter and weight.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 453, on the plates of Georg von Welling, 1735"
+        }
+      ],
+      "links": [
+        "cube",
+        "platonic-solids"
+      ],
+      "against": []
     }
   ]
 }

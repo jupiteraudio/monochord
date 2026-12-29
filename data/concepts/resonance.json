@@ -194,6 +194,21 @@
       ],
       "against": [],
       "note": "Kircher on the Table of Isis, quoted by Hall."
+    },
+    {
+      "text": "Chanted names, songs and instruments were a way of healing: sound was to undo the discord of the body.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 341"
+        }
+      ],
+      "links": [
+        "transduction",
+        "resonant-room"
+      ],
+      "against": [],
+      "note": "Hall reports this as the second of seven Hermetic ways. He names no ancient text for it, and it is not proof of an effect."
     }
   ]
 }

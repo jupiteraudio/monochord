@@ -23,6 +23,7 @@ No etymology read yet.
 - There are three worlds, elementary, celestial and intellectual, and each lower one is ruled by the one above. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. I.
 - The seven openings of the head belong to the seven planets. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XXII, giving Hermes as its source.
 - In a plant the root belongs to Saturn, the wood to Mars, the leaf to the Moon, the flower to Venus, the seed and bark to Mercury and the fruit to Jupiter. [Single witness] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. XXX.
+- The tent of Moses is a small universe: two parts for land and sea, one for heaven, seven lamps for the planets and twelve loaves for the months. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 417, quoting Josephus.
 
 ## History
 
@@ -40,17 +41,19 @@ Cosmos > As above, so below.
 
 - [Alchemy](alchemy.md): The same three make up the human being. Salt is the body.
 - [Cosmic octave](cosmic-octave.md): The year, doubled 32 times, is a C sharp at 136.10 Hz.
+- [Cube](cube.md): The holiest room in the tent of Moses was a cube, ten cubits each way.
+- [Gematria](gematria.md): The measures of a building can be read like the letters of a word. They tell what it was made for.
 - [Golden ratio](golden-ratio.md): The ideal human face and body are built on the golden ratio.
 - [Gospel of Thomas](gospel-of-thomas.md): The Kingdom is within you and outside you.
 - [Homeopathy](homeopathy.md): Like is healed by like: a remedy is chosen by the signs it causes in the healthy.
 - [Floating bodies](levitation.md): Whoever holds the mind on the bond of body and space, or on the lightness of cotton, passes through space.
 - [Sphere](sphere.md): The human being is the third living being, made in the image of the cosmos, which is made in the image of God.
-- [Gematria](gematria.md): Every compound body has a number, and without number nothing can be put together or dissolved.
 - [Crystals](crystals.md): Every compound body has a number, and without number nothing can be put together or dissolved.
 - [Music of the spheres](music-of-the-spheres.md): Each of the seven planets has its organ in the body: the Sun, for one, is the heart.
 - [The number seven](seven.md): A human being is a small heaven that lives a short time, and carries starlike natures within.
 - [Platonic solids](platonic-solids.md): The world was first a plan in the mind of God, as a city is first a plan in its architect.
 - [Western esotericism](western-esotericism.md): The stars give signs, but they are not the first cause of what happens.
 - [Resonance](resonance.md): The world is one long string from the First Cause to the lowest thing. Touch one end and the whole of it trembles, like strings in a well tuned lute.
+- [The resonant room](resonant-room.md): The tent of Moses is a small universe: two parts for land and sea, one for heaven, seven lamps for the planets and twelve loaves for the months.
 - [Nikola Tesla](tesla.md): Atoms and molecules spin and move in orbits, much as the heavenly bodies do. He said this in 1891, 22 years before Bohr's model.
 - [Transduction](transduction.md): Iron rings hang from a magnet in a chain, and each holds more weakly than the one before. So every copy is fainter than its model.

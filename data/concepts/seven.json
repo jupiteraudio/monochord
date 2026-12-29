@@ -183,6 +183,21 @@
       ],
       "links": [],
       "against": []
+    },
+    {
+      "text": "The tomb of Christian Rosenkreutz had seven sides, each five feet wide and eight feet high.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 427, retelling the Fama of 1614"
+        }
+      ],
+      "links": [
+        "golden-ratio",
+        "western-esotericism"
+      ],
+      "against": [],
+      "note": "Five and eight also follow each other in the row of Fibonacci. The text itself does not say so."
     }
   ]
 }

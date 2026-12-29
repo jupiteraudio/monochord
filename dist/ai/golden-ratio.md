@@ -45,3 +45,4 @@ Form > Golden ratio. Holds: Pentagram, Leaf spirals.
 - [Orbits in step](orbits-in-step.md): Venus and Earth are locked in the exact ratio 13 to 8.
 - [Platonic solids](platonic-solids.md): The dodecahedron and the golden ratio belong together.
 - [Quantum](quantum.md): In a magnet near absolute zero, the two lowest tones come close to the golden ratio.
+- [The number seven](seven.md): The tomb of Christian Rosenkreutz had seven sides, each five feet wide and eight feet high.

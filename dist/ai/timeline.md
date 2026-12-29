@@ -85,6 +85,7 @@
 - 1655–60: Thomas Stanley uses the word in English, writing about the Pythagoreans. (Wikipedia, Western esotericism)
 - 8 July 1680: Robert Hooke draws a bow along a plate covered with powder and sees figures. (American Physical Society, This Month in Physics History: the first experiments that inspired Chladni figures)
 - 1687: Newton publishes the Principia, with the laws of motion and gravity. (Wikipedia, Scientific Revolution)
+- 1689: England lifts its old ban on multiplying gold. All gold so made must go to the mint in the Tower. (Manly P. Hall, The Secret Teachings of All Ages)
 - 1690: Colberg groups these currents together, to condemn them as heresy. (Marco Pasi, Esotericism Emergent)
 - 1690s: Newton drafts notes saying Pythagoras knew the law of gravity. He does not print them. (J. E. McGuire and P. M. Rattansi, Newton y las 'Flautas de Pan' (Spanish version of the 1966 article))
 - from about 1720: Alchemy and chemistry are now kept apart. (Wikipedia, Alchemy)

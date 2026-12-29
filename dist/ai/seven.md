@@ -22,6 +22,7 @@ Etymology still to be read.
 - Each of the seven heavens sounds one of the seven Greek vowels, and together they make one harmony. Note: Hall cites Irenaeus, who wrote against the people who taught this. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 247.
 - Seven ages of life follow the planets: Moon, Mercury, Venus, Sun, Mars, Jupiter and, last, Saturn. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 159.
 - Twenty-eight is a perfect number: its parts 14, 7, 4, 2 and 1 add up to 28 again. The one before it is 6, the next is 496. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 208.
+- The tomb of Christian Rosenkreutz had seven sides, each five feet wide and eight feet high. Note: Five and eight also follow each other in the row of Fibonacci. The text itself does not say so. [Single witness] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 427, retelling the Fama of 1614.
 
 ## History
 
@@ -43,3 +44,4 @@ Number > The number seven.
 - [Cube](cube.md): Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729.
 - [Square](square.md): Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729.
 - [Vortex mathematics](vortex-mathematics.md): Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729.
+- [Golden ratio](golden-ratio.md): The tomb of Christian Rosenkreutz had seven sides, each five feet wide and eight feet high.

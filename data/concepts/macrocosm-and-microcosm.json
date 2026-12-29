@@ -215,6 +215,20 @@
         "seven"
       ],
       "against": []
+    },
+    {
+      "text": "The tent of Moses is a small universe: two parts for land and sea, one for heaven, seven lamps for the planets and twelve loaves for the months.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 417, quoting Josephus"
+        }
+      ],
+      "links": [
+        "seven",
+        "resonant-room"
+      ],
+      "against": []
     }
   ]
 }

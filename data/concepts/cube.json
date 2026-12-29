@@ -98,6 +98,21 @@
         "platonic-solids"
       ],
       "against": []
+    },
+    {
+      "text": "The holiest room in the tent of Moses was a cube, ten cubits each way.",
+      "sources": [
+        {
+          "id": "hall-secret",
+          "at": "pdf p. 414, after Josephus"
+        }
+      ],
+      "links": [
+        "resonant-room",
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "note": "For sound a cube is the hardest room of all, because its lowest tones fall on one another. This tent, though, had walls of cloth and boards."
     }
   ]
 }
