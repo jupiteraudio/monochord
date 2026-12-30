@@ -26,6 +26,8 @@ Etymology still to be read.
 - Ifá, the oracle of the Yoruba, has 256 parts. Note: 256 is 2 doubled eight times, or 16 x 16. [Single witness. About the past] For: UNESCO Intangible Cultural Heritage, Ifa divination system.
 - Hebrew and Greek had no separate digits. Letters were numbers, so every word had a sum. [Several witnesses. About the past] For: Wikipedia, Gematria; Wikipedia, Isopsephy.
 - A digit sum belongs to counting in tens. Count in twelves, and the same number leads to another digit. Note: 666 leads to 9 in tens. In twelves it is written 4, 7, 6 and leads to 6. Try it in the decoder. [Single witness. Can be worked out] For: Wikipedia, Digital root.
+- Romans counted on their fingers: one to ninety-nine on the left hand. At a hundred the count moved to the right. Note: Bede describes the same method later. The signs for a hundred on the right hand copy those for ten on the left. [Single witness. About the past] For: Edward A. Bechtel, Finger-counting among the Romans in the Fourth Century, Classical Philology 4, pp. 25 to 31, with passages from Augustine and Jerome.
+- Ninety-nine lacks one, so it stands on the left. Find the one, and the whole passes to the right. Note: Followers of Marcus the Gnostic read the lost sheep this way. Irenaeus reports it in order to reject it. A way of counting on the hands had become a picture of being made whole. [Single witness. Taught or told] For: Irenaeus of Lyon, Against Heresies, book I, chapter 16, I.16.2.
 
 ## History
 
@@ -45,5 +47,6 @@ Number > Ways of counting. Holds: Vortex mathematics.
 - [Gematria](gematria.md): Hebrew and Greek had no separate digits. Letters were numbers, so every word had a sum.
 - [Vortex mathematics](vortex-mathematics.md): A digit sum belongs to counting in tens. Count in twelves, and the same number leads to another digit.
 - [The number nine](nine.md): A digit sum belongs to counting in tens. Count in twelves, and the same number leads to another digit.
+- [The number one](one.md): Ninety-nine lacks one, so it stands on the left. Find the one, and the whole passes to the right.
 - [Measured temples](measured-temples.md): The pyramid of Kukulkan at Chichén Itzá has one step for each day of the year.
 - [Orbits in step](orbits-in-step.md): The Egyptian year of 365 days slips against the star Sirius by one day in four years. In the 1,461st year the two meet again, and that return is the phoenix.
