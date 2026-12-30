@@ -91,3 +91,9 @@ For iridology: Jensen, The Science and Practice of Iridology. For Reiki: Stein, 
 ## Falling into step (added 30 December 2026)
 
 - Steven Strogatz, Sync, 2003. To buy or borrow.
+
+## Atoms and forces (added 30 December 2026)
+
+- Henry Moseley, The High-Frequency Spectra of the Elements, 1913 and 1914. Free online.
+- NIST, Handbook of Basic Atomic Spectroscopic Data (one PDF, free): needed for the visible lines of all 99 elements.
+- Martin Rees, Just Six Numbers, 1999. To buy or borrow.

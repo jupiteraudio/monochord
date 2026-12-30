@@ -1,0 +1,144 @@
+{
+  "id": "gravity-and-charge",
+  "name": "Gravity and electricity",
+  "also": [
+    "gravity",
+    "electromagnetism",
+    "charge",
+    "magnetism",
+    "force",
+    "attraction"
+  ],
+  "numbers": [],
+  "summary": "Two forces with one shape. One holds atoms and bodies together, the other planets and stars.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "claims": [
+    {
+      "text": "Gravity and electricity fade in the same way: twice as far, a quarter as strong.",
+      "sources": [
+        {
+          "id": "hyperphysics-isq",
+          "at": "inverse square"
+        }
+      ],
+      "links": [
+        "same-law",
+        "square",
+        "sphere"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "The reason lies in space and not in the force. What spreads evenly from a point must cover a ball, and the skin of a ball grows with the square."
+    },
+    {
+      "text": "Between a proton and an electron, electricity is stronger than gravity by a two with 39 zeros.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 7"
+        }
+      ],
+      "links": [
+        "quantum"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Both fade alike, so this holds at any distance. That is why a small magnet lifts a nail against the pull of the whole Earth."
+    },
+    {
+      "text": "And yet the weak one rules the sky. Charges come in two kinds and cancel. Weight comes in one kind and only adds up.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 7"
+        }
+      ],
+      "links": [
+        "two",
+        "one"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "One spare electron for every million million million atoms would be enough to undo the pull of gravity between two bodies. Matter is that well balanced."
+    },
+    {
+      "text": "The strength of the two forces alone gives the size of the largest planet, and nearly that of the Sun.",
+      "sources": [
+        {
+          "id": "carr-rees-1979",
+          "at": "abstract"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 7"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm",
+        "cosmic-octave"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Counted in atoms of hydrogen: a planet comes out at 1.4 with 54 zeros. Jupiter has 1.1. A star comes out at 2.2 with 57 zeros. The Sun has 1.2. It is a rough sum and could easily be ten times off, so do not admire the last digit. Here the small really does shape the large."
+    },
+    {
+      "text": "Below a radius of some 200 to 300 kilometres a moon looks like a potato. Above that it is a ball.",
+      "sources": [
+        {
+          "id": "lineweaver-2010",
+          "at": "abstract"
+        }
+      ],
+      "links": [
+        "sphere"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "In small things electricity decides, and rock keeps its shape. In large things weight wins and pulls every corner in. Plato’s round world is a matter of size."
+    },
+    {
+      "text": "In the first picture of the atom, electrons obey the law of the planets: the square of the time grows with the cube of the distance.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 7"
+        }
+      ],
+      "links": [
+        "orbits-in-step",
+        "macrocosm-and-microcosm",
+        "quantum"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "It follows because both forces fade with the square. So the likeness of atom and solar system had a true root. But it goes only so far: later it was found that electrons have no paths at all."
+    },
+    {
+      "text": "Light is electricity and magnetism taking turns. Two numbers measured on a table, with coils and plates, give its speed.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 7"
+        }
+      ],
+      "links": [
+        "transduction",
+        "tesla"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "One number says how strongly charges pull, the other how strongly currents do. Multiply, take the root, and turn it upside down: 299,792 kilometres a second. Maxwell saw this in the 1860s."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1979,
+      "when": "1979",
+      "text": "Carr and Rees derive the sizes of planets and stars from the strength of the forces.",
+      "source": "carr-rees-1979",
+      "lane": "wider"
+    }
+  ]
+}

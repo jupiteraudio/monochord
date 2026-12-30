@@ -38,6 +38,10 @@
         {
           "concept": "orbits-in-step",
           "claim": "Three moons"
+        },
+        {
+          "concept": "tuned-matter",
+          "claim": "In carbon dioxide"
         }
       ],
       "why": [
@@ -534,6 +538,10 @@
         {
           "concept": "in-step",
           "claim": "Put the ratios in the order"
+        },
+        {
+          "concept": "sound-of-atoms",
+          "claim": "Hydrogen holds"
         }
       ],
       "why": [
@@ -582,6 +590,10 @@
         {
           "concept": "golden-ratio",
           "claim": "Quite different things"
+        },
+        {
+          "concept": "molecule-shapes",
+          "claim": "Pairs of electrons"
         }
       ],
       "why": [
@@ -1400,6 +1412,98 @@
       ],
       "test": "Look for the seam. In a real plan of this kind every part can take the place of any other. Turn the thing: does it look the same?",
       "try": "Look at a football. Count the pentagons. It is always twelve, however many hexagons there are."
+    },
+    {
+      "id": "squares",
+      "name": "The square comes back",
+      "figure": "square",
+      "lead": "Light fades with the square. The tone of an element climbs with the square. Shells hold twice a square, and the steps of the scale are squares over squares less one. One small sum, in very distant places.",
+      "see": [
+        {
+          "concept": "gravity-and-charge",
+          "claim": "Gravity and electricity fade"
+        },
+        {
+          "concept": "sound-of-atoms",
+          "claim": "Each element has one"
+        },
+        {
+          "concept": "sound-of-atoms",
+          "claim": "Hydrogen holds"
+        },
+        {
+          "concept": "law-of-octaves",
+          "claim": "The shells"
+        },
+        {
+          "concept": "microbes",
+          "claim": "Most stay small"
+        }
+      ],
+      "why": [
+        {
+          "by": "Space",
+          "text": "A surface has two directions. Whatever spreads over it meets the square."
+        },
+        {
+          "by": "Waves",
+          "text": "Fit a wave into a box: half the length, four times the energy. So atoms count in squares."
+        },
+        {
+          "by": "Thrift",
+          "text": "After the straight line the square is the next simple rule. We may find it often because we try it early."
+        }
+      ],
+      "test": "Double the one and measure the other. Four times as much? Then double again. Many curves look like squares over a short stretch.",
+      "try": "Hold a lamp one step from a wall, then two steps. The patch is four times as large and a quarter as bright."
+    },
+    {
+      "id": "same-shape",
+      "name": "Same shape, or same cause?",
+      "figure": "gravity-and-charge",
+      "lead": "Atom and solar system, body and star, chord and molecule: they look alike. Sometimes one law is behind both. Sometimes the likeness is only in the eye.",
+      "see": [
+        {
+          "concept": "gravity-and-charge",
+          "claim": "In the first picture"
+        },
+        {
+          "concept": "macrocosm-and-microcosm",
+          "claim": "The four most common"
+        },
+        {
+          "concept": "sound-of-atoms",
+          "claim": "Elements that bind"
+        },
+        {
+          "concept": "sound-of-atoms",
+          "claim": "The swings of a molecule"
+        },
+        {
+          "concept": "molecule-shapes",
+          "claim": "Marsh gas"
+        },
+        {
+          "concept": "cosmic-octave",
+          "claim": "Fold any number"
+        }
+      ],
+      "why": [
+        {
+          "by": "One law",
+          "text": "Where the same rule is at work, the same shapes appear. Size does not matter."
+        },
+        {
+          "by": "Few shapes",
+          "text": "There are only so many simple figures. Strangers have to share them."
+        },
+        {
+          "by": "Us",
+          "text": "We see faces in clouds. The gift that finds laws also finds things that are not there."
+        }
+      ],
+      "test": "Ask what the likeness foretells that you do not know yet. Then look. A true one tells you something new.",
+      "try": "Take two things on this site that look alike. Write down what would prove you wrong, before you search."
     }
   ]
 }

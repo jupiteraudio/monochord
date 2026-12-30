@@ -25,6 +25,8 @@ Newlands took the name from music. The word octave still has to be looked up her
 - The octave holds for all elements. Note: The idea of a returning pattern was right. The fixed step of seven was not: the rows grow longer. [No source found. Can be tested] Against: Purdue University, John Newlands, he forced elements into the pattern; Royal Society of Chemistry, Periodic Table: development of the table, the noble gases were still unknown.
 - The repeating pattern of the chemical elements confirms the harmonic order that Pythagoras taught. Note: Hall writes this in 1928, of Newlands and his law of octaves. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 242.
 - The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number. Note: Twice 1, twice 4, twice 9, twice 16. This is why Newlands saw eights among the light elements and lost them among the heavy ones: later rows are longer. His ear was right for the start of the song. [Single witness. Can be worked out] For: OpenStax, College Physics: the Pauli exclusion principle.
+- The core of the atom has its own full numbers. They begin with 2, 8 and 20: twice 1, 4 and 10. Note: 1, 4 and 10 are the balls in a pyramid of one, two and three layers: the tetractys, piled up. The doubling comes from the two ways a particle can spin. After 20 another force steps in, and the row goes on with 28, 50, 82 and 126. [Several witnesses. Can be tested] For: Wikipedia, Magic number (physics), magic numbers; Monochord, Our own sums, with the code to run them again, question 13.
+- Elements with an even number are more common than their odd neighbours. Note: In the crust of the Earth this is so in 24 of 34 cases. Most exceptions are gases that flew away. Stars build in steps of two, and pairs hold better. So even and odd do mean something here, though not what Pythagoras meant. [Several witnesses. Can be tested] For: Lukasz Mentel, mendeleev, a database of the elements, abundance in the crust; Monochord, Our own sums, with the code to run them again, question 13.
 
 ## History
 
@@ -45,5 +47,8 @@ Matter > Quantum > Law of octaves.
 - [The number two](two.md): The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number.
 - [The number four](four.md): The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number.
 - [Quantum](quantum.md): The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number.
+- [Tetractys](tetractys.md): The core of the atom has its own full numbers. They begin with 2, 8 and 20: twice 1, 4 and 10.
+- [The sound of atoms](sound-of-atoms.md): The core of the atom has its own full numbers. They begin with 2, 8 and 20: twice 1, 4 and 10.
+- [Numbers and their meanings](numbers.md): Elements with an even number are more common than their odd neighbours.
 - [Microbes](microbes.md): Seven parts of ten are water. The rest is carbon, oxygen, nitrogen and hydrogen, with a little phosphorus and sulphur.
 - [Platonic solids](platonic-solids.md): The four old elements became four new ones: water is hydrogen, air is oxygen, fire is nitrogen and earth is carbon.

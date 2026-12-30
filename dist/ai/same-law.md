@@ -32,11 +32,12 @@ In Greek, analogia meant first of all a proportion: this is to that as one thing
 
 ## Its place
 
-Matter > One law, many bodies. Holds: Symmetry, Patterns that make themselves.
+Matter > One law, many bodies. Holds: Gravity and electricity, Symmetry, Patterns that make themselves.
 
 ## Connected to
 
 - [The electric body](electric-body.md): The heart has a magnetic field. At the chest it is about half a million times weaker than the Earth's.
+- [Gravity and electricity](gravity-and-charge.md): Gravity and electricity fade in the same way: twice as far, a quarter as strong.
 - [Resonance](resonance.md): A weight on a spring and a current in a circuit obey the same equation.
 - [Transduction](transduction.md): A weight on a spring and a current in a circuit obey the same equation.
 - [Sphere](sphere.md): Light, sound, gravity and electric force from a point fade with the square of the distance.

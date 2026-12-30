@@ -1,0 +1,112 @@
+{
+  "id": "molecule-shapes",
+  "name": "Shapes of molecules",
+  "also": [
+    "molecular geometry",
+    "bond angle",
+    "chemical bond",
+    "methane",
+    "VSEPR"
+  ],
+  "numbers": [],
+  "summary": "Electrons keep away from each other. From this alone follow the line, the triangle, the tetrahedron and the octahedron.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "claims": [
+    {
+      "text": "Pairs of electrons around an atom push each other away. Two make a line, three a triangle, four a tetrahedron, six an octahedron.",
+      "sources": [
+        {
+          "id": "mccord-vsepr",
+          "at": "tetrahedral"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 8"
+        }
+      ],
+      "links": [
+        "platonic-solids",
+        "triangle",
+        "four"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "We let points push each other about on a ball and wait until they rest. The same figures appear, without any chemistry."
+    },
+    {
+      "text": "Of the five solids of Plato only three are such shapes of rest. The cube and the dodecahedron lose.",
+      "sources": [
+        {
+          "id": "spherical-codes",
+          "at": "comment on 8 points"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 8"
+        }
+      ],
+      "links": [
+        "platonic-solids",
+        "cube"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Twist one face of a cube by an eighth of a turn and its corners get more room. Eight points choose that. Twenty points choose no regular figure either. So beauty and rest are not the same thing."
+    },
+    {
+      "text": "Marsh gas, one carbon with four hydrogens, has the angle at which the edges of soap foam meet: 109.5 degrees.",
+      "sources": [
+        {
+          "id": "mccord-vsepr",
+          "at": "tetrahedral"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 8"
+        }
+      ],
+      "links": [
+        "six",
+        "crystals"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Both are four directions with equal room. Plato gave the tetrahedron to fire, and marsh gas burns. That is chance: a molecule of the same shape, with chlorine, was once used to put fires out."
+    },
+    {
+      "text": "Water is bent. It is a tetrahedron too, but two of its four corners are empty.",
+      "sources": [
+        {
+          "id": "mccord-vsepr",
+          "at": "lone pairs"
+        }
+      ],
+      "links": [
+        "tuned-matter",
+        "six"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "The empty pairs need a little more room and press the arms together, from 109.5 to 104.5 degrees. Because water is bent, one end pulls and the other pushes. On that rest ice, rivers and cells."
+    },
+    {
+      "text": "The shape decides the chord. A line of three atoms swings differently from a bent one.",
+      "sources": [
+        {
+          "id": "shimanouchi-1972",
+          "at": "tables"
+        }
+      ],
+      "links": [
+        "sound-of-atoms",
+        "cymatics"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Three in a line, as in carbon dioxide, and three with a bend, as in water. Chemists hear the shape from the tones, as you can tell a bell from a bar."
+    }
+  ],
+  "timeline": []
+}

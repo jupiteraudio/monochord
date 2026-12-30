@@ -110,6 +110,7 @@ Matter > Crystals.
 - [Floating bodies](levitation.md): A magnet floats above a very cold superconductor, which pushes its field out.
 - [As above, so below](macrocosm-and-microcosm.md): Every compound body has a number, and without number nothing can be put together or dissolved.
 - [Microbes](microbes.md): Some bacteria carry a row of tiny magnets and turn like a compass, even when they are dead.
+- [Shapes of molecules](molecule-shapes.md): Marsh gas, one carbon with four hydrogens, has the angle at which the edges of soap foam meet: 109.5 degrees.
 - [Patterns that make themselves](self-made-patterns.md): The patterns appeared in a real mixture, almost forty years after the paper.
 - [The number six](six.md): Small balls lie closest in sixes, six around one. Snow and honeycomb follow.
 - [Nikola Tesla](tesla.md): A crystal shows a life-principle that gives form. It is a living being, though we do not understand its life.

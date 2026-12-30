@@ -103,6 +103,7 @@ Cosmos > Music of the spheres. Holds: Orbits in step, Sounding cosmos.
 - [The number seven](seven.md): Seven strings of the lyre answer to seven planets.
 - [Solfeggio tones](solfeggio-tones.md): They are the notes of the old hymn to John the Baptist.
 - [Solomon's temple](solomons-temple.md): The temple was built on the harmonies of music.
+- [The sound of atoms](sound-of-atoms.md): Hydrogen holds the steps of the old scale. The end of its first series lies above the first line by a fourth, above the second by a whole tone, above the third by a semitone.
 - [Sounding cosmos](sounding-cosmos.md): The Sun rings like a bell, in millions of tones at once.
 - [The number ten](ten.md): Ten holds every ratio of harmony within itself.
 - [The Theosophical Society](theosophy.md): The universe appears, grows, fades and rests, again and again.

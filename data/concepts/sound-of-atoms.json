@@ -1,0 +1,186 @@
+{
+  "id": "sound-of-atoms",
+  "name": "The sound of atoms",
+  "also": [
+    "sound of the elements",
+    "periodic table",
+    "musical periodic table",
+    "spectral lines",
+    "sonification",
+    "sound of molecules"
+  ],
+  "numbers": [],
+  "summary": "Atoms make no sound, but they give light of fixed rhythms. Lowered by many octaves, each element and each molecule has a tone of its own.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "claims": [
+    {
+      "text": "Each element has one deep inner tone, in X-rays. From step to step it rises with the square of its place in the table.",
+      "sources": [
+        {
+          "id": "wiki-moseley",
+          "at": "the law"
+        },
+        {
+          "id": "xraydb",
+          "at": "K alpha lines"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 9"
+        }
+      ],
+      "links": [
+        "square",
+        "law-of-octaves",
+        "resonance"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Henry Moseley found it in 1913, and since then the elements have been numbered and no longer weighed. Take one from the place and double what is left: the tone is two octaves higher. From aluminium to manganese this is right within a sixth of a semitone."
+    },
+    {
+      "text": "The table is a staircase inside and a wheel outside. The inner tone only climbs. What an atom does with others keeps coming back.",
+      "sources": [
+        {
+          "id": "xraydb",
+          "at": "K alpha lines"
+        },
+        {
+          "id": "openstax-pauli",
+          "at": "shells"
+        }
+      ],
+      "links": [
+        "law-of-octaves"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Newlands looked for the octave in the elements. It is not in this tone. It is in the outermost shell, and the rows grow longer."
+    },
+    {
+      "text": "Hydrogen holds the steps of the old scale. The end of its first series lies above the first line by a fourth, above the second by a whole tone, above the third by a semitone.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 10"
+        },
+        {
+          "id": "balmer-1885",
+          "at": "the rule of whole numbers"
+        }
+      ],
+      "links": [
+        "tetractys",
+        "music-of-the-spheres",
+        "quantum"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "4 to 3, 9 to 8, 16 to 15, then 25 to 24. In music each of these is the difference between two neighbouring intervals: octave less fifth, fifth less fourth, and so on. Both are the same sum, a square over the square less one. In the atom the squares come from its waves. In music they come from dividing one step by the next."
+    },
+    {
+      "text": "The first two lines of hydrogen stand 32 to 27: the minor third of Pythagoras.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 10"
+        }
+      ],
+      "links": [
+        "three"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "The same as going up from a whole tone to a fourth. Heavier atoms miss it, because their inner electrons cover up part of the core."
+    },
+    {
+      "text": "A student gave every element its chord by lowering all the light we can see.",
+      "sources": [
+        {
+          "id": "smith-2023",
+          "at": "news release"
+        }
+      ],
+      "links": [
+        "transduction",
+        "sounding-cosmos"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Walker Smith, 2023. Some elements have a few lines, others thousands. He liked helium and zinc best. The sounds are made, the rhythms behind them are measured."
+    },
+    {
+      "text": "Elements that bind are in tune with each other.",
+      "sources": [],
+      "links": [
+        "resonance",
+        "tuned-matter"
+      ],
+      "against": [
+        {
+          "id": "own-queries",
+          "at": "question 11"
+        }
+      ],
+      "sort": "taught",
+      "note": "A natural guess, so we tested it. We took 25 common compounds, from salt to bronze, and compared their inner tones. They are no closer to a pure interval than pairs drawn by lot. Binding is done by the outer electrons, and the inner tone knows nothing of them."
+    },
+    {
+      "text": "The swings of a molecule make a chord, but not a consonant one.",
+      "sources": [
+        {
+          "id": "shimanouchi-1972",
+          "at": "tables"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 12"
+        }
+      ],
+      "links": [
+        "cymatics"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Twelve molecules, from water to silane. Shake their tones a little and the chords are as pure as before. The exception is carbon dioxide with its near octave, and there the two swings really do mix."
+    },
+    {
+      "text": "Put heavy hydrogen into water and every tone sinks by nearly half an octave.",
+      "sources": [
+        {
+          "id": "shimanouchi-1972",
+          "at": "water and heavy water"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 12"
+        }
+      ],
+      "links": [
+        "two",
+        "resonance"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "The spring stays, the weight doubles. Twice the weight should lower a tone by half an octave. It is a little less, because the oxygen moves too. Marsh gas and ammonia do much the same. A weight on a spring, down in the molecule."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1913,
+      "when": "1913",
+      "text": "Moseley hears the order of the elements in their X-rays.",
+      "source": "wiki-moseley",
+      "lane": "wider"
+    },
+    {
+      "year": 2023,
+      "when": "March 2023",
+      "text": "Walker Smith shows a musical periodic table.",
+      "source": "smith-2023",
+      "lane": "wider"
+    }
+  ]
+}

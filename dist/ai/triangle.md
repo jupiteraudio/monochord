@@ -42,6 +42,7 @@ Form > Equilateral triangle.
 - [Fractals](fractals.md): A shape can have a dimension between one and two.
 - [As above, so below](macrocosm-and-microcosm.md): Three books teach the same thing: Scripture, nature and yourself. Each one explains the others.
 - [Microbes](microbes.md): The number of parts in such a shell is 60 times 1, 3, 4, 7, 9, 12 or 13. Two and five are left out.
+- [Shapes of molecules](molecule-shapes.md): Pairs of electrons around an atom push each other away. Two make a line, three a triangle, four a tetrahedron, six an octahedron.
 - [Phi, pi and four](phi-pi-four.md): The slope of the Great Pyramid comes close to pi and to phi at the same time.
 - [The number six](six.md): Six is marriage: two triangles set into each other, one male and one female.
 - [Tetractys](tetractys.md): One, two, three and four make ten, and ten is a perfect triangle.

@@ -432,6 +432,24 @@
       "why": "It gives a plain reason why small whole numbers appear in music, in the sky and in the body. They are the places where moving things come to rest with each other.",
       "try": "Tap a steady beat with one hand. Try three beats in the other against two, then seven against five. One falls into place, the other fights you.",
       "ask": "Who sets the pace when you walk beside a friend?"
+    },
+    "gravity-and-charge": {
+      "what": "Everything you touch is held by electricity. Everything in the sky is held by gravity. Magnetism is electricity in motion, and light is both of them on a journey.",
+      "why": "The two forces have the same form and very different strength. Where one gives way to the other, things change their shape.",
+      "try": "Rub a comb on wool and hold it over a scrap of paper. A comb wins against the whole Earth.",
+      "ask": "Why do you not fall through the floor?"
+    },
+    "molecule-shapes": {
+      "what": "A molecule is a few atoms held at fixed angles. The angles follow from electrons that keep their distance.",
+      "why": "Smell, taste, water, wood and blood depend on these angles. And they are the figures of the old geometry.",
+      "try": "Tie four long balloons together in the middle. They settle into a tetrahedron by themselves.",
+      "ask": "How would four guests sit if none of them liked the others?"
+    },
+    "sound-of-atoms": {
+      "what": "Heat an atom and it shines in a few pure colours. Each colour is a rhythm. Lower it by about forty octaves and you can hear it.",
+      "why": "The rhythms are like a signature. By them we know what the Sun is made of, without going there.",
+      "try": "Open the experiment The table of tones. Choose aluminium and manganese, and count the octaves.",
+      "ask": "What changes when we hear something that was light?"
     }
   }
 }

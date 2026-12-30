@@ -311,6 +311,8 @@
 - Cell Biology by the Numbers, Ron Milo and Rob Phillips, 2015. Still to read. How large, how many, how fast: life in sums that fit on a napkin.
 - On Growth and Form, D'Arcy Wentworth Thompson, 1917. Still to read. Why living things have the shapes and sizes they have. Free to read. https://archive.org/details/ongrowthform1917thom
 - Sync: The Emerging Science of Spontaneous Order, Steven Strogatz, 2003. Still to read. Fireflies, hearts, moons and clocks that fall into step. The best way into this subject.
+- The High-Frequency Spectra of the Elements, Henry Moseley, 1913. Still to read. Two short papers that put the elements in their true order. The link leads to a page about them. https://en.wikipedia.org/wiki/Moseley%27s_law
+- Just Six Numbers, Martin Rees, 1999. Still to read. How a few numbers shape atoms, stars and the whole.
 - Elements, Book I, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html
 - Elements, subject index (Books I-XIII), Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/subjindex.html
 - Elements, Book XIII, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookXIII/bookXIII.html
@@ -749,3 +751,13 @@
 - Absent phasing of respiratory and locomotor rhythms in running mice, Coralie Hérent and others, 2020. Cited in the almanac. https://elifesciences.org/articles/61919
 - The sympathy of two pendulum clocks: beyond Huygens' observations, Jonatan Peña Ramirez and others, 2016. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC4810368
 - Rest heart rate and life expectancy, Herbert Levine, 1997. Cited in the almanac. https://pubmed.ncbi.nlm.nih.gov/9316546/
+- The anthropic principle and the structure of the physical world, Bernard Carr and Martin Rees, 1979. Cited in the almanac. https://ui.adsabs.harvard.edu/abs/1979Natur.278..605C/abstract
+- The Potato Radius: a Lower Minimum Size for Dwarf Planets, Charles Lineweaver and Marc Norman, 2010. Cited in the almanac. https://arxiv.org/abs/1004.1091
+- The major elemental abundance differences between life, the oceans and the Sun, Aditya Chopra and Charles Lineweaver, 2008. Cited in the almanac. https://www.mso.anu.edu.au/~charley/papers/ChopraLineweaverv8.pdf
+- Tetrahedral molecules, a guide to the repulsion of electron pairs, Paul McCord, University of Texas, about 2010. Cited in the almanac. https://mccord.cm.utexas.edu/courses/vsepr/tetrahedral.php
+- Some spherical codes in S2 and their algebraic numbers, Randall Rathbun, 2020. Cited in the almanac. https://arxiv.org/abs/2008.04880
+- XrayDB, X-ray reference data in SQLite, Matthew Newville and others, 2026. Cited in the almanac. https://github.com/xraypy/XrayDB
+- mendeleev, a database of the elements, Lukasz Mentel, 2026. Cited in the almanac. https://github.com/lmmentel/mendeleev
+- Atomic Spectra Database, lines of eight elements, National Institute of Standards and Technology, 2026. Cited in the almanac. https://www.nist.gov/pml/atomic-spectra-database
+- Tables of Molecular Vibrational Frequencies, Consolidated Volume I, Takehiko Shimanouchi, 1972. Cited in the almanac. https://nvlpubs.nist.gov/nistpubs/Legacy/NSRDS/nbsnsrds39.pdf
+- What do the elements sound like?, W. Walker Smith, American Chemical Society, 2023. Cited in the almanac. https://www.eurekalert.org/news-releases/982698

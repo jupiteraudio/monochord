@@ -409,6 +409,26 @@
       "against": [],
       "sort": "tested",
       "note": "Near means within a few times. Small animals live fast and short, large ones slowly and long. We are an exception and get more than two thousand million."
+    },
+    {
+      "text": "The four most common atoms of the body are those of the Sun, in the same order: hydrogen, oxygen, carbon, nitrogen.",
+      "sources": [
+        {
+          "id": "chopra-2008",
+          "at": "introduction"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 14"
+        }
+      ],
+      "links": [
+        "gravity-and-charge",
+        "one"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Leave out helium and neon, which bind with nothing. Across 13 elements the body is more like the Sun than like the rock we stand on. The match is far from perfect: we hold much more calcium and phosphorus."
     }
   ]
 }

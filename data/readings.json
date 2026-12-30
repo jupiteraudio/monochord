@@ -7528,6 +7528,46 @@
       "url": "",
       "read": "no",
       "note": "Fireflies, hearts, moons and clocks that fall into step. The best way into this subject."
+    },
+    {
+      "title": "The High-Frequency Spectra of the Elements",
+      "author": "Henry Moseley",
+      "when": "1913",
+      "theme": "Foundations",
+      "kind": "Original text",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "sound-of-atoms",
+        "law-of-octaves"
+      ],
+      "url": "https://en.wikipedia.org/wiki/Moseley%27s_law",
+      "read": "no",
+      "note": "Two short papers that put the elements in their true order. The link leads to a page about them."
+    },
+    {
+      "title": "Just Six Numbers",
+      "author": "Martin Rees",
+      "when": "1999",
+      "theme": "Foundations",
+      "kind": "Scholarship",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "gravity-and-charge",
+        "macrocosm-and-microcosm"
+      ],
+      "url": "",
+      "read": "no",
+      "note": "How a few numbers shape atoms, stars and the whole."
     }
   ]
 }

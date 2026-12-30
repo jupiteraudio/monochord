@@ -230,6 +230,44 @@
       ]
     },
     {
+      "id": "square",
+      "name": "The square",
+      "rule": "Double the one, and the other grows four times.",
+      "why": "A surface has two directions, and so has a wave in its box: length and speed. Where either is at work, squares appear.",
+      "cells": [
+        {
+          "field": "maths",
+          "text": "A square over the square less one",
+          "concept": "sound-of-atoms",
+          "claim": "Hydrogen holds"
+        },
+        {
+          "field": "physics",
+          "text": "Gravity and electricity",
+          "concept": "gravity-and-charge",
+          "claim": "Gravity and electricity fade"
+        },
+        {
+          "field": "chemistry",
+          "text": "The inner tone of the elements",
+          "concept": "sound-of-atoms",
+          "claim": "Each element has one"
+        },
+        {
+          "field": "life",
+          "text": "Skin against body",
+          "concept": "microbes",
+          "claim": "Most stay small"
+        },
+        {
+          "field": "music",
+          "text": "Fourth, whole tone, semitone",
+          "concept": "sound-of-atoms",
+          "claim": "Hydrogen holds"
+        }
+      ]
+    },
+    {
       "id": "least",
       "name": "The least effort",
       "rule": "Nature stops where less is not possible.",
@@ -249,9 +287,9 @@
         },
         {
           "field": "chemistry",
-          "text": "Snow has six corners",
-          "concept": "crystals",
-          "claim": "Snow has six"
+          "text": "Four pairs of electrons make a tetrahedron",
+          "concept": "molecule-shapes",
+          "claim": "Pairs of electrons"
         },
         {
           "field": "life",

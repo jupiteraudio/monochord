@@ -50,6 +50,7 @@ Form > Sphere. Holds: Platonic solids, Close packing.
 - [Close packing](close-packing.md): Equal balls fill at most about 74 percent of space, as in a pile of oranges.
 - [Cube](cube.md): The cube can be constructed inside a sphere.
 - [The number five](five.md): A stone tower in Japan stacks five shapes: a cube for earth, a sphere for water, a pyramid for fire, a half-moon for wind and a jewel for space.
+- [Gravity and electricity](gravity-and-charge.md): Gravity and electricity fade in the same way: twice as far, a quarter as strong.
 - [As above, so below](macrocosm-and-microcosm.md): The human being is the third living being, made in the image of the cosmos, which is made in the image of God.
 - [Music of the spheres](music-of-the-spheres.md): The heavens really sound as they turn.
 - [Platonic solids](platonic-solids.md): There are constructions for all five: pyramid, octahedron, cube, icosahedron and dodecahedron.

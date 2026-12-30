@@ -76,5 +76,6 @@ Sound > Resonance. Holds: Falling into step, Cymatics, Transduction, The resonan
 - [One law, many bodies](same-law.md): A weight on a spring and a current in a circuit obey the same equation.
 - [The number six](six.md): A jet stream with six sides runs around the north pole of Saturn.
 - [Solfeggio tones](solfeggio-tones.md): The tones heal.
+- [The sound of atoms](sound-of-atoms.md): Each element has one deep inner tone, in X-rays. From step to step it rises with the square of its place in the table.
 - [Sounding cosmos](sounding-cosmos.md): The Sun rings like a bell, in millions of tones at once.
 - [Matter in tune](tuned-matter.md): One curve fits a circuit, a salt crystal, a magnet and the nucleus of an atom: little answer, then a peak, then little again.

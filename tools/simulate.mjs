@@ -121,3 +121,39 @@ export function door(p, q, push) {
 }
 // Chance that at least one of n numbers, folded by octaves, lies within c cents of one of m equal notes.
 export const foldLuck = (n, c, m = 12) => 1 - (1 - Math.min(1, 2 * c * m / 1200)) ** n;
+// The deepest tone of each element, in electronvolts: symbol, name, energy. K alpha X-rays from XrayDB; hydrogen and helium have only their first ultraviolet line.
+export const ELEMENTS = "H,Hydrogen,10.199|He,Helium,21.218|Li,Lithium,54.3|Be,Beryllium,108.5|B,Boron,183.3|C,Carbon,277.0|N,Nitrogen,392.4|O,Oxygen,524.9|F,Fluorine,676.8|Ne,Neon,848.6|Na,Sodium,1040.3|Mg,Magnesium,1253.79|Al,Aluminium,1486.5|Si,Silicon,1739.8|P,Phosphorus,2010.5|S,Sulphur,2309.5|Cl,Chlorine,2622.0|Ar,Argon,2957.5|K,Potassium,3313.8|Ca,Calcium,3692.3|Sc,Scandium,4093.3|Ti,Titanium,4512.2|V,Vanadium,4952.9|Cr,Chromium,5414.9|Mn,Manganese,5900.3|Fe,Iron,6405.2|Co,Cobalt,6930.9|Ni,Nickel,7480.3|Cu,Copper,8046.3|Zn,Zinc,8637.2|Ga,Gallium,9250.6|Ge,Germanium,9886.0|As,Arsenic,10543.4|Se,Selenium,11224.1|Br,Bromine,11924.0|Kr,Krypton,12647.6|Rb,Rubidium,13396.0|Sr,Strontium,14165.0|Y,Yttrium,14958.0|Zr,Zirconium,15775.0|Nb,Niobium,16615.0|Mo,Molybdenum,17480.0|Tc,Technetium,18367.0|Ru,Ruthenium,19279.0|Rh,Rhodium,20216.0|Pd,Palladium,21177.0|Ag,Silver,22163.0|Cd,Cadmium,23173.0|In,Indium,24210.0|Sn,Tin,25271.0|Sb,Antimony,26359.0|Te,Tellurium,27473.0|I,Iodine,28612.0|Xe,Xenon,29775.0|Cs,Caesium,30973.0|Ba,Barium,32194.0|La,Lanthanum,33442.0|Ce,Cerium,34720.0|Pr,Praseodymium,36027.0|Nd,Neodymium,37361.0|Pm,Promethium,38725.0|Sm,Samarium,40118.0|Eu,Europium,41542.0|Gd,Gadolinium,42996.0|Tb,Terbium,44482.0|Dy,Dysprosium,45999.0|Ho,Holmium,47547.0|Er,Erbium,49128.0|Tm,Thulium,50742.0|Yb,Ytterbium,52388.0|Lu,Lutetium,54070.0|Hf,Hafnium,55790.0|Ta,Tantalum,57535.0|W,Tungsten,59318.0|Re,Rhenium,61141.0|Os,Osmium,63000.0|Ir,Iridium,64896.0|Pt,Platinum,66831.0|Au,Gold,68806.0|Hg,Mercury,70818.0|Tl,Thallium,72872.0|Pb,Lead,74970.0|Bi,Bismuth,77107.0|Po,Polonium,79291.0|At,Astatine,81516.0|Rn,Radon,83785.0|Fr,Francium,86106.0|Ra,Radium,88478.0|Ac,Actinium,90884.0|Th,Thorium,93351.0|Pa,Protactinium,95868.0|U,Uranium,98440.0|Np,Neptunium,101059.0|Pu,Plutonium,103734.0|Am,Americium,106472.0|Cm,Curium,109271.0|Bk,Berkelium,112121.0|Cf,Californium,115032.0".split("|").map(s => { const [symbol, name, ev] = s.split(","); return { symbol, name, ev: +ev }; });
+// Moseley: three quarters of 13.6, times the square of the place less one.
+export const moseley = z => 13.6057 * .75 * (z - 1) ** 2;
+// Where an element stands in the long table: column 1 to 18, row 1 to 9 (8 and 9 for the two long rows below).
+export function seat(z) {
+  if (z < 3) return [z === 1 ? 1 : 18, 1];
+  for (const [a, row] of [[3, 2], [11, 3]]) if (z < a + 8) return [z < a + 2 ? z - a + 1 : z - a + 11, row];
+  for (const [a, row] of [[19, 4], [37, 5]]) if (z < a + 18) return [z - a + 1, row];
+  for (const [a, row] of [[55, 6], [87, 7]]) if (z < a + 32) return z < a + 2 ? [z - a + 1, row] : z < a + 17 ? [z - a + 1, row + 2] : [z - a - 13, row];
+}
+// The end of a series over its n-th step: a square over the square less one.
+export const overLimit = n => n * n / (n * n - 1);
+// Strong visible lines, in millionths of a millimetre, from the NIST tables.
+export const LIGHTS = { He: ["Helium", [389, 447.3, 501.7, 587.7, 668, 706.7]], Ne: ["Neon", [693.1, 703.4, 717.6, 724.7, 744.1, 749.1]], Ar: ["Argon", [420.2, 696.7, 706.9, 714.9, 727.5, 738.6]], Kr: ["Krypton", [427.5, 432.1, 437.7, 446.5, 557.2, 587.3]], Xe: ["Xenon", [473.5, 480.8, 483.1, 492.5, 632, 712.2]], Cu: ["Copper", [406.4, 465.2, 515.5, 522, 529.4, 578.4]], Cd: ["Cadmium", [467.9, 480.1, 508.7, 610.1, 644, 734.8]], Hg: ["Mercury", [404.8, 436, 546.2, 577.1, 690.9, 708.4]] };
+// Swings of molecules in waves per centimetre, from Shimanouchi 1972. A second row: the same with heavy hydrogen.
+export const CHORDS = { water: ["Water", [3657, 1595, 3756], [2671, 1178, 2788]], ammonia: ["Ammonia", [3337, 950, 3444, 1627], [2420, 748, 2564, 1191]], methane: ["Marsh gas, methane", [2917, 1534, 3019, 1306], [2109, 1092, 2259, 996]], co2: ["Carbon dioxide", [1333, 667, 2349]], so2: ["Sulphur dioxide", [1151, 518, 1362]], n2o: ["Laughing gas", [2224, 589, 1285]], h2s: ["Rotten egg gas", [2615, 1183, 2626]], silane: ["Silane", [2187, 975, 2191, 914]], cf4: ["Carbon tetrafluoride", [909, 435, 1281, 632]], ccl4: ["Carbon tetrachloride", [459, 217, 776, 314]] };
+// Points that push each other away on a ball, left to come to rest.
+export function keepApart(n, rounds = 700) {
+  const g = Math.PI * (3 - Math.sqrt(5)), unit = v => { const l = Math.hypot(...v); return v.map(x => x / l); };
+  let best = null;
+  for (let s = 0; s < 4; s++) {
+    let p = Array.from({ length: n }, (_, i) => { const z = 1 - (2 * i + 1) / n, r = Math.sqrt(1 - z * z), a = g * i * (1 + s * .37) + s * i * i; return unit([r * Math.cos(a), r * Math.sin(a), z + s * .01]); }), step = .3;
+    const cost = q => { let e = 0; for (let i = 0; i < n; i++) for (let j = 0; j < i; j++) e += 1 / Math.hypot(q[i][0] - q[j][0], q[i][1] - q[j][1], q[i][2] - q[j][2]); return e; };
+    let e = cost(p);
+    for (let k = 0; k < rounds && step > 1e-8; k++) {
+      const q = p.map((a, i) => { const f = [0, 0, 0]; p.forEach((b, j) => { if (i !== j) { const d = Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]) ** 3; for (let t = 0; t < 3; t++) f[t] += (a[t] - b[t]) / d; } }); return unit(a.map((x, t) => x + step * f[t] / n)); }), c = cost(q);
+      if (c < e) { p = q; e = c; step *= 1.1; } else step *= .5;
+    }
+    if (!best || e < best.e) best = { p, e };
+  }
+  return best;
+}
+// Weight against bond, for a body of so many hydrogen atoms: 1 where the largest planets are.
+export const weightWins = atoms => (atoms / 1.37e54) ** (2 / 3);
+export const BODIES = [["a bacterium", 6e11], ["a person", 4e28], ["a round icy moon", 2e46], ["the Earth", 3.6e51], ["Jupiter", 1.1e54], ["the Sun", 1.2e57]];

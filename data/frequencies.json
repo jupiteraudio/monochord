@@ -457,6 +457,13 @@
       "text": "A faint gap in deep red light. The fifth, sixth and seventh cut the light of the sea into colours.",
       "source": "stomp-2007",
       "rough": true
+    },
+    {
+      "lane": "world",
+      "name": "The first line of hydrogen",
+      "hz": 2466000000000000.0,
+      "text": "Ultraviolet. The most common atom in its most common jump. The end of its series lies a fourth higher.",
+      "source": "own-queries"
     }
   ],
   "kinds": {
