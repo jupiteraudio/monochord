@@ -33,6 +33,7 @@ Etymology still to be read.
 - 360: the degrees of the circle come from Babylonian astronomy. Note: The article adds that it does not simply follow from counting in sixties. [Single witness. About the past] For: History Today, Why a Circle Has 360 Degrees.
 - 365: the letters of Abraxas add up to the days of the year. Note: 1 + 2 + 100 + 1 + 60 + 1 + 200 = 365. [Several witnesses. Can be worked out] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 202; Irenaeus of Lyon, Against Heresies, book I, book I, ch. 24, 7.
 - 365: a year has 365 days, so a book of wisdom gets 365 verses, one to think over each day. Note: The verses come from the Bible, in two Latin versions side by side, and climb a ladder of seven steps. [Single witness. Taught or told] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), p. 19, opening of the prologue.
+- 72: the colours that go into one vat at the dye works, and come out white. Note: From the Gospel of Philip. Real dyes would turn dark. Light does what the story says: see the claim on white light under the number one. [Single witness. Taught or told] For: Gospel of Philip, translated by Mark M. Mattison, The Gospel of Philip, page 63.
 
 ## History
 
@@ -56,6 +57,7 @@ Number > Numbers and their meanings > Numbers beyond twelve.
 - [The number nine](nine.md): 108: twelve parts of the sky times nine planets. So the number stands for the universe.
 - [Circle](circle.md): 360: the degrees of the circle come from Babylonian astronomy.
 - [Measured temples](measured-temples.md): 365: a year has 365 days, so a book of wisdom gets 365 verses, one to think over each day.
+- [The number one](one.md): 72: the colours that go into one vat at the dye works, and come out white.
 - [The number eleven](eleven.md): Eleven and twenty-two are master numbers and are not added up to one digit.
 - [The number forty-two](forty-two.md): Forty-two books of Hermes held all the wisdom of the Egyptian priests: thirty-six of philosophy and six of medicine.
 - [Orbits in step](orbits-in-step.md): After 600 years the Sun and the Moon stand together again at the same place.

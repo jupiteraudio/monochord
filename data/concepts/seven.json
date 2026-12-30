@@ -372,6 +372,21 @@
       ],
       "against": [],
       "sort": "taught"
+    },
+    {
+      "text": "The old rainbow had five colours. Newton added orange and indigo, so that it would be divided like a musical scale.",
+      "sources": [
+        {
+          "id": "unsw-newton",
+          "at": "on the number of colours"
+        }
+      ],
+      "links": [
+        "music-of-the-spheres"
+      ],
+      "against": [],
+      "note": "The rainbow has no borders. Seven came from music, and it stayed.",
+      "sort": "past"
     }
   ]
 }

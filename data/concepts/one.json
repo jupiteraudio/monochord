@@ -157,6 +157,26 @@
       "against": [],
       "note": "Reported by an opponent.",
       "sort": "taught"
+    },
+    {
+      "text": "White light holds many colours. A prism spreads them, a lens gathers them, and the light is white again.",
+      "sources": [
+        {
+          "id": "newton-opticks",
+          "at": "the experiment with a prism and a lens"
+        },
+        {
+          "id": "unsw-newton",
+          "at": "recombination into white light"
+        }
+      ],
+      "links": [
+        "beyond-twelve",
+        "seven"
+      ],
+      "against": [],
+      "note": "About fifteen centuries earlier, the Gospel of Philip told of 72 colours that come out white. One is a parable and one is an experiment. That they look alike does not make one the source of the other.",
+      "sort": "tested"
     }
   ]
 }

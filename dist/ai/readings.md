@@ -601,3 +601,7 @@
 - The Sun Dagger, High Altitude Observatory, no date given. Cited in the almanac. https://www2.hao.ucar.edu/Education/SolarAstronomy/sun-dagger
 - The Picture Rocks Sun Dagger, Bradley E. Schaefer and James Stamm, about 2020. Cited in the almanac. https://arxiv.org/pdf/2012.10834
 - Triple spiral, ReligionFacts, no date given. Cited in the almanac. https://religionfacts.com/triple-spiral
+- The Gospel of Philip, Gospel of Philip, translated by Mark M. Mattison, about 3rd century. Cited in the almanac. https://www.gospels.net/philip
+- The Gospel of Truth, Gospel of Truth, translated by Mark M. Mattison, 2nd century. Cited in the almanac. https://www.gospels.net/truth
+- Opticks, second edition, Isaac Newton, 1718. Cited in the almanac. https://newtonproject.ox.ac.uk/view/texts/xml/NATP00046
+- Newton's prisms, School of Physics, University of New South Wales, no date given. Cited in the almanac. https://animations.physics.unsw.edu.au/jw/light/Newtons-prisms.htm

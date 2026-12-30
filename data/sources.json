@@ -4509,5 +4509,49 @@
     "rights": "Free to read online",
     "url": "https://religionfacts.com/triple-spiral",
     "witness": "religionfacts-spiral"
+  },
+  {
+    "id": "philip-mattison",
+    "author": "Gospel of Philip, translated by Mark M. Mattison",
+    "title": "The Gospel of Philip",
+    "year": 250,
+    "when": "about 3rd century",
+    "kind": "primary",
+    "rights": "Public domain translation",
+    "url": "https://www.gospels.net/philip",
+    "witness": "philip-mattison"
+  },
+  {
+    "id": "truth-mattison",
+    "author": "Gospel of Truth, translated by Mark M. Mattison",
+    "title": "The Gospel of Truth",
+    "year": 150,
+    "when": "2nd century",
+    "kind": "primary",
+    "rights": "Public domain translation",
+    "url": "https://www.gospels.net/truth",
+    "witness": "truth-mattison"
+  },
+  {
+    "id": "newton-opticks",
+    "author": "Isaac Newton",
+    "title": "Opticks, second edition",
+    "year": 1718,
+    "when": "1718",
+    "kind": "primary",
+    "rights": "Free to read online",
+    "url": "https://newtonproject.ox.ac.uk/view/texts/xml/NATP00046",
+    "witness": "newton-opticks"
+  },
+  {
+    "id": "unsw-newton",
+    "author": "School of Physics, University of New South Wales",
+    "title": "Newton's prisms",
+    "year": 2010,
+    "when": "no date given",
+    "kind": "reference",
+    "rights": "Free to read online",
+    "url": "https://animations.physics.unsw.edu.au/jw/light/Newtons-prisms.htm",
+    "witness": "unsw-newton"
   }
 ]

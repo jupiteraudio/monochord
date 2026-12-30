@@ -221,6 +221,21 @@
       "against": [],
       "note": "The words run round a circle that holds a square, and in the square a triangle with the human being in it. The same steps are told for the soul and for the stone.",
       "sort": "taught"
+    },
+    {
+      "text": "The harvest needs earth, water, wind and light. In the same way the soul needs faith to root in, hope to drink, love to grow in and knowledge to ripen.",
+      "sources": [
+        {
+          "id": "philip-mattison",
+          "at": "page 79"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "note": "From the Gospel of Philip. The fourth element is light here, where most lists say fire.",
+      "sort": "taught"
     }
   ]
 }

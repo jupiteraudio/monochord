@@ -259,6 +259,21 @@
       "against": [],
       "note": "The verses come from the Bible, in two Latin versions side by side, and climb a ladder of seven steps.",
       "sort": "taught"
+    },
+    {
+      "text": "72: the colours that go into one vat at the dye works, and come out white.",
+      "sources": [
+        {
+          "id": "philip-mattison",
+          "at": "page 63"
+        }
+      ],
+      "links": [
+        "one"
+      ],
+      "against": [],
+      "note": "From the Gospel of Philip. Real dyes would turn dark. Light does what the story says: see the claim on white light under the number one.",
+      "sort": "taught"
     }
   ]
 }
