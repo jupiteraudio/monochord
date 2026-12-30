@@ -1,6 +1,6 @@
 # Symbols
 
-A symbol does not have one true meaning. Each reading here has a place, a time and a source. This is the first part of a long search: nineteen signs, with many more to come.
+A symbol does not have one true meaning. Each reading here has a place, a time and a source. This is the first part of a long search: twenty-three signs, with many more to come.
 
 ## Snake that eats its tail
 
@@ -214,3 +214,47 @@ A snake in a ring around a six-pointed star, with an ankh in the middle, a small
 Five signs on this page meet in one drawing. It is a collection and a claim at once: all of these belong together.
 
 A question: If you put five old signs into one, do you keep five meanings, or make a sixth?
+
+## Scarab
+
+A beetle, often with a ball or the disk of the Sun.
+
+- Egypt, the morning Sun: The god Khepri is the young Sun at dawn. His name is close to the word for becoming. (Elaine Altman Evans, McClung Museum, The Sacred Scarab)
+- Egypt, the grave: The Sun brings about its own birth, and the dead hope for the same. A large scarab was laid at the heart. (Kathlyn M. Cooney, Scarab, UCLA Encyclopedia of Egyptology)
+
+A dung beetle rolls a ball, and young beetles come out of the earth. Someone watched this and saw a sunrise.
+
+A question: What small thing near you does the same work as the sky?
+
+## Lotus
+
+A water flower with pointed petals, open above the water.
+
+- Egypt: The flower shuts at night and opens in the morning, like the Sun that is born each day. (Global Egyptian Museum, Glossary: Lotus)
+- A Hindu story of creation: A golden lotus rises from the first water. Three gods come out of its centre. (Tricycle, The Lotus)
+
+It comes from dark water and opens clean in the light. The two plants are not the same: the flower of Egypt is a water lily.
+
+A question: Two peoples, two plants, one story. Did it travel, or did the flower tell it twice?
+
+## Triple spiral
+
+Three spirals that run into each other.
+
+- Newgrange, Ireland, about 3200 BCE: Cut into a stone at the back of the chamber. It is about 2,500 years older than the Celts in Ireland. (Newgrange.com, Newgrange Tri-Spiral)
+- Today: Its meaning is very hard to know, because it is older than writing there. It had a place in the rites of burial. (ReligionFacts, Triple spiral)
+
+One line leads the eye in, round and out again, three times. You can follow it with a finger in the dark.
+
+A question: Can a sign keep its power when its meaning is lost?
+
+## Lampstand with seven arms
+
+A stem with three arms on each side, and seven lamps.
+
+- Jerusalem, 40 to 37 BCE: On a bronze coin of Mattathias Antigonus, the last Hasmonean king. It is the oldest sure image known to this source. (Biblical Archaeology Society Library, photograph by Yaakov Meshorer, Bronze coin of Mattathias Antigonus with a menorah)
+- Magdala, before 70 CE: Carved on a stone block in a synagogue, while the Temple still stood. (Live Science, Magdala stone: carving of a menorah)
+
+It is a lamp and a tree at once: stem, branches, buds and light.
+
+A question: Three, one and three. What stands in the middle of your seven?

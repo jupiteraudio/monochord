@@ -94,6 +94,7 @@ Cosmos > Music of the spheres. Holds: Orbits in step, Sounding cosmos.
 - [Squares of the planets](planetary-squares.md): Each planet has its square: Saturn three rows, Jupiter four, Mars five, the Sun six, Venus seven, Mercury eight, the Moon nine.
 - [Quadrivium](quadrivium.md): Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion.
 - [Quantum](quantum.md): The colours of glowing hydrogen follow a simple rule of whole numbers.
+- [The resonant room](resonant-room.md): The Hypogeum of Malta has nine clear low tones. Most steps between them are close to a whole tone.
 - [The number seven](seven.md): Seven strings of the lyre answer to seven planets.
 - [Solfeggio tones](solfeggio-tones.md): They are the notes of the old hymn to John the Baptist.
 - [Solomon's temple](solomons-temple.md): The temple was built on the harmonies of music.

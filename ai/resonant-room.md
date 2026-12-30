@@ -34,6 +34,7 @@ Etymology still to be read.
 - A lodge is built as a small world: it lies from east to west, with a ceiling of stars above and a floor of many colours for the Earth. [Single witness. Taught or told] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 284-286, on lodges of the 18th and 19th centuries.
 - Solomon's house was 60 cubits long, 20 wide and 30 high. The numbers stand as 6 to 2 to 3. Note: For sound these measures share many low tones, because each is a simple multiple of ten cubits. [Single witness. Taught or told] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 190, on 1 Kings 6.
 - The King's Chamber in the Great Pyramid is twice as long as it is wide: twenty cubits by ten. Note: Skinner gives 34.38 by 17.19 feet, and a height of about 19.1 feet. [Single witness. Can be tested] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 106.
+- The Hypogeum of Malta has nine clear low tones. Most steps between them are close to a whole tone. Note: The tones are 37.2, 41.0, 46.1, 50.4, 57.1, 64.3, 72.7, 81.8 and 92.5 Hz. The authors think chance is unlikely, but say that they cannot prove intention. An older study gave 70 and 114 Hz; Till, in 2017, found other main tones. [Single witness. Can be tested] For: Kristina Wolfe, Douglas Swanson, Rupert Till, The Frequency Spectrum and Geometry of the Ħal Saflieni Hypogeum Appear Tuned, abstract and results.
 
 ## History
 
@@ -58,3 +59,4 @@ Sound > Resonance > The resonant room.
 - [Cosmic octave](cosmic-octave.md): Light in a room steers sleep and waking: bright by day, dim before bed, dark at night.
 - [Golden ratio](golden-ratio.md): By size, material, line and curve a builder can call up a chosen feeling in the person who looks.
 - [Square](square.md): The King's Chamber in the Great Pyramid is twice as long as it is wide: twenty cubits by ten.
+- [Music of the spheres](music-of-the-spheres.md): The Hypogeum of Malta has nine clear low tones. Most steps between them are close to a whole tone.
