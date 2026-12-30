@@ -45,6 +45,8 @@ No etymology read yet.
 - Life swings like a pendulum. Thinking carries us out into the whole, feeling brings us back to ourselves. Note: At one end we lose ourselves, at the other we lose the world. A person grows by reaching far out and still feeling it as their own. [Single witness. Taught or told] For: Rudolf Steiner, The Philosophy of Freedom, also called The Philosophy of Spiritual Activity, ch. 6.
 - A mouse and an elephant have about the same number of heartbeats to spend: near a thousand million. Note: Near means within a few times. Small animals live fast and short, large ones slowly and long. We are an exception and get more than two thousand million. [Single witness. Can be tested] For: Herbert Levine, Rest heart rate and life expectancy, abstract.
 - The four most common atoms of the body are those of the Sun, in the same order: hydrogen, oxygen, carbon, nitrogen. Note: Leave out helium and neon, which bind with nothing. Across 13 elements the body is more like the Sun than like the rock we stand on. The match is far from perfect: we hold much more calcium and phosphorus. [Several witnesses. Can be tested] For: Aditya Chopra and Charles Lineweaver, The major elemental abundance differences between life, the oceans and the Sun, introduction; Monochord, Our own sums, with the code to run them again, question 14.
+- What is inside you is what is outside you. One hand shaped both. Note: What you see without, she says, you see within: it is your garment. The Gospel of Thomas, found in the same jar, says it nearly in the same way. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Thunder, Perfect Mind, VI 20.
+- Egypt is the image of heaven, and its temples are the temple of the whole world. Note: The praise turns into a lament. The gods will leave, the river will run with blood, and of all the holy things only stories will remain. It was written when the old temples were still open. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Asclepius, VI 70.
 
 ## History
 
@@ -91,7 +93,7 @@ Cosmos > As above, so below. Holds: Chakras, Chinese medicine, Iridology, Microb
 - [Equilateral triangle](triangle.md): Three books teach the same thing: Scripture, nature and yourself. Each one explains the others.
 - [The number two](two.md): Life swings like a pendulum. Thinking carries us out into the whole, feeling brings us back to ourselves.
 - [The electric body](electric-body.md): A mouse and an elephant have about the same number of heartbeats to spend: near a thousand million.
-- [Measured temples](measured-temples.md): Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep.
+- [Measured temples](measured-temples.md): Egypt is the image of heaven, and its temples are the temple of the whole world.
 - [Microbes](microbes.md): Life in the sea holds carbon, nitrogen and phosphorus as 106 to 16 to 1, and so does the deep water around it.
 - [The number nine](nine.md): Nine is the number of the human being, after the nine months in the womb.
 - [Patterns that make themselves](self-made-patterns.md): Ripples in sand and stripes of a zebra follow the same kind of rule.

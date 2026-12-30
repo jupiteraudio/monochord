@@ -77,6 +77,7 @@ Sound > Resonance. Holds: Falling into step, Cymatics, Transduction, The resonan
 - [Transduction](transduction.md): A glass can be burst by singing its note.
 - [The resonant room](resonant-room.md): At Dodona brass vases stood in a row. Strike one, and the sound passed on to all the others.
 - [One law, many bodies](same-law.md): A weight on a spring and a current in a circuit obey the same equation.
+- [The number seven](seven.md): A prayer of Hermes runs through the Greek vowels in rows that grow longer and longer.
 - [The number six](six.md): A jet stream with six sides runs around the north pole of Saturn.
 - [Solfeggio tones](solfeggio-tones.md): The tones heal.
 - [The sound of atoms](sound-of-atoms.md): Each element has one deep inner tone, in X-rays. From step to step it rises with the square of its place in the table.

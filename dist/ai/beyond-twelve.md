@@ -49,6 +49,7 @@ Etymology still to be read.
 - 42: the answer to life, the universe and everything. Note: A joke by Douglas Adams, on radio in 1978. He said that he only wanted an ordinary, smallish number. [Several witnesses. Taught or told] For: John Baez, 42; MIT News, The answer to life, the universe, and everything.
 - 42: the oldest rule in the book, says the King to Alice. Note: Lewis Carroll, 1865. The post adds that the first Alice has forty-two pictures. [Single witness. About the past] For: Oxford University Press blog, On Alice and forty-two.
 - 50: the petals of the six lower lotuses, one for each letter of Sanskrit. Note: 4, 6, 10, 12, 16 and 2. Twenty rounds of them make a thousand. [Single witness. Can be worked out] For: Arthur Avalon (Sir John Woodroffe), The Serpent Power, with the Description of the Six Centres of Purnananda, p. 126.
+- 13: kingdoms that each tell another birth of the bringer of light. The one people without a king know the true one. Note: A bird carried him, a rock bore him, a drop fell from heaven, a Muse wished him alone. Every tale ends in the same words: so he came to the water. It is a small collection of the myths of its time, and it says that all of them miss something. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Apocalypse of Adam, V 77 to 83.
 
 ## History
 

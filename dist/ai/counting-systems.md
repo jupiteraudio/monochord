@@ -28,6 +28,7 @@ Etymology still to be read.
 - A digit sum belongs to counting in tens. Count in twelves, and the same number leads to another digit. Note: 666 leads to 9 in tens. In twelves it is written 4, 7, 6 and leads to 6. Try it in the decoder. [Single witness. Can be worked out] For: Wikipedia, Digital root.
 - Romans counted on their fingers: one to ninety-nine on the left hand. At a hundred the count moved to the right. Note: Bede describes the same method later. The signs for a hundred on the right hand copy those for ten on the left. [Single witness. About the past] For: Edward A. Bechtel, Finger-counting among the Romans in the Fourth Century, Classical Philology 4, pp. 25 to 31, with passages from Augustine and Jerome.
 - Ninety-nine lacks one, so it stands on the left. Find the one, and the whole passes to the right. Note: The Gospel of Truth tells it of the shepherd and his lost sheep. Irenaeus reports the same idea among the followers of Marcus, in order to reject it. A way of counting on the hands had become a picture of being made whole. [Several witnesses. Taught or told] For: Irenaeus of Lyon, Against Heresies, book I, chapter 16, I.16.2; Gospel of Truth, translated by Mark M. Mattison, The Gospel of Truth, pages 31 to 32.
+- The powers of this world were given 1,460 years. Note: The text does not explain the number. But four times 365 is 1,460. The Egyptian year had 365 days and no leap day, so it slipped by one day in four years and came round again after 1,460. It may well be that great year. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Concept of Our Great Power, VI 46.
 
 ## History
 
@@ -48,7 +49,7 @@ Number > Ways of counting. Holds: Rows of numbers, Vortex mathematics.
 - [Vortex mathematics](vortex-mathematics.md): A digit sum belongs to counting in tens. Count in twelves, and the same number leads to another digit.
 - [The number nine](nine.md): A digit sum belongs to counting in tens. Count in twelves, and the same number leads to another digit.
 - [The number one](one.md): Ninety-nine lacks one, so it stands on the left. Find the one, and the whole passes to the right.
+- [Numbers and their meanings](numbers.md): The powers of this world were given 1,460 years.
 - [Measured temples](measured-temples.md): The pyramid of Kukulkan at Chichén Itzá has one step for each day of the year.
 - [Rows of numbers](number-series.md): The digit sums of the Fibonacci numbers repeat after 24 steps.
-- [Numbers and their meanings](numbers.md): Holy numbers beyond twelve can be shared out better than their neighbours. The exceptions are counted things.
 - [Orbits in step](orbits-in-step.md): The Egyptian year of 365 days slips against the star Sirius by one day in four years. In the 1,461st year the two meet again, and that return is the phoenix.

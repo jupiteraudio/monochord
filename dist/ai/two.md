@@ -50,6 +50,7 @@ Etymology still to be read.
 - Make the two one. [Single witness. Taught or told] For: anonymous, Gospel of Thomas (Italian translation), saying 22.
 - Half a string sounds the octave. Two to one is the first interval of all. [Several witnesses. Can be tested] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §48; Nicomachus of Gerasa, Handbook of Harmonics, in Godwin, The Harmony of the Spheres (Google Books preview), VI.26-31.
 - Nature loves opposites and makes harmony out of them, not out of things that are alike. Note: The book compares it with paint (white and black), with music (high and low notes) and with writing (vowels and consonants), and quotes Heraclitus for it. [Single witness. Taught or told] For: Pseudo-Aristotle, translated by E. S. Forster, On the Universe (De mundo), ch. 5, 396b.
+- One voice says: I am the first and the last, honoured and scorned, war and peace, silence and many words. Note: It is the voice of a woman, and she never gives her name except as Thunder. She does not choose between the two sides and does not blend them. She is both. The scholars who edited the text found something like it in old Indian hymns, but no source. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Thunder, Perfect Mind, VI 13 to 19.
 
 ## History
 
@@ -89,8 +90,8 @@ Number > Numbers and their meanings > The number two.
 - [The sound of atoms](sound-of-atoms.md): Put heavy hydrogen into water and every tone sinks by nearly half an octave.
 - [Sphere](sphere.md): The first human beings were round, with four arms, four legs and two faces. They were cut in half, and each half still looks for the other.
 - [The Theosophical Society](theosophy.md): Of the seven parts of a human being, desire is the fourth and the middle one. Like a pair of scales, it can tip up or down.
+- [The number three](three.md): In the beginning were three roots: light above, darkness below, and a gentle breath between them.
 - [Matter in tune](tuned-matter.md): In carbon dioxide one swing is almost exactly the octave of another: 1,337 to 667. The two mix, and the gas holds warmth on a wider band.
-- [The number three](three.md): Two stands for strife and boldness, because it was the first to step away from one.
 - [Tetractys](tetractys.md): Two is the line, drawn out from the point.
 - [Cosmic octave](cosmic-octave.md): Half a string sounds the octave. Two to one is the first interval of all.
 - [Vortex mathematics](vortex-mathematics.md): Double one again and again, add the digits, and the result runs 1, 2, 4, 8, 7, 5 and starts anew.

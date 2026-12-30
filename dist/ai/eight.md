@@ -51,6 +51,7 @@ Etymology still to be read.
 - Eight is the day after the week: circumcision on the eighth day, David the eighth son. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XI.
 - Orpheus swore by eight gods. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XI.
 - As in a scale, the eighth is the first again. Newlands saw it in the elements. Note: A scale has seven different notes. The octave counts both ends. [Single witness. Can be tested] For: Royal Society of Chemistry, Periodic Table: development of the table.
+- The eighth sphere sings to the ninth, and it sings without a sound. Note: Both lie beyond the seven planets. The teacher sees them first, then the pupil. Asked how one sings such a hymn, the pupil falls silent, and this is the answer. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Eighth and Ninth, VI 58 to 59.
 
 ## History
 
@@ -73,5 +74,6 @@ Number > Numbers and their meanings > The number eight.
 - [Western esotericism](western-esotericism.md): Orpheus swore by eight gods.
 - [Law of octaves](law-of-octaves.md): As in a scale, the eighth is the first again. Newlands saw it in the elements.
 - [Cosmic octave](cosmic-octave.md): As in a scale, the eighth is the first again. Newlands saw it in the elements.
+- [The number nine](nine.md): The eighth sphere sings to the ninth, and it sings without a sound.
 - [Numbers and their meanings](numbers.md): Each number has a planet, and all schools agree on which.
 - [The number three](three.md): Three is justice, because it stands in the middle between doing wrong and suffering it.

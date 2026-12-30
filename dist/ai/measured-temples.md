@@ -48,9 +48,9 @@ Form > Measured temples. Holds: Solomon's temple, Ley lines.
 - [Golden ratio](golden-ratio.md): Euclid defines a line cut in extreme and mean ratio and shows how to make the cut.
 - [Floating bodies](levitation.md): In Egypt a stone with a written sheet on it was struck, and moved off out of sight.
 - [Ley lines](ley-lines.md): Old mounds, stones, churches and moats lie on straight lines. They were the tracks of early travellers.
+- [As above, so below](macrocosm-and-microcosm.md): Egypt is the image of heaven, and its temples are the temple of the whole world.
 - [The number seven](seven.md): The Great Pyramid was planned 280 cubits high on a side of 440: seven parts up for eleven along each side.
 - [The number eleven](eleven.md): The Great Pyramid was planned 280 cubits high on a side of 440: seven parts up for eleven along each side.
-- [As above, so below](macrocosm-and-microcosm.md): Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep.
 - [The number six](six.md): Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep.
 - [The number ten](ten.md): Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep.
 - [Cube](cube.md): The ark of the covenant was two and a half cubits long, one and a half wide and one and a half high.

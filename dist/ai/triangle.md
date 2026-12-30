@@ -46,6 +46,7 @@ Form > Equilateral triangle.
 - [Rows of numbers](number-series.md): One triangle holds many rows: the counting numbers, the tetractys, the pyramids of balls, the doublings and the Fibonacci numbers.
 - [Phi, pi and four](phi-pi-four.md): The slope of the Great Pyramid comes close to pi and to phi at the same time.
 - [Relativity](relativity.md): Every musical interval has a speed, and every one of these speeds draws a triangle of Pythagoras.
+- [The number seven](seven.md): A prayer of Hermes runs through the Greek vowels in rows that grow longer and longer.
 - [The number six](six.md): Six is marriage: two triangles set into each other, one male and one female.
 - [Tetractys](tetractys.md): One, two, three and four make ten, and ten is a perfect triangle.
 - [The number three](three.md): Three is the first true odd number, and one and two together make it. So the triangle is its sign.
