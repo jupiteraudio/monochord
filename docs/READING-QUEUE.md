@@ -75,8 +75,8 @@ Together 37,619 thousand characters, about 16 nights.
 
 ## Page by page, online
 
-The Serpent Power (Avalon). Iridiagnosis (Lindlahr). De la baguette divinatoire (Chevreul). Agrippa, book II, the rest. Numbers (Westcott). The articles of Tesla that are online. These are slower, because no plain text is here.
+Feynman on resonance, chapter 23. The Franklin report of 1784. Roth on biomagnetism, the second half. The Serpent Power (Avalon). Iridiagnosis (Lindlahr). De la baguette divinatoire (Chevreul). Agrippa, book II, the rest. Numbers (Westcott). The articles of Tesla that are online. These are slower, because no plain text is here.
 
 ## Still to be found or bought
 
-For iridology: Jensen, The Science and Practice of Iridology. For Reiki: Stein, Alternate Currents; Usui, The Original Reiki Handbook. For radiesthesia: Mermet, Principles and Practice; Barrett and Besterman, The Divining-Rod. For Chinese medicine: the eight books in the list given on 30 December. The Readings page of the site marks every other book that is not read yet, 261 in all.
+For iridology: Jensen, The Science and Practice of Iridology. For Reiki: Stein, Alternate Currents; Usui, The Original Reiki Handbook. For radiesthesia: Mermet, Principles and Practice; Barrett and Besterman, The Divining-Rod. For bioresonance: Lakhovsky, The Secret of Life; Ernst, Bioresonance, a study of pseudo-scientific language. For the electric body: Galvani, De viribus electricitatis; Becker, The Body Electric. For resonance: French, Vibrations and Waves. For Chinese medicine: the eight books in the list given on 30 December. The Readings page of the site marks every other book that is not read yet, 270 in all.

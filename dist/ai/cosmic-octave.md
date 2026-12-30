@@ -46,4 +46,5 @@ Sound > Cosmic octave. Holds: Solfeggio tones.
 - [One law, many bodies](same-law.md): Many chemical reactions and all radioactive atoms fade by halves: the same time for each half.
 - [Sounding cosmos](sounding-cosmos.md): A black hole in Perseus sounds a B flat, 57 octaves below the middle of the piano.
 - [Nikola Tesla](tesla.md): All movement in nature is periodic, from planets and tides to living things and generations.
+- [Matter in tune](tuned-matter.md): In carbon dioxide one swing is almost exactly the octave of another: 1,337 to 667. The two mix, and the gas holds warmth on a wider band.
 - [The number two](two.md): Half a string sounds the octave. Two to one is the first interval of all.

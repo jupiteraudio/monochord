@@ -420,6 +420,44 @@
           "claim": "The elements must first"
         }
       ]
+    },
+    {
+      "id": "ring",
+      "name": "Ringing long, choosing finely",
+      "rule": "What rings long hears one tone. What rings short hears many.",
+      "why": "To tell two close tones apart you must listen for a while. A thing that falls silent at once has had no time to compare.",
+      "cells": [
+        {
+          "field": "physics",
+          "text": "From the tide of the air to a nucleus, one curve",
+          "concept": "tuned-matter",
+          "claim": "One curve fits"
+        },
+        {
+          "field": "chemistry",
+          "text": "Each molecule takes in only its own light",
+          "concept": "tuned-matter",
+          "claim": "Every molecule has"
+        },
+        {
+          "field": "life",
+          "text": "Small parts of a cell can hardly ring in water",
+          "concept": "tuned-matter",
+          "claim": "In water very small"
+        },
+        {
+          "field": "music",
+          "text": "A bell keeps sounding from light taps",
+          "concept": "resonance",
+          "claim": "Many light taps"
+        },
+        {
+          "field": "old",
+          "text": "A string wakes only the string that is tuned alike",
+          "concept": "resonance",
+          "claim": "Touch one string, and"
+        }
+      ]
     }
   ]
 }

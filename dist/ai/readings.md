@@ -302,6 +302,10 @@
 - De viribus electricitatis in motu musculari, Luigi Galvani, 1791. Still to read. The frogs of Bologna.
 - The Body Electric, Robert O. Becker and Gary Selden, 1985. Still to read. A surgeon on electricity, bones and healing, with strong claims beside solid work.
 - Popular Superstitions, and the Truths Contained Therein, Herbert Mayo, 1851. Still to read. A doctor on mesmerism, the divining rod and the Od of Reichenbach. https://www.gutenberg.org/ebooks/58197
+- The Feynman Lectures on Physics, chapter 23: Resonance, Richard Feynman, 1963. Read in part. The best few pages on resonance there are. So far read through a summary. https://www.feynmanlectures.caltech.edu/I_23.html
+- Vibrations and Waves, A. P. French, 1971. Still to read. The textbook to start from, with little mathematics at first.
+- Bioresonance, a study of pseudo-scientific language, Edzard Ernst, 2004. Still to read. On the words used for these machines.
+- The Secret of Life, Georges Lakhovsky, 1939. Still to read. Cells as small radio circuits: the book behind much of today's frequency healing.
 - Elements, Book I, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html
 - Elements, subject index (Books I-XIII), Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/subjindex.html
 - Elements, Book XIII, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookXIII/bookXIII.html
@@ -695,3 +699,24 @@
 - Audio-frequency Nuclear-resonance Echoes, Nature 180, J. G. Powles and D. Cutler, 1957. Cited in the almanac. https://www.nature.com/articles/1801344a0
 - Piezoelectric properties of biological polymers, Eiichi Fukada, 1983. Cited in the almanac. https://doi.org/10.1017/S0033583500004923
 - Electrical Properties of Bone, a review, Roderic Lakes, web page. Cited in the almanac. https://lakeslab.ep.wisc.edu/BoneElectr.html
+- The Feynman Lectures on Physics, volume I, chapter 23: Resonance, Richard Feynman, 1963. Cited in the almanac. https://www.feynmanlectures.caltech.edu/I_23.html
+- Fermi Resonance and the Quantum Mechanical Basis of Global Warming, Robin Wordsworth and others, 2024. Cited in the almanac. https://arxiv.org/abs/2401.15177
+- Molecules Vibrate, UCAR Center for Science Education, web page. Cited in the almanac. https://scied.ucar.edu/learning-zone/atmosphere/molecular-vibration-modes
+- Résonance, chimie, Encyclopædia Universalis, web page. Cited in the almanac. https://www.universalis.fr/encyclopedie/resonance-chimie/
+- Resonance (chemistry), Wikipedia contributors, 2026. Cited in the almanac. https://en.wikipedia.org/wiki/Resonance_(chemistry)
+- Resonance Energy Transfer: From Fundamental Theory to Recent Applications, Garth Jones and David Bradshaw, 2019. Cited in the almanac. https://doi.org/10.3389/fphy.2019.00100
+- Dependence of the Kinetics of Singlet-Singlet Energy Transfer on Spectral Overlap, Richard Haugland, Juan Yguerabide and Lubert Stryer, 1969. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC534026
+- The Hoyle state in carbon-12, Martin Freer and Hans Fynbo, 2014. Cited in the almanac. https://research.birmingham.ac.uk/files/17850791/Freer_Hoyle_state_Progress_Particle_Nuclear_Physics_2014.pdf
+- An anthropic myth: Fred Hoyle's carbon-12 resonance level, Helge Kragh, 2010. Cited in the almanac. https://doi.org/10.1007/s00407-010-0068-8
+- Why are the microwaves in a microwave oven tuned to water?, Christopher Baird, 2014. Cited in the almanac. https://www.wtamu.edu/~cbaird/sq/2014/10/15/why-are-the-microwaves-in-a-microwave-oven-tuned-to-water
+- Viscous Damping of Vibrations in Microtubules, Kenneth Foster and James Baish, 2000. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC3456309
+- Vibrational resonances in biological systems at microwave frequencies, Robert Adair, 2002. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC1301920
+- Noise enhancement of information transfer in crayfish mechanoreceptors by stochastic resonance, Nature 365, John Douglass, Frank Moss and others, 1993. Cited in the almanac. https://www.nature.com/articles/365337a0
+- Bioresonance therapy, Wikipedia contributors, 2026. Cited in the almanac. https://en.wikipedia.org/wiki/Bioresonance_therapy
+- BioResonance Therapy, Memorial Sloan Kettering Cancer Center, web page. Cited in the almanac. https://www.mskcc.org/cancer-care/integrative-medicine/herbs/bioresonance-therapy
+- Is electrodermal testing as effective as skin prick tests for diagnosing allergies? BMJ 322, George Lewith and others, 2001. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC26588
+- Efficacy trial of bioresonance in children with atopic dermatitis, Martin Schöni and others, 1997. Cited in the almanac. https://karger.com/IAA/article/doi/10.1159/000237460
+- Evidence for the Efficacy of a Bioresonance Method in Smoking Cessation: A Pilot Study, Aylin Pihtili, Michael Galle and others, 2014. Cited in the almanac. https://pubmed.ncbi.nlm.nih.gov/25231565/
+- From Alzheimer’s to Zebrafish, on Albert Abrams, Regulatory Affairs Professionals Society, 2014. Cited in the almanac. https://library.raps.org/SampleBook/11
+- Royal Rife, Wikipedia contributors, 2026. Cited in the almanac. https://en.wikipedia.org/wiki/Royal_Rife
+- Australia cancels all bioresonance devices, guest post at edzardernst.com, Loretta Marron, 2020. Cited in the almanac. https://edzardernst.com/2020/05/australia-cancels-all-bioresonance-devices/

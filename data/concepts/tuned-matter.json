@@ -1,0 +1,222 @@
+{
+  "id": "tuned-matter",
+  "name": "Matter in tune",
+  "also": [
+    "molecular vibration",
+    "spectroscopy",
+    "chemical resonance",
+    "damping"
+  ],
+  "numbers": [],
+  "summary": "Resonance in molecules, atoms and nuclei: how matter chooses its tones, and what makes it fall silent.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": 1926,
+      "when": "1926",
+      "text": "Heisenberg brings the word resonance into the physics of electrons, by a comparison with joined swings.",
+      "source": "universalis-resonance",
+      "lane": "wider"
+    },
+    {
+      "year": 1953.5,
+      "when": "1953",
+      "text": "Hoyle needs a level in the carbon nucleus, and it is found.",
+      "source": "freer-2014",
+      "lane": "wider"
+    },
+    {
+      "year": 1993,
+      "when": "1993",
+      "text": "Noise is shown to help the senses of a crayfish.",
+      "source": "douglass-1993",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "One curve fits a circuit, a salt crystal, a magnet and the nucleus of an atom: little answer, then a peak, then little again.",
+      "sources": [
+        {
+          "id": "feynman-23",
+          "at": "resonance in nature"
+        }
+      ],
+      "links": [
+        "resonance",
+        "same-law"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Feynman shows them side by side, from the tide of the air, ten hours long, to a nucleus that swings many million million million times a second."
+    },
+    {
+      "text": "The longer a thing rings, the finer it chooses its tone. What falls silent at once answers to almost anything.",
+      "sources": [
+        {
+          "id": "feynman-23",
+          "at": "width and Q"
+        }
+      ],
+      "links": [
+        "resonance"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "The two cannot be had apart. A bell is picky, a drum with a pillow in it is not. One iron nucleus is so choosy that a few centimetres a second of movement put it out of tune."
+    },
+    {
+      "text": "Every molecule has its own set of swings. Nitrogen has one. Carbon dioxide has three.",
+      "sources": [
+        {
+          "id": "ucar-molecules",
+          "at": "the animation"
+        }
+      ],
+      "links": [
+        "quantum"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Balls on springs are a good picture. Light of the right rhythm is taken in, and a gap in the light shows which molecule was there. This is how we know what distant air is made of."
+    },
+    {
+      "text": "Two gases make up almost all of the air, and warmth passes through both. A trace of carbon dioxide has the right swing, and holds it back.",
+      "sources": [
+        {
+          "id": "ucar-molecules",
+          "at": "greenhouse gases"
+        },
+        {
+          "id": "wordsworth-2024",
+          "at": "introduction"
+        }
+      ],
+      "links": [
+        "transduction"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Nitrogen and oxygen swing too, but evenly on both sides, so light finds no handle on them."
+    },
+    {
+      "text": "In carbon dioxide one swing is almost exactly the octave of another: 1,337 to 667. The two mix, and the gas holds warmth on a wider band.",
+      "sources": [
+        {
+          "id": "wordsworth-2024",
+          "at": "the Fermi resonance"
+        }
+      ],
+      "links": [
+        "two",
+        "cosmic-octave"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "The numbers count waves in a centimetre. The authors call the octave accidental. About half of what this gas does to the warmth of the Earth rests on it."
+    },
+    {
+      "text": "In chemistry the word means something else. In benzene nothing swings to and fro. One state of rest lies between two drawings of it.",
+      "sources": [
+        {
+          "id": "wiki-mesomer",
+          "at": "definition"
+        },
+        {
+          "id": "universalis-resonance",
+          "at": "opening"
+        }
+      ],
+      "links": [
+        "six"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The name came from Heisenberg in 1926. He compared the mathematics with two swings that are joined. The word stayed, and has misled students ever since."
+    },
+    {
+      "text": "A molecule that has caught light can hand it to a neighbour in tune, without sending a ray. Twice as far away, it works 64 times less.",
+      "sources": [
+        {
+          "id": "jones-2019",
+          "at": "introduction"
+        },
+        {
+          "id": "stryer-1969",
+          "at": "abstract"
+        }
+      ],
+      "links": [
+        "resonance",
+        "same-law"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Leaves do this many times over, until the light reaches the place where it is used. In the laboratory it serves as a ruler for single molecules."
+    },
+    {
+      "text": "Without one resonance in its nucleus, carbon would be rare, and so would we.",
+      "sources": [
+        {
+          "id": "freer-2014",
+          "at": "introduction"
+        }
+      ],
+      "links": [
+        "sounding-cosmos"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Three nuclei of helium must meet in a hot star. Hoyle worked out in 1953 that carbon needed a level at the right energy, and it was found. The tale that he argued from human life was added later, says the historian Helge Kragh."
+    },
+    {
+      "text": "A microwave oven works because it hits the resonance of water.",
+      "sources": [],
+      "links": [],
+      "against": [
+        {
+          "id": "baird-microwave",
+          "at": "first answer"
+        }
+      ],
+      "sort": "taught",
+      "note": "A common belief. The waves push the water to turn, and the pushing warms it. The oven swings at 2.45 thousand million a second, well below where water takes in most, so that the waves reach the inside of the food."
+    },
+    {
+      "text": "In water very small things can hardly ring. The water takes the swing away before it has begun.",
+      "sources": [
+        {
+          "id": "foster-baish",
+          "at": "abstract"
+        },
+        {
+          "id": "adair-2002",
+          "at": "abstract"
+        }
+      ],
+      "links": [
+        "resonance"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Foster and Baish worked it out for the fine tubes in a cell. The brake is many times too strong. Think of a bell in honey. The swings inside a single molecule are much faster, and they do exist."
+    },
+    {
+      "text": "A little noise can help a weak signal. Hairs on the tail of a crayfish feel a faint movement better in slightly restless water.",
+      "sources": [
+        {
+          "id": "douglass-1993",
+          "at": "abstract"
+        }
+      ],
+      "links": [
+        "transduction"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "It is called stochastic resonance, though nothing here is tuned. Too little noise, and the signal stays under the threshold. Too much, and it drowns."
+    }
+  ]
+}

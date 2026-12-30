@@ -425,6 +425,22 @@
       "text": "The body shines most strongly here, as heat.",
       "source": "hyperphysics-body",
       "rough": true
+    },
+    {
+      "lane": "world",
+      "name": "Carbon dioxide bends",
+      "hz": 20000000000000.0,
+      "text": "The swing that holds back warmth. Its stretch lies almost an octave higher.",
+      "source": "wordsworth-2024",
+      "rough": true
+    },
+    {
+      "lane": "world",
+      "name": "Tide of the air",
+      "hz": 2.24e-05,
+      "text": "The Moon lifts the air every 12.4 hours. The air by itself would swing in about ten and a half.",
+      "source": "feynman-23",
+      "rough": true
     }
   ],
   "kinds": {

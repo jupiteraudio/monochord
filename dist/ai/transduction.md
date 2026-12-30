@@ -117,3 +117,4 @@ Sound > Resonance > Transduction.
 - [Crystals](crystals.md): Quartz turns pressure into voltage and voltage into pressure.
 - [As above, so below](macrocosm-and-microcosm.md): Iron rings hang from a magnet in a chain, and each holds more weakly than the one before. So every copy is fainter than its model.
 - [Gematria](gematria.md): Give each letter its own note, and two musicians can talk through their instruments.
+- [Matter in tune](tuned-matter.md): Two gases make up almost all of the air, and warmth passes through both. A trace of carbon dioxide has the right swing, and holds it back.

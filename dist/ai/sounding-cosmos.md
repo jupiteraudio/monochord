@@ -45,3 +45,4 @@ Cosmos > Music of the spheres > Sounding cosmos.
 - [Cosmic octave](cosmic-octave.md): A black hole in Perseus sounds a B flat, 57 octaves below the middle of the piano.
 - [Transduction](transduction.md): Two black holes that fell together gave a rising tone from 35 to 250 Hz, inside the range of hearing.
 - [Nikola Tesla](tesla.md): Tesla discovered the Earth's resonance that now bears Schumann's name.
+- [Matter in tune](tuned-matter.md): Without one resonance in its nucleus, carbon would be rare, and so would we.

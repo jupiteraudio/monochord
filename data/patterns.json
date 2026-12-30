@@ -74,6 +74,10 @@
         {
           "concept": "vortex-mathematics",
           "claim": "Double one again"
+        },
+        {
+          "concept": "tuned-matter",
+          "claim": "In carbon dioxide one swing"
         }
       ],
       "why": [
@@ -462,6 +466,10 @@
         {
           "concept": "quantum",
           "claim": "The colours of glowing"
+        },
+        {
+          "concept": "tuned-matter",
+          "claim": "Every molecule has"
         }
       ],
       "why": [
@@ -858,6 +866,10 @@
         {
           "concept": "electric-body",
           "claim": "Some people fall ill"
+        },
+        {
+          "concept": "bioresonance",
+          "claim": "Three testers"
         }
       ],
       "why": [
@@ -958,6 +970,10 @@
         {
           "concept": "tesla",
           "claim": "Energy moves through all space"
+        },
+        {
+          "concept": "bioresonance",
+          "claim": "Every organ and every illness"
         }
       ],
       "why": [
@@ -1116,6 +1132,102 @@
       ],
       "test": "Compare the details, and not the word. Did the old teaching say how strong, where and when? Where it did, check that.",
       "try": "Write down what you would expect of an aura: colour, reach, what changes it. Then read the claim about the light of the body, and mark what fits."
+    },
+    {
+      "id": "let-it-ring",
+      "name": "What lets it ring",
+      "figure": "tuned-matter",
+      "lead": "Two things decide whether something sings: that it can swing, and that nothing stops it. Teachers of tuning like to speak of the first. The second explains more.",
+      "see": [
+        {
+          "concept": "tuned-matter",
+          "claim": "In water very small"
+        },
+        {
+          "concept": "tuned-matter",
+          "claim": "The longer a thing rings"
+        },
+        {
+          "concept": "resonance",
+          "claim": "Losses always hold"
+        },
+        {
+          "concept": "tesla",
+          "claim": "Perfect resonance"
+        },
+        {
+          "concept": "resonance",
+          "claim": "Many light taps"
+        },
+        {
+          "concept": "bioresonance",
+          "claim": "There is a real medicine"
+        }
+      ],
+      "why": [
+        {
+          "by": "Physics",
+          "text": "Each swing pays a toll to what surrounds it. In thin air a bell pays little. In honey it pays everything at once."
+        },
+        {
+          "by": "Size",
+          "text": "The smaller a thing, the more skin it has for its weight, and the harder water holds it."
+        },
+        {
+          "by": "Trade",
+          "text": "What rings long hears only one tone. What rings short hears many, and none of them well. The ear lives between the two."
+        }
+      ],
+      "test": "Before you ask for the frequency of something, ask how long it would ring after one tap. If the answer is less than one swing, it has no tone to speak of.",
+      "try": "Tap a wine glass in the air, then hold it under water and tap again."
+    },
+    {
+      "id": "one-word",
+      "name": "One word, many things",
+      "figure": "bioresonance",
+      "lead": "Resonance is a swing that grows, a state of rest in benzene, a hiss that helps a crayfish, a machine in a practice, and what a friend's story does to you. One word walks through all of them.",
+      "see": [
+        {
+          "concept": "tuned-matter",
+          "claim": "In chemistry the word"
+        },
+        {
+          "concept": "tuned-matter",
+          "claim": "A little noise"
+        },
+        {
+          "concept": "tuned-matter",
+          "claim": "A microwave oven"
+        },
+        {
+          "concept": "bioresonance",
+          "claim": "Every organ and every illness"
+        },
+        {
+          "concept": "law-of-octaves",
+          "claim": "The octave holds"
+        },
+        {
+          "concept": "radiesthesia",
+          "claim": "The rods of Moses"
+        }
+      ],
+      "why": [
+        {
+          "by": "Borrowing",
+          "text": "A new find needs a name, and an old one is at hand. Heisenberg did it, and so did the makers of machines."
+        },
+        {
+          "by": "Force of a word",
+          "text": "A word from physics carries trust with it. Sometimes the trust travels further than the physics."
+        },
+        {
+          "by": "A good picture",
+          "text": "Some borrowed words are true pictures. That a story resonates says something no other word says."
+        }
+      ],
+      "test": "Ask three questions in each case: what swings, how fast, and what happens when you change the rhythm a little? Where there is an answer, it is the physical thing.",
+      "try": "Look for \"energy\", \"field\" or \"frequency\" in an advertisement, and ask the three questions."
     }
   ]
 }

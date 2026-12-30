@@ -40,6 +40,7 @@ Matter > Quantum. Holds: Law of octaves.
 
 ## Connected to
 
+- [Bioresonance](bioresonance.md): There is a real medicine of resonance: the scanner. Hydrogen in the body is tuned by a strong magnet, struck with radio, and answers.
 - [Cymatics](cymatics.md): Chladni found a formula that foretells the figures of round plates.
 - [The electric body](electric-body.md): Water sings in the Earth's field. Its hydrogen turns about 2,000 times a second, a high tone that a coil can make audible.
 - [Homeopathy](homeopathy.md): Beyond the step called 12C it is unlikely that one molecule of the substance is left.
@@ -48,3 +49,4 @@ Matter > Quantum. Holds: Law of octaves.
 - [Resonance](resonance.md): The whole numbers of the atom arise as they do on a vibrating string, from the number of still points.
 - [Golden ratio](golden-ratio.md): In a magnet near absolute zero, the two lowest tones come close to the golden ratio.
 - [Symmetry](symmetry.md): For each smooth symmetry in the laws of nature, something stays the same for ever.
+- [Matter in tune](tuned-matter.md): Every molecule has its own set of swings. Nitrogen has one. Carbon dioxide has three.

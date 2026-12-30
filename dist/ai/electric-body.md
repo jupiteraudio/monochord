@@ -53,6 +53,7 @@ Matter > The electric body. Holds: Radiesthesia.
 
 ## Connected to
 
+- [Bioresonance](bioresonance.md): What the machine reads is the resistance of the skin.
 - [The number two](two.md): Every living cell is a small battery. Inside it is about seven hundredths of a volt lower than outside.
 - [One law, many bodies](same-law.md): The heart has a magnetic field. At the chest it is about half a million times weaker than the Earth's.
 - [Transduction](transduction.md): The heart has a magnetic field. At the chest it is about half a million times weaker than the Earth's.

@@ -89,3 +89,17 @@ export const round = (speed, way) => speed / way;
 export const faint = (r, strength, at) => strength * (at / r) ** 3;
 // Hydrogen in a magnetic field: turns a second for a field in microtesla.
 export const larmor = field => 42.577 * field;
+// Swings of some molecules, in waves per centimetre. light: can heat light take hold of it?
+export const MOLECULES = {
+  bend: { name: "Carbon dioxide, bending", wn: 667, light: true }, sym: { name: "Carbon dioxide, both sides out", wn: 1337, light: false }, anti: { name: "Carbon dioxide, side to side", wn: 2349, light: true },
+  hbend: { name: "Water, bending", wn: 1595, light: true }, hsym: { name: "Water, both arms out", wn: 3657, light: true }, n2: { name: "Nitrogen", wn: 2330, light: false }
+};
+export const perSecond = wn => wn * 29979245800;
+// A struck body: what is left of the swing after n turns, when it rings with quality q.
+export const left = (turns, q) => Math.exp(-Math.PI * turns / q);
+// A weak wave under a threshold, helped by noise. Returns how well the crossings follow the wave: 0 not at all, 1 fully.
+export function helped(noise, steps = 4000, seed = 7) {
+  let s = seed, spare = 0; const r = () => ((s = s * 16807 % 2147483647) / 2147483647), out = []; let up = 0, down = 0;
+  for (let i = 0; i < steps; i++) { const w = .6 * Math.sin(2 * Math.PI * i / 100), n = noise * Math.sqrt(-2 * Math.log(r())) * Math.cos(2 * Math.PI * r()), on = w + n > 1; out.push([w, w + n, on]); if (on) w > 0 ? up++ : down++; }
+  return { out, score: (up - down) / (steps / 2) };
+}

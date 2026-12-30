@@ -117,3 +117,4 @@ Under a claim: only the names of the sources, each a link, and a Details button 
 
 - Done, first round: iridology, Reiki, radiesthesia. Next: read Lindlahr, Chevreul's whole book, Barrett and Besterman; other maps of the body (ear, foot, hand, tongue); Mesmer; Therapeutic Touch.
 - Only as history and claims. Never a promise, never a reason to wait with a doctor.
+- Done, second round: the electric body, matter in tune, bioresonance. Next: nerves (Hodgkin and Huxley), pacemakers and other electric medicine with proof, Reichenbach's Od, Burr, Reich, Lakhovsky at the source; coupled swings and Huygens' clocks; the ear as a row of tuned strings.

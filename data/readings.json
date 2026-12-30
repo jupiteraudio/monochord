@@ -7351,6 +7351,84 @@
       "url": "https://www.gutenberg.org/ebooks/58197",
       "read": "no",
       "note": "A doctor on mesmerism, the divining rod and the Od of Reichenbach."
+    },
+    {
+      "title": "The Feynman Lectures on Physics, chapter 23: Resonance",
+      "author": "Richard Feynman",
+      "when": "1963",
+      "theme": "Frequency",
+      "kind": "Scholarship",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "concepts": [
+        "resonance",
+        "tuned-matter"
+      ],
+      "url": "https://www.feynmanlectures.caltech.edu/I_23.html",
+      "read": "part",
+      "note": "The best few pages on resonance there are. So far read through a summary."
+    },
+    {
+      "title": "Vibrations and Waves",
+      "author": "A. P. French",
+      "when": "1971",
+      "theme": "Frequency",
+      "kind": "Scholarship",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "concepts": [
+        "resonance",
+        "tuned-matter"
+      ],
+      "url": "",
+      "read": "no",
+      "note": "The textbook to start from, with little mathematics at first."
+    },
+    {
+      "title": "Bioresonance, a study of pseudo-scientific language",
+      "author": "Edzard Ernst",
+      "when": "2004",
+      "theme": "Healing and breath",
+      "kind": "Scholarship",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "bioresonance"
+      ],
+      "url": "",
+      "read": "no",
+      "note": "On the words used for these machines."
+    },
+    {
+      "title": "The Secret of Life",
+      "author": "Georges Lakhovsky",
+      "when": "1939",
+      "theme": "Healing and breath",
+      "kind": "Modern teaching",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "bioresonance"
+      ],
+      "url": "",
+      "read": "no",
+      "note": "Cells as small radio circuits: the book behind much of today's frequency healing."
     }
   ]
 }
