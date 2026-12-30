@@ -7043,6 +7043,217 @@
       "url": "https://github.com/xiaopangxia/TCM-Ancient-Books",
       "read": "part",
       "note": "The root of all Chinese medicine, in two halves of 81 chapters. Read so far in Chinese: Suwen 1 to 26, and Lingshu 12, 15, 17, 44, 64, 65, 71 and 78. It goes on every night."
+    },
+    {
+      "title": "The Divining Rod",
+      "author": "Charles Latimer",
+      "when": "1876",
+      "theme": "Healing and breath",
+      "kind": "Original text",
+      "eras": [
+        "romantic"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "concepts": [
+        "radiesthesia"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/45020",
+      "read": "whole",
+      "note": "A railway engineer who believed in the rod, with a good collection of older reports. Read word by word."
+    },
+    {
+      "title": "Curious Myths of the Middle Ages",
+      "author": "Sabine Baring-Gould",
+      "when": "1866",
+      "theme": "Healing and breath",
+      "kind": "Scholarship",
+      "eras": [
+        "romantic"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "radiesthesia"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/36127",
+      "read": "part",
+      "note": "The chapter on the divining rod is read word by word. The others wait: the Sleepers of Ephesus, the Grail, the Man in the Moon."
+    },
+    {
+      "title": "De Re Metallica",
+      "author": "Georgius Agricola, tr. Herbert and Lou Hoover",
+      "when": "1556",
+      "theme": "Healing and breath",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "radiesthesia",
+        "alchemy"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/38015",
+      "read": "part",
+      "note": "The first great book on mining. Read so far: how to find a vein, and the quarrel over the twig, at the end of book II."
+    },
+    {
+      "title": "Letter to Ampère on a class of muscular movements",
+      "author": "Michel-Eugène Chevreul",
+      "when": "1833",
+      "theme": "Healing and breath",
+      "kind": "Original text",
+      "eras": [
+        "romantic"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "radiesthesia"
+      ],
+      "url": "https://cdn.centerforinquiry.org/wp-content/uploads/sites/29/2001/07/22164826/p35.pdf",
+      "read": "part",
+      "note": "The pendulum explained. So far known from a summary of the English translation."
+    },
+    {
+      "title": "De la baguette divinatoire",
+      "author": "Michel-Eugène Chevreul",
+      "when": "1854",
+      "theme": "Healing and breath",
+      "kind": "Original text",
+      "eras": [
+        "romantic"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "radiesthesia"
+      ],
+      "url": "https://fr.wikisource.org/wiki/De_la_baguette_divinatoire/Introduction",
+      "read": "no",
+      "note": "His whole book on the rod, the pendulum and turning tables. In French, free."
+    },
+    {
+      "title": "The Divining-Rod: An Experimental and Psychological Investigation",
+      "author": "William Barrett and Theodore Besterman",
+      "when": "1926",
+      "theme": "Healing and breath",
+      "kind": "Scholarship",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "radiesthesia"
+      ],
+      "url": "",
+      "read": "no",
+      "note": "The best case made for the rod by people who tested it."
+    },
+    {
+      "title": "Principles and Practice of Radiesthesia",
+      "author": "Abbé Alexis Mermet",
+      "when": "1935",
+      "theme": "Healing and breath",
+      "kind": "Modern teaching",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "radiesthesia"
+      ],
+      "url": "",
+      "read": "no",
+      "note": "The main textbook of the pendulum, by a Swiss priest."
+    },
+    {
+      "title": "Iridiagnosis and Other Diagnostic Methods",
+      "author": "Henry Lindlahr",
+      "when": "1919",
+      "theme": "Healing and breath",
+      "kind": "Original text",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "concepts": [
+        "iridology"
+      ],
+      "url": "https://wellcomecollection.org/works/mb4p8y3e",
+      "read": "no",
+      "note": "The classic American handbook, free as a scan."
+    },
+    {
+      "title": "The Science and Practice of Iridology",
+      "author": "Bernard Jensen",
+      "when": "1952",
+      "theme": "Healing and breath",
+      "kind": "Modern teaching",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "concepts": [
+        "iridology"
+      ],
+      "url": "",
+      "read": "no",
+      "note": "The chart that most iris readers use today."
+    },
+    {
+      "title": "Alternate Currents: Reiki’s Circulation in the Twentieth-Century North Pacific",
+      "author": "Justin B. Stein",
+      "when": "2023",
+      "theme": "Healing and breath",
+      "kind": "Scholarship",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "East Asia",
+        "Americas"
+      ],
+      "concepts": [
+        "reiki"
+      ],
+      "url": "",
+      "read": "no",
+      "note": "The history of Reiki by a historian of religion."
+    },
+    {
+      "title": "The Original Reiki Handbook of Dr. Mikao Usui",
+      "author": "Mikao Usui, ed. Frank Arjava Petter",
+      "when": "1999",
+      "theme": "Healing and breath",
+      "kind": "Original text",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "East Asia"
+      ],
+      "concepts": [
+        "reiki"
+      ],
+      "url": "",
+      "read": "no",
+      "note": "The handbook used in Usui’s society, in translation."
     }
   ]
 }

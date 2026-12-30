@@ -1,0 +1,157 @@
+{
+  "id": "reiki",
+  "name": "Reiki",
+  "also": [
+    "Usui Reiki Ryoho",
+    "laying on of hands",
+    "energy healing"
+  ],
+  "numbers": [],
+  "summary": "A Japanese way of healing by the hands, born in the 1920s, that went round the world and came home changed.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": 1922,
+      "when": "April 1922",
+      "text": "Mikao Usui founds his Reiki society in Tokyo.",
+      "source": "stein-reiki",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1923,
+      "when": "1923",
+      "text": "After the great earthquake Usui treats the wounded of Tokyo.",
+      "source": "stein-reiki",
+      "lane": "wider"
+    },
+    {
+      "year": 1998,
+      "when": "1998",
+      "text": "A test thought out by a schoolgirl appears in a leading medical journal: healers do not feel a hand they cannot see.",
+      "source": "rosa-1998",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "A life force flows through the hands to whoever needs it. The healer only lets it pass.",
+      "sources": [
+        {
+          "id": "stein-reiki",
+          "at": "practice"
+        }
+      ],
+      "links": [
+        "chinese-medicine",
+        "chakras"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Ki is the Japanese word for the Chinese qi. What rei meant to Usui is not certain."
+    },
+    {
+      "text": "The word is older than the method. Other healers in Japan used it before Mikao Usui.",
+      "sources": [
+        {
+          "id": "stein-reiki",
+          "at": "other uses of the word"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "sort": "past",
+      "note": "In 1912 Tamari Kizo wrote of reiki as good energy against bad. Some used the word for prana, some for aura."
+    },
+    {
+      "text": "Usui fasted for 21 days on Mount Kurama. In April 1922 he opened his society in Tokyo.",
+      "sources": [
+        {
+          "id": "stein-reiki",
+          "at": "timeline"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "sort": "past",
+      "note": "Much of his life is known only from his memorial stone of 1927. The dates on the mountain are uncertain, and many papers burned in the air raids of 1945."
+    },
+    {
+      "text": "Five rules, for today only: no anger, no worry, be thankful, work hard, be kind.",
+      "sources": [
+        {
+          "id": "stein-reiki",
+          "at": "the five precepts"
+        }
+      ],
+      "links": [
+        "five"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "They go back to a song by Suzuki Bizan, printed in 1914. He joined Confucian self-training with New Thought and Christian Science from America. So East and West were mixed from the start."
+    },
+    {
+      "text": "Reiki went from Tokyo to Hawaii, from there to America, and in 1984 back to Japan.",
+      "sources": [
+        {
+          "id": "stein-reiki",
+          "at": "timeline"
+        }
+      ],
+      "links": [
+        "theosophy"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Hawayo Takata learned it from Chujiro Hayashi in the 1930s. She taught twelve positions of the hands, five minutes each. Before the war most healers in Japan used one hand."
+    },
+    {
+      "text": "Behind a screen, healers could not feel over which of their hands another hand was held. They were right 123 times out of 280.",
+      "sources": [
+        {
+          "id": "rosa-1998",
+          "at": "results"
+        }
+      ],
+      "links": [
+        "radiesthesia"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "That is 44 percent, and guessing gives 50. A girl of nine thought of the test. The healers practised Therapeutic Touch, a sister of Reiki."
+    },
+    {
+      "text": "For anxiety and low mood there is too little good research to say whether it helps.",
+      "sources": [
+        {
+          "id": "cochrane-reiki",
+          "at": "conclusions"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "sort": "tested",
+      "note": "Three small trials could be used. Nobody was harmed."
+    },
+    {
+      "text": "Real Reiki does more than pretended Reiki.",
+      "sources": [
+        {
+          "id": "mcmanus-2017",
+          "at": "results"
+        }
+      ],
+      "links": [],
+      "against": [
+        {
+          "id": "cochrane-reiki",
+          "at": "conclusions"
+        }
+      ],
+      "sort": "tested",
+      "note": "He counts 8 of 13 studies in favour. He belongs to a Reiki association, and did not grade the quality of the studies. Four found no difference, and in one neither kind helped."
+    }
+  ]
+}

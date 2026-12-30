@@ -286,6 +286,17 @@
 - Wheels of Life, Anodea Judith, 1987, second edition 1999. Read whole. The best known western book on chakras. It is warm and practical, and honest about what is her own addition: light and thought as elements are hers. Do not use it to judge an illness. The parts on healing with colour and on photographs of the aura do not hold up. https://search.worldcat.org/search?q=Anodea+Judith+Wheels+of+Life
 - The Philosophy of Freedom, Rudolf Steiner, 1894, revised 1918. Read whole. Can a person be free, and how would we know? Steiner starts from thinking, the one thing we make ourselves and can still look at. Slow reading, and worth it. His later teaching on races goes against the chapter on the individual in this book. https://gutenberg.org/files/55761/55761-h/55761-h.htm
 - The Inner Classic of the Yellow Emperor (Huangdi neijing), Anonymous, c. 100 BCE. Read in part. The root of all Chinese medicine, in two halves of 81 chapters. Read so far in Chinese: Suwen 1 to 26, and Lingshu 12, 15, 17, 44, 64, 65, 71 and 78. It goes on every night. https://github.com/xiaopangxia/TCM-Ancient-Books
+- The Divining Rod, Charles Latimer, 1876. Read whole. A railway engineer who believed in the rod, with a good collection of older reports. Read word by word. https://www.gutenberg.org/ebooks/45020
+- Curious Myths of the Middle Ages, Sabine Baring-Gould, 1866. Read in part. The chapter on the divining rod is read word by word. The others wait: the Sleepers of Ephesus, the Grail, the Man in the Moon. https://www.gutenberg.org/ebooks/36127
+- De Re Metallica, Georgius Agricola, tr. Herbert and Lou Hoover, 1556. Read in part. The first great book on mining. Read so far: how to find a vein, and the quarrel over the twig, at the end of book II. https://www.gutenberg.org/ebooks/38015
+- Letter to Ampère on a class of muscular movements, Michel-Eugène Chevreul, 1833. Read in part. The pendulum explained. So far known from a summary of the English translation. https://cdn.centerforinquiry.org/wp-content/uploads/sites/29/2001/07/22164826/p35.pdf
+- De la baguette divinatoire, Michel-Eugène Chevreul, 1854. Still to read. His whole book on the rod, the pendulum and turning tables. In French, free. https://fr.wikisource.org/wiki/De_la_baguette_divinatoire/Introduction
+- The Divining-Rod: An Experimental and Psychological Investigation, William Barrett and Theodore Besterman, 1926. Still to read. The best case made for the rod by people who tested it.
+- Principles and Practice of Radiesthesia, Abbé Alexis Mermet, 1935. Still to read. The main textbook of the pendulum, by a Swiss priest.
+- Iridiagnosis and Other Diagnostic Methods, Henry Lindlahr, 1919. Still to read. The classic American handbook, free as a scan. https://wellcomecollection.org/works/mb4p8y3e
+- The Science and Practice of Iridology, Bernard Jensen, 1952. Still to read. The chart that most iris readers use today.
+- Alternate Currents: Reiki’s Circulation in the Twentieth-Century North Pacific, Justin B. Stein, 2023. Still to read. The history of Reiki by a historian of religion.
+- The Original Reiki Handbook of Dr. Mikao Usui, Mikao Usui, ed. Frank Arjava Petter, 1999. Still to read. The handbook used in Usui’s society, in translation.
 - Elements, Book I, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html
 - Elements, subject index (Books I-XIII), Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/subjindex.html
 - Elements, Book XIII, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookXIII/bookXIII.html
@@ -646,3 +657,19 @@
 - The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, Anonymous, c. 100 BCE, edited 762. Cited in the almanac. https://github.com/xiaopangxia/TCM-Ancient-Books
 - The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, Anonymous, c. 100 BCE, printed 1896. Cited in the almanac. https://github.com/xiaopangxia/TCM-Ancient-Books
 - Illustrated Supplement to the Classic Arranged by Subject (Leijing tuyi), Zhang Jiebin, 1624. Cited in the almanac. https://github.com/xiaopangxia/TCM-Ancient-Books
+- Iridology: biological plausibility, clinical evidence, and implications for ophthalmic practice, Lorenzo Iuliano, Daniele Veritti and Paolo Lanzetta, 2026. Cited in the almanac. https://doi.org/10.1007/s00417-026-07342-w
+- Nature Cure: Philosophy and Practice Based on the Unity of Disease and Cure, Henry Lindlahr, 1913. Cited in the almanac. https://chestofbooks.com/health/natural-cure/Henry-Lindlahr/Nature-Cure/The-Story-of-a-Great-Discovery.html
+- How Iris Recognition Works, John Daugman, 2004. Cited in the almanac. https://doi.org/10.1109/TCSVT.2003.818350
+- Somatic Motor and Sensory Representation in the Cerebral Cortex of Man, Wilder Penfield and Edwin Boldrey, 1937. Cited in the almanac. https://doi.org/10.1093/brain/60.4.389
+- Usui Reiki Ryoho (Reiki, Japan), World Religions and Spirituality Project, Justin Stein, 2016. Cited in the almanac. https://wrldrels.org/2017/01/24/reiki-japan/
+- Reiki for depression and anxiety, Cochrane review, Janine Joyce and G. Peter Herbison, 2015. Cited in the almanac. https://www.cochrane.org/evidence/CD006833_reiki-depression-and-anxiety
+- Reiki Is Better Than Placebo and Has Broad Potential as a Complementary Health Therapy, David McManus, 2017. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC5871310
+- A Close Look at Therapeutic Touch, JAMA 279, Linda Rosa, Emily Rosa, Larry Sarner and Stephen Barrett, 1998. Cited in the almanac. https://pubmed.ncbi.nlm.nih.gov/9533499/
+- De Re Metallica, tr. Herbert and Lou Hoover, 1912, Georgius Agricola, 1556. Cited in the almanac. https://www.gutenberg.org/ebooks/38015
+- Notes to De Re Metallica, Herbert and Lou Hoover, 1912. Cited in the almanac. https://www.gutenberg.org/ebooks/38015
+- Curious Myths of the Middle Ages, on the divining rod, Sabine Baring-Gould, 1866. Cited in the almanac. https://www.gutenberg.org/ebooks/36127
+- Letter to Ampère on a class of muscular movements, tr. Spitz and Marcuard, Michel-Eugène Chevreul, 1833. Cited in the almanac. https://cdn.centerforinquiry.org/wp-content/uploads/sites/29/2001/07/22164826/p35.pdf
+- Dowsing Successful, and a reply, Skeptical Inquirer, Hans-Dieter Betz and J. T. Enright, 1999. Cited in the almanac. https://cdn.centerforinquiry.org/wp-content/uploads/sites/29/1999/09/22164939/p59.pdf
+- Water Dowsing, United States Geological Survey, web page. Cited in the almanac. https://www.usgs.gov/special-topics/water-science-school/science/water-dowsing
+- Radiesthesia, Wikipedia contributors, 2026. Cited in the almanac. https://en.wikipedia.org/wiki/Radiesthesia
+- Roman History, book 37, chapters 17 to 19, tr. Earnest Cary, Cassius Dio, c. 220. Cited in the almanac. https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/37*.html

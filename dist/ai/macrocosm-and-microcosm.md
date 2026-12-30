@@ -54,7 +54,7 @@ No etymology read yet.
 
 ## Its place
 
-Cosmos > As above, so below. Holds: Chakras, Chinese medicine.
+Cosmos > As above, so below. Holds: Chakras, Chinese medicine, Iridology.
 
 ## Connected to
 
@@ -72,6 +72,7 @@ Cosmos > As above, so below. Holds: Chakras, Chinese medicine.
 - [Golden ratio](golden-ratio.md): The ideal human face and body are built on the golden ratio.
 - [Gospel of Thomas](gospel-of-thomas.md): The Kingdom is within you and outside you.
 - [Homeopathy](homeopathy.md): Like is healed by like: a remedy is chosen by the signs it causes in the healthy.
+- [Iridology](iridology.md): Every organ has its place in the ring of the iris, as every hour has its place on a clock.
 - [Floating bodies](levitation.md): Whoever holds the mind on the bond of body and space, or on the lightness of cotton, passes through space.
 - [Sphere](sphere.md): The human being is the third living being, made in the image of the cosmos, which is made in the image of God.
 - [Crystals](crystals.md): Every compound body has a number, and without number nothing can be put together or dissolved.

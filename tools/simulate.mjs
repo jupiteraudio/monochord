@@ -50,3 +50,36 @@ export function react(U, V, n, feed, kill) {
     V[i] = v[i] + .08 * (v[a] + v[b] + v[c] + v[d] - 4 * v[i]) + r - (feed + kill) * v[i];
   }
 }
+// Take a third away, or add a third where that would leave the octave. The old rule for pipes in China and strings in Greece. Lengths as parts of the first.
+export function thirds(steps) { const out = [1]; let x = 1; for (let i = 0; i < steps; i++) { x = x * 2 / 3 < .5 ? x * 4 / 3 : x * 2 / 3; out.push(x); } return out; }
+// Three ways of tuning: by fifths alone, by small whole numbers, by equal steps.
+export const TUNED = {
+  minor: { name: "Minor third", just: [6, 5], fifths: 32 / 27, steps: 3 }, major: { name: "Major third", just: [5, 4], fifths: 81 / 64, steps: 4 },
+  fourth: { name: "Fourth", just: [4, 3], fifths: 4 / 3, steps: 5 }, fifth: { name: "Fifth", just: [3, 2], fifths: 3 / 2, steps: 7 }, sixth: { name: "Major sixth", just: [5, 3], fifths: 27 / 16, steps: 9 }, octave: { name: "Octave", just: [2, 1], fifths: 2, steps: 12 }
+};
+export const tuned = (k, way) => { const t = TUNED[k]; return way == "fifths" ? t.fifths : way == "equal" ? 2 ** (t.steps / 12) : t.just[0] / t.just[1]; };
+// Beats a second between the overtones that should meet.
+export const beats = (k, way, low) => Math.abs(TUNED[k].just[1] * low * tuned(k, way) - TUNED[k].just[0] * low);
+// The squares of the planets in Agrippa's order. The odd ones follow one rule, the even ones are given.
+const EVENSQ = { 4: "4 14 15 1 9 7 6 12 5 11 10 8 16 2 3 13", 6: "6 32 3 34 35 1 7 11 27 28 8 30 19 14 16 15 23 24 18 20 22 21 17 13 25 29 10 9 26 12 36 5 33 4 2 31", 8: "8 58 59 5 4 62 63 1 49 15 14 52 53 11 10 56 41 23 22 44 45 19 18 48 32 34 35 29 28 38 39 25 40 26 27 37 36 30 31 33 17 47 46 20 21 43 42 24 9 55 54 12 13 51 50 16 64 2 3 61 60 6 7 57" };
+export function magic(n) {
+  const m = Array.from({ length: n }, () => Array(n).fill(0)); if (EVENSQ[n]) { EVENSQ[n].split(" ").forEach((v, i) => m[i / n | 0][i % n] = +v); return m; }
+  let r = (n + 1) / 2, c = (n - 1) / 2; for (let k = 1; k <= n * n; k++) { m[r][c] = k; const a = (r + 1) % n, b = (c + 1) % n; if (m[a][b]) r = (r + 2) % n; else { r = a; c = b; } } return m;
+}
+export const WEEK = ["Saturn", "Jupiter", "Mars", "Sun", "Venus", "Mercury", "Moon"], DAYS = ["Saturday", "Thursday", "Tuesday", "Sunday", "Friday", "Wednesday", "Monday"];
+// Give each hour to the next planet. Which planet opens each new day?
+export const openers = hours => { const out = [0]; for (let d = 1; d < 7; d++) out.push(d * hours % 7); return out; };
+// Three sheets that let light through in one direction only. Angles in degrees from the first. Ideal sheets, light without direction.
+export const sheets = (b, c) => { const k = x => Math.cos(x * Math.PI / 180) ** 2; return [.5, .5 * k(b), .5 * k(b) * k(c - b)]; };
+// Guessing: the chance of each number of hits in n tries, one in two.
+export function luck(n) { const out = []; let l = -n * Math.LN2; for (let k = 0; k <= n; k++) { out.push(Math.exp(l)); l += Math.log((n - k) / (k + 1)); } return out; }
+export const atLeast = (n, h) => luck(n).slice(h).reduce((a, b) => a + b, 0);
+// The five regular solids: corners, edges, and the partner whose corners sit over the faces.
+const PHI5 = (1 + 5 ** .5) / 2, SGN = [1, -1], TURN3 = l => l.flatMap(([x, y, z]) => [[x, y, z], [y, z, x], [z, x, y]]);
+const CORNERS = {
+  tetra: [[1, 1, 1], [1, -1, -1], [-1, 1, -1], [-1, -1, 1]], anti: [[-1, -1, -1], [-1, 1, 1], [1, -1, 1], [1, 1, -1]],
+  cube: SGN.flatMap(x => SGN.flatMap(y => SGN.map(z => [x, y, z]))), octa: TURN3(SGN.map(x => [x, 0, 0])),
+  icosa: TURN3(SGN.flatMap(a => SGN.map(b => [a, 0, b * PHI5]))), dodeca: [...SGN.flatMap(x => SGN.flatMap(y => SGN.map(z => [x, y, z]))), ...TURN3(SGN.flatMap(a => SGN.map(b => [0, a / PHI5, b * PHI5])))]
+};
+export const SOLIDS = { tetra: ["Tetrahedron", "anti", 4, "fire"], cube: ["Cube", "octa", 6, "earth"], octa: ["Octahedron", "cube", 8, "air"], dodeca: ["Dodecahedron", "icosa", 12, "the whole"], icosa: ["Icosahedron", "dodeca", 20, "water"] };
+export function solid(k) { const p = CORNERS[k].map(v => { const l = Math.hypot(...v); return v.map(x => x / l); }), e = [], d = (a, b) => Math.hypot(...a.map((x, i) => x - b[i])); let s = 9; for (let i = 0; i < p.length; i++) for (let j = 0; j < i; j++) s = Math.min(s, d(p[i], p[j])); for (let i = 0; i < p.length; i++) for (let j = 0; j < i; j++) if (d(p[i], p[j]) < s + 1e-6) e.push([i, j]); return { p, e }; }

@@ -816,6 +816,150 @@
       ],
       "test": "Take any culture that tunes by fifths. The ratio should come back every time. If the list of meanings came back too, that would be the surprise.",
       "try": "Take two straws. Cut the second to two thirds of the first. Close the lower end of each with a finger and blow across the top. You hear the first two tones of the old Chinese scale, very nearly a fifth apart."
+    },
+    {
+      "id": "covered-eyes",
+      "name": "With the eyes covered",
+      "figure": "iridology",
+      "lead": "A pendulum, a healing hand, a photograph of an eye, a needle, a drop of water. All of them seem to work. Then someone covers the eyes of the one who knows, and the effect grows small or goes away.",
+      "see": [
+        {
+          "concept": "radiesthesia",
+          "claim": "The ring on a thread"
+        },
+        {
+          "concept": "reiki",
+          "claim": "Behind a screen"
+        },
+        {
+          "concept": "iridology",
+          "claim": "Shown only photographs"
+        },
+        {
+          "concept": "homeopathy",
+          "claim": "It works better than placebo"
+        },
+        {
+          "concept": "chinese-medicine",
+          "claim": "Needles ease long-lasting pain"
+        },
+        {
+          "concept": "radiesthesia",
+          "claim": "On glass or rubber soles"
+        }
+      ],
+      "why": [
+        {
+          "by": "The mind",
+          "text": "What we expect changes what we see and even what our hands do. This is no weakness of simple people. It happened to a great chemist."
+        },
+        {
+          "by": "Care",
+          "text": "Rest, time and attention do people good. An open test counts them as part of the cure."
+        },
+        {
+          "by": "A small rest",
+          "text": "Sometimes a little remains when the eyes are covered, as with needles. That little is worth a closer look."
+        }
+      ],
+      "test": "Ask of any effect: did the one who measured know what to expect? If not, and it is still there, take it seriously.",
+      "try": "Pour two kinds of water into five cups, let a friend mix them, and name them by taste. Count your hits, then ask the Monitor how far luck goes."
+    },
+    {
+      "id": "part-map",
+      "name": "A whole body in one small part",
+      "figure": "reiki",
+      "lead": "The sky holds a body, and the eye holds a body. People have drawn the whole human being on a zodiac, on a pulse, on an iris. One such map is really there, and it was found last.",
+      "see": [
+        {
+          "concept": "iridology",
+          "claim": "Every organ has its place"
+        },
+        {
+          "concept": "iridology",
+          "claim": "The brain does hold"
+        },
+        {
+          "concept": "twelve",
+          "claim": "Twelve signs of the sky rule"
+        },
+        {
+          "concept": "chinese-medicine",
+          "claim": "The body is a country"
+        },
+        {
+          "concept": "macrocosm-and-microcosm",
+          "claim": "Each of the seven planets has its organ"
+        },
+        {
+          "concept": "iridology",
+          "claim": "The charts do not agree"
+        }
+      ],
+      "why": [
+        {
+          "by": "An old rule",
+          "text": "As above, so below. If the body mirrors the sky, a part of the body may mirror the whole."
+        },
+        {
+          "by": "Need",
+          "text": "A doctor without X-rays could not look inside. A window was wanted, and the eye looks like one."
+        },
+        {
+          "by": "Nerves",
+          "text": "The brain must know where it is touched. So it keeps a map, drawn by use and not by size: large lips, small back."
+        }
+      ],
+      "test": "A real map is the same for every reader, and changes when the place it shows is changed. Try both on each of these.",
+      "try": "Let a friend touch your back with one or two pencil tips, then your fingertip. How far apart must they be before you feel two? That is the scale of your map."
+    },
+    {
+      "id": "one-force",
+      "name": "One breath, many names",
+      "figure": "radiesthesia",
+      "lead": "Qi, ki, prana, rays, the force of the magnet. Again and again a teaching says that one fine something flows through all that lives, and that a trained person can feel and guide it.",
+      "see": [
+        {
+          "concept": "reiki",
+          "claim": "A life force flows"
+        },
+        {
+          "concept": "reiki",
+          "claim": "The word is older"
+        },
+        {
+          "concept": "radiesthesia",
+          "claim": "Everything sends out rays"
+        },
+        {
+          "concept": "chinese-medicine",
+          "claim": "Twelve channels run"
+        },
+        {
+          "concept": "chakras",
+          "claim": "Power sleeps at the root"
+        },
+        {
+          "concept": "tesla",
+          "claim": "Energy moves through all space"
+        }
+      ],
+      "why": [
+        {
+          "by": "The breath",
+          "text": "The living breathe and the dead do not. Many of these words first meant breath, wind or steam."
+        },
+        {
+          "by": "Travel",
+          "text": "Some of the names met. In Japan reiki was used to translate prana. The likeness is partly a handshake."
+        },
+        {
+          "by": "The science of the day",
+          "text": "Each age lends its newest force. It was magnetism, then electricity, then rays, and today it is quantum."
+        }
+      ],
+      "test": "A force can be measured by someone who does not believe in it. Until then the likeness is one of feeling, and a feeling shared by so many is a fact as well.",
+      "try": "Sit still and feel your hands from inside for one minute. Write down three words for it before you read what others call it."
     }
   ]
 }

@@ -402,6 +402,22 @@
       "against": [],
       "sort": "taught",
       "note": "Uranus had been found in 1781, and it troubled people who built on seven planets. Saint-Martin offers this only as an idea. Notice what it does: after this, no new planet could count against the seven."
+    },
+    {
+      "text": "The days of the week follow the interval of the fourth. Start with Saturn, count four planets, and you are at the Sun; four more, and you are at the Moon.",
+      "sources": [
+        {
+          "id": "dio-37",
+          "at": "ch. 18"
+        }
+      ],
+      "links": [
+        "music-of-the-spheres",
+        "four"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Dio gives a second reason, with the same result: every hour has its planet, and the first hour names the day. Both work because 24 divided by 7 leaves 3."
     }
   ]
 }

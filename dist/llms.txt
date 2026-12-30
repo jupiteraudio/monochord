@@ -80,6 +80,8 @@ Size in motion: the turning sky, and the human being as its image.
 - [As above, so below](ai/macrocosm-and-microcosm.md)
   - [Chakras](ai/chakras.md)
   - [Chinese medicine](ai/chinese-medicine.md)
+    - [Reiki](ai/reiki.md)
+  - [Iridology](ai/iridology.md)
 - [Music of the spheres](ai/music-of-the-spheres.md)
   - [Orbits in step](ai/orbits-in-step.md)
   - [Sounding cosmos](ai/sounding-cosmos.md)
@@ -99,6 +101,7 @@ What things are made of, and the forces that hold, lift and change them.
   - [Flying saucers](ai/flying-saucers.md)
 - [Nikola Tesla](ai/tesla.md)
 - [Homeopathy](ai/homeopathy.md)
+- [Radiesthesia](ai/radiesthesia.md)
 
 ### Teachings (History of ideas)
 
@@ -466,6 +469,19 @@ Hahnemann's medicine: like heals like, and less is meant to act more.
 - It works better than placebo. [No source found. Can be tested] Against: HTAnalysts for NHMRC, Australia, Homeopathy for preventing and treating health conditions: evidence evaluation, little to no benefit for most outcomes; a possible effect in a few, with low certainty.
 - A sick person's trust in the physician sometimes helps more than the medicine. Note: An old remark on what is now called the placebo effect. It was made about all medicine, long before homeopathy. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. LXVI.
 
+## Iridology
+
+Reading the state of the whole body in the coloured ring of the eye.
+
+- Every organ has its place in the ring of the iris, as every hour has its place on a clock. Note: Peczely drew the first chart in 1881. Bernard Jensen's chart of the 1950s has 90 fields. [Disputed. Taught or told] For: Henry Lindlahr, Nature Cure: Philosophy and Practice Based on the Unity of Disease and Cure, The Story of a Great Discovery; Lorenzo Iuliano, Daniele Veritti and Paolo Lanzetta, Iridology: biological plausibility, clinical evidence, and implications for ophthalmic practice, history. Against: Lorenzo Iuliano, Daniele Veritti and Paolo Lanzetta, Iridology: biological plausibility, clinical evidence, and implications for ophthalmic practice, anatomy: no path is known.
+- It began with an owl. A boy broke its leg by accident and saw a dark mark appear in its eye. Note: The boy was Ignaz von Peczely. The story was told by his followers. He later became a doctor and compared the eyes of his patients. [Single witness. Taught or told] For: Henry Lindlahr, Nature Cure: Philosophy and Practice Based on the Unity of Disease and Cure, The Story of a Great Discovery.
+- The charts do not agree. The same field belongs to one organ here and to another there. Note: If nature had drawn the map, different readers should find the same one. [Single witness. About the past] For: Lorenzo Iuliano, Daniele Veritti and Paolo Lanzetta, Iridology: biological plausibility, clinical evidence, and implications for ophthalmic practice, iris maps.
+- Shown only photographs, iris readers found the sick about as often as a coin would. Note: Kidney disease, 1979: 143 people. Gallbladder, 1988: 78 people, 51 percent right. Cancer, 2005: 3 of 68 found. A few studies point the other way: one with 23 people, one on hearing in which almost half of the photographs could not be used, one without blinding. [Single witness. Can be tested] For: Lorenzo Iuliano, Daniele Veritti and Paolo Lanzetta, Iridology: biological plausibility, clinical evidence, and implications for ophthalmic practice, table 1.
+- A computer finds diabetes in the iris nine times out of ten. Note: The programs were tried only on their own small sets of pictures. Nobody outside has repeated it. [Disputed. Taught or told] For: Lorenzo Iuliano, Daniele Veritti and Paolo Lanzetta, Iridology: biological plausibility, clinical evidence, and implications for ophthalmic practice, table 3, reporting three studies. Against: Lorenzo Iuliano, Daniele Veritti and Paolo Lanzetta, Iridology: biological plausibility, clinical evidence, and implications for ophthalmic practice, table 3.
+- Some illnesses do show in the eye, and doctors look for them. Note: A ring of copper in Wilson disease. Small lumps in one disease of the nerves. New blood vessels in diabetes. In each case the way from the illness to the eye is known. [Single witness. Can be tested] For: Lorenzo Iuliano, Daniele Veritti and Paolo Lanzetta, Iridology: biological plausibility, clinical evidence, and implications for ophthalmic practice, ocular signs.
+- The pattern of an iris stays so much the same that a machine can know a person by it. Note: This is a hard question for the art: if the picture hardly changes, how can it follow an illness that comes and goes? [Single witness. Can be tested] For: John Daugman, How Iris Recognition Works, introduction.
+- The brain does hold a map of the body, with very large hands and lips. Note: Wilder Penfield touched the brains of patients who were awake, and noted which part moved or tingled. So a whole body in a small part does exist, and it is not in the eye. [Single witness. Can be tested] For: Wilder Penfield and Edwin Boldrey, Somatic Motor and Sensory Representation in the Cerebral Cortex of Man, the map.
+
 ## Law of octaves
 
 A chemist heard the scale in the elements, was laughed at, and was partly right.
@@ -698,6 +714,35 @@ Inside the atom, whole numbers appear by themselves, as on a string.
 - The whole numbers of the atom arise as they do on a vibrating string, from the number of still points. [Single witness. Can be tested] For: Erwin Schrödinger, Quantisation as an eigenvalue problem, in M. Longair, Quantum Concepts in Physics, ch. 14, first paragraph.
 - In a magnet near absolute zero, the two lowest tones come close to the golden ratio. Note: The ratio follows from a symmetry called E8. It was predicted before it was measured. [Single witness. Can be tested] For: R. Coldea and others, Quantum Criticality in an Ising Chain: Experimental Evidence for Emergent E8 Symmetry, abstract.
 
+## Radiesthesia
+
+Finding water, metal or illness with a rod or a pendulum, and what moves them.
+
+- Everything sends out rays, and a sensitive person feels them. The pendulum only makes the feeling visible. Note: The French priest Alexis Bouly made the word in the 1920s, from Latin for ray and Greek for feeling. It gave an old craft the sound of a science. [Disputed. Taught or told] For: Wikipedia contributors, Radiesthesia, overview. Against: Michel-Eugène Chevreul, Letter to Ampère on a class of muscular movements, tr. Spitz and Marcuard, the experiments.
+- A forked hazel twig dips where metal lies below. Miners in Germany used it, and argued about it. Note: This is the first printed account of the rod in mining. Hazel for silver, ash for copper, pitch pine for lead. [Single witness. About the past] For: Georgius Agricola, De Re Metallica, tr. Herbert and Lou Hoover, 1912, book II.
+- The rods of Moses, Hermes and Circe are not this rod. No ancient writer on finding water names it. Note: Romans had a word for a divining rod and used it for casting lots. The twig of the miners is known from the 16th century. [Disputed. About the past] For: Herbert and Lou Hoover, Notes to De Re Metallica, book II, note 21. Against: Charles Latimer, The Divining Rod, the opening.
+- A magnet draws straight to itself. The twig turns in a circle. So the hand turns it, and not the ore. Note: Agricola wrote this 300 years before the experiments. His advice: read the land, its springs, its frost and its plants. [Single witness. Taught or told] For: Georgius Agricola, De Re Metallica, tr. Herbert and Lou Hoover, 1912, book II.
+- The ring on a thread swings over metal. Cover the eyes of the one who holds it, and it stops. Note: Chevreul tried it in 1812. Later Baring-Gould did the same without knowing of him, and found the same. The hand moves a little and does not feel it. The eye keeps it in step. [Several witnesses. Can be tested] For: Michel-Eugène Chevreul, Letter to Ampère on a class of muscular movements, tr. Spitz and Marcuard, the experiments; Sabine Baring-Gould, Curious Myths of the Middle Ages, on the divining rod, last pages.
+- Balanced on a pivot, with no hand on it, a rod does not turn toward metal. Note: Kircher did this in the 17th century. Over water he still trusted the rod, from his own experience. [Single witness. Can be tested] For: Sabine Baring-Gould, Curious Myths of the Middle Ages, on the divining rod, on Athanasius Kircher.
+- On glass or rubber soles the rod is dead. So the force must be electricity. Note: Latimer, a railway engineer, stood on four ink bottles. But he knew that he stood on them. Professor Henry of the Smithsonian told him that the force was he himself. [Disputed. Taught or told] For: Charles Latimer, The Divining Rod, p. 1 and conclusion. Against: Sabine Baring-Gould, Curious Myths of the Middle Ages, on the divining rod, on Bleton, who failed this test in Paris.
+- In 1692 a farmer with a rod led the police of Lyon to a man who confessed to a part in a murder. Brought to Paris, he failed every test. Note: In Paris gold and silver were buried in a garden. The rod moved over a hole full of pebbles. The man from Lyon had already been put to death. [Single witness. About the past] For: Sabine Baring-Gould, Curious Myths of the Middle Ages, on the divining rod, on Jacques Aymar.
+- Linnaeus hid a purse to prove the rod wrong, and then lost the spot himself. The man with the rod found it. Note: Another trial like this, he said, would convert him. It is one try, and one try can be luck. [Single witness. About the past] For: Charles Latimer, The Divining Rod, from the Gentleman's Magazine, 1752.
+- In a barn near Munich 43 dowsers walked above a hidden pipe 843 times. The best of them did better than chance. Note: Both sides look at the same numbers. Betz finds a small and rare gift. Enright plots all 843 points and sees no line, only a cloud. [Disputed. Can be tested] For: Hans-Dieter Betz and J. T. Enright, Dowsing Successful, and a reply, Skeptical Inquirer, the letter by Betz. Against: Hans-Dieter Betz and J. T. Enright, Dowsing Successful, and a reply, Skeptical Inquirer, the reply by Enright.
+- In many places water lies under almost every field. Dig deep enough and the dowser is right. Note: A fair test must therefore ask where there is no water. [Single witness. Can be tested] For: United States Geological Survey, Water Dowsing, overview.
+
+## Reiki
+
+A Japanese way of healing by the hands, born in the 1920s, that went round the world and came home changed.
+
+- A life force flows through the hands to whoever needs it. The healer only lets it pass. Note: Ki is the Japanese word for the Chinese qi. What rei meant to Usui is not certain. [Single witness. Taught or told] For: Justin Stein, Usui Reiki Ryoho (Reiki, Japan), World Religions and Spirituality Project, practice.
+- The word is older than the method. Other healers in Japan used it before Mikao Usui. Note: In 1912 Tamari Kizo wrote of reiki as good energy against bad. Some used the word for prana, some for aura. [Single witness. About the past] For: Justin Stein, Usui Reiki Ryoho (Reiki, Japan), World Religions and Spirituality Project, other uses of the word.
+- Usui fasted for 21 days on Mount Kurama. In April 1922 he opened his society in Tokyo. Note: Much of his life is known only from his memorial stone of 1927. The dates on the mountain are uncertain, and many papers burned in the air raids of 1945. [Single witness. About the past] For: Justin Stein, Usui Reiki Ryoho (Reiki, Japan), World Religions and Spirituality Project, timeline.
+- Five rules, for today only: no anger, no worry, be thankful, work hard, be kind. Note: They go back to a song by Suzuki Bizan, printed in 1914. He joined Confucian self-training with New Thought and Christian Science from America. So East and West were mixed from the start. [Single witness. About the past] For: Justin Stein, Usui Reiki Ryoho (Reiki, Japan), World Religions and Spirituality Project, the five precepts.
+- Reiki went from Tokyo to Hawaii, from there to America, and in 1984 back to Japan. Note: Hawayo Takata learned it from Chujiro Hayashi in the 1930s. She taught twelve positions of the hands, five minutes each. Before the war most healers in Japan used one hand. [Single witness. About the past] For: Justin Stein, Usui Reiki Ryoho (Reiki, Japan), World Religions and Spirituality Project, timeline.
+- Behind a screen, healers could not feel over which of their hands another hand was held. They were right 123 times out of 280. Note: That is 44 percent, and guessing gives 50. A girl of nine thought of the test. The healers practised Therapeutic Touch, a sister of Reiki. [Single witness. Can be tested] For: Linda Rosa, Emily Rosa, Larry Sarner and Stephen Barrett, A Close Look at Therapeutic Touch, JAMA 279, results.
+- For anxiety and low mood there is too little good research to say whether it helps. Note: Three small trials could be used. Nobody was harmed. [Single witness. Can be tested] For: Janine Joyce and G. Peter Herbison, Reiki for depression and anxiety, Cochrane review, conclusions.
+- Real Reiki does more than pretended Reiki. Note: He counts 8 of 13 studies in favour. He belongs to a Reiki association, and did not grade the quality of the studies. Four found no difference, and in one neither kind helped. [Disputed. Can be tested] For: David McManus, Reiki Is Better Than Placebo and Has Broad Potential as a Complementary Health Therapy, results. Against: Janine Joyce and G. Peter Herbison, Reiki for depression and anxiety, Cochrane review, conclusions.
+
 ## Resonance
 
 A small push at the right moment makes a body answer.
@@ -783,6 +828,7 @@ The number of the week, the wandering stars and the strings of the lyre.
 - Seven letters are double: they can be said hard or soft. With them the planets, the days and the gates of the head were made. [Repeated. Taught or told] For: anonymous, tr. W. W. Westcott (1887), Sepher Yetzirah, or the Book of Creation, ch. IV, 1-4; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 355-356, his version.
 - The old rainbow had five colours. Newton added orange and indigo, so that it would be divided like a musical scale. Note: The rainbow has no borders. Seven came from music, and it stayed. [Single witness. About the past] For: School of Physics, University of New South Wales, Newton's prisms, on the number of colours.
 - An eighth planet does not break the seven. Seven are the powers at work, and they may use more bodies than seven. Note: Uranus had been found in 1781, and it troubled people who built on seven planets. Saint-Martin offers this only as an idea. Notice what it does: after this, no new planet could count against the seven. [Single witness. Taught or told] For: Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863), letters 76 and 80, on the planet of Herschel.
+- The days of the week follow the interval of the fourth. Start with Saturn, count four planets, and you are at the Sun; four more, and you are at the Moon. Note: Dio gives a second reason, with the same result: every hour has its planet, and the first hour names the day. Both work because 24 divided by 7 leaves 3. [Single witness. Can be worked out] For: Cassius Dio, Roman History, book 37, chapters 17 to 19, tr. Earnest Cary, ch. 18.
 
 ## The number six
 

@@ -65,6 +65,7 @@ Sound > Resonance. Holds: Cymatics, Transduction, The resonant room.
 - [Orbits in step](orbits-in-step.md): Six planets of TRAPPIST-1 have periods close to 8:5, 5:3, 3:2, 3:2 and 4:3. The last ones are fifths and a fourth.
 - [Quadrivium](quadrivium.md): In a shorter form: number alone, number in space, number in time, and number in space and time.
 - [Quantum](quantum.md): The whole numbers of the atom arise as they do on a vibrating string, from the number of still points.
+- [Radiesthesia](radiesthesia.md): Everything sends out rays, and a sensitive person feels them. The pendulum only makes the feeling visible.
 - [Nikola Tesla](tesla.md): Every body has a rhythm of its own and answers most to that one.
 - [Transduction](transduction.md): A glass can be burst by singing its note.
 - [The resonant room](resonant-room.md): At Dodona brass vases stood in a row. Strike one, and the sound passed on to all the others.

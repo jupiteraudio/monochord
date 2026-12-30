@@ -358,3 +358,66 @@ Why it may be so:
 How to test it: Take any culture that tunes by fifths. The ratio should come back every time. If the list of meanings came back too, that would be the surprise.
 
 Try it: Take two straws. Cut the second to two thirds of the first. Close the lower end of each with a finger and blow across the top. You hear the first two tones of the old Chinese scale, very nearly a fifth apart.
+
+## With the eyes covered
+
+A pendulum, a healing hand, a photograph of an eye, a needle, a drop of water. All of them seem to work. Then someone covers the eyes of the one who knows, and the effect grows small or goes away.
+
+- The ring on a thread swings over metal. Cover the eyes of the one who holds it, and it stops. Note: Chevreul tried it in 1812. Later Baring-Gould did the same without knowing of him, and found the same. The hand moves a little and does not feel it. The eye keeps it in step. [Several witnesses. Can be tested] For: Michel-Eugène Chevreul, Letter to Ampère on a class of muscular movements, tr. Spitz and Marcuard, the experiments; Sabine Baring-Gould, Curious Myths of the Middle Ages, on the divining rod, last pages.
+- Behind a screen, healers could not feel over which of their hands another hand was held. They were right 123 times out of 280. Note: That is 44 percent, and guessing gives 50. A girl of nine thought of the test. The healers practised Therapeutic Touch, a sister of Reiki. [Single witness. Can be tested] For: Linda Rosa, Emily Rosa, Larry Sarner and Stephen Barrett, A Close Look at Therapeutic Touch, JAMA 279, results.
+- Shown only photographs, iris readers found the sick about as often as a coin would. Note: Kidney disease, 1979: 143 people. Gallbladder, 1988: 78 people, 51 percent right. Cancer, 2005: 3 of 68 found. A few studies point the other way: one with 23 people, one on hearing in which almost half of the photographs could not be used, one without blinding. [Single witness. Can be tested] For: Lorenzo Iuliano, Daniele Veritti and Paolo Lanzetta, Iridology: biological plausibility, clinical evidence, and implications for ophthalmic practice, table 1.
+- It works better than placebo. [No source found. Can be tested] Against: HTAnalysts for NHMRC, Australia, Homeopathy for preventing and treating health conditions: evidence evaluation, little to no benefit for most outcomes; a possible effect in a few, with low certainty.
+- Needles ease long-lasting pain a little more than sham needles do. Note: This rests on 29 trials with 17,922 people with pain in back, neck, knee or head. The gap to sham is small. Against no needles at all it is larger, so much of the help comes from the whole visit. It says nothing about other illnesses. [Single witness. Can be tested] For: A. J. Vickers and others, Acupuncture for chronic pain: individual patient data meta-analysis.
+- On glass or rubber soles the rod is dead. So the force must be electricity. Note: Latimer, a railway engineer, stood on four ink bottles. But he knew that he stood on them. Professor Henry of the Smithsonian told him that the force was he himself. [Disputed. Taught or told] For: Charles Latimer, The Divining Rod, p. 1 and conclusion. Against: Sabine Baring-Gould, Curious Myths of the Middle Ages, on the divining rod, on Bleton, who failed this test in Paris.
+
+Why it may be so:
+
+- The mind: What we expect changes what we see and even what our hands do. This is no weakness of simple people. It happened to a great chemist.
+- Care: Rest, time and attention do people good. An open test counts them as part of the cure.
+- A small rest: Sometimes a little remains when the eyes are covered, as with needles. That little is worth a closer look.
+
+How to test it: Ask of any effect: did the one who measured know what to expect? If not, and it is still there, take it seriously.
+
+Try it: Pour two kinds of water into five cups, let a friend mix them, and name them by taste. Count your hits, then ask the Monitor how far luck goes.
+
+## A whole body in one small part
+
+The sky holds a body, and the eye holds a body. People have drawn the whole human being on a zodiac, on a pulse, on an iris. One such map is really there, and it was found last.
+
+- Every organ has its place in the ring of the iris, as every hour has its place on a clock. Note: Peczely drew the first chart in 1881. Bernard Jensen's chart of the 1950s has 90 fields. [Disputed. Taught or told] For: Henry Lindlahr, Nature Cure: Philosophy and Practice Based on the Unity of Disease and Cure, The Story of a Great Discovery; Lorenzo Iuliano, Daniele Veritti and Paolo Lanzetta, Iridology: biological plausibility, clinical evidence, and implications for ophthalmic practice, history. Against: Lorenzo Iuliano, Daniele Veritti and Paolo Lanzetta, Iridology: biological plausibility, clinical evidence, and implications for ophthalmic practice, anatomy: no path is known.
+- The brain does hold a map of the body, with very large hands and lips. Note: Wilder Penfield touched the brains of patients who were awake, and noted which part moved or tingled. So a whole body in a small part does exist, and it is not in the eye. [Single witness. Can be tested] For: Wilder Penfield and Edwin Boldrey, Somatic Motor and Sensory Representation in the Cerebral Cortex of Man, the map.
+- Twelve signs of the sky rule the body from head to foot: the Ram has the head, the Fishes the feet. Note: Doctors in Europe looked at this figure before they let blood. China did the same with twelve channels. [Single witness. Taught or told] For: Yale University Library, Medical Astrology: Astrological Anatomy.
+- The body is a country. The heart is its ruler, the lungs the minister, the liver the general who makes the plans. Note: The stomach keeps the granary and the gall bladder decides. When the ruler is clear, says the chapter, those below are at peace. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), chapters 8 and 9, ch. 8.
+- Each of the seven planets has its organ in the body: the Sun, for one, is the heart. [Single witness. Taught or told] For: Wikipedia, Macrocosm and microcosm, on Fludd.
+- The charts do not agree. The same field belongs to one organ here and to another there. Note: If nature had drawn the map, different readers should find the same one. [Single witness. About the past] For: Lorenzo Iuliano, Daniele Veritti and Paolo Lanzetta, Iridology: biological plausibility, clinical evidence, and implications for ophthalmic practice, iris maps.
+
+Why it may be so:
+
+- An old rule: As above, so below. If the body mirrors the sky, a part of the body may mirror the whole.
+- Need: A doctor without X-rays could not look inside. A window was wanted, and the eye looks like one.
+- Nerves: The brain must know where it is touched. So it keeps a map, drawn by use and not by size: large lips, small back.
+
+How to test it: A real map is the same for every reader, and changes when the place it shows is changed. Try both on each of these.
+
+Try it: Let a friend touch your back with one or two pencil tips, then your fingertip. How far apart must they be before you feel two? That is the scale of your map.
+
+## One breath, many names
+
+Qi, ki, prana, rays, the force of the magnet. Again and again a teaching says that one fine something flows through all that lives, and that a trained person can feel and guide it.
+
+- A life force flows through the hands to whoever needs it. The healer only lets it pass. Note: Ki is the Japanese word for the Chinese qi. What rei meant to Usui is not certain. [Single witness. Taught or told] For: Justin Stein, Usui Reiki Ryoho (Reiki, Japan), World Religions and Spirituality Project, practice.
+- The word is older than the method. Other healers in Japan used it before Mikao Usui. Note: In 1912 Tamari Kizo wrote of reiki as good energy against bad. Some used the word for prana, some for aura. [Single witness. About the past] For: Justin Stein, Usui Reiki Ryoho (Reiki, Japan), World Religions and Spirituality Project, other uses of the word.
+- Everything sends out rays, and a sensitive person feels them. The pendulum only makes the feeling visible. Note: The French priest Alexis Bouly made the word in the 1920s, from Latin for ray and Greek for feeling. It gave an old craft the sound of a science. [Disputed. Taught or told] For: Wikipedia contributors, Radiesthesia, overview. Against: Michel-Eugène Chevreul, Letter to Ampère on a class of muscular movements, tr. Spitz and Marcuard, the experiments.
+- Twelve channels run through the body like twelve rivers through the land. Each has its own river and its own organ. Note: The channel of the bladder, for one, is the river Qing. China was a land of dams and canals, and its medicine speaks of flow, flood and blockage. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, chapter 12, the opening.
+- Power sleeps at the root like a snake, coiled three and a half times. When she wakes she climbs to the crown and meets stillness there. Note: Her name, Kundalini, comes from a word for coiled. The texts ask for a teacher and for years of practice. People who go through strong states like this alone should not stay alone with them. [Single witness. Taught or told] For: Arthur Avalon (Sir John Woodroffe), The Serpent Power, with the Description of the Six Centres of Purnananda, verses 10-13.
+- Energy moves through all space. One day machines will run on it at any point of the universe. Note: He names his own condition: this works only if that energy moves. If it stands still, the hope is in vain. [Single witness. Taught or told] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVII, the London lecture of 1892.
+
+Why it may be so:
+
+- The breath: The living breathe and the dead do not. Many of these words first meant breath, wind or steam.
+- Travel: Some of the names met. In Japan reiki was used to translate prana. The likeness is partly a handshake.
+- The science of the day: Each age lends its newest force. It was magnetism, then electricity, then rays, and today it is quantum.
+
+How to test it: A force can be measured by someone who does not believe in it. Until then the likeness is one of feeling, and a feeling shared by so many is a fact as well.
+
+Try it: Sit still and feel your hands from inside for one minute. Write down three words for it before you read what others call it.

@@ -1,0 +1,157 @@
+{
+  "id": "iridology",
+  "name": "Iridology",
+  "also": [
+    "iris diagnosis",
+    "iridiagnosis",
+    "eye reading"
+  ],
+  "numbers": [],
+  "summary": "Reading the state of the whole body in the coloured ring of the eye.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": 1881,
+      "when": "1881",
+      "text": "Ignaz von Peczely publishes a chart of the iris.",
+      "source": "iuliano-2026",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1937,
+      "when": "1937",
+      "text": "Penfield and Boldrey map the body on the surface of the brain.",
+      "source": "penfield-1937",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Every organ has its place in the ring of the iris, as every hour has its place on a clock.",
+      "sources": [
+        {
+          "id": "lindlahr-nature",
+          "at": "The Story of a Great Discovery"
+        },
+        {
+          "id": "iuliano-2026",
+          "at": "history"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm",
+        "circle"
+      ],
+      "against": [
+        {
+          "id": "iuliano-2026",
+          "at": "anatomy: no path is known"
+        }
+      ],
+      "sort": "taught",
+      "note": "Peczely drew the first chart in 1881. Bernard Jensen's chart of the 1950s has 90 fields."
+    },
+    {
+      "text": "It began with an owl. A boy broke its leg by accident and saw a dark mark appear in its eye.",
+      "sources": [
+        {
+          "id": "lindlahr-nature",
+          "at": "The Story of a Great Discovery"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "sort": "taught",
+      "note": "The boy was Ignaz von Peczely. The story was told by his followers. He later became a doctor and compared the eyes of his patients."
+    },
+    {
+      "text": "The charts do not agree. The same field belongs to one organ here and to another there.",
+      "sources": [
+        {
+          "id": "iuliano-2026",
+          "at": "iris maps"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "sort": "past",
+      "note": "If nature had drawn the map, different readers should find the same one."
+    },
+    {
+      "text": "Shown only photographs, iris readers found the sick about as often as a coin would.",
+      "sources": [
+        {
+          "id": "iuliano-2026",
+          "at": "table 1"
+        }
+      ],
+      "links": [
+        "radiesthesia"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Kidney disease, 1979: 143 people. Gallbladder, 1988: 78 people, 51 percent right. Cancer, 2005: 3 of 68 found. A few studies point the other way: one with 23 people, one on hearing in which almost half of the photographs could not be used, one without blinding."
+    },
+    {
+      "text": "A computer finds diabetes in the iris nine times out of ten.",
+      "sources": [
+        {
+          "id": "iuliano-2026",
+          "at": "table 3, reporting three studies"
+        }
+      ],
+      "links": [],
+      "against": [
+        {
+          "id": "iuliano-2026",
+          "at": "table 3"
+        }
+      ],
+      "sort": "taught",
+      "note": "The programs were tried only on their own small sets of pictures. Nobody outside has repeated it."
+    },
+    {
+      "text": "Some illnesses do show in the eye, and doctors look for them.",
+      "sources": [
+        {
+          "id": "iuliano-2026",
+          "at": "ocular signs"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "sort": "tested",
+      "note": "A ring of copper in Wilson disease. Small lumps in one disease of the nerves. New blood vessels in diabetes. In each case the way from the illness to the eye is known."
+    },
+    {
+      "text": "The pattern of an iris stays so much the same that a machine can know a person by it.",
+      "sources": [
+        {
+          "id": "daugman-2004",
+          "at": "introduction"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "sort": "tested",
+      "note": "This is a hard question for the art: if the picture hardly changes, how can it follow an illness that comes and goes?"
+    },
+    {
+      "text": "The brain does hold a map of the body, with very large hands and lips.",
+      "sources": [
+        {
+          "id": "penfield-1937",
+          "at": "the map"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Wilder Penfield touched the brains of patients who were awake, and noted which part moved or tingled. So a whole body in a small part does exist, and it is not in the eye."
+    }
+  ]
+}

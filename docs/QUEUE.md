@@ -14,6 +14,8 @@ What is still to do, in order inside each part. Move an item to the changelog of
 
 ## Read
 
+The full list, in order and with sizes, is in `READING-QUEUE.md`.
+
 1. Done: Doczi, Michell and *The Geomatrix*, whole. The new design rests on them.
 2. *Il ritorno dello gnosticismo*, *Cryptex* (full book), Jung, *Alchemical Studies* and *Psychology and Alchemy*.
 3. Crystal Bible, Winter, Ramacharaka's *Fourteen Lessons*, Tablets of Thoth, Angelic Lightwork, Nag Hammadi Library, Laitman (3), Zohar volumes 2, 3, 4, 6, 9 and 12.
@@ -34,9 +36,8 @@ What is still to do, in order inside each part. Move an item to the changelog of
 
 - Test on a real phone: sound, touch, tilt.
 - Waves on water and Faraday patterns. Sound figures on a ball, as on the Sun.
-- Light and colour: three polarisers (0, 45 and 90 degrees), prism, soap film, the Talbot carpet behind a grating.
-- Tuning: compare Pythagorean, just and equal tuning by ear. Draw the scale on a circle.
-- The five solids, turning, with their duals. Twelve balls closing around one (Critchlow).
+- Done on 30 December: eleven experiments (pipes and thirds, three tunings, three polarisers, squares of the planets, star of the week, five solids with partners, five organs, fifty breaths, lotus petals, pendulum, luck).
+- Prism, soap film, the Talbot carpet behind a grating. Twelve balls closing around one (Critchlow). The Tonnetz as a ring.
 - Rotating magnetic field with iron filings (Tesla, 1888). Two coupled circuits.
 - A ringing black hole after the merger. Orbits as ellipses.
 - Oscillating reactions in chemistry. Crystal growth and snowflakes.
@@ -107,7 +108,12 @@ Under a claim: only the names of the sources, each a link, and a Details button 
 ## Chinese medicine
 
 - Read the Inner Classic whole, Suwen and Lingshu, 162 chapters, in an edition that may be read by machines. ctext.org asks not to be read that way, so we do not.
-- Done: the five tones, the pitch pipes, the nine needles. Next: the five tones in the Monitor, from one length of 81.
+- Done: the five tones, the pitch pipes, the nine needles. The five tones are in the Monitor.
 - Text: the free collection TCM-Ancient-Books on GitHub, about 700 books. Compare two editions before quoting, it has typing errors.
 - Then: Classic of Difficulties, Treatise on Cold Damage, Divine Farmer's Materia Medica, Li Shizhen, moxibustion, pulse, qigong and taiji trials, the circulation of qi in fifty rounds.
 - Compare with Ayurveda, the four humours of Galen and Avicenna, and Tibetan medicine.
+
+## Healing arts
+
+- Done, first round: iridology, Reiki, radiesthesia. Next: read Lindlahr, Chevreul's whole book, Barrett and Besterman; other maps of the body (ear, foot, hand, tongue); Mesmer; Therapeutic Touch.
+- Only as history and claims. Never a promise, never a reason to wait with a doctor.

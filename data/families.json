@@ -123,7 +123,13 @@
           "macrocosm-and-microcosm",
           [
             "chakras",
-            "chinese-medicine"
+            [
+              "chinese-medicine",
+              [
+                "reiki"
+              ]
+            ],
+            "iridology"
           ]
         ],
         [
@@ -164,7 +170,8 @@
           ]
         ],
         "tesla",
-        "homeopathy"
+        "homeopathy",
+        "radiesthesia"
       ]
     },
     {

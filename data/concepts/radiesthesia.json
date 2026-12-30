@@ -1,0 +1,225 @@
+{
+  "id": "radiesthesia",
+  "name": "Radiesthesia",
+  "also": [
+    "dowsing",
+    "divining rod",
+    "pendulum",
+    "water witching",
+    "rhabdomancy"
+  ],
+  "numbers": [],
+  "summary": "Finding water, metal or illness with a rod or a pendulum, and what moves them.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "timeline": [
+    {
+      "year": 1556,
+      "when": "1556",
+      "text": "Agricola prints the first known account of the forked twig in mining, and advises against it.",
+      "source": "agricola-metallica",
+      "lane": "wider"
+    },
+    {
+      "year": 1692,
+      "when": "1692",
+      "text": "Jacques Aymar follows murderers with a rod from Lyon down the Rhone.",
+      "source": "baring-gould",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1833,
+      "when": "1833",
+      "text": "Chevreul tells Ampère what moves the pendulum: the hand that holds it.",
+      "source": "chevreul-1833",
+      "lane": "wider"
+    },
+    {
+      "year": 1929,
+      "when": "1929",
+      "text": "The Society of Friends of Radiesthesia is founded in Lille.",
+      "source": "wiki-radiesthesia",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Everything sends out rays, and a sensitive person feels them. The pendulum only makes the feeling visible.",
+      "sources": [
+        {
+          "id": "wiki-radiesthesia",
+          "at": "overview"
+        }
+      ],
+      "links": [
+        "resonance"
+      ],
+      "against": [
+        {
+          "id": "chevreul-1833",
+          "at": "the experiments"
+        }
+      ],
+      "sort": "taught",
+      "note": "The French priest Alexis Bouly made the word in the 1920s, from Latin for ray and Greek for feeling. It gave an old craft the sound of a science."
+    },
+    {
+      "text": "A forked hazel twig dips where metal lies below. Miners in Germany used it, and argued about it.",
+      "sources": [
+        {
+          "id": "agricola-metallica",
+          "at": "book II"
+        }
+      ],
+      "links": [
+        "alchemy"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "This is the first printed account of the rod in mining. Hazel for silver, ash for copper, pitch pine for lead."
+    },
+    {
+      "text": "The rods of Moses, Hermes and Circe are not this rod. No ancient writer on finding water names it.",
+      "sources": [
+        {
+          "id": "hoover-notes",
+          "at": "book II, note 21"
+        }
+      ],
+      "links": [],
+      "against": [
+        {
+          "id": "latimer-1876",
+          "at": "the opening"
+        }
+      ],
+      "sort": "past",
+      "note": "Romans had a word for a divining rod and used it for casting lots. The twig of the miners is known from the 16th century."
+    },
+    {
+      "text": "A magnet draws straight to itself. The twig turns in a circle. So the hand turns it, and not the ore.",
+      "sources": [
+        {
+          "id": "agricola-metallica",
+          "at": "book II"
+        }
+      ],
+      "links": [
+        "resonance"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Agricola wrote this 300 years before the experiments. His advice: read the land, its springs, its frost and its plants."
+    },
+    {
+      "text": "The ring on a thread swings over metal. Cover the eyes of the one who holds it, and it stops.",
+      "sources": [
+        {
+          "id": "chevreul-1833",
+          "at": "the experiments"
+        },
+        {
+          "id": "baring-gould",
+          "at": "last pages"
+        }
+      ],
+      "links": [
+        "resonance"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Chevreul tried it in 1812. Later Baring-Gould did the same without knowing of him, and found the same. The hand moves a little and does not feel it. The eye keeps it in step."
+    },
+    {
+      "text": "Balanced on a pivot, with no hand on it, a rod does not turn toward metal.",
+      "sources": [
+        {
+          "id": "baring-gould",
+          "at": "on Athanasius Kircher"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "sort": "tested",
+      "note": "Kircher did this in the 17th century. Over water he still trusted the rod, from his own experience."
+    },
+    {
+      "text": "On glass or rubber soles the rod is dead. So the force must be electricity.",
+      "sources": [
+        {
+          "id": "latimer-1876",
+          "at": "p. 1 and conclusion"
+        }
+      ],
+      "links": [
+        "tesla"
+      ],
+      "against": [
+        {
+          "id": "baring-gould",
+          "at": "on Bleton, who failed this test in Paris"
+        }
+      ],
+      "sort": "taught",
+      "note": "Latimer, a railway engineer, stood on four ink bottles. But he knew that he stood on them. Professor Henry of the Smithsonian told him that the force was he himself."
+    },
+    {
+      "text": "In 1692 a farmer with a rod led the police of Lyon to a man who confessed to a part in a murder. Brought to Paris, he failed every test.",
+      "sources": [
+        {
+          "id": "baring-gould",
+          "at": "on Jacques Aymar"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "sort": "past",
+      "note": "In Paris gold and silver were buried in a garden. The rod moved over a hole full of pebbles. The man from Lyon had already been put to death."
+    },
+    {
+      "text": "Linnaeus hid a purse to prove the rod wrong, and then lost the spot himself. The man with the rod found it.",
+      "sources": [
+        {
+          "id": "latimer-1876",
+          "at": "from the Gentleman's Magazine, 1752"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "sort": "past",
+      "note": "Another trial like this, he said, would convert him. It is one try, and one try can be luck."
+    },
+    {
+      "text": "In a barn near Munich 43 dowsers walked above a hidden pipe 843 times. The best of them did better than chance.",
+      "sources": [
+        {
+          "id": "betz-enright",
+          "at": "the letter by Betz"
+        }
+      ],
+      "links": [],
+      "against": [
+        {
+          "id": "betz-enright",
+          "at": "the reply by Enright"
+        }
+      ],
+      "sort": "tested",
+      "note": "Both sides look at the same numbers. Betz finds a small and rare gift. Enright plots all 843 points and sees no line, only a cloud."
+    },
+    {
+      "text": "In many places water lies under almost every field. Dig deep enough and the dowser is right.",
+      "sources": [
+        {
+          "id": "usgs-dowsing",
+          "at": "overview"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "sort": "tested",
+      "note": "A fair test must therefore ask where there is no water."
+    }
+  ]
+}
