@@ -5727,5 +5727,120 @@
     "rights": "Free to read online",
     "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002533",
     "witness": "sender-2016"
+  },
+  {
+    "id": "own-queries",
+    "author": "Monochord",
+    "title": "Our own sums, with the code to run them again",
+    "year": 2026,
+    "when": "2026",
+    "kind": "reference",
+    "rights": "Free, open source",
+    "url": "https://github.com/jupiteraudio/monochord/blob/main/docs/OWN-QUERIES.md",
+    "witness": "own-queries",
+    "short": "Our own sums"
+  },
+  {
+    "id": "lots-stone-2008",
+    "author": "Inbal Shapira Lots and Lewi Stone",
+    "title": "Perception of musical consonance and dissonance: an outcome of neural synchronization",
+    "year": 2008,
+    "when": "2008",
+    "kind": "scholarship",
+    "rights": "Free to read online",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2607353",
+    "witness": "lots-stone-2008",
+    "short": "Lots and Stone"
+  },
+  {
+    "id": "heffernan-2009",
+    "author": "Brian Heffernan and André Longtin",
+    "title": "Pulse-coupled neuron models as investigative tools for musical consonance",
+    "year": 2009,
+    "when": "2009",
+    "kind": "scholarship",
+    "rights": "Abstract read, free",
+    "url": "https://mysite.science.uottawa.ca/alongtin/documents/jnm2009-printed.pdf",
+    "witness": "heffernan-2009",
+    "short": "Heffernan and Longtin"
+  },
+  {
+    "id": "dai-2024",
+    "author": "Fei Dai and others",
+    "title": "The Prevalence of Resonance Among Young, Close-in Planets",
+    "year": 2024,
+    "when": "2024",
+    "kind": "scholarship",
+    "rights": "Free to read online",
+    "url": "https://arxiv.org/abs/2406.06885",
+    "witness": "dai-2024"
+  },
+  {
+    "id": "jacoby-2024",
+    "author": "Nori Jacoby, Josh McDermott and others",
+    "title": "Commonality and variation in mental representations of music revealed by a cross-cultural comparison of rhythm priors in 15 countries",
+    "year": 2024,
+    "when": "2024",
+    "kind": "scholarship",
+    "rights": "Abstract read, free",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11132990",
+    "witness": "jacoby-2024",
+    "short": "Jacoby, McDermott and others"
+  },
+  {
+    "id": "bartsch-2007",
+    "author": "Ronny Bartsch and others",
+    "title": "Experimental evidence for phase synchronization transitions in human cardio-respiratory system",
+    "year": 2007,
+    "when": "2007",
+    "kind": "scholarship",
+    "rights": "Abstract read, free",
+    "url": "https://arxiv.org/abs/physics/0701326",
+    "witness": "bartsch-2007"
+  },
+  {
+    "id": "daley-2013",
+    "author": "Monica Daley, Dennis Bramble and David Carrier",
+    "title": "Impact Loading and Locomotor-Respiratory Coordination Significantly Influence Breathing Dynamics in Running Humans",
+    "year": 2013,
+    "when": "2013",
+    "kind": "scholarship",
+    "rights": "Abstract read, free",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3741319",
+    "witness": "daley-2013",
+    "short": "Daley, Bramble and Carrier"
+  },
+  {
+    "id": "herent-2020",
+    "author": "Coralie Hérent and others",
+    "title": "Absent phasing of respiratory and locomotor rhythms in running mice",
+    "year": 2020,
+    "when": "2020",
+    "kind": "scholarship",
+    "rights": "Abstract read, free",
+    "url": "https://elifesciences.org/articles/61919",
+    "witness": "herent-2020"
+  },
+  {
+    "id": "huygens-2016",
+    "author": "Jonatan Peña Ramirez and others",
+    "title": "The sympathy of two pendulum clocks: beyond Huygens' observations",
+    "year": 2016,
+    "when": "2016",
+    "kind": "scholarship",
+    "rights": "Abstract read, free",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4810368",
+    "witness": "huygens-2016"
+  },
+  {
+    "id": "levine-1997",
+    "author": "Herbert Levine",
+    "title": "Rest heart rate and life expectancy",
+    "year": 1997,
+    "when": "1997",
+    "kind": "scholarship",
+    "rights": "Abstract read, free",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9316546/",
+    "witness": "levine-1997"
   }
 ]

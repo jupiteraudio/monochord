@@ -116,6 +116,44 @@
       ]
     },
     {
+      "id": "step",
+      "name": "Falling into step",
+      "rule": "Two rhythms that feel each other settle in a simple ratio.",
+      "why": "A small push that comes back at the same moment adds up. In a simple ratio it comes back soon. Without a tie between the two, a simple ratio is only chance.",
+      "cells": [
+        {
+          "field": "maths",
+          "text": "The simpler the ratio, the wider the door",
+          "concept": "in-step",
+          "claim": "The simpler the ratio"
+        },
+        {
+          "field": "physics",
+          "text": "Planets around young stars",
+          "concept": "in-step",
+          "claim": "Most neighbouring planets"
+        },
+        {
+          "field": "life",
+          "text": "Four heartbeats to a breath in deep sleep",
+          "concept": "in-step",
+          "claim": "In deep sleep"
+        },
+        {
+          "field": "music",
+          "text": "The order of the consonances",
+          "concept": "in-step",
+          "claim": "Put the ratios in the order"
+        },
+        {
+          "field": "old",
+          "text": "A rite brings the mind into accord with the god",
+          "concept": "resonance",
+          "claim": "A rite brings the mind"
+        }
+      ]
+    },
+    {
       "id": "double",
       "name": "Doubling and halving",
       "rule": "The same step, again and again.",

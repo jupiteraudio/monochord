@@ -87,3 +87,7 @@ For iridology: Jensen, The Science and Practice of Iridology. For Reiki: Stein, 
 - Edward Purcell, Life at Low Reynolds Number, 1977. Free online.
 - D'Arcy Wentworth Thompson, On Growth and Form, 1917. Free online.
 - Ron Milo and Rob Phillips, Cell Biology by the Numbers, 2015. To buy or borrow.
+
+## Falling into step (added 30 December 2026)
+
+- Steven Strogatz, Sync, 2003. To buy or borrow.

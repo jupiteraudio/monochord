@@ -6,7 +6,7 @@ A free, open-source map of esoteric ideas: where a concept comes from, how its n
 
 It starts slowly for newcomers: **seven gates** with something to do at each one, seven **paths** through the sources, and every idea explained in plain words with a question to take away. **Shared laws** follow eleven rules through mathematics, physics, chemistry, life, music and old teachings. **Patterns** show what returns, why it might, and how to test it. **Symbols** and **monuments** keep what is known apart from what is said.
 
-Then there are the tools and lists. The **decoder** reads a word, a name or a number the way different traditions do. The **frequencies** follow one key, Hertz, from galaxies through the human body to light. The **monitor** plays a tone, draws its figure in sand and shows the same rhythm in other bodies. **Harmonise** takes measures of any kind, or a 3D model, and tunes them with the least change. It also works out a room: how sound runs through its plan, how long it rings and what its walls need. The **concepts** say where an idea comes from, in six themes built on the quadrivium. The **timeline** says when. The **readings** list what to read, by period, concept, place, kind and reading state. This is a first prototype: 71 concepts, 673 claims, 519 sources. The thinking behind it is in `docs/FOUNDATION.md`.
+Then there are the tools and lists. The **decoder** reads a word, a name or a number the way different traditions do. The **frequencies** follow one key, Hertz, from galaxies through the human body to light. The **monitor** plays a tone, draws its figure in sand and shows the same rhythm in other bodies. **Harmonise** takes measures of any kind, or a 3D model, and tunes them with the least change. It also works out a room: how sound runs through its plan, how long it rings and what its walls need. The **concepts** say where an idea comes from, in six themes built on the quadrivium. The **timeline** says when. The **readings** list what to read, by period, concept, place, kind and reading state. This is a first prototype: 72 concepts, 687 claims, 529 sources. The thinking behind it is in `docs/FOUNDATION.md`.
 
 ## The name
 
@@ -94,3 +94,6 @@ Below the plate are fourteen experiments: `src/bench.js` draws them, `tools/simu
 ## For AIs
 
 `tools/almanac-mcp.mjs` answers questions from any AI that speaks MCP. `dist/almanac.json` and `dist/llms.txt` serve the others. See `docs/AI-CLIENTS.md`. `tools/patterns.mjs` looks for ideas that share rare numbers or sources and are not linked yet.
+
+Our own questions, with what failed as well: [docs/OWN-QUERIES.md](docs/OWN-QUERIES.md).
+

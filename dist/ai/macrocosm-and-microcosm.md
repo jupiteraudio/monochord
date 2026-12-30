@@ -43,6 +43,7 @@ No etymology read yet.
 - Three books teach the same thing: Scripture, nature and yourself. Each one explains the others. Note: Khunrath asks the reader to check what one book says against the other two. [Single witness. Taught or told] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), introductions to the second and third figures, pp. 189 to 190; corollary 4, p. 207.
 - One soul fills the world. Its sparks lie scattered through all matter, each in its own place. Note: Khunrath reads the spirit over the waters in Genesis in this way. [Single witness. Taught or told] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), introduction to the third figure, question IV, pp. 195 to 196.
 - Life swings like a pendulum. Thinking carries us out into the whole, feeling brings us back to ourselves. Note: At one end we lose ourselves, at the other we lose the world. A person grows by reaching far out and still feeling it as their own. [Single witness. Taught or told] For: Rudolf Steiner, The Philosophy of Freedom, also called The Philosophy of Spiritual Activity, ch. 6.
+- A mouse and an elephant have about the same number of heartbeats to spend: near a thousand million. Note: Near means within a few times. Small animals live fast and short, large ones slowly and long. We are an exception and get more than two thousand million. [Single witness. Can be tested] For: Herbert Levine, Rest heart rate and life expectancy, abstract.
 
 ## History
 
@@ -87,6 +88,7 @@ Cosmos > As above, so below. Holds: Chakras, Chinese medicine, Iridology, Microb
 - [The number one](one.md): The world was made from the body of one giant being, Purusha: the Moon from his mind, the Sun from his eye. One quarter of him is all creatures, and three quarters are immortal in heaven.
 - [Equilateral triangle](triangle.md): Three books teach the same thing: Scripture, nature and yourself. Each one explains the others.
 - [The number two](two.md): Life swings like a pendulum. Thinking carries us out into the whole, feeling brings us back to ourselves.
+- [The electric body](electric-body.md): A mouse and an elephant have about the same number of heartbeats to spend: near a thousand million.
 - [Measured temples](measured-temples.md): Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep.
 - [Microbes](microbes.md): Life in the sea holds carbon, nitrogen and phosphorus as 106 to 16 to 1, and so does the deep water around it.
 - [The number nine](nine.md): Nine is the number of the human being, after the nine months in the womb.

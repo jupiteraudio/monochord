@@ -60,3 +60,4 @@ Sound > Resonance > The resonant room.
 - [Golden ratio](golden-ratio.md): By size, material, line and curve a builder can call up a chosen feeling in the person who looks.
 - [Square](square.md): The King's Chamber in the Great Pyramid is twice as long as it is wide: twenty cubits by ten.
 - [Music of the spheres](music-of-the-spheres.md): The Hypogeum of Malta has nine clear low tones. Most steps between them are close to a whole tone.
+- [Solomon's temple](solomons-temple.md): The house was 60 cubits long, 20 wide and 30 high.

@@ -7508,6 +7508,26 @@
       "url": "https://archive.org/details/ongrowthform1917thom",
       "read": "no",
       "note": "Why living things have the shapes and sizes they have. Free to read."
+    },
+    {
+      "title": "Sync: The Emerging Science of Spontaneous Order",
+      "author": "Steven Strogatz",
+      "when": "2003",
+      "theme": "Foundations",
+      "kind": "Scholarship",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "concepts": [
+        "in-step",
+        "resonance"
+      ],
+      "url": "",
+      "read": "no",
+      "note": "Fireflies, hearts, moons and clocks that fall into step. The best way into this subject."
     }
   ]
 }

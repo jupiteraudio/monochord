@@ -206,6 +206,22 @@
       "against": [],
       "sort": "taught",
       "note": "Adding digits hides where a number came from. Saint-Martin preferred to look at what it is made of by multiplying (letter 76)."
+    },
+    {
+      "text": "Holy numbers beyond twelve can be shared out better than their neighbours. The exceptions are counted things.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 4"
+        }
+      ],
+      "links": [
+        "beyond-twelve",
+        "counting-systems"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Twelve numbers from the page Beyond twelve, each beside the numbers around it. The row does better than chance would, about 2 times in 1,000. 36, 60, 72, 108 and 360 split in many ways, good for bread, land and hours. 13, 22 and 365 split badly: moons, letters and days were there first. The list is ours, so take it as a hint."
     }
   ]
 }

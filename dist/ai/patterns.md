@@ -2,6 +2,29 @@
 
 A pattern is a question. For each one we show where it turns up, several reasons why it might, and how you could test it. The explanations are ours, the claims keep their sources.
 
+## In step, or slipping past
+
+Two moving things that share a space have two ways to last. They fall into step in a simple ratio, or they take a ratio that never meets. The octave stands at one end, the golden ratio at the other.
+
+- The simpler the ratio, the wider the door. One to one catches most easily, then two to one, then three to two. Note: Push a free rhythm a little at each turn. If its own speed lies near a simple ratio, it is drawn in and stays. Near a complicated one it slips past. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 1.
+- Put the ratios in the order in which they catch, and you get the order of the consonances. Note: Unison, octave, fifth, fourth, major sixth, major third, minor third, minor sixth, whole tone. Our sum knows nothing of music and gives the same row. One ratio spoils it: 7 to 5 catches better than the minor sixth, and the old schools have no place for it. [Disputed. Can be worked out] For: Inbal Shapira Lots and Lewi Stone, Perception of musical consonance and dissonance: an outcome of neural synchronization, table 1; Monochord, Our own sums, with the code to run them again, question 1. Against: Brian Heffernan and André Longtin, Pulse-coupled neuron models as investigative tools for musical consonance, abstract.
+- Most neighbouring planets around young stars move in a simple ratio. Around old stars few still do. Note: Seven pairs of ten, against about one of seven. Only ten young pairs are known so far. Three to two is the most common, then two to one, four to three and five to four. [Single witness. Can be tested] For: Fei Dai and others, The Prevalence of Resonance Among Young, Close-in Planets, results.
+- Tap a rhythm back, and back again, and it slides into a simple ratio. Note: So it was in 39 groups of people in 15 countries. Which ratios win depends on the music people grow up with. The pull is shared, the choice is not. [Single witness. Can be tested] For: Nori Jacoby, Josh McDermott and others, Commonality and variation in mental representations of music revealed by a cross-cultural comparison of rhythm priors in 15 countries, abstract.
+- In deep sleep the heart often beats exactly four times to one breath. Note: 112 sleepers. While dreaming, the two let go of each other more, and three to one is more common. Four to one is two octaves. [Single witness. Can be tested] For: Ronny Bartsch and others, Experimental evidence for phase synchronization transitions in human cardio-respiratory system, abstract and figure 3.
+- The golden ratio is the hardest to catch. What must never repeat finds shelter there. Note: We drew twenty thousand numbers by chance, and none was harder to come near with small whole numbers. A leaf that shades no other leaf and an orbit that escapes a rhythmic pull have the same need. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 2.
+- New leaves often stand about 137.5 degrees from the last one: the circle cut in the golden ratio. [Single witness. Can be tested] For: A. Košmrlj, Princeton University, MAE 545, lecture 12: phyllotaxis.
+- Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves. Note: The pull between the moons keeps the ratio in place. [Single witness. Can be tested] For: European Space Agency, The orbits of the Galilean moons.
+
+Why it may be so:
+
+- Physics: A small push at the right moment adds up. In a simple ratio the moment comes back soon. In a golden one it never quite does.
+- Time: A ratio can be a memory. Planets were drawn together while there was still gas around the star. Later many slipped out again.
+- The ear: We may enjoy as harmony what our nerves can follow most easily. This is a theory, and it has critics.
+
+How to test it: Look for the tie: a beam, a pull, a nerve. Without it a simple ratio is chance. Then disturb it a little. What is locked comes back.
+
+Try it: Put two metronomes on a board that lies on two empty cans. Set them nearly alike and wait.
+
 ## Numbers that make triangles
 
 Six, ten, twenty-eight, thirty-six, 666. Very different traditions singled them out. Lay each one out in pebbles, one in the first row, two in the next, and so on. All five make a perfect triangle.
@@ -204,6 +227,7 @@ Strings, plates, rooms, the Sun and the atom all choose certain tones and refuse
 - The colours of glowing hydrogen follow a simple rule of whole numbers. Note: Balmer multiplied one basic length by 9/5, 4/3, 25/21 and 9/8 and met the four visible lines. [Single witness. Can be tested] For: Johann Jacob Balmer, Note on the Spectral Lines of Hydrogen, tr. Boorse and Motz.
 - Every molecule has its own set of swings. Nitrogen has one. Carbon dioxide has three. Note: Balls on springs are a good picture. Light of the right rhythm is taken in, and a gap in the light shows which molecule was there. This is how we know what distant air is made of. [Single witness. Can be tested] For: UCAR Center for Science Education, Molecules Vibrate, the animation.
 - Water swings, and its overtones cut gaps in the light under the sea. In the colours between the gaps live microbes, each with a pigment that fits. Note: The gaps lie near 742, 605, 514 and 449 millionths of a millimetre: overtones four, five, six and seven. The basic tone lies in the heat light, near 3,000. [Several witnesses. Can be tested] For: Maayke Stomp, Jef Huisman and others, Colorful niches of phototrophic microorganisms shaped by vibrations of the water molecule, the harmonics of water; Tadzio Holtrop, Jef Huisman and others, Vibrational modes of water predict spectral niches for photosynthesis in lakes and oceans, abstract.
+- Put the ratios in the order in which they catch, and you get the order of the consonances. Note: Unison, octave, fifth, fourth, major sixth, major third, minor third, minor sixth, whole tone. Our sum knows nothing of music and gives the same row. One ratio spoils it: 7 to 5 catches better than the minor sixth, and the old schools have no place for it. [Disputed. Can be worked out] For: Inbal Shapira Lots and Lewi Stone, Perception of musical consonance and dissonance: an outcome of neural synchronization, table 1; Monochord, Our own sums, with the code to run them again, question 1. Against: Brian Heffernan and André Longtin, Pulse-coupled neuron models as investigative tools for musical consonance, abstract.
 
 Why it may be so:
 

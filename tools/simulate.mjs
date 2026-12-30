@@ -109,3 +109,15 @@ export const shell = (h, k) => h * h + h * k + k * k;
 export const WATERTONES = [[4, 742], [5, 605], [6, 514], [7, 449]];
 // Some things and their length in metres.
 export const SIZES = [["an atom", 1e-10], ["a sheet of the cell's skin", 5e-9], ["a small virus", 3e-8], ["a magnet in a bacterium", 7e-8], ["the smallest bacterium", 2e-7], ["a gut bacterium", 2e-6], ["a yeast cell", 5e-6], ["a hair, across", 8e-5], ["a grain of sand", 5e-4], ["the largest bacterium", 2e-2], ["a hand", .19], ["a person", 1.7], ["a room", 5]];
+// A free rhythm, nudged once a turn. Gives the speed it ends up with: r is its own speed, push runs from 0 to 1.
+export function nudged(r, push, n = 900) {
+  let t = .1; const go = k => { while (k--) t += r - push / 2 / Math.PI * Math.sin(2 * Math.PI * t); };
+  go(200); const a = t; go(n); return (t - a) / n;
+}
+// How wide the door of the ratio p to q stands open.
+export function door(p, q, push) {
+  const side = s => { let lo = p / q - .35, hi = p / q + .35; for (let i = 0; i < 22; i++) { const m = (lo + hi) / 2, w = nudged(m, push); if (s < 0 ? w < p / q - 1e-3 : w <= p / q + 1e-3) lo = m; else hi = m; } return (lo + hi) / 2; };
+  return side(1) - side(-1);
+}
+// Chance that at least one of n numbers, folded by octaves, lies within c cents of one of m equal notes.
+export const foldLuck = (n, c, m = 12) => 1 - (1 - Math.min(1, 2 * c * m / 1200)) ** n;

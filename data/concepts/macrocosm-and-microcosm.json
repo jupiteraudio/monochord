@@ -393,6 +393,22 @@
       "against": [],
       "sort": "taught",
       "note": "At one end we lose ourselves, at the other we lose the world. A person grows by reaching far out and still feeling it as their own."
+    },
+    {
+      "text": "A mouse and an elephant have about the same number of heartbeats to spend: near a thousand million.",
+      "sources": [
+        {
+          "id": "levine-1997",
+          "at": "abstract"
+        }
+      ],
+      "links": [
+        "fractals",
+        "electric-body"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Near means within a few times. Small animals live fast and short, large ones slowly and long. We are an exception and get more than two thousand million."
     }
   ]
 }

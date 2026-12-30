@@ -2,6 +2,62 @@
   "note": "A pattern is a question. For each one we show where it turns up, several reasons why it might, and how you could test it. The explanations are ours, the claims keep their sources.",
   "list": [
     {
+      "id": "step-or-slip",
+      "name": "In step, or slipping past",
+      "figure": "in-step",
+      "lead": "Two moving things that share a space have two ways to last. They fall into step in a simple ratio, or they take a ratio that never meets. The octave stands at one end, the golden ratio at the other.",
+      "see": [
+        {
+          "concept": "in-step",
+          "claim": "The simpler the ratio"
+        },
+        {
+          "concept": "in-step",
+          "claim": "Put the ratios"
+        },
+        {
+          "concept": "in-step",
+          "claim": "Most neighbouring planets"
+        },
+        {
+          "concept": "in-step",
+          "claim": "Tap a rhythm back"
+        },
+        {
+          "concept": "in-step",
+          "claim": "In deep sleep"
+        },
+        {
+          "concept": "in-step",
+          "claim": "The golden ratio is the hardest"
+        },
+        {
+          "concept": "leaf-spirals",
+          "claim": "New leaves often"
+        },
+        {
+          "concept": "orbits-in-step",
+          "claim": "Three moons"
+        }
+      ],
+      "why": [
+        {
+          "by": "Physics",
+          "text": "A small push at the right moment adds up. In a simple ratio the moment comes back soon. In a golden one it never quite does."
+        },
+        {
+          "by": "Time",
+          "text": "A ratio can be a memory. Planets were drawn together while there was still gas around the star. Later many slipped out again."
+        },
+        {
+          "by": "The ear",
+          "text": "We may enjoy as harmony what our nerves can follow most easily. This is a theory, and it has critics."
+        }
+      ],
+      "test": "Look for the tie: a beam, a pull, a nerve. Without it a simple ratio is chance. Then disturb it a little. What is locked comes back.",
+      "try": "Put two metronomes on a board that lies on two empty cans. Set them nearly alike and wait."
+    },
+    {
       "id": "triangles",
       "name": "Numbers that make triangles",
       "figure": "tetractys",
@@ -474,6 +530,10 @@
         {
           "concept": "microbes",
           "claim": "Water swings, and"
+        },
+        {
+          "concept": "in-step",
+          "claim": "Put the ratios in the order"
         }
       ],
       "why": [

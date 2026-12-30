@@ -41,6 +41,7 @@ Form > Golden ratio > Leaf spirals.
 - [The number five](five.md): Five times five ends in five. So it is an image of nature, which turns back into its own seed.
 - [Fractals](fractals.md): Nature is fractal.
 - [Golden ratio](golden-ratio.md): The shell of the nautilus grows in a golden spiral.
+- [Falling into step](in-step.md): The golden ratio is the hardest to catch. What must never repeat finds shelter there.
 - [Circle](circle.md): New leaves often stand about 137.5 degrees from the last one: the circle cut in the golden ratio.
 - [Cymatics](cymatics.md): Drops that push each other away make the same spirals without any life.
 - [Patterns that make themselves](self-made-patterns.md): Ripples in sand and stripes of a zebra follow the same kind of rule.

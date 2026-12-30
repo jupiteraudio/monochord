@@ -37,7 +37,8 @@
       ],
       "links": [
         "cosmic-octave",
-        "music-of-the-spheres"
+        "music-of-the-spheres",
+        "in-step"
       ],
       "against": [],
       "note": "The pull between the moons keeps the ratio in place.",
@@ -80,15 +81,20 @@
       "text": "Venus and Earth are locked in the exact ratio 13 to 8.",
       "sources": [],
       "links": [
-        "golden-ratio"
+        "golden-ratio",
+        "in-step"
       ],
       "against": [
         {
           "id": "shortt-venus",
           "at": "very close, but not a true resonance"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 3"
         }
       ],
-      "note": "The figure of the five petals turns slowly for this reason.",
+      "note": "The figure of the five petals turns slowly for this reason. Our own sum: after eight years Venus arrives almost a day early.",
       "sort": "tested"
     },
     {

@@ -67,6 +67,7 @@ Size at rest: figures, solids and proportions.
 Quantity in relation: intervals, rhythm and what answers to them.
 
 - [Resonance](ai/resonance.md)
+  - [Falling into step](ai/in-step.md)
   - [Cymatics](ai/cymatics.md)
   - [Transduction](ai/transduction.md)
   - [The resonant room](ai/resonant-room.md)
@@ -287,6 +288,7 @@ Double the rhythm of a planet until you can hear it.
 - A tone doubled or halved stays the same note. So a day, doubled 24 times, is heard as a G at 194.18 Hz. [Repeated. Can be worked out] For: Hans Cousto, The Cosmic Octave Tuning Forks; Gongs Unlimited, The Cosmic Octave: Planets and their spiritual qualities.
 - The year, doubled 32 times, is a C sharp at 136.10 Hz. [Repeated. Can be worked out] For: Hans Cousto, The Cosmic Octave Tuning Forks; Gongs Unlimited, The Cosmic Octave: Planets and their spiritual qualities.
 - The tone of the day works on the body. [Single witness. Can be tested] For: Gongs Unlimited, The Cosmic Octave: Planets and their spiritual qualities.
+- Fold any number by octaves and it soon meets a note. With twelve notes, two of every five numbers land within a fifth of a semitone by chance. Note: So a meeting after octaves proves little. This holds for our own page as well: when we lower a tone by octaves, we do it to make it heard. It is no sign of a tie. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 5.
 
 ## Ways of counting
 
@@ -513,6 +515,21 @@ Hahnemann's medicine: like heals like, and less is meant to act more.
 - It works better than placebo. [No source found. Can be tested] Against: HTAnalysts for NHMRC, Australia, Homeopathy for preventing and treating health conditions: evidence evaluation, little to no benefit for most outcomes; a possible effect in a few, with low certainty.
 - A sick person's trust in the physician sometimes helps more than the medicine. Note: An old remark on what is now called the placebo effect. It was made about all medicine, long before homeopathy. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. LXVI.
 
+## Falling into step
+
+Two rhythms that feel each other can catch one another in a simple ratio. This may be why small whole numbers turn up in so many places.
+
+- Two clocks on one beam fell into step by themselves. Note: Christiaan Huygens saw it in February 1665 and called it an odd sympathy. The pendulums swung against each other, as in a mirror. The beam carried the message. [Single witness. Can be tested] For: Jonatan Peña Ramirez and others, The sympathy of two pendulum clocks: beyond Huygens' observations, introduction.
+- The simpler the ratio, the wider the door. One to one catches most easily, then two to one, then three to two. Note: Push a free rhythm a little at each turn. If its own speed lies near a simple ratio, it is drawn in and stays. Near a complicated one it slips past. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 1.
+- Put the ratios in the order in which they catch, and you get the order of the consonances. Note: Unison, octave, fifth, fourth, major sixth, major third, minor third, minor sixth, whole tone. Our sum knows nothing of music and gives the same row. One ratio spoils it: 7 to 5 catches better than the minor sixth, and the old schools have no place for it. [Disputed. Can be worked out] For: Inbal Shapira Lots and Lewi Stone, Perception of musical consonance and dissonance: an outcome of neural synchronization, table 1; Monochord, Our own sums, with the code to run them again, question 1. Against: Brian Heffernan and André Longtin, Pulse-coupled neuron models as investigative tools for musical consonance, abstract.
+- Most neighbouring planets around young stars move in a simple ratio. Around old stars few still do. Note: Seven pairs of ten, against about one of seven. Only ten young pairs are known so far. Three to two is the most common, then two to one, four to three and five to four. [Single witness. Can be tested] For: Fei Dai and others, The Prevalence of Resonance Among Young, Close-in Planets, results.
+- The planets of our own Sun keep simple ratios. Note: We asked how far the periods of neighbours lie from a simple ratio. One made-up system in four does as well or better. So chance is enough here. [Disputed. Taught or told] For: Johannes Kepler, Harmonies of the World, book V, tr. C. G. Wallis (1939), book V. Against: Monochord, Our own sums, with the code to run them again, question 3.
+- Tap a rhythm back, and back again, and it slides into a simple ratio. Note: So it was in 39 groups of people in 15 countries. Which ratios win depends on the music people grow up with. The pull is shared, the choice is not. [Single witness. Can be tested] For: Nori Jacoby, Josh McDermott and others, Commonality and variation in mental representations of music revealed by a cross-cultural comparison of rhythm priors in 15 countries, abstract.
+- In deep sleep the heart often beats exactly four times to one breath. Note: 112 sleepers. While dreaming, the two let go of each other more, and three to one is more common. Four to one is two octaves. [Single witness. Can be tested] For: Ronny Bartsch and others, Experimental evidence for phase synchronization transitions in human cardio-respiratory system, abstract and figure 3.
+- A galloping horse breathes once with each stride. Note: The body forces it. Human runners are freer: two, three or four steps to a breath, or two and a half, or no rule at all. [Single witness. Can be tested] For: Monica Daley, Dennis Bramble and David Carrier, Impact Loading and Locomotor-Respiratory Coordination Significantly Influence Breathing Dynamics in Running Humans, abstract.
+- Running mice do not do it. Note: A good reminder. Two rhythms in one body can also ignore each other. [Single witness. Can be tested] For: Coralie Hérent and others, Absent phasing of respiratory and locomotor rhythms in running mice, title and abstract.
+- The golden ratio is the hardest to catch. What must never repeat finds shelter there. Note: We drew twenty thousand numbers by chance, and none was harder to come near with small whole numbers. A leaf that shades no other leaf and an orbit that escapes a rhythmic pull have the same need. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 2.
+
 ## Iridology
 
 Reading the state of the whole body in the coloured ring of the eye.
@@ -606,6 +623,7 @@ The human being as a small world, the world as a great human being.
 - Three books teach the same thing: Scripture, nature and yourself. Each one explains the others. Note: Khunrath asks the reader to check what one book says against the other two. [Single witness. Taught or told] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), introductions to the second and third figures, pp. 189 to 190; corollary 4, p. 207.
 - One soul fills the world. Its sparks lie scattered through all matter, each in its own place. Note: Khunrath reads the spirit over the waters in Genesis in this way. [Single witness. Taught or told] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), introduction to the third figure, question IV, pp. 195 to 196.
 - Life swings like a pendulum. Thinking carries us out into the whole, feeling brings us back to ourselves. Note: At one end we lose ourselves, at the other we lose the world. A person grows by reaching far out and still feeling it as their own. [Single witness. Taught or told] For: Rudolf Steiner, The Philosophy of Freedom, also called The Philosophy of Spiritual Activity, ch. 6.
+- A mouse and an elephant have about the same number of heartbeats to spend: near a thousand million. Note: Near means within a few times. Small animals live fast and short, large ones slowly and long. We are an exception and get more than two thousand million. [Single witness. Can be tested] For: Herbert Levine, Rest heart rate and life expectancy, abstract.
 
 ## Measured temples
 
@@ -665,6 +683,7 @@ The idea that the turning heavens are tuned like an instrument.
 - The turning dance of the Mevlevi dervishes follows the movements of the heavens. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 588.
 - Hidden groups of the Middle Ages matched each grade of their teaching to one of the spheres, and spoke in signs taken from that harmony. Note: The author gives no source for this. The Manichaeans themselves are well attested; this use of the harmony is his reading. [Single witness. About the past] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 164, on the Manichaeans.
 - God is like the leader of a choir: he gives the sign, and the whole sky moves and sings as one. [Single witness. Taught or told] For: Pseudo-Aristotle, translated by E. S. Forster, On the Universe (De mundo), ch. 6, 399a.
+- Kepler gave each planet a chord: its fastest speed against its slowest. He measured well, but chance would have found chords as good. Note: With today's numbers Saturn, Jupiter, Earth and Venus come within a quarter of a semitone of his chords. Mars and Mercury miss by more than half of one. But notes lie so close together that about every second made-up sky does as well. [Several witnesses. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 6; Johannes Kepler, Harmonies of the World, book V, tr. C. G. Wallis (1939), book V.
 
 ## The number nine
 
@@ -694,6 +713,7 @@ Each number as a character: what different schools hear in one, two, three and o
 - Heaven gave a wise king a plan of rule in nine numbered parts. [Single witness. Taught or told] For: Book of Documents, tr. J. Legge (1879), The Great Plan, the nine divisions.
 - A number is the label on the package. It does not give you what is inside. Note: Saint-Martin used numbers all his life, and still said this. Kirchberger agrees: numbers are like the list of a treasure. A poor man can read the list and stay poor. [Single witness. Taught or told] For: Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863), letter 74, and 91 on the poor man.
 - All things are alike and none are equal. 22, 31 and 1,111 all come down to four, but each is four in its own way. Note: Adding digits hides where a number came from. Saint-Martin preferred to look at what it is made of by multiplying (letter 76). [Single witness. Taught or told] For: Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863), letters 17 and 18.
+- Holy numbers beyond twelve can be shared out better than their neighbours. The exceptions are counted things. Note: Twelve numbers from the page Beyond twelve, each beside the numbers around it. The row does better than chance would, about 2 times in 1,000. 36, 60, 72, 108 and 360 split in many ways, good for bread, land and hours. 13, 22 and 365 split badly: moons, letters and days were there first. The list is ours, so take it as a hint. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 4.
 
 ## The number one
 
@@ -717,7 +737,7 @@ Some moons and planets go round in the ratios of music.
 - Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves. Note: The pull between the moons keeps the ratio in place. [Single witness. Can be tested] For: European Space Agency, The orbits of the Galilean moons.
 - Six planets of TRAPPIST-1 have periods close to 8:5, 5:3, 3:2, 3:2 and 4:3. The last ones are fifths and a fourth. [Single witness. Can be tested] For: M. Gillon and others, Seven temperate terrestrial planets around the nearby ultracool dwarf star TRAPPIST-1, abstract and text.
 - In eight years Venus and Earth meet five times and draw a five-petalled figure. [Several witnesses. Can be tested] For: Guy Ottewell, EarthSky, The 5 petals of Venus and its 8-year cycle; David Shortt, The Planetary Society, Some Details About Transits of Venus.
-- Venus and Earth are locked in the exact ratio 13 to 8. Note: The figure of the five petals turns slowly for this reason. [No source found. Can be tested] Against: David Shortt, The Planetary Society, Some Details About Transits of Venus, very close, but not a true resonance.
+- Venus and Earth are locked in the exact ratio 13 to 8. Note: The figure of the five petals turns slowly for this reason. Our own sum: after eight years Venus arrives almost a day early. [No source found. Can be tested] Against: David Shortt, The Planetary Society, Some Details About Transits of Venus, very close, but not a true resonance; Monochord, Our own sums, with the code to run them again, question 3.
 - The Egyptian year of 365 days slips against the star Sirius by one day in four years. In the 1,461st year the two meet again, and that return is the phoenix. [Single witness. Taught or told] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 93.
 - After 600 years the Sun and the Moon stand together again at the same place. Note: This can be checked: 7,421 moons are about one day longer than 600 years. [Single witness. Can be tested] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 236, after Cassini.
 

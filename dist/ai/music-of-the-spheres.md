@@ -46,6 +46,7 @@ This is the root of 'harmony'. Before it was music it was carpentry: the joint t
 - The turning dance of the Mevlevi dervishes follows the movements of the heavens. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 588.
 - Hidden groups of the Middle Ages matched each grade of their teaching to one of the spheres, and spoke in signs taken from that harmony. Note: The author gives no source for this. The Manichaeans themselves are well attested; this use of the harmony is his reading. [Single witness. About the past] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 164, on the Manichaeans.
 - God is like the leader of a choir: he gives the sign, and the whole sky moves and sings as one. [Single witness. Taught or told] For: Pseudo-Aristotle, translated by E. S. Forster, On the Universe (De mundo), ch. 6, 399a.
+- Kepler gave each planet a chord: its fastest speed against its slowest. He measured well, but chance would have found chords as good. Note: With today's numbers Saturn, Jupiter, Earth and Venus come within a quarter of a semitone of his chords. Mars and Mercury miss by more than half of one. But notes lie so close together that about every second made-up sky does as well. [Several witnesses. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 6; Johannes Kepler, Harmonies of the World, book V, tr. C. G. Wallis (1939), book V.
 
 ## History
 
@@ -78,6 +79,7 @@ Cosmos > Music of the spheres. Holds: Orbits in step, Sounding cosmos.
 - [The number eight](eight.md): Above the seven planets lies an eighth nature. The soul lays down one fault at each sphere and enters it free, singing.
 - [The number four](four.md): Four carries all the harmonies of music: the fourth, the fifth, the octave and the double octave.
 - [Fractals](fractals.md): In music the rise and fall of loudness and pitch follows a pattern that is alike on short and long times.
+- [Falling into step](in-step.md): Put the ratios in the order in which they catch, and you get the order of the consonances.
 - [Law of octaves](law-of-octaves.md): Put the elements in order of weight, and every eighth one is like the first, as in a scale.
 - [Floating bodies](levitation.md): Tibetan monks raised stones with drums, trumpets and chant.
 - [As above, so below](macrocosm-and-microcosm.md): Each of the seven planets has its organ in the body: the Sun, for one, is the heart.
@@ -90,10 +92,10 @@ Cosmos > Music of the spheres. Holds: Orbits in step, Sounding cosmos.
 - [Resonance](resonance.md): The universe is a monochord: one string, fixed above to spirit and below to matter.
 - [Western esotericism](western-esotericism.md): Hidden groups of the Middle Ages matched each grade of their teaching to one of the spheres, and spoke in signs taken from that harmony.
 - [The number two](two.md): God is like the leader of a choir: he gives the sign, and the whole sky moves and sings as one.
+- [Orbits in step](orbits-in-step.md): Kepler gave each planet a chord: its fastest speed against its slowest. He measured well, but chance would have found chords as good.
 - [The number nine](nine.md): Nine Muses answer to the nine spheres.
 - [Numbers and their meanings](numbers.md): Numbers act on the soul, figures on the body, and harmony on the whole living being.
 - [The number one](one.md): The One is a harmony that holds all things: at peace and at war with itself, simple and made of parts at once.
-- [Orbits in step](orbits-in-step.md): Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves.
 - [Squares of the planets](planetary-squares.md): Each planet has its square: Saturn three rows, Jupiter four, Mars five, the Sun six, Venus seven, Mercury eight, the Moon nine.
 - [Quadrivium](quadrivium.md): Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion.
 - [Quantum](quantum.md): The colours of glowing hydrogen follow a simple rule of whole numbers.

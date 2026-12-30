@@ -77,6 +77,22 @@
       ],
       "against": [],
       "sort": "tested"
+    },
+    {
+      "text": "Fold any number by octaves and it soon meets a note. With twelve notes, two of every five numbers land within a fifth of a semitone by chance.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 5"
+        }
+      ],
+      "links": [
+        "solfeggio-tones",
+        "sounding-cosmos"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "So a meeting after octaves proves little. This holds for our own page as well: when we lower a tone by octaves, we do it to make it heard. It is no sign of a tie."
     }
   ]
 }

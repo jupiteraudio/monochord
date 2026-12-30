@@ -521,6 +521,26 @@
       ],
       "against": [],
       "sort": "taught"
+    },
+    {
+      "text": "Kepler gave each planet a chord: its fastest speed against its slowest. He measured well, but chance would have found chords as good.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 6"
+        },
+        {
+          "id": "kepler-harmony",
+          "at": "book V"
+        }
+      ],
+      "links": [
+        "in-step",
+        "orbits-in-step"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "With today's numbers Saturn, Jupiter, Earth and Venus come within a quarter of a semitone of his chords. Mars and Mercury miss by more than half of one. But notes lie so close together that about every second made-up sky does as well."
     }
   ]
 }
