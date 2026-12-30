@@ -48,13 +48,12 @@ Etymology still to be read.
 
 ## Its place
 
-Number > Numbers and their meanings. Holds: The number one, The number two, The number three, The number four, The number five, The number six, The number seven, The number eight, The number nine, The number ten, The number eleven, The number twelve, Numbers beyond twelve, The number forty-two.
+Number > Numbers and their meanings. Holds: The number one, The number two, The number three, The number four, The number five, The number six, The number seven, The number eight, The number nine, The number ten, The number eleven, The number twelve, Numbers beyond twelve.
 
 ## Connected to
 
 - [Numbers beyond twelve](beyond-twelve.md): 108: the beads of the mala, one for each delusion of the human mind.
 - [The number eleven](eleven.md): Eleven has no scale of its own.
-- [The number forty-two](forty-two.md): Before forty-two judges the dead in Egypt declare that they are innocent, one fault before each judge.
 - [Fractals](fractals.md): A coast has no fixed length. The shorter your ruler, the longer the coast.
 - [Ley lines](ley-lines.md): Scatter enough points on a map, and straight lines through four, five or more appear by chance.
 - [As above, so below](macrocosm-and-microcosm.md): Skin is like the sky, flesh like the earth, bones like mountains, veins like rivers, blood like the sea and hair like plants.

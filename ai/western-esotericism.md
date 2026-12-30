@@ -50,9 +50,9 @@ Teachings > Western esotericism. Holds: Alchemy, The Theosophical Society, Gospe
 ## Connected to
 
 - [Alchemy](alchemy.md): Making gold is part of the art, but not the best or most needed part.
+- [Numbers beyond twelve](beyond-twelve.md): 42: judges of the dead. Before each of them the dead in Egypt declare that they are innocent of one fault.
 - [Circle](circle.md): Truth stands at the centre, and falsehood on the rim.
 - [The number eight](eight.md): Orpheus swore by eight gods.
-- [The number forty-two](forty-two.md): Before forty-two judges the dead in Egypt declare that they are innocent, one fault before each judge.
 - [Law of octaves](law-of-octaves.md): The Chemical Society did not print his paper, and one listener mocked it.
 - [Ley lines](ley-lines.md): The lines carry an energy of the Earth.
 - [As above, so below](macrocosm-and-microcosm.md): The stars give signs, but they are not the first cause of what happens.

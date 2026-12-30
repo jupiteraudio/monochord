@@ -1,6 +1,6 @@
 # Numbers beyond twelve
 
-From thirteen to 365: calendars, letters, names and beads.
+From thirteen to 365: calendars, letters, judges, names and beads.
 
 ## In plain words
 
@@ -12,7 +12,7 @@ Try it: Take any big number from an old story and divide it by 12, 7 and 360. Se
 
 A question: How many different readings can one number carry before it carries none?
 
-Also called: 13, 20, 22, 24, 28, 30, 32, 36, 40, 60, 72, 108, 260, 360, 365. Numbers: 13, 18, 20, 24, 32, 36, 40, 60, 72, 108, 260, 360, 365.
+Also called: 13, 20, 22, 24, 28, 30, 32, 36, 40, 42, 60, 72, 108, 260, 360, 365, forty-two, forty two, quarantadue, mem bet. Numbers: 13, 18, 20, 24, 32, 36, 40, 42, 60, 72, 108, 260, 360, 365.
 
 ## The word
 
@@ -35,10 +35,26 @@ Etymology still to be read.
 - 365: a year has 365 days, so a book of wisdom gets 365 verses, one to think over each day. Note: The verses come from the Bible, in two Latin versions side by side, and climb a ladder of seven steps. [Single witness. Taught or told] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), p. 19, opening of the prologue.
 - 72: the colours that go into one vat at the dye works, and come out white. Note: From the Gospel of Philip. Real dyes would turn dark. Light does what the story says: see the claim on white light under the number one. [Single witness. Taught or told] For: Gospel of Philip, translated by Mark M. Mattison, The Gospel of Philip, page 63.
 - 360: twelve powers give rise to seventy-two, and each of these to five. The year is their picture, with its twelve months and 360 days. Note: From the letter of Eugnostos, found at Nag Hammadi. The sum is right: 12 times 6 is 72, and 72 times 5 is 360. The year has about 365 days, so the number came first and the sky had to fit. [Single witness. Taught or told] For: Eugnostos the Blessed, translated by Wincenty Myszor, Eugnostos (Polish translation from the Coptic), Śląskie Studia Historyczno-Teologiczne 39, codex pages 83 to 84.
+- 42: judges of the dead. Before each of them the dead in Egypt declare that they are innocent of one fault. Note: The oldest written copies are from the New Kingdom, about 1550 to 1069 BCE. [Single witness. Taught or told] For: Digital Egypt, University College London, Book of the Dead, chapter 125B.
+- 42: the provinces of Egypt, one for each judge. [Single witness. Taught or told] For: Joshua J. Mark, World History Encyclopedia, The Forty-Two Judges.
+- 42: the books of Hermes, with all the wisdom of the Egyptian priests: thirty-six of philosophy and six of medicine. Note: 36 + 6 = 42. The books are lost. [Repeated. Taught or told] For: Clement of Alexandria, tr. W. Wilson, The Stromata, book VI, ch. 4; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 96-97, quoting Clement.
+- 42: the letters in a name of God. With it the world was made. Note: The Talmud, Kiddushin 71a, mentions the name but does not write it down. The making of the world with it is a later, Kabbalistic teaching. [Single witness. Taught or told] For: Wikipedia, Ana BeKoach.
+- 42: a prayer hides that name in seven lines of six words. The first letters of the words spell it. Note: 7 x 6 = 42. The prayer in this form is known from the 13th century. [Single witness. Taught or told] For: Wikipedia, Ana BeKoach.
+- 42: the stages of Israel's journey from Egypt to the promised land. Note: Later teachers match the stages with the letters of the name, and with the steps of a life. [Single witness. Taught or told] For: The Bible, Numbers, Matthew and Revelation, places with forty-two, Numbers 33.
+- 42: three times fourteen generations from Abraham to Christ. Note: 3 x 14 = 42. The names listed come to forty-one. [Single witness. Taught or told] For: The Bible, Numbers, Matthew and Revelation, places with forty-two, Matthew 1:17.
+- 42: for as many months the holy city is trodden down and the beast has power. Note: 42 x 30 = 1,260 days, the other measure in the same text. It is three and a half years, half of seven. [Single witness. Taught or told] For: The Bible, Numbers, Matthew and Revelation, places with forty-two, Revelation 11:2-3 and 13:5.
+- 42: the degrees between a rainbow and the point opposite the Sun. Note: Red about 42 degrees, violet about 40. It depends on how water bends light, and on the choice of 360 degrees for a circle. [Single witness. Can be tested] For: Scientific American, Why are rainbows curved?.
+- 42: the last number under a hundred to be written as a sum of three cubes. It took until 2019 and the spare time of 400,000 computers. Note: (-80538738812075974)^3 + 80435758145817515^3 + 12602123297335631^3 = 42. Checked here. [Single witness. Can be worked out] For: MIT News, The answer to life, the universe, and everything.
+- 42: the ways to split ten into whole numbers. Note: Counted again here. A figure with seven sides can also be cut into triangles in forty-two ways. [Single witness. Can be worked out] For: Wikipedia, 42 (number).
+- 42: the answer to life, the universe and everything. Note: A joke by Douglas Adams, on radio in 1978. He said that he only wanted an ordinary, smallish number. [Several witnesses. Taught or told] For: John Baez, 42; MIT News, The answer to life, the universe, and everything.
+- 42: the oldest rule in the book, says the King to Alice. Note: Lewis Carroll, 1865. The post adds that the first Alice has forty-two pictures. [Single witness. About the past] For: Oxford University Press blog, On Alice and forty-two.
 
 ## History
 
+- from about 1550 BCE: The dead declare their innocence before forty-two judges. (Digital Egypt, University College London, Book of the Dead, chapter 125B)
 - about AD 100: Plutarch says that the Pythagoreans swear by 36 and call it the world. (Manly P. Hall, The Secret Teachings of All Ages)
+- about AD 200: Clement of Alexandria counts forty-two books of Hermes. (Clement of Alexandria, tr. W. Wilson, The Stromata, book VI)
+- 2019: Forty-two is written as a sum of three cubes. (MIT News, The answer to life, the universe, and everything)
 
 ## Its place
 
@@ -60,7 +76,10 @@ Number > Numbers and their meanings > Numbers beyond twelve.
 - [Measured temples](measured-temples.md): 365: a year has 365 days, so a book of wisdom gets 365 verses, one to think over each day.
 - [The number one](one.md): 72: the colours that go into one vat at the dye works, and come out white.
 - [As above, so below](macrocosm-and-microcosm.md): 360: twelve powers give rise to seventy-two, and each of these to five. The year is their picture, with its twelve months and 360 days.
+- [Western esotericism](western-esotericism.md): 42: judges of the dead. Before each of them the dead in Egypt declare that they are innocent of one fault.
+- [The number six](six.md): 42: the books of Hermes, with all the wisdom of the Egyptian priests: thirty-six of philosophy and six of medicine.
+- [The number seven](seven.md): 42: a prayer hides that name in seven lines of six words. The first letters of the words spell it.
+- [Resonance](resonance.md): 42: the degrees between a rainbow and the point opposite the Sun.
+- [Cube](cube.md): 42: the last number under a hundred to be written as a sum of three cubes. It took until 2019 and the spare time of 400,000 computers.
 - [The number eleven](eleven.md): Eleven and twenty-two are master numbers and are not added up to one digit.
-- [The number forty-two](forty-two.md): Forty-two books of Hermes held all the wisdom of the Egyptian priests: thirty-six of philosophy and six of medicine.
 - [Orbits in step](orbits-in-step.md): After 600 years the Sun and the Moon stand together again at the same place.
-- [The number seven](seven.md): Four weeks of seven days make 28. Thirteen times 28 make 364, a year of 52 whole weeks.

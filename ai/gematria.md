@@ -58,7 +58,6 @@ Number > Gematria.
 - [Numbers beyond twelve](beyond-twelve.md): 22: the letters of the Hebrew alphabet, from which everything made and still to be made was formed.
 - [Ways of counting](counting-systems.md): Hebrew and Greek had no separate digits. Letters were numbers, so every word had a sum.
 - [The number eleven](eleven.md): Ten and not eleven: the Sefer Yetzirah warns against one more Sefira.
-- [The number forty-two](forty-two.md): God has a name of forty-two letters. With it the world was made.
 - [The number four](four.md): The holiest name of God has four letters.
 - [Measured temples](measured-temples.md): The first known use is an Assyrian inscription: a wall of 16,283 cubits, to match the king's name.
 - [Tetractys](tetractys.md): Aristotle links the Greek practice with the Pythagoreans.
