@@ -203,6 +203,7 @@ Strings, plates, rooms, the Sun and the atom all choose certain tones and refuse
 - The whole numbers of the atom arise as they do on a vibrating string, from the number of still points. [Single witness. Can be tested] For: Erwin Schrödinger, Quantisation as an eigenvalue problem, in M. Longair, Quantum Concepts in Physics, ch. 14, first paragraph.
 - The colours of glowing hydrogen follow a simple rule of whole numbers. Note: Balmer multiplied one basic length by 9/5, 4/3, 25/21 and 9/8 and met the four visible lines. [Single witness. Can be tested] For: Johann Jacob Balmer, Note on the Spectral Lines of Hydrogen, tr. Boorse and Motz.
 - Every molecule has its own set of swings. Nitrogen has one. Carbon dioxide has three. Note: Balls on springs are a good picture. Light of the right rhythm is taken in, and a gap in the light shows which molecule was there. This is how we know what distant air is made of. [Single witness. Can be tested] For: UCAR Center for Science Education, Molecules Vibrate, the animation.
+- Water swings, and its overtones cut gaps in the light under the sea. In the colours between the gaps live microbes, each with a pigment that fits. Note: The gaps lie near 742, 605, 514 and 449 millionths of a millimetre: overtones four, five, six and seven. The basic tone lies in the heat light, near 3,000. [Several witnesses. Can be tested] For: Maayke Stomp, Jef Huisman and others, Colorful niches of phototrophic microorganisms shaped by vibrations of the water molecule, the harmonics of water; Tadzio Holtrop, Jef Huisman and others, Vibrational modes of water predict spectral niches for photosynthesis in lakes and oceans, abstract.
 
 Why it may be so:
 
@@ -309,6 +310,7 @@ Plato in Greece, the lotuses of India and a grave tower in Japan all give the el
 - The square is the more stable face, which is why the cube is given to earth. [Single witness. Taught or told] For: Plato, Timaeus 53-56, tr. R. G. Bury (1929), 55-56.
 - Each of the five lower lotuses holds an element, and each element has a shape: a square for earth, a crescent for water, a triangle for fire, a six-pointed star for air, a circle for space. Note: From the bottom up things get lighter: solid, flowing, burning, moving, open. [Single witness. Taught or told] For: Arthur Avalon (Sir John Woodroffe), The Serpent Power, with the Description of the Six Centres of Purnananda, pp. 115-122 and 141.
 - A stone tower in Japan stacks five shapes: a cube for earth, a sphere for water, a pyramid for fire, a half-moon for wind and a jewel for space. Note: It stands on graves and in gardens. The order is the same as in the lotuses of India, and the idea came with Buddhism. [Single witness. Taught or told] For: JAANUS, Japanese Architecture and Art Net Users System, Gorinto, the five-ring tower.
+- About half of all families of viruses build their shell on the icosahedron, the solid with twenty faces. Note: A virus has room for very few plans. So it makes one small part and uses it sixty times or more. [Single witness. Can be tested] For: Reidun Twarock and Antoni Luque, Structural puzzles in virology solved with an overarching icosahedral design principle, introduction.
 
 Why it may be so:
 
@@ -440,6 +442,7 @@ Why does a thing have the rhythm it has? Ask how fast a wave runs in it, and how
 - Every body has a rhythm of its own and answers most to that one. [Single witness. Can be tested] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVIII, the lecture of 1893, on electrical resonance.
 - The Earth can be set ringing like a wire. The slowest useful rhythm is six a second. [Single witness. Can be tested] For: Nikola Tesla, US Patent 787,412: Art of Transmitting Electrical Energy Through the Natural Mediums.
 - The gap between source and mirror must be tuned to the wave. Then the force rises steeply. [Single witness. Can be tested] For: M. A. B. Andrade, N. Perez and J. C. Adamowski, Review of Progress in Acoustic Levitation.
+- Every germ has a tone of its own, and the right tone breaks it. Note: The teaching of Royal Rife. Put it to the measure: a sound of a million swings a second is one and a half millimetres long in water. A bacterium is about 700 times shorter, so the wave hardly notices it. [No source found. Taught or told] Against: Edward Purcell, Life at Low Reynolds Number, coasting.
 
 Why it may be so:
 
@@ -502,6 +505,7 @@ Two things decide whether something sings: that it can swing, and that nothing s
 - Perfect resonance cannot exist in nature. As a vibration grows, its losses grow too and hold it back. [Single witness. Can be tested] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVIII, the lecture of 1893, on electrical resonance.
 - Many light taps keep a bell sounding with less energy than a few heavy blows. Light should be made the same way. [Single witness. Can be tested] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVII, the London lecture of 1892, on lamps.
 - There is a real medicine of resonance: the scanner. Hydrogen in the body is tuned by a strong magnet, struck with radio, and answers. Note: Here the tone is known to many decimals, and it follows from the magnet. It draws a picture and heals nothing by itself. [Single witness. Can be tested] For: Richard Feynman, The Feynman Lectures on Physics, volume I, chapter 23: Resonance, magnetic resonance.
+- When a bacterium stops swimming it glides on for less than the width of an atom. Note: For so small a body water is as thick as honey. What cannot glide cannot ring. [Single witness. Can be worked out] For: Edward Purcell, Life at Low Reynolds Number, coasting.
 
 Why it may be so:
 
@@ -533,3 +537,45 @@ Why it may be so:
 How to test it: Ask three questions in each case: what swings, how fast, and what happens when you change the rhythm a little? Where there is an answer, it is the physical thing.
 
 Try it: Look for "energy", "field" or "frequency" in an advertisement, and ask the three questions.
+
+## The right size
+
+Make a thing twice as large and it is no longer the same thing. A magnet forgets its direction, a cell starves, a drop falls out of the sound that held it. Much in nature is as large as it must be.
+
+- Some bacteria carry a row of tiny magnets and turn like a compass, even when they are dead. Note: The crystals are 35 to 120 millionths of a millimetre long. A smaller one would lose its direction. A larger one would split into parts that work against each other. Life has found the size that works. [Several witnesses. Can be tested] For: Arash Komeili and others, Magnetosome formation and magnetotactic bacteria, a review, introduction; Mihály Pósfai and others, Phylogenetic significance of composition and crystal morphology of magnetosome minerals, crystal size.
+- Most stay small because food must drift in through the skin. Twice as wide is four times the skin, and eight times the inside. Note: The giant bacterium gets round it with a large bag of water in the middle. Its living part is a thin layer near the skin. [Single witness. Can be worked out] For: James Morris and others, Biology: How Life Works, section 26.4, diffusion.
+- The gap between source and mirror must be tuned to the wave. Then the force rises steeply. [Single witness. Can be tested] For: M. A. B. Andrade, N. Perez and J. C. Adamowski, Review of Progress in Acoustic Levitation.
+- The reach is short: a few milligrams in a standing wave. Kilograms float only a hair above a vibrating plate. [Single witness. Can be tested] For: M. A. B. Andrade, N. Perez and J. C. Adamowski, Review of Progress in Acoustic Levitation.
+- The airways of the lung branch about 23 times. That is how a surface almost as large as a tennis court fits into your chest. Note: This is why fractal shapes are useful: much surface in little room. [Several witnesses. Can be tested] For: Victor Varner and Celeste Nelson, Computational models of airway branching morphogenesis; Bernard Sapoval, Marcel Filoche and Ewald Weibel, Smaller is better, but not too small.
+- In water very small things can hardly ring. The water takes the swing away before it has begun. Note: Foster and Baish worked it out for the fine tubes in a cell. The brake is many times too strong. Think of a bell in honey. The swings inside a single molecule are much faster, and they do exist. [Several witnesses. Can be worked out] For: Kenneth Foster and James Baish, Viscous Damping of Vibrations in Microtubules, abstract; Robert Adair, Vibrational resonances in biological systems at microwave frequencies, abstract.
+
+Why it may be so:
+
+- Arithmetic: Skin grows with the square, body with the cube. Every living thing has to answer this.
+- Waves: A wave deals with things of its own length. Much smaller ones it passes by.
+- Life: What had the wrong size left few children. What we see is the rest.
+
+How to test it: Say beforehand what goes wrong if it is half as large, and what if it is twice as large. If nothing goes wrong, the size is chance.
+
+Try it: Build a cube from 8 sugar lumps and one from 27. Count the outer faces for each lump. The large cube has fewer.
+
+## One small plan, many times
+
+A shell of sixty equal parts, a snow crystal, a honeycomb, a tower made of towers. Who has little to write with writes one short line and says: again.
+
+- About half of all families of viruses build their shell on the icosahedron, the solid with twenty faces. Note: A virus has room for very few plans. So it makes one small part and uses it sixty times or more. [Single witness. Can be tested] For: Reidun Twarock and Antoni Luque, Structural puzzles in virology solved with an overarching icosahedral design principle, introduction.
+- The number of parts in such a shell is 60 times 1, 3, 4, 7, 9, 12 or 13. Two and five are left out. Note: Walk h steps on a honeycomb, turn, and walk k more: h times h, plus h times k, plus k times k. Twelve fives among the sixes close the ball, as on a football. A few viruses use other patterns. [Single witness. Can be worked out] For: Reidun Twarock and Antoni Luque, Structural puzzles in virology solved with an overarching icosahedral design principle, the formula of Caspar and Klug.
+- Small balls lie closest in sixes, six around one. Snow and honeycomb follow. [Several witnesses. Can be tested] For: Philip Ball, Nature 480, On the Six-Cornered Snowflake; International Union of Crystallography, Johannes Kepler: the first scientific crystallographer.
+- The regular solids of Plato and the shapes of crystals share a principle: order fixes the form. [Single witness. Taught or told] For: Wikipedia, Crystal, salt and galena as cubes and octahedra.
+- In many temples of India a tower carries smaller towers, and these carry smaller ones again. Note: William Jackson reads it as an image of a universe with worlds inside worlds. The number of steps is limited, eight or a few more. [Single witness. About the past] For: Yale University, on William Jackson, Fractals in Indian Architecture.
+- Drops that push each other away make the same spirals without any life. Note: The authors explain it as a drift away from simple, repeating angles. [Single witness. Can be tested] For: S. Douady and Y. Couder, Phyllotaxis as a Physical Self-Organized Growth Process, abstract.
+
+Why it may be so:
+
+- Thrift: One part made sixty times needs one plan. Sixty different parts need sixty.
+- Geometry: Equal parts can close a ball in few ways only. So strangers end up with the same solution.
+- Beauty: We enjoy what we can grasp from one piece. Builders of temples knew it as well.
+
+How to test it: Look for the seam. In a real plan of this kind every part can take the place of any other. Turn the thing: does it look the same?
+
+Try it: Look at a football. Count the pentagons. It is always twelve, however many hexagons there are.

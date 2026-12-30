@@ -46,6 +46,7 @@ Form > Sphere > Platonic solids.
 - [The number five](five.md): A stone tower in Japan stacks five shapes: a cube for earth, a sphere for water, a pyramid for fire, a half-moon for wind and a jewel for space.
 - [The number four](four.md): Four elements and four seasons make the world and its year.
 - [As above, so below](macrocosm-and-microcosm.md): The world was first a plan in the mind of God, as a city is first a plan in its architect.
+- [Microbes](microbes.md): About half of all families of viruses build their shell on the icosahedron, the solid with twenty faces.
 - [Music of the spheres](music-of-the-spheres.md): Kepler tied the spacing of the planets to the five regular solids and their speeds to musical ratios.
 - [Sphere](sphere.md): There are constructions for all five: pyramid, octahedron, cube, icosahedron and dodecahedron.
 - [Golden ratio](golden-ratio.md): The dodecahedron and the golden ratio belong together.

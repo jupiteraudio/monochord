@@ -63,6 +63,7 @@ Sound > Resonance. Holds: Cymatics, Transduction, The resonant room, Matter in t
 - [Homeopathy](homeopathy.md): Water keeps an imprint of what was in it.
 - [Floating bodies](levitation.md): Strong sound pushes. In a standing wave it holds small things at the quiet points.
 - [As above, so below](macrocosm-and-microcosm.md): The world is one long string from the First Cause to the lowest thing. Touch one end and the whole of it trembles, like strings in a well tuned lute.
+- [Microbes](microbes.md): When a bacterium stops swimming it glides on for less than the width of an atom.
 - [Music of the spheres](music-of-the-spheres.md): The universe is a monochord: one string, fixed above to spirit and below to matter.
 - [Orbits in step](orbits-in-step.md): Six planets of TRAPPIST-1 have periods close to 8:5, 5:3, 3:2, 3:2 and 4:3. The last ones are fifths and a fourth.
 - [Quadrivium](quadrivium.md): In a shorter form: number alone, number in space, number in time, and number in space and time.

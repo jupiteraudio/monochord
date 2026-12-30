@@ -48,6 +48,8 @@
 - Warmth of the skin, 32000000000000 Hz: The body shines most strongly here, as heat. (Rod Nave, Radiation Cooling of Body, HyperPhysics)
 - Carbon dioxide bends, 20000000000000 Hz: The swing that holds back warmth. Its stretch lies almost an octave higher. (Robin Wordsworth and others, Fermi Resonance and the Quantum Mechanical Basis of Global Warming)
 - Tide of the air, 0.0000224 Hz: The Moon lifts the air every 12.4 hours. The air by itself would swing in about ten and a half. (Richard Feynman, The Feynman Lectures on Physics, volume I, chapter 23: Resonance)
+- The light our genes take in, 1150000000000000 Hz: Ultraviolet, near 260 millionths of a millimetre. The same for all life. It harms. (Frederick Gates, A Study of the Bactericidal Action of Ultra Violet Light, III)
+- Fourth overtone of water, 404000000000000 Hz: A faint gap in deep red light. The fifth, sixth and seventh cut the light of the sea into colours. (Maayke Stomp, Jef Huisman and others, Colorful niches of phototrophic microorganisms shaped by vibrations of the water molecule)
 
 ## As above, so below
 
@@ -61,3 +63,4 @@
 - The seven planets / The organs of the body (Told as a likeness): The Sun is the heart. Paracelsus built a medicine on such pairs. Where it ends: The pairs are read as meaning. No rhythm is measured.
 - The Earth's resonance, 7.83 Hz / Brain rhythms, 4 to 12 Hz (Same mathematics): Both follow from a speed and a size: light round the Earth, slow waves in the sheet of the brain. Where it ends: The same rule is no contact. Some report that the two swing together, others call it chance. Nobody has shown that one steers the other.
 - Moons of Jupiter, 1:2:4 / The octaves of a string (Same mathematics): Whole-number ratios keep returning, because a push at the right moment adds up. Where it ends: On a string the ratios come from its two fixed ends. Among moons they come from their pull on each other.
+- The colours of the sea / The swing of one molecule of water (One causes the other): Overtones of the molecule take light away in bands. Microbes with fitting pigments fill the colours that are left, and give lakes and seas their tint. Where it ends: Mud, depth and food matter as well.

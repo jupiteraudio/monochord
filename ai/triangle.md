@@ -41,6 +41,7 @@ Form > Equilateral triangle.
 - [Circle](circle.md): Two circles, each centred on the end of the other's radius, give the equilateral triangle.
 - [Fractals](fractals.md): A shape can have a dimension between one and two.
 - [As above, so below](macrocosm-and-microcosm.md): Three books teach the same thing: Scripture, nature and yourself. Each one explains the others.
+- [Microbes](microbes.md): The number of parts in such a shell is 60 times 1, 3, 4, 7, 9, 12 or 13. Two and five are left out.
 - [Phi, pi and four](phi-pi-four.md): The slope of the Great Pyramid comes close to pi and to phi at the same time.
 - [The number six](six.md): Six is marriage: two triangles set into each other, one male and one female.
 - [Tetractys](tetractys.md): One, two, three and four make ten, and ten is a perfect triangle.
