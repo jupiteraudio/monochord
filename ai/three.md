@@ -51,6 +51,7 @@ Etymology still to be read.
 - Salt, sulphur and mercury: three principles make up all bodies. [Single witness. Taught or told] For: Cabinet, University of Oxford, Alchemy, the Four Elements, and the Tria Prima, on Paracelsus.
 - Three Norns live by the well under the world tree: Urth, Verthandi and Skuld. [Single witness. Taught or told] For: Poetic Edda, tr. H. A. Bellows (1923), Voluspo, the prophecy of the seeress, stanza 20.
 - Oil and water join when a third thing comes between them that is kin to both. In the same way a mediator joins what is far apart. Note: Kirchberger knew his chemistry. The third thing is an alkali, and what you get is close to soap. [Single witness. Taught or told] For: Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863), letters 3 and 4.
+- In the beginning were three roots: light above, darkness below, and a gentle breath between them. Note: Each ruled alone and was at peace. The trouble began when they mixed. So the world is a mixture that waits to be sorted, a thought close to that of the alchemists. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Paraphrase of Shem, VII 1 to 2.
 
 ## History
 
@@ -81,6 +82,6 @@ Number > Numbers and their meanings > The number three.
 - [Equilateral triangle](triangle.md): Three is the first true odd number, and one and two together make it. So the triangle is its sign.
 - [Western esotericism](western-esotericism.md): Apollo spoke from a tripod, and offerings are poured three times.
 - [Gematria](gematria.md): Three letters are mothers of the rest: Aleph, Mem and Shin, for air, water and fire.
-- [The number two](two.md): Two stands for strife and boldness, because it was the first to step away from one.
+- [The number two](two.md): In the beginning were three roots: light above, darkness below, and a gentle breath between them.
 - [Vortex mathematics](vortex-mathematics.md): 3 and 6 turn into each other, and 9 stays 9. Rodin calls 9 the control, and spirit.
 - [World tree](world-tree.md): Three seeds of the tree of life are laid under the tongue of dead Adam. A cedar, a cypress and a pine grow from them, join into one trunk, and become the wood of the Cross.

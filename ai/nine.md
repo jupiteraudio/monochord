@@ -51,6 +51,7 @@ Etymology still to be read.
 - Nine multiplied by any number leads back to nine. Note: 9 x 7 = 63 and 6 + 3 = 9. In every base the last digit does this. Counting in twelves it is eleven. [Single witness. Can be worked out] For: Wikipedia, Digital root.
 - Both the beast, 666, and the saved, 144,000, lead to nine, the number of the human being. Note: 6 + 6 + 6 = 18, 1 + 8 = 9. 1 + 4 + 4 = 9. One number in nine does this. [Single witness. Can be worked out] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 203.
 - Add nine to a number, or take nine away, and its last digit sum stays the same. So nine stands for mere appearance. Note: The first half is plain arithmetic: 17 gives 8, and so does 26. It works because we count in tens. The second half is his reading. [Single witness. Taught or told] For: Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863), letter 88.
+- A city has nine gates, and the tenth is the head. Note: A stranger offers a pearl for nothing to anyone who comes to his city. The road is easy only for those who carry nothing: dogs come for the bread, robbers for the coat, lions for the meat. Whoever fears for something is caught by it. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Acts of Peter and the Twelve Apostles, VI 5 to 6.
 
 ## History
 
@@ -65,6 +66,7 @@ Number > Numbers and their meanings > The number nine.
 - [Numbers beyond twelve](beyond-twelve.md): 108: twelve parts of the sky times nine planets. So the number stands for the universe.
 - [Chinese medicine](chinese-medicine.md): The five tones come from one length of 81. Take away a third and add a third in turn: 81, 54, 72, 48, 64.
 - [Ways of counting](counting-systems.md): A digit sum belongs to counting in tens. Count in twelves, and the same number leads to another digit.
+- [The number eight](eight.md): The eighth sphere sings to the ninth, and it sings without a sound.
 - [Gematria](gematria.md): The Hebrew word for 'alive', chai, adds up to 18, and 18 became a lucky number.
 - [The number ten](ten.md): Nine is the horizon, because nothing lies beyond it but ten.
 - [As above, so below](macrocosm-and-microcosm.md): Nine is the number of the human being, after the nine months in the womb.

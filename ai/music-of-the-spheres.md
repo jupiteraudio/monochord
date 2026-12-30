@@ -47,6 +47,7 @@ This is the root of 'harmony'. Before it was music it was carpentry: the joint t
 - Hidden groups of the Middle Ages matched each grade of their teaching to one of the spheres, and spoke in signs taken from that harmony. Note: The author gives no source for this. The Manichaeans themselves are well attested; this use of the harmony is his reading. [Single witness. About the past] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 164, on the Manichaeans.
 - God is like the leader of a choir: he gives the sign, and the whole sky moves and sings as one. [Single witness. Taught or told] For: Pseudo-Aristotle, translated by E. S. Forster, On the Universe (De mundo), ch. 6, 399a.
 - Kepler gave each planet a chord: its fastest speed against its slowest. He measured well, but chance would have found chords as good. Note: With today's numbers Saturn, Jupiter, Earth and Venus come within a quarter of a semitone of his chords. Mars and Mercury miss by more than half of one. But notes lie so close together that about every second made-up sky does as well. [Several witnesses. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 6; Johannes Kepler, Harmonies of the World, book V, tr. C. G. Wallis (1939), book V.
+- The seeker is the instrument, and Mind is the plectrum that plucks him. Note: From a talk between Hermes and his pupil, found in Egypt in 1945. The pupil has just seen the spheres above the planets. He does not say that he plays. He says that he is played. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Eighth and Ninth, VI 60.
 
 ## History
 
@@ -93,10 +94,10 @@ Cosmos > Music of the spheres. Holds: Orbits in step, Sounding cosmos.
 - [Western esotericism](western-esotericism.md): Hidden groups of the Middle Ages matched each grade of their teaching to one of the spheres, and spoke in signs taken from that harmony.
 - [The number two](two.md): God is like the leader of a choir: he gives the sign, and the whole sky moves and sings as one.
 - [Orbits in step](orbits-in-step.md): Kepler gave each planet a chord: its fastest speed against its slowest. He measured well, but chance would have found chords as good.
+- [The number one](one.md): The seeker is the instrument, and Mind is the plectrum that plucks him.
 - [The number nine](nine.md): Nine Muses answer to the nine spheres.
 - [Rows of numbers](number-series.md): A row of doublings gave the places of the planets, foretold two finds, and then broke.
 - [Numbers and their meanings](numbers.md): Numbers act on the soul, figures on the body, and harmony on the whole living being.
-- [The number one](one.md): The One is a harmony that holds all things: at peace and at war with itself, simple and made of parts at once.
 - [Squares of the planets](planetary-squares.md): Each planet has its square: Saturn three rows, Jupiter four, Mars five, the Sun six, Venus seven, Mercury eight, the Moon nine.
 - [Quadrivium](quadrivium.md): Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion.
 - [Quantum](quantum.md): The colours of glowing hydrogen follow a simple rule of whole numbers.

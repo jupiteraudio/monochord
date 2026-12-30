@@ -194,6 +194,7 @@ From thirteen to 365: calendars, letters, judges, names and beads.
 - 42: the answer to life, the universe and everything. Note: A joke by Douglas Adams, on radio in 1978. He said that he only wanted an ordinary, smallish number. [Several witnesses. Taught or told] For: John Baez, 42; MIT News, The answer to life, the universe, and everything.
 - 42: the oldest rule in the book, says the King to Alice. Note: Lewis Carroll, 1865. The post adds that the first Alice has forty-two pictures. [Single witness. About the past] For: Oxford University Press blog, On Alice and forty-two.
 - 50: the petals of the six lower lotuses, one for each letter of Sanskrit. Note: 4, 6, 10, 12, 16 and 2. Twenty rounds of them make a thousand. [Single witness. Can be worked out] For: Arthur Avalon (Sir John Woodroffe), The Serpent Power, with the Description of the Six Centres of Purnananda, p. 126.
+- 13: kingdoms that each tell another birth of the bringer of light. The one people without a king know the true one. Note: A bird carried him, a rock bore him, a drop fell from heaven, a Muse wished him alone. Every tale ends in the same words: so he came to the water. It is a small collection of the myths of its time, and it says that all of them miss something. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Apocalypse of Adam, V 77 to 83.
 
 ## Bioresonance
 
@@ -307,6 +308,7 @@ Tens, twelves, twenties, sixties. The base a people counts in shapes what its nu
 - A digit sum belongs to counting in tens. Count in twelves, and the same number leads to another digit. Note: 666 leads to 9 in tens. In twelves it is written 4, 7, 6 and leads to 6. Try it in the decoder. [Single witness. Can be worked out] For: Wikipedia, Digital root.
 - Romans counted on their fingers: one to ninety-nine on the left hand. At a hundred the count moved to the right. Note: Bede describes the same method later. The signs for a hundred on the right hand copy those for ten on the left. [Single witness. About the past] For: Edward A. Bechtel, Finger-counting among the Romans in the Fourth Century, Classical Philology 4, pp. 25 to 31, with passages from Augustine and Jerome.
 - Ninety-nine lacks one, so it stands on the left. Find the one, and the whole passes to the right. Note: The Gospel of Truth tells it of the shepherd and his lost sheep. Irenaeus reports the same idea among the followers of Marcus, in order to reject it. A way of counting on the hands had become a picture of being made whole. [Several witnesses. Taught or told] For: Irenaeus of Lyon, Against Heresies, book I, chapter 16, I.16.2; Gospel of Truth, translated by Mark M. Mattison, The Gospel of Truth, pages 31 to 32.
+- The powers of this world were given 1,460 years. Note: The text does not explain the number. But four times 365 is 1,460. The Egyptian year had 365 days and no leap day, so it slipped by one day in four years and came round again after 1,460. It may well be that great year. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Concept of Our Great Power, VI 46.
 
 ## Crystals
 
@@ -370,6 +372,7 @@ The first cube, and the step beyond the seven planets.
 - Eight is the day after the week: circumcision on the eighth day, David the eighth son. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XI.
 - Orpheus swore by eight gods. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XI.
 - As in a scale, the eighth is the first again. Newlands saw it in the elements. Note: A scale has seven different notes. The octave counts both ends. [Single witness. Can be tested] For: Royal Society of Chemistry, Periodic Table: development of the table.
+- The eighth sphere sings to the ninth, and it sings without a sound. Note: Both lie beyond the seven planets. The teacher sees them first, then the pupil. Asked how one sings such a hymn, the pupil falls silent, and this is the answer. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Eighth and Ninth, VI 58 to 59.
 
 ## The electric body
 
@@ -657,6 +660,8 @@ The human being as a small world, the world as a great human being.
 - Life swings like a pendulum. Thinking carries us out into the whole, feeling brings us back to ourselves. Note: At one end we lose ourselves, at the other we lose the world. A person grows by reaching far out and still feeling it as their own. [Single witness. Taught or told] For: Rudolf Steiner, The Philosophy of Freedom, also called The Philosophy of Spiritual Activity, ch. 6.
 - A mouse and an elephant have about the same number of heartbeats to spend: near a thousand million. Note: Near means within a few times. Small animals live fast and short, large ones slowly and long. We are an exception and get more than two thousand million. [Single witness. Can be tested] For: Herbert Levine, Rest heart rate and life expectancy, abstract.
 - The four most common atoms of the body are those of the Sun, in the same order: hydrogen, oxygen, carbon, nitrogen. Note: Leave out helium and neon, which bind with nothing. Across 13 elements the body is more like the Sun than like the rock we stand on. The match is far from perfect: we hold much more calcium and phosphorus. [Several witnesses. Can be tested] For: Aditya Chopra and Charles Lineweaver, The major elemental abundance differences between life, the oceans and the Sun, introduction; Monochord, Our own sums, with the code to run them again, question 14.
+- What is inside you is what is outside you. One hand shaped both. Note: What you see without, she says, you see within: it is your garment. The Gospel of Thomas, found in the same jar, says it nearly in the same way. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Thunder, Perfect Mind, VI 20.
+- Egypt is the image of heaven, and its temples are the temple of the whole world. Note: The praise turns into a lament. The gods will leave, the river will run with blood, and of all the holy things only stories will remain. It was written when the old temples were still open. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Asclepius, VI 70.
 
 ## Measured temples
 
@@ -727,6 +732,7 @@ The idea that the turning heavens are tuned like an instrument.
 - Hidden groups of the Middle Ages matched each grade of their teaching to one of the spheres, and spoke in signs taken from that harmony. Note: The author gives no source for this. The Manichaeans themselves are well attested; this use of the harmony is his reading. [Single witness. About the past] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 164, on the Manichaeans.
 - God is like the leader of a choir: he gives the sign, and the whole sky moves and sings as one. [Single witness. Taught or told] For: Pseudo-Aristotle, translated by E. S. Forster, On the Universe (De mundo), ch. 6, 399a.
 - Kepler gave each planet a chord: its fastest speed against its slowest. He measured well, but chance would have found chords as good. Note: With today's numbers Saturn, Jupiter, Earth and Venus come within a quarter of a semitone of his chords. Mars and Mercury miss by more than half of one. But notes lie so close together that about every second made-up sky does as well. [Several witnesses. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 6; Johannes Kepler, Harmonies of the World, book V, tr. C. G. Wallis (1939), book V.
+- The seeker is the instrument, and Mind is the plectrum that plucks him. Note: From a talk between Hermes and his pupil, found in Egypt in 1945. The pupil has just seen the spheres above the planets. He does not say that he plays. He says that he is played. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Eighth and Ninth, VI 60.
 
 ## The number nine
 
@@ -741,6 +747,7 @@ The last digit: the edge before the return to one.
 - Nine multiplied by any number leads back to nine. Note: 9 x 7 = 63 and 6 + 3 = 9. In every base the last digit does this. Counting in twelves it is eleven. [Single witness. Can be worked out] For: Wikipedia, Digital root.
 - Both the beast, 666, and the saved, 144,000, lead to nine, the number of the human being. Note: 6 + 6 + 6 = 18, 1 + 8 = 9. 1 + 4 + 4 = 9. One number in nine does this. [Single witness. Can be worked out] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 203.
 - Add nine to a number, or take nine away, and its last digit sum stays the same. So nine stands for mere appearance. Note: The first half is plain arithmetic: 17 gives 8, and so does 26. It works because we count in tens. The second half is his reading. [Single witness. Taught or told] For: Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863), letter 88.
+- A city has nine gates, and the tenth is the head. Note: A stranger offers a pearl for nothing to anyone who comes to his city. The road is easy only for those who carry nothing: dogs come for the bread, robbers for the coat, lions for the meat. Whoever fears for something is caught by it. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Acts of Peter and the Twelve Apostles, VI 5 to 6.
 
 ## Rows of numbers
 
@@ -986,6 +993,7 @@ The number of the week, the wandering stars and the strings of the lyre.
 - The old rainbow had five colours. Newton added orange and indigo, so that it would be divided like a musical scale. Note: The rainbow has no borders. Seven came from music, and it stayed. [Single witness. About the past] For: School of Physics, University of New South Wales, Newton's prisms, on the number of colours.
 - An eighth planet does not break the seven. Seven are the powers at work, and they may use more bodies than seven. Note: Uranus had been found in 1781, and it troubled people who built on seven planets. Saint-Martin offers this only as an idea. Notice what it does: after this, no new planet could count against the seven. [Single witness. Taught or told] For: Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863), letters 76 and 80, on the planet of Herschel.
 - The days of the week follow the interval of the fourth. Start with Saturn, count four planets, and you are at the Sun; four more, and you are at the Moon. Note: Dio gives a second reason, with the same result: every hour has its planet, and the first hour names the day. Both work because 24 divided by 7 leaves 3. [Single witness. Can be worked out] For: Cassius Dio, Roman History, book 37, chapters 17 to 19, tr. Earnest Cary, ch. 18.
+- A prayer of Hermes runs through the Greek vowels in rows that grow longer and longer. Note: There are seven vowels, one for each planet. They stand in the middle of the prayer, where a name of God would stand. On paper they make a slope, as in a triangle of numbers. How it was sung nobody knows. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Eighth and Ninth, VI 56 and 61.
 
 ## The number six
 
@@ -1161,6 +1169,7 @@ The first whole with a beginning, a middle and an end.
 - Salt, sulphur and mercury: three principles make up all bodies. [Single witness. Taught or told] For: Cabinet, University of Oxford, Alchemy, the Four Elements, and the Tria Prima, on Paracelsus.
 - Three Norns live by the well under the world tree: Urth, Verthandi and Skuld. [Single witness. Taught or told] For: Poetic Edda, tr. H. A. Bellows (1923), Voluspo, the prophecy of the seeress, stanza 20.
 - Oil and water join when a third thing comes between them that is kin to both. In the same way a mediator joins what is far apart. Note: Kirchberger knew his chemistry. The third thing is an alkali, and what you get is close to soap. [Single witness. Taught or told] For: Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863), letters 3 and 4.
+- In the beginning were three roots: light above, darkness below, and a gentle breath between them. Note: Each ruled alone and was at peace. The trouble began when they mixed. So the world is a mixture that waits to be sorted, a thought close to that of the alchemists. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Paraphrase of Shem, VII 1 to 2.
 
 ## Transduction
 
@@ -1229,6 +1238,7 @@ The first division: pair, opposition, mother and strife.
 - Make the two one. [Single witness. Taught or told] For: anonymous, Gospel of Thomas (Italian translation), saying 22.
 - Half a string sounds the octave. Two to one is the first interval of all. [Several witnesses. Can be tested] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §48; Nicomachus of Gerasa, Handbook of Harmonics, in Godwin, The Harmony of the Spheres (Google Books preview), VI.26-31.
 - Nature loves opposites and makes harmony out of them, not out of things that are alike. Note: The book compares it with paint (white and black), with music (high and low notes) and with writing (vowels and consonants), and quotes Heraclitus for it. [Single witness. Taught or told] For: Pseudo-Aristotle, translated by E. S. Forster, On the Universe (De mundo), ch. 5, 396b.
+- One voice says: I am the first and the last, honoured and scorned, war and peace, silence and many words. Note: It is the voice of a woman, and she never gives her name except as Thunder. She does not choose between the two sides and does not blend them. She is both. The scholars who edited the text found something like it in old Indian hymns, but no source. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Thunder, Perfect Mind, VI 13 to 19.
 
 ## Vesica piscis
 

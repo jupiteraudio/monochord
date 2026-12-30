@@ -69,6 +69,7 @@ Number > Numbers and their meanings > The number one.
 - [Falling into step](in-step.md): A galloping horse breathes once with each stride.
 - [As above, so below](macrocosm-and-microcosm.md): The world was made from the body of one giant being, Purusha: the Moon from his mind, the Sun from his eye. One quarter of him is all creatures, and three quarters are immortal in heaven.
 - [Microbes](microbes.md): You carry about 38 trillion bacteria and 30 trillion cells of your own.
+- [Music of the spheres](music-of-the-spheres.md): The seeker is the instrument, and Mind is the plectrum that plucks him.
 - [Rows of numbers](number-series.md): In many lists of the world a third of the numbers begin with one.
 - [Numbers and their meanings](numbers.md): Numbers have powers of their own, hidden in things and at work in nature.
 - [The number two](two.md): One is both odd and even. Added to an even number it makes it odd, and added to an odd one it makes it even.
@@ -79,7 +80,6 @@ Number > Numbers and their meanings > The number one.
 - [Alchemy](alchemy.md): In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements.
 - [Gematria](gematria.md): The first of the ten Sefirot is the Spirit of the living God.
 - [The number ten](ten.md): The first of the ten Sefirot is the Spirit of the living God.
-- [Music of the spheres](music-of-the-spheres.md): The One is a harmony that holds all things: at peace and at war with itself, simple and made of parts at once.
 - [The number seven](seven.md): White light holds many colours. A prism spreads them, a lens gathers them, and the light is white again.
 - [Sphere](sphere.md): The first human beings were round, with four arms, four legs and two faces. They were cut in half, and each half still looks for the other.
 - [The Theosophical Society](theosophy.md): In 1894 Rudolf Steiner wrote that you cannot understand a person through their people, family or sex. Each one is a riddle of their own.
