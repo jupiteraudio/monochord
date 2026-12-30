@@ -608,6 +608,50 @@
       ],
       "test": "Ask what is really repeated: a shape, a rule or only a word? Then ask how many times. A fern does it about four times. If the answer is once, you have a comparison and no pattern.",
       "try": "Look at a cauliflower, or better a Romanesco. Break off a piece, then a piece of the piece. Count how often it still looks the same."
+    },
+    {
+      "id": "names",
+      "name": "Words inside words",
+      "figure": "gematria",
+      "lead": "The body is a tomb. Adam is a temple. There is a god in the jail. In every age people have taken a word apart and found another one waiting inside.",
+      "see": [
+        {
+          "concept": "gematria",
+          "claim": "Socrates explains names"
+        },
+        {
+          "concept": "gematria",
+          "claim": "Say an English word"
+        },
+        {
+          "concept": "gematria",
+          "claim": "Adam is 46"
+        },
+        {
+          "concept": "gematria",
+          "claim": "The four letters over"
+        },
+        {
+          "concept": "gematria",
+          "claim": "The letters of Abraxas"
+        }
+      ],
+      "why": [
+        {
+          "by": "History",
+          "text": "Some words really do share a root, and then the likeness tells a true story. Old spellings show which ones."
+        },
+        {
+          "by": "Memory",
+          "text": "A play on words sticks. 'Body, tomb' holds a whole teaching in two sounds, whether or not the words are family."
+        },
+        {
+          "by": "Chance",
+          "text": "A language has few sounds and many short words. We took 21 first sounds of English, any vowel, and an L at the end. All 21 gave a word or a name. So did endings in K, M, N, R, S, T and Z. A search that cannot fail tells us nothing about L."
+        }
+      ],
+      "test": "Before you look, write down what would count as a miss. Then try the same search with another ending. If it finds just as much, the finding came from the method.",
+      "try": "Take your own name and listen for words in it. Then do the same with the name of someone you do not like. Notice which words you choose to keep."
     }
   ]
 }

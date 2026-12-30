@@ -42,3 +42,4 @@ Matter > One law, many bodies > Patterns that make themselves.
 - [Crystals](crystals.md): The patterns appeared in a real mixture, almost forty years after the paper.
 - [Leaf spirals](leaf-spirals.md): Ripples in sand and stripes of a zebra follow the same kind of rule.
 - [As above, so below](macrocosm-and-microcosm.md): Ripples in sand and stripes of a zebra follow the same kind of rule.
+- [The number six](six.md): A jet stream with six sides runs around the north pole of Saturn.

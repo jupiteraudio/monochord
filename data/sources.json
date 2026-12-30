@@ -4575,5 +4575,61 @@
     "rights": "Free to read online",
     "url": "https://journals.us.edu.pl/index.php/ssht/article/download/17489/13384",
     "witness": "eugnostos-myszor"
+  },
+  {
+    "id": "bomar-code",
+    "author": "James Evans Bomar III",
+    "title": "The Code to the Matrix, first edition",
+    "year": 2010,
+    "when": "2010",
+    "kind": "primary",
+    "rights": "In copyright. Named as part of the history, not used as evidence",
+    "url": "https://search.worldcat.org/search?q=bomar+code+to+the+matrix",
+    "witness": "bomar-code"
+  },
+  {
+    "id": "ashton-cross",
+    "author": "John Ashton",
+    "short": "John Ashton",
+    "title": "The Legendary History of the Cross: sixty-four woodcuts from a Dutch book of 1483",
+    "year": 1887,
+    "when": "1887, on a book of 1483",
+    "kind": "primary",
+    "rights": "Public domain",
+    "url": "https://www.gutenberg.org/ebooks/46800",
+    "witness": "veldener-1483"
+  },
+  {
+    "id": "plato-cratylus",
+    "author": "Plato",
+    "title": "Cratylus, translated by Benjamin Jowett",
+    "year": -380,
+    "when": "4th century BCE",
+    "kind": "primary",
+    "rights": "Public domain",
+    "url": "https://www.gutenberg.org/files/1616/1616-h/1616-h.htm",
+    "witness": "plato-cratylus"
+  },
+  {
+    "id": "nasa-hexagon",
+    "author": "NASA",
+    "title": "Cassini: Saturn's Perplexing Hexagon",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "scholarship",
+    "rights": "Free to read online",
+    "url": "https://science.nasa.gov/mission/cassini/science/saturn/hexagon-in-motion",
+    "witness": "nasa-hexagon"
+  },
+  {
+    "id": "mw-demos",
+    "author": "Merriam-Webster",
+    "title": "Demos, in the online dictionary",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "scholarship",
+    "rights": "Copyrighted, cited only",
+    "url": "https://www.merriam-webster.com/dictionary/demos",
+    "witness": "mw-demos"
   }
 ]

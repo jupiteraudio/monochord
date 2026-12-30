@@ -47,6 +47,13 @@
       "lane": "esoteric"
     },
     {
+      "year": -380,
+      "when": "4th century BCE",
+      "text": "Plato lets Socrates hunt for the words hidden in names, half in play.",
+      "source": "plato-cratylus",
+      "lane": "esoteric"
+    },
+    {
       "year": 79,
       "when": "by 79 CE",
       "text": "A wall in Pompeii says: I love her whose number is 545.",
@@ -333,6 +340,41 @@
       "against": [],
       "note": "The sum is right. Twelve moons take a little over 354 days, and the Hebrew calendar has years of 353, 354 and 355 days.",
       "sort": "worked"
+    },
+    {
+      "text": "Socrates explains names by the words he hears inside them: the body, soma, is the tomb of the soul, sema.",
+      "sources": [
+        {
+          "id": "plato-cratylus",
+          "at": "400c, and 414d on adding and dropping letters"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "He plays and means it, both at once. He also gives the warning himself: if letters may be put in and taken out at will, any name can be made to fit anything."
+    },
+    {
+      "text": "Say an English word slowly and an older name sounds inside it: El, the old god, in jail, sale, veil and real.",
+      "sources": [
+        {
+          "id": "bomar-code",
+          "at": "pp. 76-83"
+        }
+      ],
+      "links": [
+        "vortex-mathematics"
+      ],
+      "against": [
+        {
+          "id": "mw-demos",
+          "at": ""
+        }
+      ],
+      "sort": "taught",
+      "note": "A modern teaching. The dictionaries go another way: the book hears 'demon' in 'democratic', but the word comes from the Greek demos, the people. See the pattern 'Words inside words' for a test."
     }
   ]
 }

@@ -25,10 +25,12 @@ Etymology still to be read.
 - The human being is a plant of heaven, not of earth. The head is its root, and it hangs from the sky. Note: Plato adds that we set the turnings in our head right by learning the harmonies of the universe. [Single witness. Taught or told] For: Plato, Timaeus 89-92, tr. R. G. Bury (1929), 90a-b.
 - Zoroaster sees a tree with four branches: gold, silver, steel and mixed iron. They are four ages still to come. Note: The third chapter of the same text tells the vision again with seven branches and seven ages. [Single witness. Taught or told] For: Bahman Yasht, tr. E. W. West, Bahman Yasht, chapter I, chapter I, 1-5.
 - The ten Sefirot are drawn as a tree, which shows how the universe came into being. Note: The idea is in medieval Kabbalah. The drawing most people know took shape in the 14th century. [Single witness. Taught or told] For: Wikipedia, Tree of life (Kabbalah), overview and History.
+- Three seeds of the tree of life are laid under the tongue of dead Adam. A cedar, a cypress and a pine grow from them, join into one trunk, and become the wood of the Cross. Note: So the first tree and the last are one wood. On the way it passes Moses, David, Solomon and the Queen of Sheba. The story was told in several forms: the Golden Legend, in the same book, speaks of grains and names four kinds of wood. [Single witness. Taught or told] For: John Ashton, The Legendary History of the Cross: sixty-four woodcuts from a Dutch book of 1483, Notes on the Woodcuts.
 
 ## History
 
 - c. 360 BCE: Plato calls the human being a plant of heaven. (Plato, Timaeus 89-92, tr. R. G. Bury (1929))
+- 6 March 1483: John Veldener prints the legend of the wood of the Cross in sixty-four pictures, at Kuilenburg in the Netherlands. (John Ashton, The Legendary History of the Cross: sixty-four woodcuts from a Dutch book of 1483)
 
 ## Its place
 
@@ -45,3 +47,4 @@ Cosmos > World tree.
 - [As above, so below](macrocosm-and-microcosm.md): The human being is a plant of heaven, not of earth. The head is its root, and it hangs from the sky.
 - [The number four](four.md): Zoroaster sees a tree with four branches: gold, silver, steel and mixed iron. They are four ages still to come.
 - [The number ten](ten.md): The ten Sefirot are drawn as a tree, which shows how the universe came into being.
+- [The number three](three.md): Three seeds of the tree of life are laid under the tongue of dead Adam. A cedar, a cypress and a pine grow from them, join into one trunk, and become the wood of the Cross.

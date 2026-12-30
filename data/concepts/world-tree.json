@@ -25,6 +25,13 @@
       "text": "Plato calls the human being a plant of heaven.",
       "source": "plato-timaeus-90",
       "lane": "esoteric"
+    },
+    {
+      "year": 1483,
+      "when": "6 March 1483",
+      "text": "John Veldener prints the legend of the wood of the Cross in sixty-four pictures, at Kuilenburg in the Netherlands.",
+      "source": "ashton-cross",
+      "lane": "esoteric"
     }
   ],
   "claims": [
@@ -107,6 +114,22 @@
       "against": [],
       "note": "The idea is in medieval Kabbalah. The drawing most people know took shape in the 14th century.",
       "sort": "taught"
+    },
+    {
+      "text": "Three seeds of the tree of life are laid under the tongue of dead Adam. A cedar, a cypress and a pine grow from them, join into one trunk, and become the wood of the Cross.",
+      "sources": [
+        {
+          "id": "ashton-cross",
+          "at": "Notes on the Woodcuts"
+        }
+      ],
+      "links": [
+        "three",
+        "solomons-temple"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "So the first tree and the last are one wood. On the way it passes Moses, David, Solomon and the Queen of Sheba. The story was told in several forms: the Golden Legend, in the same book, speaks of grains and names four kinds of wood."
     }
   ]
 }

@@ -20,6 +20,13 @@
       "text": "Augustine explains the six days of the world by the perfection of six.",
       "source": "augustine-city",
       "lane": "esoteric"
+    },
+    {
+      "year": 1981,
+      "when": "1980 and 1981",
+      "text": "The Voyager craft pass Saturn and see a six-sided stream of cloud at its north pole.",
+      "source": "nasa-hexagon",
+      "lane": "wider"
     }
   ],
   "claims": [
@@ -193,6 +200,22 @@
       "against": [],
       "sort": "worked",
       "note": "Three equal angles share a full circle, and that is the corner of a hexagon. People guessed the second part since antiquity. Thomas Hales proved it in 1999."
+    },
+    {
+      "text": "A jet stream with six sides runs around the north pole of Saturn.",
+      "sources": [
+        {
+          "id": "nasa-hexagon",
+          "at": ""
+        }
+      ],
+      "links": [
+        "self-made-patterns",
+        "resonance"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "It is about 30,000 km across. In a turning tank of water the same kind of wave makes squares and octagons too, so six is what the speed gives and no signature. Some books put a hexagon at both poles. The south has none, and nobody knows yet why."
     }
   ]
 }

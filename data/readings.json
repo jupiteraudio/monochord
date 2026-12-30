@@ -6884,6 +6884,46 @@
       "url": "https://www.gutenberg.org/ebooks/1572",
       "read": "no",
       "note": "The world made by number, ratio and five solids. Parts of it are cited here in other editions."
+    },
+    {
+      "title": "The Code to the Matrix",
+      "author": "James Evans Bomar III",
+      "when": "2010",
+      "theme": "Modern occultism",
+      "kind": "Modern teaching",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "concepts": [
+        "gematria"
+      ],
+      "url": "",
+      "read": "whole",
+      "pages": 236,
+      "note": "Reads English words by sound and joins Sumerian, biblical and Egyptian names into one story of hidden rulers. Useful as a document of its time and for its pictures: the 1483 woodcuts and the tables of alphabets. Read with care. It blames whole peoples and faiths, gives unsafe advice on medicine and vaccines, and dates a great change to 2010 or 2012 that did not come. We take none of that as evidence."
+    },
+    {
+      "title": "The Legendary History of the Cross",
+      "author": "John Ashton",
+      "when": "1887, woodcuts of 1483",
+      "theme": "World traditions",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "world-tree",
+        "three"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/46800",
+      "read": "part",
+      "note": "Sixty-four pictures that follow one piece of wood from Adam to Heraclius. The notes on the woodcuts were read, not the whole book."
     }
   ]
 }
