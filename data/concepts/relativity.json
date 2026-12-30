@@ -1,0 +1,179 @@
+{
+  "id": "relativity",
+  "name": "Relativity",
+  "also": [
+    "Einstein",
+    "space and time",
+    "time dilation",
+    "ether",
+    "E=mc2",
+    "spacetime"
+  ],
+  "numbers": [],
+  "summary": "Time and length depend on how you move and on where you stand. Something behind them stays the same for all.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "claims": [
+    {
+      "text": "Every musical interval has a speed, and every one of these speeds draws a triangle of Pythagoras.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 21"
+        }
+      ],
+      "links": [
+        "music-of-the-spheres",
+        "triangle",
+        "quadrivium"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Fly toward a lamp and its light rises in tone. To raise it by an octave you need 3/5 of the speed of light. Your clock then runs at 4/5. 3, 4, 5. For a fifth it is 5, 12, 13. For a fourth 7, 24, 25. For a major sixth 8, 15, 17. It never fails, because the old rule for such triangles and the rule of Einstein are one and the same sum."
+    },
+    {
+      "text": "Speeds do not simply add, but intervals do. A fifth and a fourth make an octave, in the sky as on the string.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 21"
+        }
+      ],
+      "links": [
+        "two",
+        "three"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "5/13 and 7/25 of the speed of light, one on top of the other, make 3/5 exactly. Two octaves make 15/17 and not 6/5. So nothing gets past light, however many octaves you pile up."
+    },
+    {
+      "text": "Time runs faster upstairs. A clock raised by 33 centimetres gets ahead.",
+      "sources": [
+        {
+          "id": "nist-clocks-2010",
+          "at": "the experiment"
+        }
+      ],
+      "links": [
+        "gravity-and-charge"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "About 90 thousand-millionths of a second in 79 years. In a long life spent standing, your head grows older than your feet by less than half a millionth of a second."
+    },
+    {
+      "text": "The clocks in the satellites that guide your phone gain 38 millionths of a second a day.",
+      "sources": [
+        {
+          "id": "pogge-gps",
+          "at": "the two effects"
+        }
+      ],
+      "links": [
+        "gravity-and-charge",
+        "transduction"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Weaker gravity makes them 45 faster, their speed 7 slower. Left alone, the map would be wrong by kilometres after one day."
+    },
+    {
+      "text": "Gold is yellow and quicksilver is liquid because their electrons move so fast.",
+      "sources": [
+        {
+          "id": "chemworld-mercury",
+          "at": "the calculation"
+        }
+      ],
+      "links": [
+        "alchemy",
+        "sound-of-atoms"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Near a heavy core electrons reach more than half the speed of light. Their shells shrink. Gold then swallows blue light. Quicksilver holds on to its electrons and so its atoms hardly hold each other. Without this it would melt at 82 degrees and not at minus 39. The two metals that alchemists cared for most are the two that show Einstein to the naked eye."
+    },
+    {
+      "text": "The Sun turns four million tonnes of itself into light every second.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 21"
+        }
+      ],
+      "links": [
+        "sphere"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Divide its light by the square of the speed of light. It has done so for more than four thousand million years and has hardly become lighter."
+    },
+    {
+      "text": "Space is not empty. It has qualities of its own, and in this sense there is an ether.",
+      "sources": [
+        {
+          "id": "einstein-sidelights",
+          "at": "the address in Leiden, last paragraph"
+        }
+      ],
+      "links": [
+        "gravity-and-charge",
+        "electric-body"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Einstein said so in Leiden in 1920. But he set limits: this ether has no parts that you could follow, and the word movement does not fit it. So it is not the fine stuff that flows through bodies in so many teachings. It is space itself, as matter bends it."
+    },
+    {
+      "text": "The world can be finite and still have no edge, as the skin of a ball has none.",
+      "sources": [
+        {
+          "id": "einstein-sidelights",
+          "at": "Geometry and Experience"
+        }
+      ],
+      "links": [
+        "sphere",
+        "flower-of-life",
+        "close-packing"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "He lets us lay coins on a globe. On a table six fit round one for ever. On a globe the pattern must break, and by the break you would know that your world is round. Measurements of today find space flat as far as we can see."
+    },
+    {
+      "text": "Geometry is the oldest branch of physics. Whether it fits the world has to be measured.",
+      "sources": [
+        {
+          "id": "einstein-sidelights",
+          "at": "Geometry and Experience"
+        }
+      ],
+      "links": [
+        "quadrivium",
+        "triangle"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Where mathematics is certain, he says, it does not speak of the world. Where it speaks of the world, it is not certain. A good rule for this almanac."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1920,
+      "when": "5 May 1920",
+      "text": "Einstein speaks on the ether in Leiden.",
+      "source": "einstein-sidelights",
+      "lane": "wider"
+    },
+    {
+      "year": 2010.7,
+      "when": "September 2010",
+      "text": "Two clocks show that time runs faster 33 centimetres higher.",
+      "source": "nist-clocks-2010",
+      "lane": "wider"
+    }
+  ]
+}

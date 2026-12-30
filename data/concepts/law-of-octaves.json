@@ -161,6 +161,26 @@
       "against": [],
       "sort": "tested",
       "note": "In the crust of the Earth this is so in 24 of 34 cases. Most exceptions are gases that flew away. Stars build in steps of two, and pairs hold better. So even and odd do mean something here, though not what Pythagoras meant."
+    },
+    {
+      "text": "Lay the row of elements over itself, eight steps on, and the light ones match. For the next rows it is 18.",
+      "sources": [
+        {
+          "id": "nist-lines",
+          "at": "ionisation energies"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 18"
+        }
+      ],
+      "links": [
+        "eight",
+        "sound-of-atoms"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "We took the strength with which each atom holds its last electron. From lithium to neon the match at eight steps is almost perfect. From potassium to krypton it is at 18. Newlands heard rightly, but the scale changes on the way."
     }
   ]
 }

@@ -46,6 +46,7 @@ Number > Quadrivium.
 - [Music of the spheres](music-of-the-spheres.md): Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion.
 - [Resonance](resonance.md): In a shorter form: number alone, number in space, number in time, and number in space and time.
 - [Orbits in step](orbits-in-step.md): In a shorter form: number alone, number in space, number in time, and number in space and time.
+- [Relativity](relativity.md): Every musical interval has a speed, and every one of these speeds draws a triangle of Pythagoras.
 - [One law, many bodies](same-law.md): Mathematics made for one purpose turns out to describe quite another.
 - [Solomon's temple](solomons-temple.md): The temple was built on the harmonies of music.
 - [The Theosophical Society](theosophy.md): The Society was born after a talk on the lost canon of proportion of the Egyptians.

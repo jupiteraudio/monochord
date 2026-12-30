@@ -32,7 +32,7 @@ In Greek, analogia meant first of all a proportion: this is to that as one thing
 
 ## Its place
 
-Matter > One law, many bodies. Holds: Gravity and electricity, Symmetry, Patterns that make themselves.
+Matter > One law, many bodies. Holds: Gravity and electricity, Relativity, Symmetry, Patterns that make themselves.
 
 ## Connected to
 

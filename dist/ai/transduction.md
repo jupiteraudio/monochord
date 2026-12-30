@@ -101,6 +101,7 @@ Sound > Resonance > Transduction.
 
 - [Chakras](chakras.md): A Kirlian photograph does not show the subtle body. The glow changes with the moisture on the skin.
 - [Chinese medicine](chinese-medicine.md): No one has shown that the points and channels carry electricity differently from the skin beside them.
+- [Crystals](crystals.md): A trace of one metal makes the ruby red and the emerald green.
 - [Cymatics](cymatics.md): Sand on a sounding plate moves to the lines that stay still.
 - [The electric body](electric-body.md): The heart has a magnetic field. At the chest it is about half a million times weaker than the Earth's.
 - [Gospel of Thomas](gospel-of-thomas.md): Light is in all things: in split wood and under a lifted stone.
@@ -109,6 +110,8 @@ Sound > Resonance > Transduction.
 - [Floating bodies](levitation.md): A strong magnet lifts a living frog, drops of water and hazelnuts, because almost all matter is weakly pushed away by magnets.
 - [Microbes](microbes.md): A common gut bacterium is about two thousandths of a millimetre long. That is only a few waves of visible light.
 - [Music of the spheres](music-of-the-spheres.md): We do not hear the sound because it is too great for our ears.
+- [Quantum](quantum.md): A very short tone has no clear pitch. The same sum forbids knowing at once where a particle is and how fast it goes.
+- [Relativity](relativity.md): The clocks in the satellites that guide your phone gain 38 millionths of a second a day.
 - [Resonance](resonance.md): A glass can be burst by singing its note.
 - [The resonant room](resonant-room.md): Near 110 Hz, brain activity at the front of the head shifted from the left side to the right.
 - [One law, many bodies](same-law.md): A weight on a spring and a current in a circuit obey the same equation.
@@ -117,7 +120,6 @@ Sound > Resonance > Transduction.
 - [Symmetry](symmetry.md): Energy is never lost because the laws of today are the laws of tomorrow.
 - [Nikola Tesla](tesla.md): High-frequency currents can warm the human body. Whether they do good remains to be shown.
 - [The Theosophical Society](theosophy.md): A thought has a colour and a shape, and music builds forms in the air.
-- [Crystals](crystals.md): Quartz turns pressure into voltage and voltage into pressure.
 - [As above, so below](macrocosm-and-microcosm.md): Iron rings hang from a magnet in a chain, and each holds more weakly than the one before. So every copy is fainter than its model.
 - [Gematria](gematria.md): Give each letter its own note, and two musicians can talk through their instruments.
 - [Matter in tune](tuned-matter.md): Two gases make up almost all of the air, and warmth passes through both. A trace of carbon dioxide has the right swing, and holds it back.

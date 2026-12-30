@@ -66,6 +66,7 @@ Number > Numbers and their meanings > The number two.
 - [Chakras](chakras.md): Power sleeps at the root like a snake, coiled three and a half times. When she wakes she climbs to the crown and meets stillness there.
 - [Chinese medicine](chinese-medicine.md): At its height yin becomes yang, and yang becomes yin.
 - [Ways of counting](counting-systems.md): The Book of Changes is built by doubling: 1, 2, 4, 8, and on to 64.
+- [Crystals](crystals.md): The quartz in a watch swings 32,768 times a second: one, doubled fifteen times.
 - [The number eight](eight.md): Four symbols produced eight trigrams, and from them come 64 hexagrams.
 - [The electric body](electric-body.md): Every living cell is a small battery. Inside it is about seven hundredths of a volt lower than outside.
 - [The number five](five.md): Five is marriage, because it joins the first even number with the first odd one.
@@ -76,8 +77,11 @@ Number > Numbers and their meanings > The number two.
 - [Law of octaves](law-of-octaves.md): The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number.
 - [As above, so below](macrocosm-and-microcosm.md): Life swings like a pendulum. Thinking carries us out into the whole, feeling brings us back to ourselves.
 - [Music of the spheres](music-of-the-spheres.md): God is like the leader of a choir: he gives the sign, and the whole sky moves and sings as one.
+- [Rows of numbers](number-series.md): One triangle holds many rows: the counting numbers, the tetractys, the pyramids of balls, the doublings and the Fibonacci numbers.
 - [Numbers and their meanings](numbers.md): Odd numbers are male and even ones female.
 - [The number one](one.md): One is both odd and even. Added to an even number it makes it odd, and added to an odd one it makes it even.
+- [Quantum](quantum.md): Two particles can share one state. Measure one, and the other fits, however far away.
+- [Relativity](relativity.md): Speeds do not simply add, but intervals do. A fifth and a fourth make an octave, in the sky as on the string.
 - [One law, many bodies](same-law.md): Many chemical reactions and all radioactive atoms fade by halves: the same time for each half.
 - [Patterns that make themselves](self-made-patterns.md): Two chemicals that react and spread can make spots and stripes from an even mixture.
 - [The number six](six.md): Six joins male and female, because it is two times three.

@@ -62,6 +62,146 @@
       "try": "Put two metronomes on a board that lies on two empty cans. Set them nearly alike and wait."
     },
     {
+      "id": "multiply",
+      "name": "Steps that multiply",
+      "figure": "cosmic-octave",
+      "lead": "Some things grow by adding, like the rungs of a ladder. Others grow by multiplying, like octaves. Speeds near light, the lives of atoms and the first digits of the world belong to the second kind.",
+      "see": [
+        {
+          "concept": "relativity",
+          "claim": "Speeds do not simply add"
+        },
+        {
+          "concept": "number-series",
+          "claim": "In many lists"
+        },
+        {
+          "concept": "cosmic-octave",
+          "claim": "A tone doubled"
+        },
+        {
+          "concept": "crystals",
+          "claim": "The quartz in a watch"
+        },
+        {
+          "concept": "same-law",
+          "claim": "Many chemical reactions"
+        },
+        {
+          "concept": "sound-of-atoms",
+          "claim": "Each element has one"
+        }
+      ],
+      "why": [
+        {
+          "by": "Growth",
+          "text": "Where the next step depends on what is there already, steps multiply."
+        },
+        {
+          "by": "The ear",
+          "text": "We hear ratios and not differences. From 100 to 200 is as far as from 1,000 to 2,000."
+        },
+        {
+          "by": "No ruler",
+          "text": "Where nature gives no fixed size, only ratios are left to count."
+        }
+      ],
+      "test": "Take the logarithm. If the steps become equal, the thing grows by multiplying.",
+      "try": "Fold a sheet of paper as often as you can. After seven folds you hold 128 layers."
+    },
+    {
+      "id": "breaks",
+      "name": "True, until it is not",
+      "figure": "number-series",
+      "lead": "A row fits five times, and then breaks. A scale fits eight elements, and then stretches. A pattern of coins fits a table and fails on a globe. The break often tells more than the fit.",
+      "see": [
+        {
+          "concept": "number-series",
+          "claim": "1, 2, 4, 8, 16"
+        },
+        {
+          "concept": "number-series",
+          "claim": "A row of doublings"
+        },
+        {
+          "concept": "law-of-octaves",
+          "claim": "Lay the row of elements"
+        },
+        {
+          "concept": "law-of-octaves",
+          "claim": "The core of the atom"
+        },
+        {
+          "concept": "relativity",
+          "claim": "The world can be finite"
+        },
+        {
+          "concept": "crystals",
+          "claim": "A crystal can turn"
+        }
+      ],
+      "why": [
+        {
+          "by": "Few steps",
+          "text": "Many rules begin alike. Small numbers have to serve them all."
+        },
+        {
+          "by": "A new force",
+          "text": "Something joins in that was too weak to notice before."
+        },
+        {
+          "by": "Our eye",
+          "text": "We stop counting when it fits."
+        }
+      ],
+      "test": "Say the next number aloud before you look it up. Then the one after.",
+      "try": "Draw six points on a circle, join them all, and count the pieces."
+    },
+    {
+      "id": "pinch",
+      "name": "A pinch is enough",
+      "figure": "crystals",
+      "lead": "One atom of chromium among a hundred colours a stone. A trace of gas warms a planet. A little noise helps a weak signal. The small part matters when it does what the many cannot.",
+      "see": [
+        {
+          "concept": "crystals",
+          "claim": "A trace of one metal"
+        },
+        {
+          "concept": "tuned-matter",
+          "claim": "Two gases make up"
+        },
+        {
+          "concept": "tuned-matter",
+          "claim": "A little noise"
+        },
+        {
+          "concept": "sound-of-atoms",
+          "claim": "Four elements are named"
+        },
+        {
+          "concept": "microbes",
+          "claim": "You carry about 38"
+        }
+      ],
+      "why": [
+        {
+          "by": "Gaps",
+          "text": "The many let something pass. The few stop just that."
+        },
+        {
+          "by": "Balance",
+          "text": "Where opposites cancel, a small rest decides."
+        },
+        {
+          "by": "Counting",
+          "text": "A pinch of salt still holds more grains than there are people on Earth, if you count in atoms."
+        }
+      ],
+      "test": "Take the trace away. Does the effect go? Double it. Does the effect grow? If neither happens, it was not the trace.",
+      "try": "Put one drop of ink into a large glass of water. Then ask how many drops you need to see it in a bath."
+    },
+    {
       "id": "triangles",
       "name": "Numbers that make triangles",
       "figure": "tetractys",
@@ -650,6 +790,10 @@
         {
           "concept": "chinese-medicine",
           "claim": "The one system called"
+        },
+        {
+          "concept": "crystals",
+          "claim": "The list of birthstones"
         }
       ],
       "why": [
@@ -1054,6 +1198,10 @@
         {
           "concept": "bioresonance",
           "claim": "Every organ and every illness"
+        },
+        {
+          "concept": "relativity",
+          "claim": "Space is not empty"
         }
       ],
       "why": [
@@ -1198,6 +1346,10 @@
         {
           "concept": "law-of-octaves",
           "claim": "The repeating pattern"
+        },
+        {
+          "concept": "crystals",
+          "claim": "Each crystal has its own note"
         }
       ],
       "why": [

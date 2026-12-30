@@ -42,6 +42,7 @@ Cosmos > Music of the spheres > Orbits in step.
 - [Gravity and electricity](gravity-and-charge.md): In the first picture of the atom, electrons obey the law of the planets: the square of the time grows with the cube of the distance.
 - [Falling into step](in-step.md): Most neighbouring planets around young stars move in a simple ratio. Around old stars few still do.
 - [Music of the spheres](music-of-the-spheres.md): Kepler gave each planet a chord: its fastest speed against its slowest. He measured well, but chance would have found chords as good.
+- [Rows of numbers](number-series.md): A row of doublings gave the places of the planets, foretold two finds, and then broke.
 - [Cosmic octave](cosmic-octave.md): Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves.
 - [Resonance](resonance.md): Six planets of TRAPPIST-1 have periods close to 8:5, 5:3, 3:2, 3:2 and 4:3. The last ones are fifths and a fourth.
 - [Pentagram](pentagram.md): In eight years Venus and Earth meet five times and draw a five-petalled figure.

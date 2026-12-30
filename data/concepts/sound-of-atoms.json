@@ -165,6 +165,111 @@
       "against": [],
       "sort": "tested",
       "note": "The spring stays, the weight doubles. Twice the weight should lower a tone by half an octave. It is a little less, because the oxygen moves too. Marsh gas and ammonia do much the same. A weight on a spring, down in the molecule."
+    },
+    {
+      "text": "Every element has its own chord of light. 92 of the first 98 show at least one strong line to the eye.",
+      "sources": [
+        {
+          "id": "nist-lines",
+          "at": "strong lines"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 15"
+        }
+      ],
+      "links": [
+        "transduction"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "We drew them from the tables of NIST and lowered all by the same forty octaves. Hydrogen has a handful of lines, titanium more than a hundred. The chords are not consonant, no more than chance would have it. Elements of one column do have chords that are a little more alike."
+    },
+    {
+      "text": "Five metals beat. Sodium pulses about once in two seconds, caesium growls.",
+      "sources": [
+        {
+          "id": "nist-lines",
+          "at": "energy levels"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 16"
+        }
+      ],
+      "links": [
+        "two",
+        "resonance"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "The first bright colour of these metals is really two, very close together. Forty octaves down, two close tones beat against each other: potassium 1.6 times a second, rubidium 6.5, caesium 15. The gap grows with a little more than the square of the place, because the electron flies faster round a heavier core. You are listening to relativity."
+    },
+    {
+      "text": "In the field of the Earth the cores of atoms really do turn at tones we can hear.",
+      "sources": [
+        {
+          "id": "wiki-efnmr",
+          "at": "introduction"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 17"
+        }
+      ],
+      "links": [
+        "electric-body",
+        "tesla"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Here nothing has to be lowered. In a field of 50 microtesla hydrogen turns 2,129 times a second, phosphorus 863, sodium 563, carbon-13 535, gold 37. All 79 that we could reckon lie within our hearing. A coil picks up the faint signal of water. The tones do not chime with hydrogen more than chance allows."
+    },
+    {
+      "text": "A liquid with hydrogen and fluorine gave two tones in the field of the Earth: about a semitone apart.",
+      "sources": [
+        {
+          "id": "robinson-2006",
+          "at": "figure 2"
+        }
+      ],
+      "links": [
+        "cymatics"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "2.43 and 2.28 thousand a second. This is as near as we have come to a molecule that sings by itself. The handbook we used has a slip in the value for fluorine, and this measurement showed it."
+    },
+    {
+      "text": "Four elements are named after the colour of their light: caesium sky blue, rubidium deep red, thallium a green twig, indium indigo.",
+      "sources": [
+        {
+          "id": "waterloo-spectra",
+          "at": "1855 to 1864"
+        }
+      ],
+      "links": [
+        "transduction"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Nobody had seen them before. They were only a coloured line in a flame, and a name was given to the line. We checked the lines of thallium and indium in the tables: 535 and 451, green and indigo blue."
+    },
+    {
+      "text": "The sharp lines of atoms prove that equal clocks stay equal.",
+      "sources": [
+        {
+          "id": "einstein-sidelights",
+          "at": "Geometry and Experience"
+        }
+      ],
+      "links": [
+        "relativity",
+        "symmetry"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Einstein’s thought: an atom of iron here and one that has travelled far still sing the same tone. If time and measure remembered their past, the lines would be smeared. All measuring rests on that."
     }
   ],
   "timeline": [

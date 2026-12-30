@@ -95,5 +95,27 @@ For iridology: Jensen, The Science and Practice of Iridology. For Reiki: Stein, 
 ## Atoms and forces (added 30 December 2026)
 
 - Henry Moseley, The High-Frequency Spectra of the Elements, 1913 and 1914. Free online.
-- NIST, Handbook of Basic Atomic Spectroscopic Data (one PDF, free): needed for the visible lines of all 99 elements.
+- NIST, Handbook of Basic Atomic Spectroscopic Data: DONE. Given by Tommy on 30 December, all tables taken out and checked.
 - Martin Rees, Just Six Numbers, 1999. To buy or borrow.
+
+## Numbers, relativity, quantum, crystals (added 30 December 2026)
+
+Here and complete, to be read whole at night, in this order, after the texts above. Sizes in thousand characters.
+
+| Text | Size |
+|---|---|
+| Einstein, Sidelights on Relativity | 52, READ WHOLE on 30 December |
+| Einstein, Relativity: The Special and the General Theory | 198 |
+| Poincaré, Science and Hypothesis | 394 |
+| Whitehead, An Introduction to Mathematics | 311 |
+| Russell, Introduction to Mathematical Philosophy | 439 |
+| Planck, The Theory of Heat Radiation | 418 |
+| Weyl, Space, Time, Matter | 759 |
+| Rouse Ball, Mathematical Recreations and Essays | 832 |
+| Dudeney, Amusements in Mathematics | 924 |
+
+Together about 4,275 thousand characters, one to two nights more.
+
+Free, but not here yet. A download is enough: Kunz, The Curious Lore of Precious Stones (gutenberg.org/ebooks/57978) and The Magic of Jewels and Charms; Pliny, Natural History, book 37; Theophrastus, On Stones; Eddington, Space, Time and Gravitation; Bohr, The Theory of Spectra; Newton, Opticks; Huygens, Treatise on Light; Boys, Soap Bubbles; Abbott, Flatland.
+
+To buy or borrow, best first: Feynman, QED; Weyl, Symmetry; Holden and Morrison, Crystals and Crystal Growing; Becker, What Is Real?; Conway and Guy, The Book of Numbers; Hall, The Crystal Bible, a clean copy (ours was read from photographs).

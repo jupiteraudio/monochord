@@ -130,6 +130,26 @@
       "against": [],
       "sort": "worked",
       "note": "One number says how strongly charges pull, the other how strongly currents do. Multiply, take the root, and turn it upside down: 299,792 kilometres a second. Maxwell saw this in the 1860s."
+    },
+    {
+      "text": "Hydrogen and oxygen hold their last electron almost equally tightly. So they pass it back and forth.",
+      "sources": [
+        {
+          "id": "charge-exchange",
+          "at": "the physical ground"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 18"
+        }
+      ],
+      "links": [
+        "resonance",
+        "two"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "13.60 and 13.62: as tones, a fortieth of a semitone apart. In glowing clouds between the stars this makes the two change together. The two atoms of water are nearly in unison. It is chance: 14 other pairs are just as close or closer, and most of them do nothing with it."
     }
   ],
   "timeline": [

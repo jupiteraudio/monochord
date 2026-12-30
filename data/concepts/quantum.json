@@ -106,6 +106,43 @@
       "against": [],
       "note": "The ratio follows from a symmetry called E8. It was predicted before it was measured.",
       "sort": "tested"
+    },
+    {
+      "text": "A very short tone has no clear pitch. The same sum forbids knowing at once where a particle is and how fast it goes.",
+      "sources": [
+        {
+          "id": "oppenheim-2013",
+          "at": "introduction"
+        }
+      ],
+      "links": [
+        "transduction",
+        "resonance"
+      ],
+      "against": [
+        {
+          "id": "thekkadath-2015",
+          "at": "abstract"
+        }
+      ],
+      "sort": "worked",
+      "note": "A click holds all tones. A clear tone needs time. This is no fault of the ear or of the instrument, it lies in waves. Heisenberg found it for matter, Gabor for sound. Some listeners do better than the simple limit, since the ear does not work by simple sums. How to read that test is disputed."
+    },
+    {
+      "text": "Two particles can share one state. Measure one, and the other fits, however far away.",
+      "sources": [
+        {
+          "id": "nobel-2022",
+          "at": "entanglement"
+        }
+      ],
+      "links": [
+        "two",
+        "symmetry"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "It was tested in many ways, and there is no hidden slip of paper that they carry. Yet no message can be sent with it: each side sees pure chance, and the order shows only when the two lists are laid side by side. So it is no proof of telepathy."
     }
   ]
 }

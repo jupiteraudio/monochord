@@ -69,6 +69,7 @@ Number > Numbers and their meanings > The number one.
 - [Falling into step](in-step.md): A galloping horse breathes once with each stride.
 - [As above, so below](macrocosm-and-microcosm.md): The world was made from the body of one giant being, Purusha: the Moon from his mind, the Sun from his eye. One quarter of him is all creatures, and three quarters are immortal in heaven.
 - [Microbes](microbes.md): You carry about 38 trillion bacteria and 30 trillion cells of your own.
+- [Rows of numbers](number-series.md): In many lists of the world a third of the numbers begin with one.
 - [Numbers and their meanings](numbers.md): Numbers have powers of their own, hidden in things and at work in nature.
 - [The number two](two.md): One is both odd and even. Added to an even number it makes it odd, and added to an odd one it makes it even.
 - [The number three](three.md): The Way produced one, one produced two, two produced three, and three produced all things.

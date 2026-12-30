@@ -94,11 +94,13 @@ Cosmos > Music of the spheres. Holds: Orbits in step, Sounding cosmos.
 - [The number two](two.md): God is like the leader of a choir: he gives the sign, and the whole sky moves and sings as one.
 - [Orbits in step](orbits-in-step.md): Kepler gave each planet a chord: its fastest speed against its slowest. He measured well, but chance would have found chords as good.
 - [The number nine](nine.md): Nine Muses answer to the nine spheres.
+- [Rows of numbers](number-series.md): A row of doublings gave the places of the planets, foretold two finds, and then broke.
 - [Numbers and their meanings](numbers.md): Numbers act on the soul, figures on the body, and harmony on the whole living being.
 - [The number one](one.md): The One is a harmony that holds all things: at peace and at war with itself, simple and made of parts at once.
 - [Squares of the planets](planetary-squares.md): Each planet has its square: Saturn three rows, Jupiter four, Mars five, the Sun six, Venus seven, Mercury eight, the Moon nine.
 - [Quadrivium](quadrivium.md): Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion.
 - [Quantum](quantum.md): The colours of glowing hydrogen follow a simple rule of whole numbers.
+- [Relativity](relativity.md): Every musical interval has a speed, and every one of these speeds draws a triangle of Pythagoras.
 - [The resonant room](resonant-room.md): The Hypogeum of Malta has nine clear low tones. Most steps between them are close to a whole tone.
 - [The number seven](seven.md): Seven strings of the lyre answer to seven planets.
 - [Solfeggio tones](solfeggio-tones.md): They are the notes of the old hymn to John the Baptist.

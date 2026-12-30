@@ -464,6 +464,21 @@
       "hz": 2466000000000000.0,
       "text": "Ultraviolet. The most common atom in its most common jump. The end of its series lies a fourth higher.",
       "source": "own-queries"
+    },
+    {
+      "lane": "world",
+      "name": "The quartz in a watch",
+      "hz": 32768,
+      "text": "One beat a second, doubled fifteen times.",
+      "source": "wiki-quartz-clock"
+    },
+    {
+      "lane": "body",
+      "name": "Phosphorus in the field of the Earth",
+      "hz": 863,
+      "text": "The cores of phosphorus, in bone and in genes, turn at this rate in a field of 50 microtesla. Far too faint to hear.",
+      "source": "own-queries",
+      "rough": true
     }
   ],
   "kinds": {

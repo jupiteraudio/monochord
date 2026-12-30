@@ -56,3 +56,4 @@ Form > Fractals.
 - [Resonance](resonance.md): In music the rise and fall of loudness and pitch follows a pattern that is alike on short and long times.
 - [Music of the spheres](music-of-the-spheres.md): In music the rise and fall of loudness and pitch follows a pattern that is alike on short and long times.
 - [Golden ratio](golden-ratio.md): A growth spiral, made larger or smaller, is the same spiral again.
+- [Rows of numbers](number-series.md): Colour the odd numbers in this triangle, and a fractal appears.

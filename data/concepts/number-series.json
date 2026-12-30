@@ -1,0 +1,143 @@
+{
+  "id": "number-series",
+  "name": "Rows of numbers",
+  "also": [
+    "number series",
+    "sequence",
+    "Fibonacci",
+    "Pascal",
+    "primes",
+    "Benford",
+    "patterns in mathematics"
+  ],
+  "numbers": [],
+  "summary": "Rows that grow by a rule, and what they have in common. Some hold for ever. Some only look as if they did.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "claims": [
+    {
+      "text": "One triangle holds many rows: the counting numbers, the tetractys, the pyramids of balls, the doublings and the Fibonacci numbers.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 22"
+        }
+      ],
+      "links": [
+        "tetractys",
+        "triangle",
+        "golden-ratio",
+        "two"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Begin with one. Each number is the sum of the two above it. Read along the slopes, add up the rows, add up the shallow slants. It was known in India, Persia and China long before Pascal, whose name it bears."
+    },
+    {
+      "text": "Colour the odd numbers in this triangle, and a fractal appears.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 22"
+        }
+      ],
+      "links": [
+        "fractals",
+        "triangle"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "In the first 64 rows 729 numbers are odd: three times three times three, six times over. Nobody drew it. It lies in adding."
+    },
+    {
+      "text": "In many lists of the world a third of the numbers begin with one.",
+      "sources": [
+        {
+          "id": "hill-1996",
+          "at": "the evidence"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 23"
+        }
+      ],
+      "links": [
+        "one",
+        "cosmic-octave"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "We tried it on the lives of 2,775 kinds of atom, from less than a millionth of a second to thousands of millions of years. 29 of 100 begin with 1, 5 with 9. Change seconds into years and it stays so. What grows by multiplying spends most of its time at the low digits. The colours of light do not follow it, because they fill too small a range. Checkers use it to find made-up accounts."
+    },
+    {
+      "text": "The digit sums of the Fibonacci numbers repeat after 24 steps.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 22"
+        }
+      ],
+      "links": [
+        "vortex-mathematics",
+        "counting-systems"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "True, and often shown as a secret order. But any row made by adding must repeat, since there are only nine digit sums. Count in another base and the 24 turns into something else."
+    },
+    {
+      "text": "The secret heartbeat of the prime numbers and the tones of heavy atoms keep the same distance.",
+      "sources": [
+        {
+          "id": "barrett-2015",
+          "at": "abstract and part 3.5"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 24"
+        }
+      ],
+      "links": [
+        "quantum",
+        "resonance"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "The primes hide a row of points, the zeros of Riemann. They push each other away, as the energies in the core of uranium do. Hugh Montgomery and Freeman Dyson noticed it over tea. We checked the first 400: neighbours come closer than a quarter of the mean once in 200 times, where chance would give 22 in 100. Nobody knows why."
+    },
+    {
+      "text": "A row of doublings gave the places of the planets, foretold two finds, and then broke.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 25"
+        }
+      ],
+      "links": [
+        "music-of-the-spheres",
+        "orbits-in-step"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Titius and Bode: four, seven, ten, sixteen, and so on. Uranus fitted, and so did Ceres in the gap. Neptune should stand at 38.8 and stands at 30. It was never more than a good guess."
+    },
+    {
+      "text": "1, 2, 4, 8, 16: what comes next? On a circle it is 31.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 25"
+        }
+      ],
+      "links": [
+        "circle",
+        "two"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Put points on a circle, join them all, and count the pieces. One point gives 1, two give 2, then 4, 8, 16. Six points give 31. Five steps are no proof."
+    }
+  ],
+  "timeline": []
+}

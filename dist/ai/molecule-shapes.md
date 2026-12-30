@@ -36,12 +36,12 @@ Matter > Quantum > Shapes of molecules.
 
 ## Connected to
 
+- [Crystals](crystals.md): Diamond is the shape of marsh gas without end: every atom has four neighbours in a tetrahedron.
 - [Platonic solids](platonic-solids.md): Pairs of electrons around an atom push each other away. Two make a line, three a triangle, four a tetrahedron, six an octahedron.
 - [Equilateral triangle](triangle.md): Pairs of electrons around an atom push each other away. Two make a line, three a triangle, four a tetrahedron, six an octahedron.
 - [The number four](four.md): Pairs of electrons around an atom push each other away. Two make a line, three a triangle, four a tetrahedron, six an octahedron.
 - [Cube](cube.md): Of the five solids of Plato only three are such shapes of rest. The cube and the dodecahedron lose.
 - [The number six](six.md): Marsh gas, one carbon with four hydrogens, has the angle at which the edges of soap foam meet: 109.5 degrees.
-- [Crystals](crystals.md): Marsh gas, one carbon with four hydrogens, has the angle at which the edges of soap foam meet: 109.5 degrees.
 - [Matter in tune](tuned-matter.md): Water is bent. It is a tetrahedron too, but two of its four corners are empty.
 - [The sound of atoms](sound-of-atoms.md): The shape decides the chord. A line of three atoms swings differently from a bent one.
 - [Cymatics](cymatics.md): The shape decides the chord. A line of three atoms swings differently from a bent one.

@@ -72,6 +72,13 @@
       "text": "Dan Shechtman sees a crystal with a symmetry that was thought impossible.",
       "source": "wiki-quasicrystal",
       "lane": "wider"
+    },
+    {
+      "year": 1912.6,
+      "when": "August 1912",
+      "text": "Jewellers agree on one list of birthstones.",
+      "source": "wiki-birthstone",
+      "lane": "esoteric"
     }
   ],
   "common": [
@@ -336,6 +343,203 @@
       "against": [],
       "note": "Hall put his list together from Paracelsus, Agrippa, Kircher, Lilly and others.",
       "sort": "taught"
+    },
+    {
+      "text": "A crystal can turn onto itself by a half, a third, a quarter or a sixth, and by nothing else. A fifth is barred by the golden ratio.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 20"
+        }
+      ],
+      "links": [
+        "golden-ratio",
+        "five",
+        "six",
+        "pentagram"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "For every turn that fits, a certain number must be whole. For 2, 3, 4 and 6 parts it is -2, -1, 0 and 1. For five it is 0.618, the golden ratio less one. So the most beautiful ratio is the one that does not fit. It comes back in quasicrystals, which never repeat."
+    },
+    {
+      "text": "There are 7 families of crystals, 14 grids, 32 kinds of symmetry and 230 patterns in all. Nobody chose these numbers.",
+      "sources": [
+        {
+          "id": "wiki-space-group",
+          "at": "elements"
+        }
+      ],
+      "links": [
+        "seven",
+        "symmetry",
+        "numbers"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "They were counted out by 1892, and pure geometry allows no more. Seven planets, thirty-two paths of wisdom: tempting. But whether there are seven families or six depends on how you count, and 230 has no old meaning at all."
+    },
+    {
+      "text": "A trace of one metal makes the ruby red and the emerald green.",
+      "sources": [
+        {
+          "id": "gia-corundum",
+          "at": "introduction"
+        },
+        {
+          "id": "berkeley-colour",
+          "at": "impurities"
+        }
+      ],
+      "links": [
+        "transduction",
+        "sound-of-atoms"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "It is chromium both times. In the ruby its neighbours press it harder than in the emerald, and so it swallows other colours. Both stones without the trace are clear as glass. The colour lies in the company and not in the atom alone."
+    },
+    {
+      "text": "Heat an amethyst and it turns into citrine.",
+      "sources": [
+        {
+          "id": "nassau-1981",
+          "at": "introduction"
+        },
+        {
+          "id": "crystal-bible",
+          "at": "amethyst and citrine"
+        }
+      ],
+      "links": [
+        "alchemy"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Both are quartz with a little iron. Healers give the two quite different powers: the violet one goes to the brow, the yellow one to the belly. The stone is the same, the colour is not."
+    },
+    {
+      "text": "In a well known book of healing stones the colour chooses the chakra.",
+      "sources": [
+        {
+          "id": "crystal-bible",
+          "at": "the directory"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 19"
+        }
+      ],
+      "links": [
+        "chakras"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "We took each sentence of The Crystal Bible that joins one chakra to a coloured stone. In 20 of 32 the colour is that of the chakra. By lot it would be about 8. So the system follows the eye. The rainbow of the chakras is itself a child of the 20th century."
+    },
+    {
+      "text": "Each crystal has its own note and heals through it.",
+      "sources": [
+        {
+          "id": "crystal-bible",
+          "at": "on formation and healing"
+        }
+      ],
+      "links": [
+        "bioresonance",
+        "resonance"
+      ],
+      "against": [
+        {
+          "id": "time-crystals",
+          "at": "the study of Christopher French"
+        }
+      ],
+      "sort": "taught",
+      "note": "The first half has a true core: cut to size and driven by a current, a quartz keeps its tone better than any bell. A stone that lies in the hand is at rest. Nothing drives it, so it has nothing to give."
+    },
+    {
+      "text": "Eighty people held real quartz or glass while they meditated. They felt the same things.",
+      "sources": [
+        {
+          "id": "time-crystals",
+          "at": "the study of Christopher French"
+        }
+      ],
+      "links": [
+        "homeopathy",
+        "radiesthesia"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Warmth, tingling, calm. Those who had been told what to expect felt more. The study was shown at congresses and never printed in a journal, and it seems to be the only one. The calm was real for both groups."
+    },
+    {
+      "text": "The quartz in a watch swings 32,768 times a second: one, doubled fifteen times.",
+      "sources": [
+        {
+          "id": "wiki-quartz-clock",
+          "at": "the frequency"
+        }
+      ],
+      "links": [
+        "cosmic-octave",
+        "two"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "It is shaped like a tiny tuning fork. A chain of fifteen halvings brings it down to one beat a second. The most common clock on Earth is an octave machine."
+    },
+    {
+      "text": "You carry crystals in your ears. They tell you which way is down.",
+      "sources": [
+        {
+          "id": "purves-otolith",
+          "at": "the otolith organs"
+        }
+      ],
+      "links": [
+        "gravity-and-charge",
+        "transduction"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Grains of the same stuff as chalk and marble lie on fine hairs. When you tilt your head, gravity shifts them. So the oldest sense of balance is a bed of crystals. If a few come loose, the room spins."
+    },
+    {
+      "text": "The list of birthstones was fixed by American jewellers in Kansas City in 1912.",
+      "sources": [
+        {
+          "id": "wiki-birthstone",
+          "at": "history"
+        }
+      ],
+      "links": [
+        "twelve"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Before it lie the twelve stones on the breast of the high priest and the twelve foundations of the city in Revelation. But the old lists do not agree with each other, nor with the new one. In 2002 a stone was added that was found in 1967."
+    },
+    {
+      "text": "Diamond is the shape of marsh gas without end: every atom has four neighbours in a tetrahedron.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 8"
+        },
+        {
+          "id": "wiki-crystal",
+          "at": "atomic structure"
+        }
+      ],
+      "links": [
+        "molecule-shapes",
+        "platonic-solids"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Pencil lead is the same carbon laid in sheets of six. One cuts glass, the other rubs off on paper. Only the geometry differs."
     }
   ]
 }

@@ -35,7 +35,7 @@ Etymology still to be read.
 
 ## Its place
 
-Number > Ways of counting. Holds: Vortex mathematics.
+Number > Ways of counting. Holds: Rows of numbers, Vortex mathematics.
 
 ## Connected to
 
@@ -49,5 +49,6 @@ Number > Ways of counting. Holds: Vortex mathematics.
 - [The number nine](nine.md): A digit sum belongs to counting in tens. Count in twelves, and the same number leads to another digit.
 - [The number one](one.md): Ninety-nine lacks one, so it stands on the left. Find the one, and the whole passes to the right.
 - [Measured temples](measured-temples.md): The pyramid of Kukulkan at Chichén Itzá has one step for each day of the year.
+- [Rows of numbers](number-series.md): The digit sums of the Fibonacci numbers repeat after 24 steps.
 - [Numbers and their meanings](numbers.md): Holy numbers beyond twelve can be shared out better than their neighbours. The exceptions are counted things.
 - [Orbits in step](orbits-in-step.md): The Egyptian year of 365 days slips against the star Sirius by one day in four years. In the 1,461st year the two meet again, and that return is the phoenix.

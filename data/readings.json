@@ -7568,6 +7568,319 @@
       "url": "",
       "read": "no",
       "note": "How a few numbers shape atoms, stars and the whole."
+    },
+    {
+      "title": "Sidelights on Relativity",
+      "author": "Albert Einstein",
+      "when": "1922",
+      "theme": "Foundations",
+      "kind": "Original text",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "relativity"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/7333",
+      "read": "whole",
+      "note": "Two talks, short and clear. On the ether, and on whether geometry is true."
+    },
+    {
+      "title": "Relativity: The Special and the General Theory",
+      "author": "Albert Einstein",
+      "when": "1916",
+      "theme": "Foundations",
+      "kind": "Original text",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "relativity"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/5001",
+      "read": "no",
+      "note": "Einstein explains it himself, for readers without mathematics."
+    },
+    {
+      "title": "Space, Time, Matter",
+      "author": "Hermann Weyl",
+      "when": "1918",
+      "theme": "Foundations",
+      "kind": "Original text",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "relativity",
+        "symmetry"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/43006",
+      "read": "no",
+      "note": "The deep and difficult account. Weyl later wrote the book on symmetry."
+    },
+    {
+      "title": "The Theory of Heat Radiation",
+      "author": "Max Planck",
+      "when": "1914",
+      "theme": "Foundations",
+      "kind": "Original text",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "quantum"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/40030",
+      "read": "no",
+      "note": "Where the quantum came from."
+    },
+    {
+      "title": "Science and Hypothesis",
+      "author": "Henri Poincaré",
+      "when": "1902",
+      "theme": "Foundations",
+      "kind": "Original text",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "relativity",
+        "quadrivium"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/37157",
+      "read": "no",
+      "note": "Is geometry true, or only convenient? Einstein answers this book in his talk."
+    },
+    {
+      "title": "An Introduction to Mathematics",
+      "author": "Alfred North Whitehead",
+      "when": "1911",
+      "theme": "Foundations",
+      "kind": "Scholarship",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "number-series",
+        "quadrivium"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/41568",
+      "read": "no",
+      "note": "What numbers, waves and series are for. A small classic."
+    },
+    {
+      "title": "Introduction to Mathematical Philosophy",
+      "author": "Bertrand Russell",
+      "when": "1919",
+      "theme": "Foundations",
+      "kind": "Scholarship",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "number-series",
+        "numbers",
+        "one"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/41654",
+      "read": "no",
+      "note": "What is a number? Written in prison."
+    },
+    {
+      "title": "Mathematical Recreations and Essays",
+      "author": "W. W. Rouse Ball",
+      "when": "1892",
+      "theme": "Foundations",
+      "kind": "Scholarship",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "number-series",
+        "planetary-squares"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/26839",
+      "read": "no",
+      "note": "Magic squares, games, and a chapter on astrology."
+    },
+    {
+      "title": "Amusements in Mathematics",
+      "author": "Henry Dudeney",
+      "when": "1917",
+      "theme": "Foundations",
+      "kind": "Scholarship",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "number-series"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/16713",
+      "read": "no",
+      "note": "430 puzzles. The best way to train the eye for rows and shapes."
+    },
+    {
+      "title": "The Curious Lore of Precious Stones",
+      "author": "George Frederick Kunz",
+      "when": "1913",
+      "theme": "Healing and breath",
+      "kind": "Scholarship",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "concepts": [
+        "crystals",
+        "twelve"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/57978",
+      "read": "no",
+      "note": "The great collection of beliefs about stones: planets, months, breastplate and cures."
+    },
+    {
+      "title": "On Stones",
+      "author": "Theophrastus",
+      "when": "about 315 BCE",
+      "theme": "Healing and breath",
+      "kind": "Original text",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "crystals"
+      ],
+      "url": "",
+      "read": "no",
+      "note": "The oldest book on minerals that we have. A free translation is still to be found."
+    },
+    {
+      "title": "Natural History, book 37: precious stones",
+      "author": "Pliny the Elder",
+      "when": "77",
+      "theme": "Healing and breath",
+      "kind": "Original text",
+      "eras": [
+        "paganism"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "crystals"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/search/?query=pliny+natural+history",
+      "read": "no",
+      "note": "What Rome believed about gems, with sharp remarks on the magicians."
+    },
+    {
+      "title": "Crystals and Crystal Growing",
+      "author": "Alan Holden and Phylis Morrison",
+      "when": "1960",
+      "theme": "Foundations",
+      "kind": "Scholarship",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "concepts": [
+        "crystals",
+        "symmetry"
+      ],
+      "url": "",
+      "read": "no",
+      "note": "How to grow them at home, and why they have the shapes they have."
+    },
+    {
+      "title": "Symmetry",
+      "author": "Hermann Weyl",
+      "when": "1952",
+      "theme": "Foundations",
+      "kind": "Scholarship",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "symmetry",
+        "crystals"
+      ],
+      "url": "",
+      "read": "no",
+      "note": "From ornaments to crystals to the laws of nature, in four talks."
+    },
+    {
+      "title": "QED: The Strange Theory of Light and Matter",
+      "author": "Richard Feynman",
+      "when": "1985",
+      "theme": "Foundations",
+      "kind": "Scholarship",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "concepts": [
+        "quantum"
+      ],
+      "url": "",
+      "read": "no",
+      "note": "Quantum physics with little arrows and no formulas."
+    },
+    {
+      "title": "What Is Real?",
+      "author": "Adam Becker",
+      "when": "2018",
+      "theme": "Foundations",
+      "kind": "Scholarship",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "concepts": [
+        "quantum"
+      ],
+      "url": "",
+      "read": "no",
+      "note": "The quarrel about what quantum physics means, told fairly."
     }
   ]
 }

@@ -16,6 +16,19 @@ Each question was written down before the sum was run. What failed stays here to
 12. **Are the chords of molecules consonant?** 12 molecules. Mean distance 66, for shaken chords 64. *Result:* no. Heavy hydrogen lowers the tones of water by 544, 525 and 516 hundredths of a semitone, where half an octave is 600.
 13. **Do even and odd matter among the elements?** In the crust 24 of 34 even elements are richer than the middle of their two odd neighbours. By chance this comes about once in 80 times. The full numbers of the core: 2, 8, 20 are twice 1, 4, 10. After that the row breaks.
 14. **Is the body more like the Sun, the sea or the crust?** 13 elements, compared by rank: Sun 0.55, sea 0.36, crust 0.07. Only the first is hard to get by chance (3 in 100). *Caution:* the choice of 13 is ours.
+15. **Are the chords of light consonant?** 71 elements with at least four separate strong lines. Mean distance from a pure interval 62.8, for shaken chords 59.8. *Result:* no. A first run said yes, but it had counted twin lines as unisons: our mistake. Elements in one column of the table have chords a little more alike than chance (72 against 85, about 7 in 1,000).
+16. **How do the pairs of the alkali metals grow?** Gap in waves per centimetre: sodium 17.2, potassium 57.7, rubidium 237.6, caesium 554, francium 1,686.6. It grows with the place to the power 2.2.
+17. **Do atomic cores chime in the Earth's field?** 79 elements at 50 microtesla: 37 to 2,129 turns a second, all audible in principle. Distance from a pure interval with hydrogen 59.9, by lot 57.5. *Result:* no.
+18. **Where does the row of elements repeat?** How tightly the last electron is held, compared with itself some steps on. Lithium to neon fits best at 8 (0.99), potassium to krypton at 18 (0.98). Hydrogen and oxygen lie 2.5 hundredths of a semitone apart, and 14 other pairs of 4,753 are as close.
+19. **What decides which stone goes to which chakra?** The Crystal Bible, 32 sentences with one chakra and a colour: 20 match by colour, by lot 7.6. Not once in 20,000 shuffles was it as good. *Caution:* the text was read by machine from photographs.
+20. **Why no fivefold crystal?** Twice the cosine of the turn must be whole: 2, -2, -1, 0, 1 for 1, 2, 3, 4 and 6 parts. For 5 it is 0.618.
+21. **What speed belongs to an interval?** For the ratio k it is (k² − 1)/(k² + 1). Octave 3/5, fifth 5/13, fourth 7/25. The clock runs at 2k/(k² + 1). Both together always give a right triangle in whole numbers. Fifth and fourth add to the octave exactly.
+22. **What lies in Pascal's triangle?** Odd numbers in 64 rows: 729 = 3^6. Shallow slants: 1, 1, 2, 3, 5, 8, 13. Digit sums of the Fibonacci numbers repeat after 24.
+23. **Which digit leads?** Half-lives of 2,775 kinds of atom: mean gap to the rule 0.6 points in seconds, 0.5 in years. Wavelengths in the handbook: 6.5, no fit.
+24. **Do the zeros of Riemann push each other away?** First 400: spread 0.138 (chance 1, random matrices 0.178). The gaps of the primes themselves do not: 0.68.
+25. **Rows that break.** Titius and Bode: within 5 percent up to Uranus, then 29 percent off at Neptune. Pieces of a circle: 1, 2, 4, 8, 16, 31.
+
+Two slips in the NIST handbook of 2005 came to light: the magnetic moment of fluorine-19 is printed as 2.6887 (measured: 2.6289), and the atomic number of lutetium as 17 (it is 71). The two lists of lines in the book, taken out separately by program, agree in 11,978 lines and differ in two.
 
 ## Next questions
 

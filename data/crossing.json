@@ -192,6 +192,38 @@
       ]
     },
     {
+      "id": "multiply",
+      "name": "Steps that multiply",
+      "rule": "Not so much more, but so many times more.",
+      "why": "Where the next step depends on what is there, or where nothing sets a fixed size, only ratios count.",
+      "cells": [
+        {
+          "field": "maths",
+          "text": "A third of all numbers begin with one",
+          "concept": "number-series",
+          "claim": "In many lists"
+        },
+        {
+          "field": "physics",
+          "text": "Speeds pile up like intervals",
+          "concept": "relativity",
+          "claim": "Speeds do not simply add"
+        },
+        {
+          "field": "chemistry",
+          "text": "Every element two octaves above its half",
+          "concept": "sound-of-atoms",
+          "claim": "Each element has one"
+        },
+        {
+          "field": "music",
+          "text": "A tone doubled stays the same note",
+          "concept": "cosmic-octave",
+          "claim": "A tone doubled"
+        }
+      ]
+    },
+    {
       "id": "spread",
       "name": "Spreading out",
       "rule": "Twice as far, a quarter as strong.",

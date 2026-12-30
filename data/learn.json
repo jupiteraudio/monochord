@@ -450,6 +450,18 @@
       "why": "The rhythms are like a signature. By them we know what the Sun is made of, without going there.",
       "try": "Open the experiment The table of tones. Choose aluminium and manganese, and count the octaves.",
       "ask": "What changes when we hear something that was light?"
+    },
+    "relativity": {
+      "what": "Einstein found that time and length are not the same for everyone. They change with speed and with gravity. The speed of light is the same for all.",
+      "why": "It sounds like a matter of taste, and it is the opposite. It asks what remains true for everyone, whoever measures. That was the old question of harmony too.",
+      "try": "Listen to a siren that passes you. The tone drops. Light does the same, and from the size of the drop you can tell the speed.",
+      "ask": "If two people measure a different time, what do they still agree on?"
+    },
+    "number-series": {
+      "what": "A row of numbers with a rule: double, add the last two, skip what can be divided. A few simple rules give most of the famous ones.",
+      "why": "We are made to see rows go on. This finds laws, and it also leads us astray. Here you can practise both.",
+      "try": "Write 1. Under it 1 1. Under it 1 2 1. Always add the two above. Colour the odd ones and go on for sixteen rows.",
+      "ask": "How many steps would convince you that a row goes on?"
     }
   }
 }
