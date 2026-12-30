@@ -83,3 +83,9 @@ const CORNERS = {
 };
 export const SOLIDS = { tetra: ["Tetrahedron", "anti", 4, "fire"], cube: ["Cube", "octa", 6, "earth"], octa: ["Octahedron", "cube", 8, "air"], dodeca: ["Dodecahedron", "icosa", 12, "the whole"], icosa: ["Icosahedron", "dodeca", 20, "water"] };
 export function solid(k) { const p = CORNERS[k].map(v => { const l = Math.hypot(...v); return v.map(x => x / l); }), e = [], d = (a, b) => Math.hypot(...a.map((x, i) => x - b[i])); let s = 9; for (let i = 0; i < p.length; i++) for (let j = 0; j < i; j++) s = Math.min(s, d(p[i], p[j])); for (let i = 0; i < p.length; i++) for (let j = 0; j < i; j++) if (d(p[i], p[j]) < s + 1e-6) e.push([i, j]); return { p, e }; }
+// A speed and the length of the way give the slowest rhythm.
+export const round = (speed, way) => speed / way;
+// The field of a small magnet far away: ten times as far, a thousand times weaker. Known strength at a known distance, in the same units.
+export const faint = (r, strength, at) => strength * (at / r) ** 3;
+// Hydrogen in a magnetic field: turns a second for a field in microtesla.
+export const larmor = field => 42.577 * field;

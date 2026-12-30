@@ -36,6 +36,7 @@ Matter > One law, many bodies. Holds: Symmetry, Patterns that make themselves.
 
 ## Connected to
 
+- [The electric body](electric-body.md): The heart has a magnetic field. At the chest it is about half a million times weaker than the Earth's.
 - [Resonance](resonance.md): A weight on a spring and a current in a circuit obey the same equation.
 - [Transduction](transduction.md): A weight on a spring and a current in a circuit obey the same equation.
 - [Sphere](sphere.md): Light, sound, gravity and electric force from a point fade with the square of the distance.

@@ -41,10 +41,11 @@ Etymology still to be read.
 
 ## Its place
 
-Matter > Radiesthesia.
+Matter > The electric body > Radiesthesia.
 
 ## Connected to
 
+- [The electric body](electric-body.md): One tree in the garden of Franklin was magnetised. A boy with covered eyes was led to four others, and fainted at the wrong one.
 - [Iridology](iridology.md): Shown only photographs, iris readers found the sick about as often as a coin would.
 - [Resonance](resonance.md): Everything sends out rays, and a sensitive person feels them. The pendulum only makes the feeling visible.
 - [Alchemy](alchemy.md): A forked hazel twig dips where metal lies below. Miners in Germany used it, and argued about it.

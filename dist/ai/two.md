@@ -66,6 +66,7 @@ Number > Numbers and their meanings > The number two.
 - [Chinese medicine](chinese-medicine.md): At its height yin becomes yang, and yang becomes yin.
 - [Ways of counting](counting-systems.md): The Book of Changes is built by doubling: 1, 2, 4, 8, and on to 64.
 - [The number eight](eight.md): Four symbols produced eight trigrams, and from them come 64 hexagrams.
+- [The electric body](electric-body.md): Every living cell is a small battery. Inside it is about seven hundredths of a volt lower than outside.
 - [The number five](five.md): Five is marriage, because it joins the first even number with the first odd one.
 - [The number four](four.md): Two forms produced four symbols: the whole and the broken line, each set over both.
 - [Gospel of Thomas](gospel-of-thomas.md): The soul is a king's child sent to a far country for a pearl. It falls asleep there, and a letter from home wakes it.

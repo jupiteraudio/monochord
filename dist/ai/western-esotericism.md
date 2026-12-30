@@ -56,6 +56,7 @@ Teachings > Western esotericism. Holds: Alchemy, The Theosophical Society, Gospe
 - [Chinese medicine](chinese-medicine.md): The one system called Traditional Chinese Medicine was put together in the 1950s.
 - [Circle](circle.md): Truth stands at the centre, and falsehood on the rim.
 - [The number eight](eight.md): Orpheus swore by eight gods.
+- [The electric body](electric-body.md): The Latin Ave Maria and the mantra om mani padme hum both slow the breath to six a minute. Then heart, breath and blood pressure swing together.
 - [Law of octaves](law-of-octaves.md): The Chemical Society did not print his paper, and one listener mocked it.
 - [Ley lines](ley-lines.md): The lines carry an energy of the Earth.
 - [As above, so below](macrocosm-and-microcosm.md): The stars give signs, but they are not the first cause of what happens.

@@ -1,0 +1,365 @@
+{
+  "id": "electric-body",
+  "name": "The electric body",
+  "also": [
+    "human electromagnetism",
+    "bioelectricity",
+    "animal magnetism",
+    "aura",
+    "biofield",
+    "heart field"
+  ],
+  "numbers": [],
+  "summary": "The voltages, fields and faint light of a living person: what is measured, and what is told about them.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "claims": [
+    {
+      "text": "Every living cell is a small battery. Inside it is about seven hundredths of a volt lower than outside.",
+      "sources": [
+        {
+          "id": "funk-2015",
+          "at": "introduction"
+        },
+        {
+          "id": "who-emf",
+          "at": "first answer"
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "The wall of the cell is only some millionths of a millimetre thick. So the field across it is about ten million volts a metre, stronger than the one that starts a lightning flash."
+    },
+    {
+      "text": "Galvani found electricity in the frog. Volta said that it came from the metal. Both were right.",
+      "sources": [
+        {
+          "id": "piccolino-1998",
+          "at": "abstract"
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Volta's answer became the battery, in 1800. Galvani's answer became the science of nerves. A quarrel gave us both."
+    },
+    {
+      "text": "The heart has a magnetic field. At the chest it is about half a million times weaker than the Earth's.",
+      "sources": [
+        {
+          "id": "roth-2023",
+          "at": "the magnetocardiogram"
+        }
+      ],
+      "links": [
+        "same-law",
+        "transduction"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "50 to 100 picotesla against some 30 to 60 million. It was first measured in 1963, with a coil of two million turns."
+    },
+    {
+      "text": "The brain's field is weaker again, fifty to a hundred times weaker than the heart's.",
+      "sources": [
+        {
+          "id": "roth-2023",
+          "at": "the magnetoencephalogram"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "sort": "tested",
+      "note": "David Cohen caught the alpha rhythm in 1968. He had to add up 2,500 passes to see it."
+    },
+    {
+      "text": "The heart's field is five thousand times stronger than the brain's, and reaches metres into the room.",
+      "sources": [
+        {
+          "id": "heartmath-2003",
+          "at": "opening pages"
+        }
+      ],
+      "links": [
+        "one"
+      ],
+      "against": [
+        {
+          "id": "roth-2023",
+          "at": "field strengths"
+        }
+      ],
+      "sort": "taught",
+      "note": "The measured ratio is 50 to 100. A field of this kind fades with the cube of the distance: ten times as far, a thousand times weaker."
+    },
+    {
+      "text": "Take a hand, and your heartbeat can be found on the other person's skin. At 45 centimetres a trace is left. At 1.2 metres it is gone.",
+      "sources": [
+        {
+          "id": "heartmath-touch",
+          "at": "discussion"
+        }
+      ],
+      "links": [
+        "reiki",
+        "resonance"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "The same institute that speaks of metres measured this. It says itself that a trace on the skin does not mean that the other person feels it or changes. No other laboratory is known to us that repeated it."
+    },
+    {
+      "text": "The body gives off light, a thousand times too weak for the eye. It is brightest in the late afternoon, and on the face.",
+      "sources": [
+        {
+          "id": "kobayashi-2009",
+          "at": "results"
+        }
+      ],
+      "links": [
+        "chinese-medicine",
+        "chakras"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Five men were photographed in total darkness. The light is a leftover of the chemistry of life. It does not follow the warmth of the skin, and it says nothing about character."
+    },
+    {
+      "text": "The body shines far more strongly in heat, at a colour no eye sees.",
+      "sources": [
+        {
+          "id": "hyperphysics-body",
+          "at": "the model"
+        }
+      ],
+      "links": [
+        "cosmic-octave"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "A bare body in a cool room loses about 100 watts this way, as much as an old light bulb. The peak lies near 32 million million swings a second. A thermal camera sees it."
+    },
+    {
+      "text": "Turn a field as strong as the Earth's around people in the dark, and in some of them the alpha rhythm drops. They notice nothing.",
+      "sources": [
+        {
+          "id": "wang-2019",
+          "at": "abstract"
+        }
+      ],
+      "links": [
+        "transduction"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "The answer came only for turns that could happen in nature where they live. It may be the rest of an old sense, as birds have it. One group found this, and it still has to be repeated elsewhere."
+    },
+    {
+      "text": "Skin makes an electric field where it is cut. Cells follow it into the wound.",
+      "sources": [
+        {
+          "id": "zhao-2006",
+          "at": "abstract"
+        },
+        {
+          "id": "funk-2015",
+          "at": "wounds"
+        }
+      ],
+      "links": [
+        "self-made-patterns"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Turn the field round, and in the dish the cells turn round too."
+    },
+    {
+      "text": "Bone gives a voltage when it bends.",
+      "sources": [
+        {
+          "id": "fukada-1983",
+          "at": "introduction"
+        },
+        {
+          "id": "lakes-bone",
+          "at": "overview"
+        }
+      ],
+      "links": [
+        "crystals",
+        "transduction"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Yasuda reported it in Kyoto in 1953. Quartz does the same. In dry bone it is clear. How much it matters in living, wet bone is still argued."
+    },
+    {
+      "text": "The Earth rings at about 8 a second, and so does the resting brain. So the brain is tuned to the Earth.",
+      "sources": [
+        {
+          "id": "saroka-2016",
+          "at": "abstract"
+        }
+      ],
+      "links": [
+        "tesla",
+        "cosmic-octave"
+      ],
+      "against": [
+        {
+          "id": "silagadze-2020",
+          "at": "on brain rhythms"
+        }
+      ],
+      "sort": "taught",
+      "note": "The two really look alike, in rhythm and in strength. That one steers the other has not been shown."
+    },
+    {
+      "text": "A speed and a size make a rhythm. Light runs round the Earth seven and a half times a second. In the brain waves run some forty million times more slowly, on a path some fifty million times shorter.",
+      "sources": [
+        {
+          "id": "silagadze-2020",
+          "at": "on brain rhythms"
+        }
+      ],
+      "links": [
+        "resonance",
+        "same-law"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "40,000 kilometres at 300,000 a second give 7.5. Some 6 to 9 metres a second in the folded sheet of the brain give 8 to 18, in a rough model. So the two numbers can agree without a word between them."
+    },
+    {
+      "text": "The Latin Ave Maria and the mantra om mani padme hum both slow the breath to six a minute. Then heart, breath and blood pressure swing together.",
+      "sources": [
+        {
+          "id": "bernardi-2001",
+          "at": "results"
+        }
+      ],
+      "links": [
+        "resonance",
+        "western-esotericism"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "23 healthy people in Florence and Pavia. Blood pressure has a wave of its own, about ten seconds long. The prayers fit it."
+    },
+    {
+      "text": "Water sings in the Earth's field. Its hydrogen turns about 2,000 times a second, a high tone that a coil can make audible.",
+      "sources": [
+        {
+          "id": "powles-1957",
+          "at": "abstract"
+        }
+      ],
+      "links": [
+        "quantum",
+        "resonance"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "We are mostly water, so this is a tone of ours as well. It is far too weak to be heard without a coil and a first strong push. In a hospital scanner the same hydrogen turns 128 million times a second, and draws the picture of the body."
+    },
+    {
+      "text": "A fine fluid, animal magnetism, flows through all living things. Mesmer moved it with his hands.",
+      "sources": [
+        {
+          "id": "franklin-1784",
+          "at": "the claims examined"
+        }
+      ],
+      "links": [
+        "reiki",
+        "chinese-medicine"
+      ],
+      "against": [
+        {
+          "id": "franklin-1784",
+          "at": "conclusion"
+        }
+      ],
+      "sort": "taught"
+    },
+    {
+      "text": "One tree in the garden of Franklin was magnetised. A boy with covered eyes was led to four others, and fainted at the wrong one.",
+      "sources": [
+        {
+          "id": "franklin-1784",
+          "at": "the experiment at Passy"
+        }
+      ],
+      "links": [
+        "radiesthesia"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "This is the first known test of a cure in which the patient did not know. The commission did not deny the effects. It found their cause in imagination and touch."
+    },
+    {
+      "text": "Some people fall ill near phones and power lines. In 46 tests, with 1,175 of them, they could not tell when the field was on.",
+      "sources": [
+        {
+          "id": "rubin-2010",
+          "at": "abstract"
+        }
+      ],
+      "links": [
+        "radiesthesia"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "The illness is real. The field does not seem to be its cause. Strong fields do act on the body, and there are limits for them."
+    },
+    {
+      "text": "Fields as weak as those at home do no harm that has been proved.",
+      "sources": [
+        {
+          "id": "who-emf",
+          "at": "conclusions"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "sort": "tested",
+      "note": "Research goes on, above all on long use. The known effects are shocks and heating, and they need much stronger fields."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1791,
+      "when": "1791",
+      "text": "Galvani publishes his work on electricity in the muscles of the frog.",
+      "source": "piccolino-1998",
+      "lane": "wider"
+    },
+    {
+      "year": 1963,
+      "when": "1963",
+      "text": "The magnetic field of the heart is measured for the first time.",
+      "source": "roth-2023",
+      "lane": "wider"
+    },
+    {
+      "year": 1968,
+      "when": "1968",
+      "text": "The magnetic field of the brain is measured for the first time.",
+      "source": "roth-2023",
+      "lane": "wider"
+    },
+    {
+      "year": 2009,
+      "when": "2009",
+      "text": "The first good pictures of the light of the human body.",
+      "source": "kobayashi-2009",
+      "lane": "wider"
+    }
+  ]
+}

@@ -176,6 +176,12 @@
           "text": "Philo: each copy is fainter than its model",
           "concept": "transduction",
           "claim": "Iron rings"
+        },
+        {
+          "field": "life",
+          "text": "The heart's field, and it fades even faster",
+          "concept": "electric-body",
+          "claim": "Take a hand"
         }
       ]
     },

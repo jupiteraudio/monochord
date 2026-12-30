@@ -102,6 +102,7 @@ Sound > Resonance > Transduction.
 - [Chakras](chakras.md): A Kirlian photograph does not show the subtle body. The glow changes with the moisture on the skin.
 - [Chinese medicine](chinese-medicine.md): No one has shown that the points and channels carry electricity differently from the skin beside them.
 - [Cymatics](cymatics.md): Sand on a sounding plate moves to the lines that stay still.
+- [The electric body](electric-body.md): The heart has a magnetic field. At the chest it is about half a million times weaker than the Earth's.
 - [Gospel of Thomas](gospel-of-thomas.md): Light is in all things: in split wood and under a lifted stone.
 - [Homeopathy](homeopathy.md): Shaking and diluting raise the power of a remedy.
 - [Floating bodies](levitation.md): A strong magnet lifts a living frog, drops of water and hazelnuts, because almost all matter is weakly pushed away by magnets.

@@ -57,6 +57,7 @@ Matter > Nikola Tesla.
 - [Chakras](chakras.md): A Kirlian photograph does not show the subtle body. The glow changes with the moisture on the skin.
 - [Circle](circle.md): Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this.
 - [Cymatics](cymatics.md): A thread of light in thin gas can swing like a string, with points that stay still.
+- [The electric body](electric-body.md): The Earth rings at about 8 a second, and so does the resting brain. So the brain is tuned to the Earth.
 - [Flying saucers](flying-saucers.md): A disc under high voltage loses weight. This is how saucers fly.
 - [Ley lines](ley-lines.md): The lines carry an energy of the Earth.
 - [Radiesthesia](radiesthesia.md): On glass or rubber soles the rod is dead. So the force must be electricity.

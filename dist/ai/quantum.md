@@ -41,6 +41,7 @@ Matter > Quantum. Holds: Law of octaves.
 ## Connected to
 
 - [Cymatics](cymatics.md): Chladni found a formula that foretells the figures of round plates.
+- [The electric body](electric-body.md): Water sings in the Earth's field. Its hydrogen turns about 2,000 times a second, a high tone that a coil can make audible.
 - [Homeopathy](homeopathy.md): Beyond the step called 12C it is unlikely that one molecule of the substance is left.
 - [Law of octaves](law-of-octaves.md): The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number.
 - [Music of the spheres](music-of-the-spheres.md): The colours of glowing hydrogen follow a simple rule of whole numbers.

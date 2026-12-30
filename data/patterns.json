@@ -270,6 +270,10 @@
         {
           "concept": "chinese-medicine",
           "claim": "At its height yin"
+        },
+        {
+          "concept": "electric-body",
+          "claim": "Galvani found"
         }
       ],
       "why": [
@@ -824,6 +828,10 @@
       "lead": "A pendulum, a healing hand, a photograph of an eye, a needle, a drop of water. All of them seem to work. Then someone covers the eyes of the one who knows, and the effect grows small or goes away.",
       "see": [
         {
+          "concept": "electric-body",
+          "claim": "One tree in the garden"
+        },
+        {
           "concept": "radiesthesia",
           "claim": "The ring on a thread"
         },
@@ -846,6 +854,10 @@
         {
           "concept": "radiesthesia",
           "claim": "On glass or rubber soles"
+        },
+        {
+          "concept": "electric-body",
+          "claim": "Some people fall ill"
         }
       ],
       "why": [
@@ -920,6 +932,10 @@
       "lead": "Qi, ki, prana, rays, the force of the magnet. Again and again a teaching says that one fine something flows through all that lives, and that a trained person can feel and guide it.",
       "see": [
         {
+          "concept": "electric-body",
+          "claim": "A fine fluid"
+        },
+        {
           "concept": "reiki",
           "claim": "A life force flows"
         },
@@ -960,6 +976,146 @@
       ],
       "test": "A force can be measured by someone who does not believe in it. Until then the likeness is one of feeling, and a feeling shared by so many is a fact as well.",
       "try": "Sit still and feel your hands from inside for one minute. Write down three words for it before you read what others call it."
+    },
+    {
+      "id": "speed-size",
+      "name": "A speed and a size",
+      "figure": "electric-body",
+      "lead": "Why does a thing have the rhythm it has? Ask how fast a wave runs in it, and how long its way is. Divide. The answer holds for a string, a room, a planet, and perhaps for a brain.",
+      "see": [
+        {
+          "concept": "electric-body",
+          "claim": "A speed and a size"
+        },
+        {
+          "concept": "electric-body",
+          "claim": "The Earth rings at about 8"
+        },
+        {
+          "concept": "two",
+          "claim": "Half a string sounds"
+        },
+        {
+          "concept": "resonance",
+          "claim": "Every body has"
+        },
+        {
+          "concept": "tesla",
+          "claim": "The Earth can be set ringing"
+        },
+        {
+          "concept": "levitation",
+          "claim": "The gap between source"
+        }
+      ],
+      "why": [
+        {
+          "by": "Physics",
+          "text": "A wave that comes back in step with itself grows. Only certain rhythms do, and the slowest is set by the length of the way."
+        },
+        {
+          "by": "Chance",
+          "text": "Large and fast can give the same number as small and slow. Equal rhythms do not mean that two things listen to each other."
+        },
+        {
+          "by": "Life",
+          "text": "Nerves could hardly be much faster, and heads not much larger. So the brain had few numbers to choose from."
+        }
+      ],
+      "test": "Change the size and see if the rhythm follows. A shorter string answers at once. Nobody has changed the Earth, but her tone does shift a little when the Sun lifts and lowers the upper air.",
+      "try": "Clap between two bare walls and listen for the flutter. Measure the gap and work out how many times a second the sound comes back."
+    },
+    {
+      "id": "ten-seconds",
+      "name": "Ten seconds",
+      "figure": "reiki",
+      "lead": "A prayer in Latin and a mantra in Sanskrit have never met. Said aloud, each takes one slow breath, about ten seconds. The body has a wave of the same length.",
+      "see": [
+        {
+          "concept": "electric-body",
+          "claim": "The Latin Ave Maria"
+        },
+        {
+          "concept": "resonance",
+          "claim": "The heartbeat is the measure for breathing"
+        },
+        {
+          "concept": "chinese-medicine",
+          "claim": "That makes 13,500"
+        },
+        {
+          "concept": "chinese-medicine",
+          "claim": "The breath goes round"
+        }
+      ],
+      "why": [
+        {
+          "by": "The body",
+          "text": "Blood pressure rises and falls about every ten seconds. Breathe with it, and the swing grows, as on a playground."
+        },
+        {
+          "by": "Practice",
+          "text": "People keep the prayer that leaves them calm. Over centuries the length finds itself, with nobody measuring."
+        },
+        {
+          "by": "Speech",
+          "text": "One breath holds one line. That alone gives something near ten seconds."
+        }
+      ],
+      "test": "Time prayers and chants in languages without contact. If many of them last close to ten seconds a breath, the body has shaped them. If they scatter, these two were a lucky find.",
+      "try": "Say aloud a prayer, a poem or a song you know by heart, one line to a breath. Time five breaths and divide."
+    },
+    {
+      "id": "right-word",
+      "name": "Right word, other thing",
+      "figure": "chakras",
+      "lead": "An aura, a magnetism in the body, a force that heals wounds. Each of these was said long before it was measured. Then something was found that fits the word, and it was not what had been meant.",
+      "see": [
+        {
+          "concept": "electric-body",
+          "claim": "The body gives off light"
+        },
+        {
+          "concept": "electric-body",
+          "claim": "The heart has a magnetic field"
+        },
+        {
+          "concept": "electric-body",
+          "claim": "Skin makes an electric field"
+        },
+        {
+          "concept": "electric-body",
+          "claim": "Turn a field as strong"
+        },
+        {
+          "concept": "chakras",
+          "claim": "A Kirlian photograph"
+        },
+        {
+          "concept": "chinese-medicine",
+          "claim": "An old recipe"
+        },
+        {
+          "concept": "law-of-octaves",
+          "claim": "The repeating pattern"
+        }
+      ],
+      "why": [
+        {
+          "by": "Wide words",
+          "text": "Light, force and field are large words. Something real will always fit inside them."
+        },
+        {
+          "by": "Good noses",
+          "text": "Healers watch people closely. They may notice something true and give it the only name they have."
+        },
+        {
+          "by": "Looking back",
+          "text": "We remember the words that found their thing, and forget the many that did not."
+        }
+      ],
+      "test": "Compare the details, and not the word. Did the old teaching say how strong, where and when? Where it did, check that.",
+      "try": "Write down what you would expect of an aura: colour, reach, what changes it. Then read the claim about the light of the body, and mark what fits."
     }
   ]
 }

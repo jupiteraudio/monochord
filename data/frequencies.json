@@ -4,7 +4,7 @@
       "id": "galaxies",
       "name": "Stars and galaxies",
       "from": 1e-19,
-      "to": 1e-9,
+      "to": 1e-09,
       "swings": "Whole galaxies turn.",
       "text": "The slowest rhythms known. A human life is far too short to see one of them repeat.",
       "body": "No rhythm of the body reaches this far down."
@@ -12,7 +12,7 @@
     {
       "id": "days",
       "name": "Years and days",
-      "from": 1e-9,
+      "from": 1e-09,
       "to": 0.001,
       "swings": "Planets and moons go round.",
       "text": "The rhythms every calendar is built on. Life on Earth has grown up inside them.",
@@ -93,49 +93,49 @@
     {
       "lane": "world",
       "name": "Mars",
-      "hz": 1.685e-8,
+      "hz": 1.685e-08,
       "text": "One orbit of the Sun.",
       "source": "gongs-cousto"
     },
     {
       "lane": "world",
       "name": "Year",
-      "hz": 3.168877e-8,
+      "hz": 3.168877e-08,
       "text": "One orbit of the Earth.",
       "source": "gongs-cousto"
     },
     {
       "lane": "world",
       "name": "Venus",
-      "hz": 5.151e-8,
+      "hz": 5.151e-08,
       "text": "One orbit of the Sun.",
       "source": "gongs-cousto"
     },
     {
       "lane": "world",
       "name": "Mercury",
-      "hz": 1.3157e-7,
+      "hz": 1.3157e-07,
       "text": "One orbit of the Sun.",
       "source": "gongs-cousto"
     },
     {
       "lane": "world",
       "name": "Moon",
-      "hz": 3.9193e-7,
+      "hz": 3.9193e-07,
       "text": "From new moon to new moon.",
       "source": "gongs-cousto"
     },
     {
       "lane": "world",
       "name": "Day",
-      "hz": 0.00001157407,
+      "hz": 1.157407e-05,
       "text": "One turn of the Earth.",
       "source": "gongs-cousto"
     },
     {
       "lane": "body",
       "name": "Inner day",
-      "hz": 0.000011486331265793706,
+      "hz": 1.1486331265793706e-05,
       "text": "Left to itself, the human clock runs about 24 hours and 11 minutes.",
       "source": "wiki-circadian",
       "rough": true
@@ -401,6 +401,30 @@
       "to": 250,
       "text": "The first gravitational wave ever measured, a tone that climbs within 0.2 seconds.",
       "source": "ligo-2016"
+    },
+    {
+      "lane": "body",
+      "name": "Prayer and mantra",
+      "hz": 0.1,
+      "text": "The Latin Ave Maria and a mantra both bring the breath to six a minute.",
+      "source": "bernardi-2001",
+      "rough": true
+    },
+    {
+      "lane": "world",
+      "name": "Water in the Earth's field",
+      "hz": 2100,
+      "text": "Hydrogen turns at this pace in the magnetic field of the Earth. A coil makes it audible.",
+      "source": "powles-1957",
+      "rough": true
+    },
+    {
+      "lane": "body",
+      "name": "Warmth of the skin",
+      "hz": 32000000000000.0,
+      "text": "The body shines most strongly here, as heat.",
+      "source": "hyperphysics-body",
+      "rough": true
     }
   ],
   "kinds": {
@@ -502,14 +526,16 @@
       ]
     },
     {
-      "kind": "sign",
+      "kind": "law",
       "above": "The Earth's resonance, 7.83 Hz",
       "below": "Brain rhythms, 4 to 12 Hz",
-      "share": "The numbers lie close together.",
-      "limit": "One is a field round the planet, the other comes from nerve cells. We have not yet read a source that joins them.",
+      "share": "Both follow from a speed and a size: light round the Earth, slow waves in the sheet of the brain.",
+      "limit": "The same rule is no contact. Some report that the two swing together, others call it chance. Nobody has shown that one steers the other.",
       "sources": [
         "wiki-schumann",
-        "wiki-brain"
+        "wiki-brain",
+        "silagadze-2020",
+        "saroka-2016"
       ]
     },
     {

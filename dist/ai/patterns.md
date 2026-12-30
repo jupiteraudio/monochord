@@ -117,6 +117,7 @@ Heavy and light, male and female, above and below. In many texts harmony is not 
 - The Work told as a wedding: king and queen die, are dissolved, become an egg, a bird and ash, and wake again. [Single witness. Taught or told] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, days 4 to 6.
 - The One is a harmony that holds all things: at peace and at war with itself, simple and made of parts at once. Note: Reported by an opponent. [Single witness. Taught or told] For: Hippolytus of Rome, tr. J. H. Macmahon, The Refutation of All Heresies, book VIII: Monoimus the Arabian, ch. 5, on Monoimus.
 - At its height yin becomes yang, and yang becomes yin. Note: The deepest cold brings heat, says the text, and the greatest heat brings cold. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, ch. 5.
+- Galvani found electricity in the frog. Volta said that it came from the metal. Both were right. Note: Volta's answer became the battery, in 1800. Galvani's answer became the science of nerves. A quarrel gave us both. [Single witness. About the past] For: Marco Piccolino, Animal electricity and the birth of electrophysiology: the legacy of Luigi Galvani, abstract.
 
 Why it may be so:
 
@@ -363,12 +364,14 @@ Try it: Take two straws. Cut the second to two thirds of the first. Close the lo
 
 A pendulum, a healing hand, a photograph of an eye, a needle, a drop of water. All of them seem to work. Then someone covers the eyes of the one who knows, and the effect grows small or goes away.
 
+- One tree in the garden of Franklin was magnetised. A boy with covered eyes was led to four others, and fainted at the wrong one. Note: This is the first known test of a cure in which the patient did not know. The commission did not deny the effects. It found their cause in imagination and touch. [Single witness. Can be tested] For: Benjamin Franklin Papers, US National Archives, Report of the Royal Commission to Investigate Animal Magnetism, the experiment at Passy.
 - The ring on a thread swings over metal. Cover the eyes of the one who holds it, and it stops. Note: Chevreul tried it in 1812. Later Baring-Gould did the same without knowing of him, and found the same. The hand moves a little and does not feel it. The eye keeps it in step. [Several witnesses. Can be tested] For: Michel-Eugène Chevreul, Letter to Ampère on a class of muscular movements, tr. Spitz and Marcuard, the experiments; Sabine Baring-Gould, Curious Myths of the Middle Ages, on the divining rod, last pages.
 - Behind a screen, healers could not feel over which of their hands another hand was held. They were right 123 times out of 280. Note: That is 44 percent, and guessing gives 50. A girl of nine thought of the test. The healers practised Therapeutic Touch, a sister of Reiki. [Single witness. Can be tested] For: Linda Rosa, Emily Rosa, Larry Sarner and Stephen Barrett, A Close Look at Therapeutic Touch, JAMA 279, results.
 - Shown only photographs, iris readers found the sick about as often as a coin would. Note: Kidney disease, 1979: 143 people. Gallbladder, 1988: 78 people, 51 percent right. Cancer, 2005: 3 of 68 found. A few studies point the other way: one with 23 people, one on hearing in which almost half of the photographs could not be used, one without blinding. [Single witness. Can be tested] For: Lorenzo Iuliano, Daniele Veritti and Paolo Lanzetta, Iridology: biological plausibility, clinical evidence, and implications for ophthalmic practice, table 1.
 - It works better than placebo. [No source found. Can be tested] Against: HTAnalysts for NHMRC, Australia, Homeopathy for preventing and treating health conditions: evidence evaluation, little to no benefit for most outcomes; a possible effect in a few, with low certainty.
 - Needles ease long-lasting pain a little more than sham needles do. Note: This rests on 29 trials with 17,922 people with pain in back, neck, knee or head. The gap to sham is small. Against no needles at all it is larger, so much of the help comes from the whole visit. It says nothing about other illnesses. [Single witness. Can be tested] For: A. J. Vickers and others, Acupuncture for chronic pain: individual patient data meta-analysis.
 - On glass or rubber soles the rod is dead. So the force must be electricity. Note: Latimer, a railway engineer, stood on four ink bottles. But he knew that he stood on them. Professor Henry of the Smithsonian told him that the force was he himself. [Disputed. Taught or told] For: Charles Latimer, The Divining Rod, p. 1 and conclusion. Against: Sabine Baring-Gould, Curious Myths of the Middle Ages, on the divining rod, on Bleton, who failed this test in Paris.
+- Some people fall ill near phones and power lines. In 46 tests, with 1,175 of them, they could not tell when the field was on. Note: The illness is real. The field does not seem to be its cause. Strong fields do act on the body, and there are limits for them. [Single witness. Can be tested] For: G. James Rubin and others, Idiopathic environmental intolerance attributed to electromagnetic fields: an updated systematic review of provocation studies, abstract.
 
 Why it may be so:
 
@@ -405,6 +408,7 @@ Try it: Let a friend touch your back with one or two pencil tips, then your fing
 
 Qi, ki, prana, rays, the force of the magnet. Again and again a teaching says that one fine something flows through all that lives, and that a trained person can feel and guide it.
 
+- A fine fluid, animal magnetism, flows through all living things. Mesmer moved it with his hands. [Disputed. Taught or told] For: Benjamin Franklin Papers, US National Archives, Report of the Royal Commission to Investigate Animal Magnetism, the claims examined. Against: Benjamin Franklin Papers, US National Archives, Report of the Royal Commission to Investigate Animal Magnetism, conclusion.
 - A life force flows through the hands to whoever needs it. The healer only lets it pass. Note: Ki is the Japanese word for the Chinese qi. What rei meant to Usui is not certain. [Single witness. Taught or told] For: Justin Stein, Usui Reiki Ryoho (Reiki, Japan), World Religions and Spirituality Project, practice.
 - The word is older than the method. Other healers in Japan used it before Mikao Usui. Note: In 1912 Tamari Kizo wrote of reiki as good energy against bad. Some used the word for prana, some for aura. [Single witness. About the past] For: Justin Stein, Usui Reiki Ryoho (Reiki, Japan), World Religions and Spirituality Project, other uses of the word.
 - Everything sends out rays, and a sensitive person feels them. The pendulum only makes the feeling visible. Note: The French priest Alexis Bouly made the word in the 1920s, from Latin for ray and Greek for feeling. It gave an old craft the sound of a science. [Disputed. Taught or told] For: Wikipedia contributors, Radiesthesia, overview. Against: Michel-Eugène Chevreul, Letter to Ampère on a class of muscular movements, tr. Spitz and Marcuard, the experiments.
@@ -421,3 +425,65 @@ Why it may be so:
 How to test it: A force can be measured by someone who does not believe in it. Until then the likeness is one of feeling, and a feeling shared by so many is a fact as well.
 
 Try it: Sit still and feel your hands from inside for one minute. Write down three words for it before you read what others call it.
+
+## A speed and a size
+
+Why does a thing have the rhythm it has? Ask how fast a wave runs in it, and how long its way is. Divide. The answer holds for a string, a room, a planet, and perhaps for a brain.
+
+- A speed and a size make a rhythm. Light runs round the Earth seven and a half times a second. In the brain waves run some forty million times more slowly, on a path some fifty million times shorter. Note: 40,000 kilometres at 300,000 a second give 7.5. Some 6 to 9 metres a second in the folded sheet of the brain give 8 to 18, in a rough model. So the two numbers can agree without a word between them. [Single witness. Can be worked out] For: Z. K. Silagadze, Asteroid impact, Schumann resonances and the end of dinosaurs, on brain rhythms.
+- The Earth rings at about 8 a second, and so does the resting brain. So the brain is tuned to the Earth. Note: The two really look alike, in rhythm and in strength. That one steers the other has not been shown. [Disputed. Taught or told] For: Kevin Saroka, David Vares and Michael Persinger, Similar Spectral Power Densities Within the Schumann Resonance and a Large Population of Quantitative Electroencephalographic Profiles, abstract. Against: Z. K. Silagadze, Asteroid impact, Schumann resonances and the end of dinosaurs, on brain rhythms.
+- Half a string sounds the octave. Two to one is the first interval of all. [Several witnesses. Can be tested] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §48; Nicomachus of Gerasa, Handbook of Harmonics, in Godwin, The Harmony of the Spheres (Google Books preview), VI.26-31.
+- Every body has a rhythm of its own and answers most to that one. [Single witness. Can be tested] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVIII, the lecture of 1893, on electrical resonance.
+- The Earth can be set ringing like a wire. The slowest useful rhythm is six a second. [Single witness. Can be tested] For: Nikola Tesla, US Patent 787,412: Art of Transmitting Electrical Energy Through the Natural Mediums.
+- The gap between source and mirror must be tuned to the wave. Then the force rises steeply. [Single witness. Can be tested] For: M. A. B. Andrade, N. Perez and J. C. Adamowski, Review of Progress in Acoustic Levitation.
+
+Why it may be so:
+
+- Physics: A wave that comes back in step with itself grows. Only certain rhythms do, and the slowest is set by the length of the way.
+- Chance: Large and fast can give the same number as small and slow. Equal rhythms do not mean that two things listen to each other.
+- Life: Nerves could hardly be much faster, and heads not much larger. So the brain had few numbers to choose from.
+
+How to test it: Change the size and see if the rhythm follows. A shorter string answers at once. Nobody has changed the Earth, but her tone does shift a little when the Sun lifts and lowers the upper air.
+
+Try it: Clap between two bare walls and listen for the flutter. Measure the gap and work out how many times a second the sound comes back.
+
+## Ten seconds
+
+A prayer in Latin and a mantra in Sanskrit have never met. Said aloud, each takes one slow breath, about ten seconds. The body has a wave of the same length.
+
+- The Latin Ave Maria and the mantra om mani padme hum both slow the breath to six a minute. Then heart, breath and blood pressure swing together. Note: 23 healthy people in Florence and Pavia. Blood pressure has a wave of its own, about ten seconds long. The prayers fit it. [Single witness. Can be tested] For: Luciano Bernardi and others, Effect of rosary prayer and yoga mantras on autonomic cardiovascular rhythms, BMJ 323, results.
+- The heartbeat is the measure for breathing: six beats in, three held, six out, three empty. [Single witness. Taught or told] For: Yogi Ramacharaka, The Hindu-Yogi Science of Breath, ch. XIII, p. 48.
+- That makes 13,500 breaths a day. Note: 162 divided by 0.6 is 270 breaths for one round, and fifty rounds make 13,500. The sum is right, and the body is quicker: 13,500 a day is about nine a minute, and most of us breathe twelve or more. Here too the sky came first. [Single witness. Can be worked out] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 15.
+- The breath goes round the body fifty times in a day and a night, past 28 marks, as the sky passes its 28 houses. Note: The road is 162 feet long, and one breath moves it six tenths of a foot. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 15.
+
+Why it may be so:
+
+- The body: Blood pressure rises and falls about every ten seconds. Breathe with it, and the swing grows, as on a playground.
+- Practice: People keep the prayer that leaves them calm. Over centuries the length finds itself, with nobody measuring.
+- Speech: One breath holds one line. That alone gives something near ten seconds.
+
+How to test it: Time prayers and chants in languages without contact. If many of them last close to ten seconds a breath, the body has shaped them. If they scatter, these two were a lucky find.
+
+Try it: Say aloud a prayer, a poem or a song you know by heart, one line to a breath. Time five breaths and divide.
+
+## Right word, other thing
+
+An aura, a magnetism in the body, a force that heals wounds. Each of these was said long before it was measured. Then something was found that fits the word, and it was not what had been meant.
+
+- The body gives off light, a thousand times too weak for the eye. It is brightest in the late afternoon, and on the face. Note: Five men were photographed in total darkness. The light is a leftover of the chemistry of life. It does not follow the warmth of the skin, and it says nothing about character. [Single witness. Can be tested] For: Masaki Kobayashi, Daisuke Kikuchi and Hitoshi Okamura, Imaging of Ultraweak Spontaneous Photon Emission from Human Body Displaying Diurnal Rhythm, results.
+- The heart has a magnetic field. At the chest it is about half a million times weaker than the Earth's. Note: 50 to 100 picotesla against some 30 to 60 million. It was first measured in 1963, with a coil of two million turns. [Single witness. Can be tested] For: Bradley J. Roth, Biomagnetism: The First Sixty Years, Sensors 23, the magnetocardiogram.
+- Skin makes an electric field where it is cut. Cells follow it into the wound. Note: Turn the field round, and in the dish the cells turn round too. [Several witnesses. Can be tested] For: Min Zhao and others, Electrical signals control wound healing, Nature 442, abstract; Richard Funk, Endogenous electric fields as guiding cue for cell migration, Frontiers in Physiology 6, wounds.
+- Turn a field as strong as the Earth's around people in the dark, and in some of them the alpha rhythm drops. They notice nothing. Note: The answer came only for turns that could happen in nature where they live. It may be the rest of an old sense, as birds have it. One group found this, and it still has to be repeated elsewhere. [Single witness. Can be tested] For: Connie Wang, Joseph Kirschvink and others, Transduction of the Geomagnetic Field as Evidenced from alpha-Band Activity in the Human Brain, eNeuro 6, abstract.
+- A Kirlian photograph does not show the subtle body. The glow changes with the moisture on the skin. Note: High voltage makes a small spark around anything damp, a finger or a leaf. We know of no instrument that has measured a chakra. What people feel there in meditation is real as a feeling, and it is no way to find or treat an illness. [Single witness. Can be tested] For: J. O. Pehek, H. J. Kyler and D. L. Faust, Image modulation in corona discharge photography, in Science 194.
+- An old recipe against fever led to one of the best drugs against malaria. Note: Ge Hong, the alchemist, had soaked sweet wormwood in cold water where others boiled it. Tu Youyou saw that heat might destroy what worked. Her team tried many hundreds of recipes, and most led nowhere. The book gave the hint, and the test gave the drug. [Several witnesses. Can be tested] For: Xin-zhuan Su and Louis H. Miller, The discovery of artemisinin and the Nobel Prize in Physiology or Medicine; The Nobel Prize, Tu Youyou, in Women who changed science.
+- The repeating pattern of the chemical elements confirms the harmonic order that Pythagoras taught. Note: Hall writes this in 1928, of Newlands and his law of octaves. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 242.
+
+Why it may be so:
+
+- Wide words: Light, force and field are large words. Something real will always fit inside them.
+- Good noses: Healers watch people closely. They may notice something true and give it the only name they have.
+- Looking back: We remember the words that found their thing, and forget the many that did not.
+
+How to test it: Compare the details, and not the word. Did the old teaching say how strong, where and when? Where it did, check that.
+
+Try it: Write down what you would expect of an aura: colour, reach, what changes it. Then read the claim about the light of the body, and mark what fits.
