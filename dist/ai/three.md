@@ -50,6 +50,7 @@ Etymology still to be read.
 - Three letters are mothers of the rest: Aleph, Mem and Shin, for air, water and fire. [Repeated. Taught or told] For: anonymous, tr. W. W. Westcott, Sepher Yetzirah, the Book of Formation, ch. II; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 352, his version.
 - Salt, sulphur and mercury: three principles make up all bodies. [Single witness. Taught or told] For: Cabinet, University of Oxford, Alchemy, the Four Elements, and the Tria Prima, on Paracelsus.
 - Three Norns live by the well under the world tree: Urth, Verthandi and Skuld. [Single witness. Taught or told] For: Poetic Edda, tr. H. A. Bellows (1923), Voluspo, the prophecy of the seeress, stanza 20.
+- Oil and water join when a third thing comes between them that is kin to both. In the same way a mediator joins what is far apart. Note: Kirchberger knew his chemistry. The third thing is an alkali, and what you get is close to soap. [Single witness. Taught or told] For: Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863), letters 3 and 4.
 
 ## History
 

@@ -76,6 +76,7 @@ Number > Numbers and their meanings > The number two.
 - [The number six](six.md): Six joins male and female, because it is two times three.
 - [Solomon's temple](solomons-temple.md): Two bronze pillars stood at the entrance and had names: Jachin and Boaz.
 - [Sphere](sphere.md): The first human beings were round, with four arms, four legs and two faces. They were cut in half, and each half still looks for the other.
+- [The Theosophical Society](theosophy.md): Of the seven parts of a human being, desire is the fourth and the middle one. Like a pair of scales, it can tip up or down.
 - [The number three](three.md): Two stands for strife and boldness, because it was the first to step away from one.
 - [Tetractys](tetractys.md): Two is the line, drawn out from the point.
 - [As above, so below](macrocosm-and-microcosm.md): Sun and Moon in the sky, earth and water below, heart and brain in the body: the scale of two.

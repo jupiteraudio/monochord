@@ -157,6 +157,21 @@
       ],
       "against": [],
       "sort": "tested"
+    },
+    {
+      "text": "Every sound makes an image at the same moment.",
+      "sources": [
+        {
+          "id": "judge-ocean",
+          "at": "p. 142"
+        }
+      ],
+      "links": [
+        "sounding-cosmos"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Judge calls this old knowledge of the East, and points to the sound pictures that had just been made on a stretched skin."
     }
   ]
 }

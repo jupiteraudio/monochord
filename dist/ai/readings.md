@@ -281,6 +281,8 @@
 - Timaeus, Plato, tr. Benjamin Jowett, c. 360 BCE. Still to read. The world made by number, ratio and five solids. Parts of it are cited here in other editions. https://www.gutenberg.org/ebooks/1572
 - The Code to the Matrix, James Evans Bomar III, 2010. Read whole. Reads English words by sound and joins Sumerian, biblical and Egyptian names into one story of hidden rulers. Useful as a document of its time and for its pictures: the 1483 woodcuts and the tables of alphabets. Read with care. It blames whole peoples and faiths, gives unsafe advice on medicine and vaccines, and dates a great change to 2010 or 2012 that did not come. We take none of that as evidence.
 - The Legendary History of the Cross, John Ashton, 1887, woodcuts of 1483. Read in part. Sixty-four pictures that follow one piece of wood from Adam to Heraclius. The notes on the woodcuts were read, not the whole book. https://www.gutenberg.org/ebooks/46800
+- Theosophic Correspondence, Louis Claude de Saint-Martin and N. A. Kirchberger, 1792-97, tr. 1863. Read whole. Two friends who never met, 110 letters. Kirchberger wants visions and proofs. Saint-Martin keeps sending him back to the inner work. Very good on what numbers can and cannot do. This edition leaves out the last five letters. http://www.theosociety.org/pasadena/stmartin/stm-hp.htm
+- The Ocean of Theosophy, William Q. Judge, 1893. Read whole. The shortest clear account of the teaching by one of the founders. It says of itself that it proves nothing here. Some pages rank peoples as young or dying races, as many books of that time did. We do not follow that. https://www.gutenberg.org/ebooks/54268
 - Elements, Book I, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html
 - Elements, subject index (Books I-XIII), Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/subjindex.html
 - Elements, Book XIII, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookXIII/bookXIII.html
@@ -613,3 +615,5 @@
 - Cratylus, translated by Benjamin Jowett, Plato, 4th century BCE. Cited in the almanac. https://www.gutenberg.org/files/1616/1616-h/1616-h.htm
 - Cassini: Saturn's Perplexing Hexagon, NASA, read 2026. Cited in the almanac. https://science.nasa.gov/mission/cassini/science/saturn/hexagon-in-motion
 - Demos, in the online dictionary, Merriam-Webster, read 2026. Cited in the almanac. https://www.merriam-webster.com/dictionary/demos
+- The Ocean of Theosophy, second edition, William Q. Judge, 1893. Cited in the almanac. https://www.gutenberg.org/ebooks/54268
+- Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863), Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, 1792 to 1797. Cited in the almanac. http://www.theosociety.org/pasadena/stmartin/stm-hp.htm

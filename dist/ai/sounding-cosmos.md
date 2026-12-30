@@ -38,10 +38,10 @@ Cosmos > Music of the spheres > Sounding cosmos.
 
 ## Connected to
 
+- [Cymatics](cymatics.md): Every sound makes an image at the same moment.
 - [The resonant room](resonant-room.md): Ancient stone chambers were tuned near 110 Hz, to carry a chanting voice.
 - [Resonance](resonance.md): The Sun rings like a bell, in millions of tones at once.
 - [Music of the spheres](music-of-the-spheres.md): The Sun rings like a bell, in millions of tones at once.
-- [Cymatics](cymatics.md): Sound in the young universe left its measure in the galaxies: they stand about 500 million light years apart more often than chance.
 - [Cosmic octave](cosmic-octave.md): A black hole in Perseus sounds a B flat, 57 octaves below the middle of the piano.
 - [Transduction](transduction.md): Two black holes that fell together gave a rising tone from 35 to 250 Hz, inside the range of hearing.
 - [Nikola Tesla](tesla.md): Tesla discovered the Earth's resonance that now bears Schumann's name.

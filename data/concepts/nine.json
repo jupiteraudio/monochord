@@ -152,6 +152,21 @@
       "against": [],
       "note": "6 + 6 + 6 = 18, 1 + 8 = 9. 1 + 4 + 4 = 9. One number in nine does this.",
       "sort": "worked"
+    },
+    {
+      "text": "Add nine to a number, or take nine away, and its last digit sum stays the same. So nine stands for mere appearance.",
+      "sources": [
+        {
+          "id": "stmartin-letters",
+          "at": "letter 88"
+        }
+      ],
+      "links": [
+        "numbers"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The first half is plain arithmetic: 17 gives 8, and so does 26. It works because we count in tens. The second half is his reading."
     }
   ]
 }

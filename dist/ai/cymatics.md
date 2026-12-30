@@ -30,6 +30,7 @@ The word was made by Hans Jenny, a Swiss doctor, in the 20th century. Source: Wi
 - A thread of light in thin gas can swing like a string, with points that stay still. Note: He saw one swing for eight minutes and drew no firm conclusion. [Single witness. Can be tested] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVII, the London lecture of 1892, on the thread of light.
 - A shaken steel rod has points that stand still. Tesla fixed his wires there. [Single witness. Can be tested] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XLIII, on the oscillators, Chicago 1893.
 - Iron filings on paper show the whirl of a turning magnetic field. [Single witness. Can be tested] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. III, his paper of May 1888.
+- Every sound makes an image at the same moment. Note: Judge calls this old knowledge of the East, and points to the sound pictures that had just been made on a stretched skin. [Single witness. Taught or told] For: William Q. Judge, The Ocean of Theosophy, second edition, p. 142.
 
 ## History
 
@@ -50,9 +51,9 @@ Sound > Resonance > Cymatics.
 - [Quantum](quantum.md): Chladni found a formula that foretells the figures of round plates.
 - [Flower of life](flower-of-life.md): Each sound has one figure of its own, a sign of a hidden order.
 - [Nikola Tesla](tesla.md): A thread of light in thin gas can swing like a string, with points that stay still.
+- [Sounding cosmos](sounding-cosmos.md): Every sound makes an image at the same moment.
 - [Gospel of Thomas](gospel-of-thomas.md): The sign of the Father in you is movement and rest.
 - [Leaf spirals](leaf-spirals.md): Drops that push each other away make the same spirals without any life.
 - [Floating bodies](levitation.md): Strong sound pushes. In a standing wave it holds small things at the quiet points.
 - [Patterns that make themselves](self-made-patterns.md): Two chemicals that react and spread can make spots and stripes from an even mixture.
-- [Sounding cosmos](sounding-cosmos.md): Sound in the young universe left its measure in the galaxies: they stand about 500 million light years apart more often than chance.
 - [The Theosophical Society](theosophy.md): A thought has a colour and a shape, and music builds forms in the air.

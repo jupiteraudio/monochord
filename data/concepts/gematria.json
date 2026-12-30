@@ -375,6 +375,21 @@
       ],
       "sort": "taught",
       "note": "A modern teaching. The dictionaries go another way: the book hears 'demon' in 'democratic', but the word comes from the Greek demos, the people. See the pattern 'Words inside words' for a test."
+    },
+    {
+      "text": "Three questions for every reading by numbers: who fixed what each one means, why count in this way, and has it ever found anything new?",
+      "sources": [
+        {
+          "id": "stmartin-letters",
+          "at": "letter 89, Kirchberger"
+        }
+      ],
+      "links": [
+        "numbers"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Asked in 1796, by a friend of the art. They are still the right three."
     }
   ]
 }

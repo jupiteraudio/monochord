@@ -189,6 +189,21 @@
       ],
       "against": [],
       "sort": "past"
+    },
+    {
+      "text": "All who walk the same road say the same things, although they never met.",
+      "sources": [
+        {
+          "id": "stmartin-letters",
+          "at": "letters 5 and 8"
+        }
+      ],
+      "links": [
+        "theosophy"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Kirchberger found one thought in Jacob Boehme and in Madame Guyon, who could not have read each other. There is a second way to explain it: both grew up with the same Bible and the same older mystics."
     }
   ]
 }

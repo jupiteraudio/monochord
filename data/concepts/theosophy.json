@@ -27,6 +27,13 @@
   "roots_note": "The word is much older than the Society. Neoplatonists used it, and it also names the Christian line of Jacob Boehme. The Society took the word and mostly left Boehme aside.",
   "timeline": [
     {
+      "year": 1792,
+      "when": "22 May 1792",
+      "text": "Kirchberger, a councillor of Bern, writes to the 'Unknown Philosopher'. For five years Saint-Martin and he exchange letters through the French Revolution. They never meet.",
+      "source": "stmartin-letters",
+      "lane": "esoteric"
+    },
+    {
       "year": 1875,
       "when": "17 November 1875",
       "text": "Helena Blavatsky, Henry Olcott, William Judge and others found the Theosophical Society in New York.",
@@ -38,6 +45,13 @@
       "when": "1888",
       "text": "Blavatsky prints The Secret Doctrine.",
       "source": "blavatsky-sd",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1893,
+      "when": "1893",
+      "text": "William Judge puts the teachings of the Society into one short book for everyone.",
+      "source": "judge-ocean",
       "lane": "esoteric"
     },
     {
@@ -256,6 +270,52 @@
       "against": [],
       "sort": "past",
       "note": "The leaders of the Society had chosen him as a boy. He gave back the money and the land. It is a rare event: the teacher closes the school."
+    },
+    {
+      "text": "The word is older than the Society. A hundred years before, theosophers were the readers of Jacob Boehme, such as Saint-Martin in France.",
+      "sources": [
+        {
+          "id": "stmartin-letters",
+          "at": "preface, and the letters"
+        }
+      ],
+      "links": [
+        "western-esotericism"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "For them it meant one inner work: to be born again in the heart. Masters in Tibet and root races came later, with Blavatsky."
+    },
+    {
+      "text": "Of the seven parts of a human being, desire is the fourth and the middle one. Like a pair of scales, it can tip up or down.",
+      "sources": [
+        {
+          "id": "judge-ocean",
+          "at": "pp. 46-47"
+        }
+      ],
+      "links": [
+        "seven",
+        "two"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "So desire is not the enemy. Without it nobody would start, not even toward the good."
+    },
+    {
+      "text": "Karma is a law of balance. What has been disturbed must come back to harmony.",
+      "sources": [
+        {
+          "id": "judge-ocean",
+          "at": "pp. 89-90 and 96"
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Judge says it is a law and no judge in the sky. He also uses it to say that people earned their illness or their poverty in an earlier life. That can be cruel, and nothing in it can be tested."
     }
   ]
 }

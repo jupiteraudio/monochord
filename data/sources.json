@@ -4631,5 +4631,28 @@
     "rights": "Copyrighted, cited only",
     "url": "https://www.merriam-webster.com/dictionary/demos",
     "witness": "mw-demos"
+  },
+  {
+    "id": "judge-ocean",
+    "author": "William Q. Judge",
+    "title": "The Ocean of Theosophy, second edition",
+    "year": 1893,
+    "when": "1893",
+    "kind": "primary",
+    "rights": "Public domain",
+    "url": "https://www.gutenberg.org/ebooks/54268",
+    "witness": "judge-ocean"
+  },
+  {
+    "id": "stmartin-letters",
+    "author": "Louis Claude de Saint-Martin and Niklaus Anton Kirchberger",
+    "short": "Saint-Martin and Kirchberger",
+    "title": "Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863)",
+    "year": 1792,
+    "when": "1792 to 1797",
+    "kind": "primary",
+    "rights": "Public domain",
+    "url": "http://www.theosociety.org/pasadena/stmartin/stm-hp.htm",
+    "witness": "stmartin-letters"
   }
 ]

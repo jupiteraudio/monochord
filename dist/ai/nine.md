@@ -50,6 +50,7 @@ Etymology still to be read.
 - One to nine in a square give fifteen in every row, column and diagonal. A turtle brought the figure out of the river Luo. Note: 1 to 9 add up to 45, and 45 / 3 = 15. The square is ancient, the story is a legend. [Several witnesses. Can be worked out] For: Mathematical Association of America, Page on the Lo Shu and magic squares; Wikipedia, Luoshu Square.
 - Nine multiplied by any number leads back to nine. Note: 9 x 7 = 63 and 6 + 3 = 9. In every base the last digit does this. Counting in twelves it is eleven. [Single witness. Can be worked out] For: Wikipedia, Digital root.
 - Both the beast, 666, and the saved, 144,000, lead to nine, the number of the human being. Note: 6 + 6 + 6 = 18, 1 + 8 = 9. 1 + 4 + 4 = 9. One number in nine does this. [Single witness. Can be worked out] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 203.
+- Add nine to a number, or take nine away, and its last digit sum stays the same. So nine stands for mere appearance. Note: The first half is plain arithmetic: 17 gives 8, and so does 26. It works because we count in tens. The second half is his reading. [Single witness. Taught or told] For: Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863), letter 88.
 
 ## History
 
@@ -71,5 +72,5 @@ Number > Numbers and their meanings > The number nine.
 - [Squares of the planets](planetary-squares.md): One to nine in a square give fifteen in every row, column and diagonal. A turtle brought the figure out of the river Luo.
 - [The number five](five.md): One to nine in a square give fifteen in every row, column and diagonal. A turtle brought the figure out of the river Luo.
 - [Vortex mathematics](vortex-mathematics.md): Nine multiplied by any number leads back to nine.
-- [Numbers and their meanings](numbers.md): Each number has a planet, and all schools agree on which.
+- [Numbers and their meanings](numbers.md): Add nine to a number, or take nine away, and its last digit sum stays the same. So nine stands for mere appearance.
 - [World tree](world-tree.md): A great tree with roots under the ground holds nine worlds.

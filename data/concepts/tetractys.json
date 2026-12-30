@@ -163,6 +163,21 @@
       "against": [],
       "note": "Hall sees the tetractys in this, turned round. Each age is 21,600 times 80, 60, 40 or 20.",
       "sort": "taught"
+    },
+    {
+      "text": "A day of Brahma is a thousand great ages: fourteen reigns of 71 ages, and six ages of twilight between them.",
+      "sources": [
+        {
+          "id": "judge-ocean",
+          "at": "p. 125"
+        }
+      ],
+      "links": [
+        "beyond-twelve"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Checked: 14 times 71 is 994, and 6 more make 1,000. With 4,320,000 years to an age, the day lasts 4,320,000,000 years."
     }
   ]
 }

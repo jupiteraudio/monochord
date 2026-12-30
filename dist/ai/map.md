@@ -118,6 +118,8 @@ Ready when: You can tell the same recipe as chemistry and as a story of the soul
 From the lodges to today. The nearest part is the hardest to see clearly.
 
 - Fama Fraternitatis, in The Real History of the Rosicrucians (1887), anonymous, in A. E. Waite. A brotherhood that may never have existed, and still changed things. Cited in the almanac. https://sacred-texts.com/sro/rhr/rhr06.htm
+- Theosophic Correspondence, Louis Claude de Saint-Martin and N. A. Kirchberger. Letters from the French Revolution. One asks for wonders, the other answers: look inside. Read whole. http://www.theosociety.org/pasadena/stmartin/stm-hp.htm
+- The Ocean of Theosophy, William Q. Judge. What the Theosophical Society taught, short and from the source. Read whole. https://www.gutenberg.org/ebooks/54268
 - The Secret Teachings of All Ages, Manly P. Hall. Huge and rich, and often wrong. By now you can tell where. Read whole. https://www.sacred-texts.com/eso/sta/index.htm
 - New Age Religion and Western Culture, Wouter J. Hanegraaff. Where today's ideas come from. Still to read.
 - The Inventions, Researches and Writings of Nikola Tesla, Nikola Tesla, ed. T. C. Martin. What he measured, before the legends. Read whole. https://www.gutenberg.org/ebooks/39272

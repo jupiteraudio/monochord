@@ -144,6 +144,21 @@
       ],
       "against": [],
       "sort": "taught"
+    },
+    {
+      "text": "Oil and water join when a third thing comes between them that is kin to both. In the same way a mediator joins what is far apart.",
+      "sources": [
+        {
+          "id": "stmartin-letters",
+          "at": "letters 3 and 4"
+        }
+      ],
+      "links": [
+        "alchemy"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Kirchberger knew his chemistry. The third thing is an alkali, and what you get is close to soap."
     }
   ]
 }

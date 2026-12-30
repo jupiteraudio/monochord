@@ -39,6 +39,8 @@ Etymology still to be read.
 - Number is like measure in all God made. For that reason the science of numbers should not be despised. Note: He leans on a verse of the Book of Wisdom, 11:20. [Single witness. Taught or told] For: Augustine of Hippo, tr. M. Dods, The City of God, book XI, ch. 30.
 - Each number has a planet, and all schools agree on which. Note: They do not agree. The squares of Agrippa give 3 to Saturn, 8 to Mercury and 9 to the Moon. Sepharial gives 3 to Jupiter, 8 to Saturn and 9 to Mars. [No source found. About the past] Against: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XXII; Sepharial (Walter Gorn Old), The Kabala of Numbers, table of planets and colours.
 - Heaven gave a wise king a plan of rule in nine numbered parts. [Single witness. Taught or told] For: Book of Documents, tr. J. Legge (1879), The Great Plan, the nine divisions.
+- A number is the label on the package. It does not give you what is inside. Note: Saint-Martin used numbers all his life, and still said this. Kirchberger agrees: numbers are like the list of a treasure. A poor man can read the list and stay poor. [Single witness. Taught or told] For: Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863), letter 74, and 91 on the poor man.
+- All things are alike and none are equal. 22, 31 and 1,111 all come down to four, but each is four in its own way. Note: Adding digits hides where a number came from. Saint-Martin preferred to look at what it is made of by multiplying (letter 76). [Single witness. Taught or told] For: Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863), letters 17 and 18.
 
 ## History
 
@@ -55,20 +57,21 @@ Number > Numbers and their meanings. Holds: The number one, The number two, The 
 - [Numbers beyond twelve](beyond-twelve.md): 108: the beads of the mala, one for each delusion of the human mind.
 - [The number eleven](eleven.md): Eleven has no scale of its own.
 - [Fractals](fractals.md): A coast has no fixed length. The shorter your ruler, the longer the coast.
+- [Gematria](gematria.md): Three questions for every reading by numbers: who fixed what each one means, why count in this way, and has it ever found anything new?
 - [Ley lines](ley-lines.md): Scatter enough points on a map, and straight lines through four, five or more appear by chance.
 - [As above, so below](macrocosm-and-microcosm.md): Skin is like the sky, flesh like the earth, bones like mountains, veins like rivers, blood like the sea and hair like plants.
+- [The number nine](nine.md): Add nine to a number, or take nine away, and its last digit sum stays the same. So nine stands for mere appearance.
 - [The number one](one.md): Numbers have powers of their own, hidden in things and at work in nature.
 - [Quadrivium](quadrivium.md): Numbers act on the soul, figures on the body, and harmony on the whole living being.
 - [Music of the spheres](music-of-the-spheres.md): Numbers act on the soul, figures on the body, and harmony on the whole living being.
 - [The number two](two.md): Odd numbers are male and even ones female.
 - [The number three](three.md): Odd numbers are male and even ones female.
 - [Vortex mathematics](vortex-mathematics.md): Add the digits of any number until one is left. So every number goes back to one of the first nine.
-- [Gematria](gematria.md): Add the digits of any number until one is left. So every number goes back to one of the first nine.
 - [Tetractys](tetractys.md): The old meanings of the numbers were passed on by mouth only, and the key was lost with Pythagoras.
 - [The number six](six.md): Number is like measure in all God made. For that reason the science of numbers should not be despised.
-- [The number nine](nine.md): Each number has a planet, and all schools agree on which.
 - [The number eight](eight.md): Each number has a planet, and all schools agree on which.
 - [The number five](five.md): Heaven gave a wise king a plan of rule in nine numbered parts.
+- [The number four](four.md): All things are alike and none are equal. 22, 31 and 1,111 all come down to four, but each is four in its own way.
 - [Squares of the planets](planetary-squares.md): The rows add up to 15, 34, 65, 111, 175, 260 and 369.
 - [One law, many bodies](same-law.md): Mathematics made for one purpose turns out to describe quite another.
 - [The number seven](seven.md): Seven letters are double: they can be said hard or soft. With them the planets, the days and the gates of the head were made.

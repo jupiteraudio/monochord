@@ -3,6 +3,10 @@
   "updated": "30 December 2026",
   "changes": [
     {
+      "when": "30 December 2026, third round",
+      "text": "Two books read whole and added to step 10: the letters of Saint-Martin and Kirchberger, and The Ocean of Theosophy."
+    },
+    {
       "when": "30 December 2026, second round",
       "text": "The Code to the Matrix read whole. It is not a step on the map, because its links rest on the sound of words. It gave step 1 a good exercise: the pattern 'Words inside words'."
     },
@@ -260,6 +264,14 @@
         {
           "title": "Fama Fraternitatis, in The Real History of the Rosicrucians (1887)",
           "why": "A brotherhood that may never have existed, and still changed things."
+        },
+        {
+          "title": "Theosophic Correspondence",
+          "why": "Letters from the French Revolution. One asks for wonders, the other answers: look inside."
+        },
+        {
+          "title": "The Ocean of Theosophy",
+          "why": "What the Theosophical Society taught, short and from the source."
         },
         {
           "title": "The Secret Teachings of All Ages",

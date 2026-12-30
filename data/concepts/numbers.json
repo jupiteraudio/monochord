@@ -176,6 +176,36 @@
       ],
       "against": [],
       "sort": "taught"
+    },
+    {
+      "text": "A number is the label on the package. It does not give you what is inside.",
+      "sources": [
+        {
+          "id": "stmartin-letters",
+          "at": "letter 74, and 91 on the poor man"
+        }
+      ],
+      "links": [
+        "gematria"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Saint-Martin used numbers all his life, and still said this. Kirchberger agrees: numbers are like the list of a treasure. A poor man can read the list and stay poor."
+    },
+    {
+      "text": "All things are alike and none are equal. 22, 31 and 1,111 all come down to four, but each is four in its own way.",
+      "sources": [
+        {
+          "id": "stmartin-letters",
+          "at": "letters 17 and 18"
+        }
+      ],
+      "links": [
+        "four"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Adding digits hides where a number came from. Saint-Martin preferred to look at what it is made of by multiplying (letter 76)."
     }
   ]
 }

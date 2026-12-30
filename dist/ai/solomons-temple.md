@@ -28,6 +28,7 @@ The Hebrew text simply calls it the house. The name of the innermost room is dev
 - The temple was built on the harmonies of music. Note: Villalpando was a Jesuit and an architect. He read the measures in Ezekiel through Plato. [Single witness. Taught or told] For: Tessa Morrison, Villalpando's Sacred Architecture in the Light of Isaac Newton's Commentary (abstract), on Villalpando, 1604.
 - Newton worked out the plan and measured it in a sacred cubit, longer than the common one by a sixth. Note: He took the human body as the root of all old measures. [Single witness. About the past] For: Isaac Newton, The Chronology of Ancient Kingdoms Amended, chapter V: the Temple of Solomon, chapter V.
 - There was not one temple. After the first came a second, which Herod made far larger. Note: The prophet Ezekiel describes one more, in a vision. It was never built. Many later drawings of the temple of Solomon follow him. [Single witness. About the past] For: David Rolph Seely, Brigham Young University, The Temple of Herod.
+- The Temple is the human body. Both are put together from things made far away, and without the sound of a tool. Note: The Book of Kings does say that no hammer was heard in the house while it was built. The rest is his reading. [Single witness. Taught or told] For: William Q. Judge, The Ocean of Theosophy, second edition, pp. 19-20.
 
 ## History
 

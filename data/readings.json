@@ -6924,6 +6924,54 @@
       "url": "https://www.gutenberg.org/ebooks/46800",
       "read": "part",
       "note": "Sixty-four pictures that follow one piece of wood from Adam to Heraclius. The notes on the woodcuts were read, not the whole book."
+    },
+    {
+      "title": "Theosophic Correspondence",
+      "author": "Louis Claude de Saint-Martin and N. A. Kirchberger",
+      "when": "1792-97, tr. 1863",
+      "theme": "Rosicrucians and theosophy",
+      "kind": "Original text",
+      "eras": [
+        "romantic"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "theosophy",
+        "numbers",
+        "gematria",
+        "nine",
+        "seven",
+        "three",
+        "western-esotericism"
+      ],
+      "url": "http://www.theosociety.org/pasadena/stmartin/stm-hp.htm",
+      "read": "whole",
+      "pages": 222,
+      "note": "Two friends who never met, 110 letters. Kirchberger wants visions and proofs. Saint-Martin keeps sending him back to the inner work. Very good on what numbers can and cannot do. This edition leaves out the last five letters."
+    },
+    {
+      "title": "The Ocean of Theosophy",
+      "author": "William Q. Judge",
+      "when": "1893",
+      "theme": "Rosicrucians and theosophy",
+      "kind": "Modern teaching",
+      "eras": [
+        "romantic"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "concepts": [
+        "theosophy",
+        "tetractys",
+        "cymatics"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/54268",
+      "read": "whole",
+      "pages": 181,
+      "note": "The shortest clear account of the teaching by one of the founders. It says of itself that it proves nothing here. Some pages rank peoples as young or dying races, as many books of that time did. We do not follow that."
     }
   ]
 }
