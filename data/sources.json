@@ -110,7 +110,7 @@
     "witness": "schoot"
   },
   {
-    "author": "MacTutor, University of St Andrews",
+    "author": "J. J. O'Connor and E. F. Robertson, MacTutor",
     "title": "The Golden ratio",
     "year": null,
     "when": "web article",
@@ -3412,7 +3412,7 @@
   },
   {
     "id": "lindemann-mt",
-    "author": "MacTutor, University of St Andrews",
+    "author": "J. J. O'Connor and E. F. Robertson, MacTutor",
     "title": "Carl Louis Ferdinand von Lindemann",
     "year": 2005,
     "when": "online",
@@ -3423,7 +3423,7 @@
   },
   {
     "id": "madhava-mt",
-    "author": "MacTutor, University of St Andrews",
+    "author": "J. J. O'Connor and E. F. Robertson, MacTutor",
     "title": "Madhava of Sangamagrama",
     "year": 2000,
     "when": "online",
@@ -4278,5 +4278,38 @@
     "rights": "Link only",
     "url": "https://arxiv.org/pdf/2008.09611v1",
     "witness": "bubble-notes"
+  },
+  {
+    "id": "oosterhoff-emblem-21",
+    "author": "Richard J. Oosterhoff",
+    "title": "Learned Failure and the Untutored Mind: Emblem 21 of Atalanta fugiens",
+    "year": 2020,
+    "when": "digital edition of a book of 1617/1618",
+    "kind": "scholarship",
+    "rights": "Link only",
+    "url": "https://furnaceandfugue.org/essays/oosterhoff",
+    "witness": "oosterhoff-emblem-21"
+  },
+  {
+    "id": "plutarch-romulus",
+    "author": "Plutarch",
+    "title": "Life of Romulus, translated by Bernadotte Perrin",
+    "year": 100,
+    "when": "about 100 AD; this translation 1914",
+    "kind": "primary",
+    "rights": "Public domain",
+    "url": "https://lexundria.com/plut_rom/11/prr",
+    "witness": "plutarch"
+  },
+  {
+    "id": "mactutor-bernoulli-tomb",
+    "author": "J. J. O'Connor and E. F. Robertson, MacTutor",
+    "title": "Jacob Bernoulli's tomb in Basel",
+    "year": 2026,
+    "when": "read 2026",
+    "kind": "scholarship",
+    "rights": "Link only",
+    "url": "https://mathshistory.st-andrews.ac.uk/Extras/Bernoulli_tomb/",
+    "witness": "mactutor-bernoulli-tomb"
   }
 ]

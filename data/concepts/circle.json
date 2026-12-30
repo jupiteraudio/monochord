@@ -250,6 +250,40 @@
       "against": [],
       "note": "Khunrath adds an old saying: in the middle you go most safely.",
       "sort": "taught"
+    },
+    {
+      "text": "Make a circle out of man and woman, then a square, then a triangle, then a circle again. That is the stone of the wise.",
+      "sources": [
+        {
+          "id": "oosterhoff-emblem-21",
+          "at": "Emblem 21; first in the Rosarium of 1550"
+        }
+      ],
+      "links": [
+        "square",
+        "triangle",
+        "alchemy",
+        "phi-pi-four"
+      ],
+      "against": [],
+      "note": "Maier's picture shows a geometer drawing it on a wall with a great compass. Two becomes one, one opens into four and three, and closes again.",
+      "sort": "taught"
+    },
+    {
+      "text": "Rome began with a round pit called mundus, the word for the sky. Taking it as the centre, the founder ploughed a deep furrow around the city to be.",
+      "sources": [
+        {
+          "id": "plutarch-romulus",
+          "at": "chapter 11"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm",
+        "measured-temples"
+      ],
+      "against": [],
+      "note": "Plutarch tells it as a legend. Each settler threw in earth from home, so the centre was made of many places.",
+      "sort": "taught"
     }
   ]
 }

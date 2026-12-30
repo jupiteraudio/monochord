@@ -200,6 +200,22 @@
       "against": [],
       "sort": "tested",
       "note": "It is called 1/f. It stands between pure chance and full order. Tunes made by it pleased listeners. Tunes of pure chance seemed too random, and those of the strict kind too predictable. You can hear all three on this page."
+    },
+    {
+      "text": "A growth spiral, made larger or smaller, is the same spiral again.",
+      "sources": [
+        {
+          "id": "mactutor-bernoulli-tomb",
+          "at": "why he chose the curve, and what the mason did"
+        }
+      ],
+      "links": [
+        "leaf-spirals",
+        "golden-ratio"
+      ],
+      "against": [],
+      "note": "Jacob Bernoulli loved this so much that he asked for the curve on his grave in Basel, with the words 'changed, I rise again the same'. The mason carved the wrong spiral.",
+      "sort": "worked"
     }
   ]
 }
