@@ -58,6 +58,7 @@ Cosmos > As above, so below.
 ## Connected to
 
 - [Alchemy](alchemy.md): The same three make up the human being. Salt is the body.
+- [Numbers beyond twelve](beyond-twelve.md): 360: twelve powers give rise to seventy-two, and each of these to five. The year is their picture, with its twelve months and 360 days.
 - [Circle](circle.md): The stone temples of the Druids are round because the circle stands for the universe.
 - [Cosmic octave](cosmic-octave.md): The year, doubled 32 times, is a C sharp at 136.10 Hz.
 - [Cube](cube.md): The holiest room in the tent of Moses was a cube, ten cubits each way.

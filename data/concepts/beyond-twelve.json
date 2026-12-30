@@ -274,6 +274,22 @@
       "against": [],
       "note": "From the Gospel of Philip. Real dyes would turn dark. Light does what the story says: see the claim on white light under the number one.",
       "sort": "taught"
+    },
+    {
+      "text": "360: twelve powers give rise to seventy-two, and each of these to five. The year is their picture, with its twelve months and 360 days.",
+      "sources": [
+        {
+          "id": "eugnostos-myszor",
+          "at": "codex pages 83 to 84"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm",
+        "twelve"
+      ],
+      "against": [],
+      "note": "From the letter of Eugnostos, found at Nag Hammadi. The sum is right: 12 times 6 is 72, and 72 times 5 is 360. The year has about 365 days, so the number came first and the sky had to fit.",
+      "sort": "taught"
     }
   ]
 }

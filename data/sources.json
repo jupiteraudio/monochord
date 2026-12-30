@@ -4553,5 +4553,16 @@
     "rights": "Free to read online",
     "url": "https://animations.physics.unsw.edu.au/jw/light/Newtons-prisms.htm",
     "witness": "unsw-newton"
+  },
+  {
+    "id": "eugnostos-myszor",
+    "author": "Eugnostos the Blessed, translated by Wincenty Myszor",
+    "title": "Eugnostos (Polish translation from the Coptic), Śląskie Studia Historyczno-Teologiczne 39",
+    "year": 100,
+    "when": "about 1st or 2nd century; this translation 2006",
+    "kind": "primary",
+    "rights": "Free to read online",
+    "url": "https://journals.us.edu.pl/index.php/ssht/article/download/17489/13384",
+    "witness": "eugnostos-myszor"
   }
 ]

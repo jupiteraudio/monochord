@@ -605,3 +605,4 @@
 - The Gospel of Truth, Gospel of Truth, translated by Mark M. Mattison, 2nd century. Cited in the almanac. https://www.gospels.net/truth
 - Opticks, second edition, Isaac Newton, 1718. Cited in the almanac. https://newtonproject.ox.ac.uk/view/texts/xml/NATP00046
 - Newton's prisms, School of Physics, University of New South Wales, no date given. Cited in the almanac. https://animations.physics.unsw.edu.au/jw/light/Newtons-prisms.htm
+- Eugnostos (Polish translation from the Coptic), Śląskie Studia Historyczno-Teologiczne 39, Eugnostos the Blessed, translated by Wincenty Myszor, about 1st or 2nd century; this translation 2006. Cited in the almanac. https://journals.us.edu.pl/index.php/ssht/article/download/17489/13384
