@@ -34,6 +34,7 @@ Etymology still to be read.
 - 365: the letters of Abraxas add up to the days of the year. Note: 1 + 2 + 100 + 1 + 60 + 1 + 200 = 365. [Several witnesses. Can be worked out] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 202; Irenaeus of Lyon, Against Heresies, book I, book I, ch. 24, 7.
 - 365: a year has 365 days, so a book of wisdom gets 365 verses, one to think over each day. Note: The verses come from the Bible, in two Latin versions side by side, and climb a ladder of seven steps. [Single witness. Taught or told] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), p. 19, opening of the prologue.
 - 72: the colours that go into one vat at the dye works, and come out white. Note: From the Gospel of Philip. Real dyes would turn dark. Light does what the story says: see the claim on white light under the number one. [Single witness. Taught or told] For: Gospel of Philip, translated by Mark M. Mattison, The Gospel of Philip, page 63.
+- 360: twelve powers give rise to seventy-two, and each of these to five. The year is their picture, with its twelve months and 360 days. Note: From the letter of Eugnostos, found at Nag Hammadi. The sum is right: 12 times 6 is 72, and 72 times 5 is 360. The year has about 365 days, so the number came first and the sky had to fit. [Single witness. Taught or told] For: Eugnostos the Blessed, translated by Wincenty Myszor, Eugnostos (Polish translation from the Coptic), Śląskie Studia Historyczno-Teologiczne 39, codex pages 83 to 84.
 
 ## History
 
@@ -58,6 +59,7 @@ Number > Numbers and their meanings > Numbers beyond twelve.
 - [Circle](circle.md): 360: the degrees of the circle come from Babylonian astronomy.
 - [Measured temples](measured-temples.md): 365: a year has 365 days, so a book of wisdom gets 365 verses, one to think over each day.
 - [The number one](one.md): 72: the colours that go into one vat at the dye works, and come out white.
+- [As above, so below](macrocosm-and-microcosm.md): 360: twelve powers give rise to seventy-two, and each of these to five. The year is their picture, with its twelve months and 360 days.
 - [The number eleven](eleven.md): Eleven and twenty-two are master numbers and are not added up to one digit.
 - [The number forty-two](forty-two.md): Forty-two books of Hermes held all the wisdom of the Egyptian priests: thirty-six of philosophy and six of medicine.
 - [Orbits in step](orbits-in-step.md): After 600 years the Sun and the Moon stand together again at the same place.
