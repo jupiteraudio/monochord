@@ -67,6 +67,7 @@ Teachings > Western esotericism > Alchemy.
 - [The number three](three.md): The Work can be sung. Fifty pictures each carry a verse and a fugue for three voices.
 - [Resonance](resonance.md): The human mind holds the signature of all things, like a well made instrument. It only needs the master who can play it.
 - [The number ten](ten.md): Whoever makes the stone may spend one tenth of its yield on the world. The other nine belong to God, through people in need.
+- [Circle](circle.md): Make a circle out of man and woman, then a square, then a triangle, then a circle again. That is the stone of the wise.
 - [Gematria](gematria.md): A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55.
 - [The number one](one.md): In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements.
 - [Platonic solids](platonic-solids.md): In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe.

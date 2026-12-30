@@ -49,6 +49,7 @@ Form > Golden ratio. Holds: Pentagram, Leaf spirals, Phi, pi and four.
 
 - [Crystals](crystals.md): In quasicrystals the distances between atoms are tied to the golden ratio, and the pattern never repeats.
 - [Cube](cube.md): Cutting the cube's side in extreme and mean ratio gives the side of the dodecahedron in the same sphere.
+- [Fractals](fractals.md): A growth spiral, made larger or smaller, is the same spiral again.
 - [Measured temples](measured-temples.md): Euclid defines a line cut in extreme and mean ratio and shows how to make the cut.
 - [Pentagram](pentagram.md): The pentagon's diagonals cut each other in this ratio.
 - [Leaf spirals](leaf-spirals.md): The shell of the nautilus grows in a golden spiral.

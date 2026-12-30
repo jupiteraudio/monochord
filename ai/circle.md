@@ -38,6 +38,8 @@ Whether Latin circus comes from Greek kirkos or is only related to it is left op
 - The exact numbers of the circle are 6,561 across and 20,612 around, and the ancient measures grew from them. Note: The numbers are not exact. They give 3.1415943, and pi is 3.1415927. Pi has no exact fraction at all, as Lambert showed in the 18th century. The whole book rests on this claim. [Single witness. Taught or told] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 28-32, after John A. Parker.
 - Old Indian tables cut the circle into 21,600 parts and give its radius as 3,438 of the same parts. Note: This can be checked: it makes pi 3.1414. The 21,600 parts are the minutes in 360 degrees. [Single witness. About the past] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 112, after John Bentley.
 - Truth stands at the centre, and falsehood on the rim. Note: Khunrath adds an old saying: in the middle you go most safely. [Single witness. Taught or told] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), p. 7, first step.
+- Make a circle out of man and woman, then a square, then a triangle, then a circle again. That is the stone of the wise. Note: Maier's picture shows a geometer drawing it on a wall with a great compass. Two becomes one, one opens into four and three, and closes again. [Single witness. Taught or told] For: Richard J. Oosterhoff, Learned Failure and the Untutored Mind: Emblem 21 of Atalanta fugiens, Emblem 21; first in the Rosarium of 1550.
+- Rome began with a round pit called mundus, the word for the sky. Taking it as the centre, the founder ploughed a deep furrow around the city to be. Note: Plutarch tells it as a legend. Each settler threw in earth from home, so the centre was made of many places. [Single witness. Taught or told] For: Plutarch, Life of Romulus, translated by Bernadotte Perrin, chapter 11.
 
 ## History
 
@@ -63,6 +65,8 @@ Form > Circle. Holds: Vesica piscis.
 - [As above, so below](macrocosm-and-microcosm.md): The stone temples of the Druids are round because the circle stands for the universe.
 - [Measured temples](measured-temples.md): A circle 113 wide measures 355 around.
 - [Western esotericism](western-esotericism.md): Truth stands at the centre, and falsehood on the rim.
+- [Alchemy](alchemy.md): Make a circle out of man and woman, then a square, then a triangle, then a circle again. That is the stone of the wise.
+- [Phi, pi and four](phi-pi-four.md): Make a circle out of man and woman, then a square, then a triangle, then a circle again. That is the stone of the wise.
 - [Cymatics](cymatics.md): The shape of the plate decides which figures can appear. The tone only picks one of them.
 - [Flower of life](flower-of-life.md): The pattern is built from circles whose radius equals the distance between their centres.
 - [The number forty-two](forty-two.md): The rainbow stands forty-two degrees away from the point opposite the Sun.
@@ -72,7 +76,6 @@ Form > Circle. Holds: Vesica piscis.
 - [Ley lines](ley-lines.md): Scatter enough points on a map, and straight lines through four, five or more appear by chance.
 - [Music of the spheres](music-of-the-spheres.md): On each of eight circles a Siren sings one note, and the eight make one harmony.
 - [The number one](one.md): One is the point, from which line, surface and body follow.
-- [Phi, pi and four](phi-pi-four.md): Four divided by the square root of phi is 3.1446. Pi is 3.1416. They differ by less than one part in a thousand.
 - [Quadrivium](quadrivium.md): Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion.
 - [The resonant room](resonant-room.md): People call rounded rooms beautiful more often than straight-lined ones.
 - [One law, many bodies](same-law.md): Mathematics made for one purpose turns out to describe quite another.

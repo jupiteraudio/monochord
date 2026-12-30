@@ -30,6 +30,7 @@ Benoit Mandelbrot made the word in 1975, with the help of the Latin dictionary o
 - The airways of the lung branch about 23 times. That is how a surface almost as large as a tennis court fits into your chest. Note: This is why fractal shapes are useful: much surface in little room. [Several witnesses. Can be tested] For: Victor Varner and Celeste Nelson, Computational models of airway branching morphogenesis; Bernard Sapoval, Marcel Filoche and Ewald Weibel, Smaller is better, but not too small.
 - Nature is fractal. Note: In many studies the pattern was followed only from one size to about twenty times that size. A true fractal goes on without end. So a cloud is like a fractal for a while. Mandelbrot answered that the number of steps is not the whole test. [Disputed. Can be tested] For: IBM, Fractal geometry; Benoit Mandelbrot, Is Nature Fractal? (letter to Science). Against: David Avnir and others, The Limited Scaling Range of Empirical Fractals, a survey of seven years of papers; Orly Shenker, Fractal geometry is not the geometry of nature.
 - In music the rise and fall of loudness and pitch follows a pattern that is alike on short and long times. Note: It is called 1/f. It stands between pure chance and full order. Tunes made by it pleased listeners. Tunes of pure chance seemed too random, and those of the strict kind too predictable. You can hear all three on this page. [Repeated. Can be tested] For: Richard Voss and John Clarke, Nature 258, 1/f noise in music and speech; Richard Voss and John Clarke, 1/f noise in music: music from 1/f noise.
+- A growth spiral, made larger or smaller, is the same spiral again. Note: Jacob Bernoulli loved this so much that he asked for the curve on his grave in Basel, with the words 'changed, I rise again the same'. The mason carved the wrong spiral. [Single witness. Can be worked out] For: J. J. O'Connor and E. F. Robertson, MacTutor, Jacob Bernoulli's tomb in Basel, why he chose the curve, and what the mason did.
 
 ## History
 
@@ -53,3 +54,4 @@ Form > Fractals.
 - [Crystals](crystals.md): Nature is fractal.
 - [Resonance](resonance.md): In music the rise and fall of loudness and pitch follows a pattern that is alike on short and long times.
 - [Music of the spheres](music-of-the-spheres.md): In music the rise and fall of loudness and pitch follows a pattern that is alike on short and long times.
+- [Golden ratio](golden-ratio.md): A growth spiral, made larger or smaller, is the same spiral again.

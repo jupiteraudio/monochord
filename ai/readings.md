@@ -289,7 +289,7 @@
 - The Theology of Arithmetic, Excursus B, Joel Kalvesmaki, 2013. Cited in the almanac. https://www-current.chs.harvard.edu/?p=228922
 - A Generalization of the Golden Section, Fibonacci Quarterly 20, D. H. Fowler, 1982. Cited in the almanac. https://www.mathstat.dal.ca/FQ/Scanned/20-2/fowler.pdf
 - Paper on the term 'golden section', Schoot, undated here. Cited in the almanac. https://scholar.google.com/scholar?q=Schoot+goldener+Schnitt
-- The Golden ratio, MacTutor, University of St Andrews, web article. Cited in the almanac. https://mathshistory.st-andrews.ac.uk/HistTopics/Golden_ratio/
+- The Golden ratio, J. J. O'Connor and E. F. Robertson, MacTutor, web article. Cited in the almanac. https://mathshistory.st-andrews.ac.uk/HistTopics/Golden_ratio/
 - A discussion of a geometric shape ... mandorla or vesica piscis (working paper), Amelia Carolina Sparavigna, 2020. Cited in the almanac. https://zenodo.org/record/4298852
 - Overlapping circles grid, Wikipedia (via Wikiwand), web article. Cited in the almanac. https://www.wikiwand.com/en/Overlapping_circles_grid
 - Flower of Life, Wolfram MathWorld, web article. Cited in the almanac. https://mathworld.wolfram.com/FlowerofLife.html
@@ -507,8 +507,8 @@
 - Regular Pentagon, Eric Weisstein, MathWorld, online. Cited in the almanac. https://mathworld.wolfram.com/RegularPentagon.html
 - Is pi 3.1446? A simple solution, Gary B. Meisner, online. Cited in the almanac. https://www.goldennumber.net/pi-314159-vs-pi-31446-a-simple-solution
 - Pi, phi and Fibonacci, Gary B. Meisner, online. Cited in the almanac. https://www.goldennumber.net/pi-phi-fibonacci
-- Carl Louis Ferdinand von Lindemann, MacTutor, University of St Andrews, online. Cited in the almanac. https://mathshistory.st-andrews.ac.uk/Biographies/Lindemann.html
-- Madhava of Sangamagrama, MacTutor, University of St Andrews, online. Cited in the almanac. https://mathshistory.st-andrews.ac.uk/Biographies/Madhava.html
+- Carl Louis Ferdinand von Lindemann, J. J. O'Connor and E. F. Robertson, MacTutor, online. Cited in the almanac. https://mathshistory.st-andrews.ac.uk/Biographies/Lindemann.html
+- Madhava of Sangamagrama, J. J. O'Connor and E. F. Robertson, MacTutor, online. Cited in the almanac. https://mathshistory.st-andrews.ac.uk/Biographies/Madhava.html
 - Sangamagrama Madhava: An Updated Biography, V. N. Krishnachandran, 2024. Cited in the almanac. https://arxiv.org/pdf/2408.12096
 - Squaring the Circle Revisited, Hùng Việt Chu, 2019, revised 2025. Cited in the almanac. https://arxiv.org/html/1908.01202v2
 - Ley lines, Countryfile, online. Cited in the almanac. https://www.countryfile.com/historic-places/ley-lines
@@ -580,3 +580,6 @@
 - Plateau's rules, Trinity College Dublin, online. Cited in the almanac. https://tcd.ie/physics/research/groups/foams/intro-foams/plateau
 - Planar Clusters, on the theorem of Hales, Aladár Heppes and Frank Morgan, 2004. Cited in the almanac. https://web3.arxiv.org/pdf/math/0406031
 - Why is a soap bubble like a railway?, David Wakeham, 2020. Cited in the almanac. https://arxiv.org/pdf/2008.09611v1
+- Learned Failure and the Untutored Mind: Emblem 21 of Atalanta fugiens, Richard J. Oosterhoff, digital edition of a book of 1617/1618. Cited in the almanac. https://furnaceandfugue.org/essays/oosterhoff
+- Life of Romulus, translated by Bernadotte Perrin, Plutarch, about 100 AD; this translation 1914. Cited in the almanac. https://lexundria.com/plut_rom/11/prr
+- Jacob Bernoulli's tomb in Basel, J. J. O'Connor and E. F. Robertson, MacTutor, read 2026. Cited in the almanac. https://mathshistory.st-andrews.ac.uk/Extras/Bernoulli_tomb/
