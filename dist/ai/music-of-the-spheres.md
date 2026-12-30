@@ -81,6 +81,7 @@ Cosmos > Music of the spheres. Holds: Orbits in step, Sounding cosmos.
 - [Law of octaves](law-of-octaves.md): Put the elements in order of weight, and every eighth one is like the first, as in a scale.
 - [Floating bodies](levitation.md): Tibetan monks raised stones with drums, trumpets and chant.
 - [As above, so below](macrocosm-and-microcosm.md): Each of the seven planets has its organ in the body: the Sun, for one, is the heart.
+- [Microbes](microbes.md): Four, five, six and seven make a chord. In water it is a little flat.
 - [Sphere](sphere.md): The heavens really sound as they turn.
 - [Circle](circle.md): On each of eight circles a Siren sings one note, and the eight make one harmony.
 - [Transduction](transduction.md): We do not hear the sound because it is too great for our ears.

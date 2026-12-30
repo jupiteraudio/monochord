@@ -470,6 +470,10 @@
         {
           "concept": "tuned-matter",
           "claim": "Every molecule has"
+        },
+        {
+          "concept": "microbes",
+          "claim": "Water swings, and"
         }
       ],
       "why": [
@@ -714,6 +718,10 @@
         {
           "concept": "five",
           "claim": "A stone tower"
+        },
+        {
+          "concept": "microbes",
+          "claim": "About half of all families"
         }
       ],
       "why": [
@@ -1022,6 +1030,10 @@
         {
           "concept": "levitation",
           "claim": "The gap between source"
+        },
+        {
+          "concept": "microbes",
+          "claim": "Every germ has a tone"
         }
       ],
       "why": [
@@ -1162,6 +1174,10 @@
         {
           "concept": "bioresonance",
           "claim": "There is a real medicine"
+        },
+        {
+          "concept": "microbes",
+          "claim": "When a bacterium stops"
         }
       ],
       "why": [
@@ -1228,6 +1244,102 @@
       ],
       "test": "Ask three questions in each case: what swings, how fast, and what happens when you change the rhythm a little? Where there is an answer, it is the physical thing.",
       "try": "Look for \"energy\", \"field\" or \"frequency\" in an advertisement, and ask the three questions."
+    },
+    {
+      "id": "right-size",
+      "name": "The right size",
+      "figure": "cube",
+      "lead": "Make a thing twice as large and it is no longer the same thing. A magnet forgets its direction, a cell starves, a drop falls out of the sound that held it. Much in nature is as large as it must be.",
+      "see": [
+        {
+          "concept": "microbes",
+          "claim": "Some bacteria carry"
+        },
+        {
+          "concept": "microbes",
+          "claim": "Most stay small"
+        },
+        {
+          "concept": "levitation",
+          "claim": "The gap between source"
+        },
+        {
+          "concept": "levitation",
+          "claim": "The reach is short"
+        },
+        {
+          "concept": "fractals",
+          "claim": "The airways of the lung"
+        },
+        {
+          "concept": "tuned-matter",
+          "claim": "In water very small"
+        }
+      ],
+      "why": [
+        {
+          "by": "Arithmetic",
+          "text": "Skin grows with the square, body with the cube. Every living thing has to answer this."
+        },
+        {
+          "by": "Waves",
+          "text": "A wave deals with things of its own length. Much smaller ones it passes by."
+        },
+        {
+          "by": "Life",
+          "text": "What had the wrong size left few children. What we see is the rest."
+        }
+      ],
+      "test": "Say beforehand what goes wrong if it is half as large, and what if it is twice as large. If nothing goes wrong, the size is chance.",
+      "try": "Build a cube from 8 sugar lumps and one from 27. Count the outer faces for each lump. The large cube has fewer."
+    },
+    {
+      "id": "one-plan",
+      "name": "One small plan, many times",
+      "figure": "microbes",
+      "lead": "A shell of sixty equal parts, a snow crystal, a honeycomb, a tower made of towers. Who has little to write with writes one short line and says: again.",
+      "see": [
+        {
+          "concept": "microbes",
+          "claim": "About half of all families"
+        },
+        {
+          "concept": "microbes",
+          "claim": "The number of parts"
+        },
+        {
+          "concept": "six",
+          "claim": "Small balls lie closest"
+        },
+        {
+          "concept": "crystals",
+          "claim": "The regular solids"
+        },
+        {
+          "concept": "fractals",
+          "claim": "In many temples"
+        },
+        {
+          "concept": "leaf-spirals",
+          "claim": "Drops that push"
+        }
+      ],
+      "why": [
+        {
+          "by": "Thrift",
+          "text": "One part made sixty times needs one plan. Sixty different parts need sixty."
+        },
+        {
+          "by": "Geometry",
+          "text": "Equal parts can close a ball in few ways only. So strangers end up with the same solution."
+        },
+        {
+          "by": "Beauty",
+          "text": "We enjoy what we can grasp from one piece. Builders of temples knew it as well."
+        }
+      ],
+      "test": "Look for the seam. In a real plan of this kind every part can take the place of any other. Turn the thing: does it look the same?",
+      "try": "Look at a football. Count the pentagons. It is always twelve, however many hexagons there are."
     }
   ]
 }

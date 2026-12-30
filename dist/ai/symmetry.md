@@ -35,6 +35,7 @@ Matter > One law, many bodies > Symmetry.
 
 ## Connected to
 
+- [Microbes](microbes.md): About half of all families of viruses build their shell on the icosahedron, the solid with twenty faces.
 - [Circle](circle.md): For each smooth symmetry in the laws of nature, something stays the same for ever.
 - [Sphere](sphere.md): For each smooth symmetry in the laws of nature, something stays the same for ever.
 - [Quantum](quantum.md): For each smooth symmetry in the laws of nature, something stays the same for ever.

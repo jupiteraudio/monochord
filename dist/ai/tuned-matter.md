@@ -44,6 +44,7 @@ Sound > Resonance > Matter in tune.
 
 ## Connected to
 
+- [Microbes](microbes.md): Seven parts of ten are water. The rest is carbon, oxygen, nitrogen and hydrogen, with a little phosphorus and sulphur.
 - [Resonance](resonance.md): One curve fits a circuit, a salt crystal, a magnet and the nucleus of an atom: little answer, then a peak, then little again.
 - [One law, many bodies](same-law.md): One curve fits a circuit, a salt crystal, a magnet and the nucleus of an atom: little answer, then a peak, then little again.
 - [Quantum](quantum.md): Every molecule has its own set of swings. Nitrogen has one. Carbon dioxide has three.

@@ -103,3 +103,9 @@ export function helped(noise, steps = 4000, seed = 7) {
   for (let i = 0; i < steps; i++) { const w = .6 * Math.sin(2 * Math.PI * i / 100), n = noise * Math.sqrt(-2 * Math.log(r())) * Math.cos(2 * Math.PI * r()), on = w + n > 1; out.push([w, w + n, on]); if (on) w > 0 ? up++ : down++; }
   return { out, score: (up - down) / (steps / 2) };
 }
+// Shell of a virus: h steps on a honeycomb, a turn, k steps more.
+export const shell = (h, k) => h * h + h * k + k * k;
+// Overtones of the stretching swing of water, measured in millionths of a millimetre, with their number.
+export const WATERTONES = [[4, 742], [5, 605], [6, 514], [7, 449]];
+// Some things and their length in metres.
+export const SIZES = [["an atom", 1e-10], ["a sheet of the cell's skin", 5e-9], ["a small virus", 3e-8], ["a magnet in a bacterium", 7e-8], ["the smallest bacterium", 2e-7], ["a gut bacterium", 2e-6], ["a yeast cell", 5e-6], ["a hair, across", 8e-5], ["a grain of sand", 5e-4], ["the largest bacterium", 2e-2], ["a hand", .19], ["a person", 1.7], ["a room", 5]];

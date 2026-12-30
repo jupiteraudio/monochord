@@ -441,6 +441,22 @@
       "text": "The Moon lifts the air every 12.4 hours. The air by itself would swing in about ten and a half.",
       "source": "feynman-23",
       "rough": true
+    },
+    {
+      "lane": "body",
+      "name": "The light our genes take in",
+      "hz": 1150000000000000.0,
+      "text": "Ultraviolet, near 260 millionths of a millimetre. The same for all life. It harms.",
+      "source": "gates-1930",
+      "rough": true
+    },
+    {
+      "lane": "world",
+      "name": "Fourth overtone of water",
+      "hz": 404000000000000.0,
+      "text": "A faint gap in deep red light. The fifth, sixth and seventh cut the light of the sea into colours.",
+      "source": "stomp-2007",
+      "rough": true
     }
   ],
   "kinds": {
@@ -562,6 +578,17 @@
       "limit": "On a string the ratios come from its two fixed ends. Among moons they come from their pull on each other.",
       "sources": [
         "esa-galilean"
+      ]
+    },
+    {
+      "kind": "cause",
+      "above": "The colours of the sea",
+      "below": "The swing of one molecule of water",
+      "share": "Overtones of the molecule take light away in bands. Microbes with fitting pigments fill the colours that are left, and give lakes and seas their tint.",
+      "limit": "Mud, depth and food matter as well.",
+      "sources": [
+        "stomp-2007",
+        "holtrop-2020"
       ]
     }
   ]

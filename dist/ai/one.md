@@ -66,6 +66,7 @@ Number > Numbers and their meanings > The number one.
 - [The electric body](electric-body.md): The heart's field is five thousand times stronger than the brain's, and reaches metres into the room.
 - [The number four](four.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
 - [As above, so below](macrocosm-and-microcosm.md): The world was made from the body of one giant being, Purusha: the Moon from his mind, the Sun from his eye. One quarter of him is all creatures, and three quarters are immortal in heaven.
+- [Microbes](microbes.md): You carry about 38 trillion bacteria and 30 trillion cells of your own.
 - [Numbers and their meanings](numbers.md): Numbers have powers of their own, hidden in things and at work in nature.
 - [The number two](two.md): One is both odd and even. Added to an even number it makes it odd, and added to an odd one it makes it even.
 - [The number three](three.md): The Way produced one, one produced two, two produced three, and three produced all things.

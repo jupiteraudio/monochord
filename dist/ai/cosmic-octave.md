@@ -41,6 +41,7 @@ Sound > Cosmic octave. Holds: Solfeggio tones.
 - [The number eight](eight.md): As in a scale, the eighth is the first again. Newlands saw it in the elements.
 - [The electric body](electric-body.md): The body shines far more strongly in heat, at a colour no eye sees.
 - [Law of octaves](law-of-octaves.md): The octave holds for all elements.
+- [Microbes](microbes.md): The largest known bacterium is up to two centimetres long. The smallest are about a fifth of a thousandth of a millimetre.
 - [Orbits in step](orbits-in-step.md): Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves.
 - [The resonant room](resonant-room.md): Light in a room steers sleep and waking: bright by day, dim before bed, dark at night.
 - [One law, many bodies](same-law.md): Many chemical reactions and all radioactive atoms fade by halves: the same time for each half.

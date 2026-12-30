@@ -7429,6 +7429,85 @@
       "url": "",
       "read": "no",
       "note": "Cells as small radio circuits: the book behind much of today's frequency healing."
+    },
+    {
+      "title": "Concerning Little Animals",
+      "author": "Antonie van Leeuwenhoek",
+      "when": "1677",
+      "theme": "Foundations",
+      "kind": "Original text",
+      "eras": [
+        "reason"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "microbes"
+      ],
+      "url": "https://royalsocietypublishing.org/doi/10.1098/rstl.1677.0003",
+      "read": "no",
+      "note": "The letter from Delft in which the small world first appears."
+    },
+    {
+      "title": "Life at Low Reynolds Number",
+      "author": "Edward Purcell",
+      "when": "1977",
+      "theme": "Foundations",
+      "kind": "Scholarship",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "concepts": [
+        "microbes",
+        "tuned-matter"
+      ],
+      "url": "https://www.physics.brocku.ca/Courses/1P92_Kaur/SolidsFluids/Life-at-low-R/",
+      "read": "no",
+      "note": "A short and funny talk on swimming in honey."
+    },
+    {
+      "title": "Cell Biology by the Numbers",
+      "author": "Ron Milo and Rob Phillips",
+      "when": "2015",
+      "theme": "Foundations",
+      "kind": "Scholarship",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "microbes"
+      ],
+      "url": "",
+      "read": "no",
+      "note": "How large, how many, how fast: life in sums that fit on a napkin."
+    },
+    {
+      "title": "On Growth and Form",
+      "author": "D'Arcy Wentworth Thompson",
+      "when": "1917",
+      "theme": "Foundations",
+      "kind": "Scholarship",
+      "eras": [
+        "modern"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "microbes",
+        "self-made-patterns",
+        "six"
+      ],
+      "url": "https://archive.org/details/ongrowthform1917thom",
+      "read": "no",
+      "note": "Why living things have the shapes and sizes they have. Free to read."
     }
   ]
 }

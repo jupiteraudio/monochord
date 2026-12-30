@@ -45,4 +45,5 @@ Form > Circle > Vesica piscis > Flower of life.
 - [Measured temples](measured-temples.md): The oldest known example is an Assyrian threshold of the 7th or 6th century BCE.
 - [Circle](circle.md): The pattern is built from circles whose radius equals the distance between their centres.
 - [Vesica piscis](vesica-piscis.md): The pattern is built from circles whose radius equals the distance between their centres.
+- [Microbes](microbes.md): The number of parts in such a shell is 60 times 1, 3, 4, 7, 9, 12 or 13. Two and five are left out.
 - [The number six](six.md): Small balls lie closest in sixes, six around one. Snow and honeycomb follow.

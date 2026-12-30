@@ -306,6 +306,10 @@
 - Vibrations and Waves, A. P. French, 1971. Still to read. The textbook to start from, with little mathematics at first.
 - Bioresonance, a study of pseudo-scientific language, Edzard Ernst, 2004. Still to read. On the words used for these machines.
 - The Secret of Life, Georges Lakhovsky, 1939. Still to read. Cells as small radio circuits: the book behind much of today's frequency healing.
+- Concerning Little Animals, Antonie van Leeuwenhoek, 1677. Still to read. The letter from Delft in which the small world first appears. https://royalsocietypublishing.org/doi/10.1098/rstl.1677.0003
+- Life at Low Reynolds Number, Edward Purcell, 1977. Still to read. A short and funny talk on swimming in honey. https://www.physics.brocku.ca/Courses/1P92_Kaur/SolidsFluids/Life-at-low-R/
+- Cell Biology by the Numbers, Ron Milo and Rob Phillips, 2015. Still to read. How large, how many, how fast: life in sums that fit on a napkin.
+- On Growth and Form, D'Arcy Wentworth Thompson, 1917. Still to read. Why living things have the shapes and sizes they have. Free to read. https://archive.org/details/ongrowthform1917thom
 - Elements, Book I, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html
 - Elements, subject index (Books I-XIII), Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/subjindex.html
 - Elements, Book XIII, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookXIII/bookXIII.html
@@ -720,3 +724,17 @@
 - From Alzheimer’s to Zebrafish, on Albert Abrams, Regulatory Affairs Professionals Society, 2014. Cited in the almanac. https://library.raps.org/SampleBook/11
 - Royal Rife, Wikipedia contributors, 2026. Cited in the almanac. https://en.wikipedia.org/wiki/Royal_Rife
 - Australia cancels all bioresonance devices, guest post at edzardernst.com, Loretta Marron, 2020. Cited in the almanac. https://edzardernst.com/2020/05/australia-cancels-all-bioresonance-devices/
+- Key Numbers in Biology, from the BioNumbers database, Uri Moran, Rob Phillips and Ron Milo, 2010. Cited in the almanac. https://bionumbers.hms.harvard.edu/
+- The unseen world: reflections on Leeuwenhoek (1677) Concerning little animals, Nick Lane, 2015. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC4360124
+- World's largest bacteria are visible to the naked eye, Natural History Museum, London, 2022. Cited in the almanac. https://www.nhm.ac.uk/discover/news/2022/june/worlds-largest-bacteria-are-visible-naked-eye.html
+- Biology: How Life Works, section 26.4, James Morris and others, 2016. Cited in the almanac. https://digfir-published.macmillanusa.com/morris2e/morris2e_ch26_4.html
+- Colorful niches of phototrophic microorganisms shaped by vibrations of the water molecule, Maayke Stomp, Jef Huisman and others, 2007. Cited in the almanac. https://academic.oup.com/ismej/article/1/4/271/7588369
+- Vibrational modes of water predict spectral niches for photosynthesis in lakes and oceans, Tadzio Holtrop, Jef Huisman and others, 2020. Cited in the almanac. https://www.nature.com/articles/s41559-020-01330-x
+- A Study of the Bactericidal Action of Ultra Violet Light, III, Frederick Gates, 1930. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC2141090
+- Structural puzzles in virology solved with an overarching icosahedral design principle, Reidun Twarock and Antoni Luque, 2019. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC6765026
+- Magnetosome formation and magnetotactic bacteria, a review, Arash Komeili and others, 2012. Cited in the almanac. https://academic.oup.com/femsre/article/36/1/232/536229
+- Phylogenetic significance of composition and crystal morphology of magnetosome minerals, Mihály Pósfai and others, 2013. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC3840360
+- Probing nanomotion of single bacteria with graphene drums, Irek Rosłoń, Farbod Alijani and others, 2022. Cited in the almanac. https://www.eurekalert.org/news-releases/949784
+- The Redfield ratio at 80, Nature Geoscience, 2014. Cited in the almanac. https://www.nature.com/ngeo/focus/redfield/index.html
+- Ocean plankton sponge up nearly twice the carbon currently assumed, University of California, Irvine, 2013. Cited in the almanac. https://news.uci.edu/?p=7190
+- Revised Estimates for the Number of Human and Bacteria Cells in the Body, Ron Sender, Shai Fuchs and Ron Milo, 2016. Cited in the almanac. https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002533

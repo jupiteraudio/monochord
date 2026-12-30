@@ -54,7 +54,7 @@ No etymology read yet.
 
 ## Its place
 
-Cosmos > As above, so below. Holds: Chakras, Chinese medicine, Iridology.
+Cosmos > As above, so below. Holds: Chakras, Chinese medicine, Iridology, Microbes.
 
 ## Connected to
 
@@ -88,6 +88,7 @@ Cosmos > As above, so below. Holds: Chakras, Chinese medicine, Iridology.
 - [Equilateral triangle](triangle.md): Three books teach the same thing: Scripture, nature and yourself. Each one explains the others.
 - [The number two](two.md): Life swings like a pendulum. Thinking carries us out into the whole, feeling brings us back to ourselves.
 - [Measured temples](measured-temples.md): Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep.
+- [Microbes](microbes.md): Life in the sea holds carbon, nitrogen and phosphorus as 106 to 16 to 1, and so does the deep water around it.
 - [The number nine](nine.md): Nine is the number of the human being, after the nine months in the womb.
 - [Patterns that make themselves](self-made-patterns.md): Ripples in sand and stripes of a zebra follow the same kind of rule.
 - [The number six](six.md): Six is the scale of the world. In six days it was finished, and on the sixth the human being was made.

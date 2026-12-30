@@ -80,3 +80,10 @@ Feynman on resonance, chapter 23. The Franklin report of 1784. Roth on biomagnet
 ## Still to be found or bought
 
 For iridology: Jensen, The Science and Practice of Iridology. For Reiki: Stein, Alternate Currents; Usui, The Original Reiki Handbook. For radiesthesia: Mermet, Principles and Practice; Barrett and Besterman, The Divining-Rod. For bioresonance: Lakhovsky, The Secret of Life; Ernst, Bioresonance, a study of pseudo-scientific language. For the electric body: Galvani, De viribus electricitatis; Becker, The Body Electric. For resonance: French, Vibrations and Waves. For Chinese medicine: the eight books in the list given on 30 December. The Readings page of the site marks every other book that is not read yet, 270 in all.
+
+## Microbes (added 30 December 2026)
+
+- Antonie van Leeuwenhoek, Concerning Little Animals, 1677. Free online.
+- Edward Purcell, Life at Low Reynolds Number, 1977. Free online.
+- D'Arcy Wentworth Thompson, On Growth and Form, 1917. Free online.
+- Ron Milo and Rob Phillips, Cell Biology by the Numbers, 2015. To buy or borrow.

@@ -1,0 +1,330 @@
+{
+  "id": "microbes",
+  "name": "Microbes",
+  "also": [
+    "bacteria",
+    "germs",
+    "viruses",
+    "little animals",
+    "microbiome",
+    "plankton"
+  ],
+  "numbers": [],
+  "summary": "The smallest living things: their size, what they are made of, the light they take in, and whether they ring.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "Etymology still to be read.",
+  "claims": [
+    {
+      "text": "A common gut bacterium is about two thousandths of a millimetre long. That is only a few waves of visible light.",
+      "sources": [
+        {
+          "id": "bionumbers",
+          "at": "cell sizes"
+        }
+      ],
+      "links": [
+        "transduction"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "So an ordinary microscope just reaches it. What is much smaller than half a wave stays a blur, however good the lens. Halve a grown person about twenty times and you are there."
+    },
+    {
+      "text": "The largest known bacterium is up to two centimetres long. The smallest are about a fifth of a thousandth of a millimetre.",
+      "sources": [
+        {
+          "id": "nhm-2022",
+          "at": "size"
+        },
+        {
+          "id": "morris-26",
+          "at": "diffusion"
+        }
+      ],
+      "links": [
+        "cosmic-octave"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Between them lie almost 17 octaves. The giant lives in the mangroves of Guadeloupe and can be picked up with tweezers."
+    },
+    {
+      "text": "Most stay small because food must drift in through the skin. Twice as wide is four times the skin, and eight times the inside.",
+      "sources": [
+        {
+          "id": "morris-26",
+          "at": "diffusion"
+        }
+      ],
+      "links": [
+        "square",
+        "cube"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "The giant bacterium gets round it with a large bag of water in the middle. Its living part is a thin layer near the skin."
+    },
+    {
+      "text": "Seven parts of ten are water. The rest is carbon, oxygen, nitrogen and hydrogen, with a little phosphorus and sulphur.",
+      "sources": [
+        {
+          "id": "bionumbers",
+          "at": "elemental composition"
+        }
+      ],
+      "links": [
+        "tuned-matter",
+        "law-of-octaves"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "For the gut bacterium the dry part has, for every carbon atom, about 1.8 of hydrogen, a half of oxygen and a quarter of nitrogen. About half its dry weight is carbon. We are made of the same few."
+    },
+    {
+      "text": "Life in the sea holds carbon, nitrogen and phosphorus as 106 to 16 to 1, and so does the deep water around it.",
+      "sources": [
+        {
+          "id": "redfield-80",
+          "at": "introduction"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [
+        {
+          "id": "martiny-2013",
+          "at": "the results"
+        }
+      ],
+      "sort": "tested",
+      "note": "Redfield saw it in 1934. The small has shaped the large here: plankton sinks, rots, and gives the sea its own proportion."
+    },
+    {
+      "text": "That proportion is an average and not a law. It runs from 195 to 28 to 1 in warm, poor water to 78 to 13 to 1 in cold, rich water.",
+      "sources": [
+        {
+          "id": "martiny-2013",
+          "at": "the results"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "sort": "tested",
+      "note": "A good warning for lovers of number. Sixteen is four octaves of one, and yet nothing is tuned here."
+    },
+    {
+      "text": "Water swings, and its overtones cut gaps in the light under the sea. In the colours between the gaps live microbes, each with a pigment that fits.",
+      "sources": [
+        {
+          "id": "stomp-2007",
+          "at": "the harmonics of water"
+        },
+        {
+          "id": "holtrop-2020",
+          "at": "abstract"
+        }
+      ],
+      "links": [
+        "tuned-matter",
+        "transduction",
+        "seven"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "The gaps lie near 742, 605, 514 and 449 millionths of a millimetre: overtones four, five, six and seven. The basic tone lies in the heat light, near 3,000."
+    },
+    {
+      "text": "Four, five, six and seven make a chord. In water it is a little flat.",
+      "sources": [
+        {
+          "id": "stomp-2007",
+          "at": "the harmonics of water"
+        }
+      ],
+      "links": [
+        "music-of-the-spheres",
+        "tuned-matter"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "On a perfect string the overtones would stand exactly as 4 to 5 to 6 to 7. A real molecule is a softer spring when it stretches far, so each overtone falls short. A stiff piano string errs the other way."
+    },
+    {
+      "text": "Ultraviolet light harms bacteria most near 260 to 270 millionths of a millimetre. One substance inside takes it in.",
+      "sources": [
+        {
+          "id": "gates-1930",
+          "at": "abstract"
+        }
+      ],
+      "links": [
+        "tuned-matter"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Gates found the curve in 1930 and could not yet name the substance. It is the material of the genes, which all life shares. So this is a tone of life, and not of one germ. It harms skin and eyes as well."
+    },
+    {
+      "text": "Every germ has a tone of its own, and the right tone breaks it.",
+      "sources": [],
+      "links": [
+        "bioresonance",
+        "cymatics"
+      ],
+      "against": [
+        {
+          "id": "purcell-1977",
+          "at": "coasting"
+        }
+      ],
+      "sort": "taught",
+      "note": "The teaching of Royal Rife. Put it to the measure: a sound of a million swings a second is one and a half millimetres long in water. A bacterium is about 700 times shorter, so the wave hardly notices it."
+    },
+    {
+      "text": "When a bacterium stops swimming it glides on for less than the width of an atom.",
+      "sources": [
+        {
+          "id": "purcell-1977",
+          "at": "coasting"
+        }
+      ],
+      "links": [
+        "tuned-matter",
+        "resonance"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "For so small a body water is as thick as honey. What cannot glide cannot ring."
+    },
+    {
+      "text": "One bacterium on a drum of carbon, two atoms thick, can be heard. It drums with its tails.",
+      "sources": [
+        {
+          "id": "roslon-2022",
+          "at": "the news release"
+        }
+      ],
+      "links": [
+        "transduction",
+        "electric-body"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Delft, 2022. It is a rustle and not a tone. When a medicine worked, the rustle faded within an hour or two. So sound may one day help to choose the right one."
+    },
+    {
+      "text": "Some bacteria carry a row of tiny magnets and turn like a compass, even when they are dead.",
+      "sources": [
+        {
+          "id": "magnetosomes",
+          "at": "introduction"
+        },
+        {
+          "id": "mtb-2013",
+          "at": "crystal size"
+        }
+      ],
+      "links": [
+        "electric-body",
+        "crystals"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "The crystals are 35 to 120 millionths of a millimetre long. A smaller one would lose its direction. A larger one would split into parts that work against each other. Life has found the size that works."
+    },
+    {
+      "text": "About half of all families of viruses build their shell on the icosahedron, the solid with twenty faces.",
+      "sources": [
+        {
+          "id": "twarock-2019",
+          "at": "introduction"
+        }
+      ],
+      "links": [
+        "platonic-solids",
+        "symmetry"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "A virus has room for very few plans. So it makes one small part and uses it sixty times or more."
+    },
+    {
+      "text": "The number of parts in such a shell is 60 times 1, 3, 4, 7, 9, 12 or 13. Two and five are left out.",
+      "sources": [
+        {
+          "id": "twarock-2019",
+          "at": "the formula of Caspar and Klug"
+        }
+      ],
+      "links": [
+        "triangle",
+        "flower-of-life",
+        "six"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Walk h steps on a honeycomb, turn, and walk k more: h times h, plus h times k, plus k times k. Twelve fives among the sixes close the ball, as on a football. A few viruses use other patterns."
+    },
+    {
+      "text": "You carry about 38 trillion bacteria and 30 trillion cells of your own.",
+      "sources": [
+        {
+          "id": "sender-2016",
+          "at": "abstract"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm",
+        "one"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "They weigh about 200 grams. The well known ten to one goes back to a quick estimate of 1972 that was copied for forty years."
+    },
+    {
+      "text": "They were first seen in Delft, by a draper who ground his own lenses.",
+      "sources": [
+        {
+          "id": "lane-2015",
+          "at": "introduction"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "sort": "past",
+      "note": "Antonie van Leeuwenhoek wrote of them to London in October 1676. He measured them against a grain of sand and a hair."
+    }
+  ],
+  "timeline": [
+    {
+      "year": 1676,
+      "when": "9 October 1676",
+      "text": "Leeuwenhoek writes to the Royal Society about little animals in water.",
+      "source": "lane-2015",
+      "lane": "wider"
+    },
+    {
+      "year": 1930,
+      "when": "1930",
+      "text": "Gates measures which ultraviolet light harms bacteria most.",
+      "source": "gates-1930",
+      "lane": "wider"
+    },
+    {
+      "year": 1934,
+      "when": "1934",
+      "text": "Redfield finds the same proportion of elements in plankton and in the deep sea.",
+      "source": "redfield-80",
+      "lane": "wider"
+    },
+    {
+      "year": 2022.4,
+      "when": "April 2022",
+      "text": "A single bacterium is heard on a drum of graphene in Delft.",
+      "source": "roslon-2022",
+      "lane": "wider"
+    }
+  ]
+}

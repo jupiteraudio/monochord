@@ -45,4 +45,5 @@ Matter > Quantum > Law of octaves.
 - [The number two](two.md): The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number.
 - [The number four](four.md): The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number.
 - [Quantum](quantum.md): The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number.
+- [Microbes](microbes.md): Seven parts of ten are water. The rest is carbon, oxygen, nitrogen and hydrogen, with a little phosphorus and sulphur.
 - [Platonic solids](platonic-solids.md): The four old elements became four new ones: water is hydrogen, air is oxygen, fire is nitrogen and earth is carbon.
