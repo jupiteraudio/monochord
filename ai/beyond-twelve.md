@@ -83,5 +83,6 @@ Number > Numbers and their meanings > Numbers beyond twelve.
 - [Resonance](resonance.md): 42: the degrees between a rainbow and the point opposite the Sun.
 - [Cube](cube.md): 42: the last number under a hundred to be written as a sum of three cubes. It took until 2019 and the spare time of 400,000 computers.
 - [Chakras](chakras.md): 50: the petals of the six lower lotuses, one for each letter of Sanskrit.
+- [Chinese medicine](chinese-medicine.md): A person has 365 joints, as the year has 365 days.
 - [The number eleven](eleven.md): Eleven and twenty-two are master numbers and are not added up to one digit.
 - [Orbits in step](orbits-in-step.md): After 600 years the Sun and the Moon stand together again at the same place.

@@ -285,6 +285,7 @@
 - The Ocean of Theosophy, William Q. Judge, 1893. Read whole. The shortest clear account of the teaching by one of the founders. It says of itself that it proves nothing here. Some pages rank peoples as young or dying races, as many books of that time did. We do not follow that. https://www.gutenberg.org/ebooks/54268
 - Wheels of Life, Anodea Judith, 1987, second edition 1999. Read whole. The best known western book on chakras. It is warm and practical, and honest about what is her own addition: light and thought as elements are hers. Do not use it to judge an illness. The parts on healing with colour and on photographs of the aura do not hold up. https://search.worldcat.org/search?q=Anodea+Judith+Wheels+of+Life
 - The Philosophy of Freedom, Rudolf Steiner, 1894, revised 1918. Read whole. Can a person be free, and how would we know? Steiner starts from thinking, the one thing we make ourselves and can still look at. Slow reading, and worth it. His later teaching on races goes against the chapter on the individual in this book. https://gutenberg.org/files/55761/55761-h/55761-h.htm
+- The Inner Classic of the Yellow Emperor (Huangdi neijing), Anonymous, c. 100 BCE. Read in part. The root of all Chinese medicine, in two halves of 81 chapters: Suwen and Lingshu. So far we have only used passages from chapters 8, 9 and 67 of the first and 12 of the second, in Chinese. https://zh.wikisource.org/wiki/素問
 - Elements, Book I, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html
 - Elements, subject index (Books I-XIII), Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/subjindex.html
 - Elements, Book XIII, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookXIII/bookXIII.html
@@ -629,3 +630,16 @@
 - Theosophy, Race, and the Study of Esotericism, in Journal of the American Academy of Religion 89, Julian Strube, 2021. Cited in the almanac. https://academic.oup.com/jaar/article/89/4/1180/6500917
 - Anthroposophy and Racism, in Aura 14, Sven Ove Hansson, 2025. Cited in the almanac. https://journals.uis.no/index.php/AURA/article/download/791/482/3309
 - The Philosophy of Freedom, also called The Philosophy of Spiritual Activity, Rudolf Steiner, 1894. Cited in the almanac. https://gutenberg.org/files/55761/55761-h/55761-h.htm
+- The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), chapters 8 and 9, Anonymous, c. 100 BCE. Cited in the almanac. https://zh.wikisource.org/wiki/黃帝內經/素問第三卷
+- The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), chapter 67, Anonymous, edition of 762. Cited in the almanac. https://zh.wikisource.org/wiki/黃帝內經/素問第十九卷
+- The Inner Classic of the Yellow Emperor, Lingshu, chapter 12, Anonymous, c. 100 BCE. Cited in the almanac. https://zh.wikisource.org/wiki/黃帝內經/靈樞第三卷
+- Between Heaven and Earth: Selected Translations from the Classics, Various, tr. Heiner Fruehauf, 2nd century BCE and later. Cited in the almanac. https://classicalchinesemedicine.org/between-heaven-earth-selected-translations-from-the-classics/
+- The Channels: A Preliminary Examination of a Lacquered Figurine from the Western Han Period, in Early China, He Zhiguo and Vivienne Lo, 1996. Cited in the almanac. https://www.cambridge.org/core/product/C264C55681F0B94B983C089383D268A6
+- Communist Medicine: the emergence of TCM and barefoot doctors, Xiaoping Fang, 2022. Cited in the almanac. https://dr.ntu.edu.sg/server/api/core/bitstreams/b270bd05-6252-4298-b749-a8afe5701658/content
+- Outline of the History of Chinese Medicine in the People's Republic of China, East Asian Science, Technology and Society, 2008. Cited in the almanac. https://informahealthcare.com/doi/abs/10.1215/s12280-009-9072-y
+- The discovery of artemisinin and the Nobel Prize in Physiology or Medicine, Xin-zhuan Su and Louis H. Miller, 2015. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC4966551
+- Tu Youyou, in Women who changed science, The Nobel Prize, 2015. Cited in the almanac. https://www.nobelprize.org/stories/women-who-changed-science/tu-youyou/
+- Acupuncture for chronic pain: individual patient data meta-analysis, A. J. Vickers and others, 2012, updated 2018. Cited in the almanac. https://pubmed.ncbi.nlm.nih.gov/22965186/
+- Electrical properties of acupuncture points and meridians: a systematic review, A. C. Ahn and others, 2008. Cited in the almanac. https://pubmed.ncbi.nlm.nih.gov/18240287/
+- Chinese Herbs Containing Aristolochic Acid Associated with Renal Failure and Urothelial Carcinoma, Review article, doi 10.1155/2014/569325, 2014. Cited in the almanac. https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4241283/
+- Medical Astrology: Astrological Anatomy, Yale University Library, 2020. Cited in the almanac. https://onlineexhibits.library.yale.edu/s/medicalastrology/page/astrological-anatomy

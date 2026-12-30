@@ -242,6 +242,7 @@ Some of the best known "ancient" ideas are younger than the railway. The thing m
 - The noun is young: it was coined in the late 18th century, long after most of the currents it describes. [Repeated. About the past] For: Marco Pasi, Esotericism Emergent, Origin of the term; Wikipedia, Western esotericism, Etymology.
 - They are the notes of the old hymn to John the Baptist. [Disputed. About the past] For: Brendan Murphy, The Mysterious Solfeggio Tones, reports the claim and its critics; Meer, Solfeggio frequencies. Against: Ian Le Guillou, Science Feedback, Review of a claim about Solfeggio frequencies, apart from the name, the two are unrelated.
 - In the old text the elements are yellow, white, red, smoky and white. The rainbow, red below and violet above, came in the 1930s. Note: Judith uses the rainbow and says openly that the Tantric texts have other colours. The seven colours of the rainbow are themselves a choice made by Newton. [Several witnesses. About the past] For: Arthur Avalon (Sir John Woodroffe), The Serpent Power, with the Description of the Six Centres of Purnananda, pp. 141-142; Kurt Leland, The Rainbow Body: How the Western Chakra System Came to Be.
+- The one system called Traditional Chinese Medicine was put together in the 1950s. Note: The texts are two thousand years old. Before that time there were many schools side by side, and they often disagreed. The state chose, joined and taught one version. [Several witnesses. About the past] For: Xiaoping Fang, Communist Medicine: the emergence of TCM and barefoot doctors; East Asian Science, Technology and Society, Outline of the History of Chinese Medicine in the People's Republic of China.
 
 Why it may be so:
 
@@ -263,6 +264,7 @@ A garden in every drop. A tower made of towers. The sky in a human being. Again 
 - Skin is like the sky, flesh like the earth, bones like mountains, veins like rivers, blood like the sea and hair like plants. Note: A Zoroastrian book in Middle Persian, written down about the 9th century from older matter. [Single witness. Taught or told] For: Encyclopaedia Iranica, Microcosm and macrocosm, quoting the Bundahishn, ch. 28.
 - A human being has seven parts, from the body up to pure spirit. Note: It sounds Indian, and the names are Sanskrit. But Hindu teaching usually counts five. Goodrick-Clarke traces the seven to Western astrology, alchemy and Kabbalah. [Single witness. Taught or told] For: Nicholas Goodrick-Clarke, The Western Esoteric Traditions, chapters 11 and 12, ch. 11, table of 1881.
 - In music the rise and fall of loudness and pitch follows a pattern that is alike on short and long times. Note: It is called 1/f. It stands between pure chance and full order. Tunes made by it pleased listeners. Tunes of pure chance seemed too random, and those of the strict kind too predictable. You can hear all three on this page. [Repeated. Can be tested] For: Richard Voss and John Clarke, Nature 258, 1/f noise in music and speech; Richard Voss and John Clarke, 1/f noise in music: music from 1/f noise.
+- The body is a country. The heart is its ruler, the lungs the minister, the liver the general who makes the plans. Note: The stomach keeps the granary and the gall bladder decides. When the ruler is clear, says the chapter, those below are at peace. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), chapters 8 and 9, ch. 8.
 
 Why it may be so:
 
@@ -312,3 +314,24 @@ Why it may be so:
 How to test it: Before you look up a fourth tradition, write down which shape you expect for earth and for fire. If it says something else, the pattern is weaker than it seems.
 
 Try it: Ask five people to draw earth, water, fire and air as simple shapes, without telling them why. Count how many draw earth as a block and fire as a point.
+
+## The body as a calendar
+
+Twelve months, twelve channels, twelve signs, 365 days, 365 joints. From China to the Mediterranean people counted the year and then found it again in themselves.
+
+- Twelve channels run through the body like twelve rivers through the land. Each has its own river and its own organ. Note: The channel of the bladder, for one, is the river Qing. China was a land of dams and canals, and its medicine speaks of flow, flood and blockage. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, chapter 12, the opening.
+- A person has 365 joints, as the year has 365 days. Note: A grown body has about 206 bones. So nobody counted here. The year gave the number. [Several witnesses. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), chapters 8 and 9, ch. 9; Various, tr. Heiner Fruehauf, Between Heaven and Earth: Selected Translations from the Classics, Huainanzi, with 366.
+- The oldest books on the channels know eleven, not twelve. A small lacquered figure from the same time shows ten lines. Note: They come from tombs of the 2nd century BCE. We read it like this: twelve is the number of the months, and in time the body was made to match. [Single witness. About the past] For: He Zhiguo and Vivienne Lo, The Channels: A Preliminary Examination of a Lacquered Figurine from the Western Han Period, in Early China.
+- Twelve signs of the sky rule the body from head to foot: the Ram has the head, the Fishes the feet. Note: Doctors in Europe looked at this figure before they let blood. China did the same with twelve channels. [Single witness. Taught or told] For: Yale University Library, Medical Astrology: Astrological Anatomy.
+- Twelve simple letters made the signs, the months and the limbs of the body. [Several witnesses. Taught or told] For: anonymous, tr. W. W. Westcott (1887), Sepher Yetzirah, or the Book of Creation, ch. V, 2; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 356-357, his version; Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. LXXIV.
+- 365: the letters of Abraxas add up to the days of the year. Note: 1 + 2 + 100 + 1 + 60 + 1 + 200 = 365. [Several witnesses. Can be worked out] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 202; Irenaeus of Lyon, Against Heresies, book I, book I, ch. 24, 7.
+
+Why it may be so:
+
+- Life: A body does keep time. We sleep, wake, warm up and grow old in step with days and seasons.
+- Order: The year is the best count that everyone shares. If the body has the same number, it belongs to the same order, and that is a comfort.
+- The count was bent: China shows how it happens. First there were ten or eleven channels, later twelve. The number came from the sky, and the body was made to fit.
+
+How to test it: Ask what was counted first. If the number stands in the calendar long before anyone looked at the body, the body has not confirmed it.
+
+Try it: Count something in your own body: ribs, teeth, steps in a minute. Write the number down before you look for a meaning. How long does it take you to find one?

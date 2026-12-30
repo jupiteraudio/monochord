@@ -41,6 +41,7 @@ Matter > Homeopathy.
 
 ## Connected to
 
+- [Chinese medicine](chinese-medicine.md): Needles ease long-lasting pain a little more than sham needles do.
 - [Crystals](crystals.md): Crystals heal.
 - [As above, so below](macrocosm-and-microcosm.md): Like is healed by like: a remedy is chosen by the signs it causes in the healthy.
 - [Transduction](transduction.md): Shaking and diluting raise the power of a remedy.

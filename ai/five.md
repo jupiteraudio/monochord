@@ -62,6 +62,7 @@ Number > Numbers and their meanings > The number five.
 
 - [Numbers beyond twelve](beyond-twelve.md): 72: the sacred names of God, one for every five degrees of the sky.
 - [Chakras](chakras.md): Each of the five lower lotuses holds an element, and each element has a shape: a square for earth, a crescent for water, a triangle for fire, a six-pointed star for air, a circle for space.
+- [Chinese medicine](chinese-medicine.md): Five days make a step, three steps a breath of the year, six breaths a season, four seasons a year.
 - [Ways of counting](counting-systems.md): The Maya counted in twenties, on fingers and toes. Five has a sign of its own.
 - [The number two](two.md): Five is marriage, because it joins the first even number with the first odd one.
 - [The number three](three.md): Five is marriage, because it joins the first even number with the first odd one.

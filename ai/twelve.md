@@ -44,6 +44,7 @@ Etymology still to be read.
 - The Sun has six gates in the east and six in the west, and goes through them in the course of the year. [Single witness. Taught or told] For: Book of Enoch, tr. R. H. Charles, The Book of Enoch, part III: the heavenly luminaries, ch. 72, v. 2-6.
 - Twelve torments of matter leave the soul when ten powers come. [Single witness. Taught or told] For: Corpus Hermeticum, Books I and XIII (Italian edition), XIII, 7-10.
 - Twelve equal balls fit around one, each touching it. [Single witness. Can be worked out] For: Wikipedia, Sphere packing.
+- Twelve signs of the sky rule the body from head to foot: the Ram has the head, the Fishes the feet. Note: Doctors in Europe looked at this figure before they let blood. China did the same with twelve channels. [Single witness. Taught or told] For: Yale University Library, Medical Astrology: Astrological Anatomy.
 
 ## History
 
@@ -56,6 +57,7 @@ Number > Numbers and their meanings > The number twelve.
 ## Connected to
 
 - [Numbers beyond twelve](beyond-twelve.md): 108: twelve parts of the sky times nine planets. So the number stands for the universe.
+- [Chinese medicine](chinese-medicine.md): Twelve channels run through the body like twelve rivers through the land. Each has its own river and its own organ.
 - [Circle](circle.md): Arthur gave his knights a round table, so that no seat stood above another.
 - [The number eleven](eleven.md): Eleven oversteps ten, the number of the commandments, and does not reach twelve, the number of grace. So it stands for sin and penance.
 - [The number seven](seven.md): Samson is the Sun, and his seven locks are the seven warm months. When they are cut, his strength is gone until spring.

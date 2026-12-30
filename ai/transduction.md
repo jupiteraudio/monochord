@@ -100,6 +100,7 @@ Sound > Resonance > Transduction.
 ## Connected to
 
 - [Chakras](chakras.md): A Kirlian photograph does not show the subtle body. The glow changes with the moisture on the skin.
+- [Chinese medicine](chinese-medicine.md): No one has shown that the points and channels carry electricity differently from the skin beside them.
 - [Cymatics](cymatics.md): Sand on a sounding plate moves to the lines that stay still.
 - [Gospel of Thomas](gospel-of-thomas.md): Light is in all things: in split wood and under a lifted stone.
 - [Homeopathy](homeopathy.md): Shaking and diluting raise the power of a remedy.
