@@ -270,3 +270,23 @@ Why it may be so:
 How to test it: Ask what is really repeated: a shape, a rule or only a word? Then ask how many times. A fern does it about four times. If the answer is once, you have a comparison and no pattern.
 
 Try it: Look at a cauliflower, or better a Romanesco. Break off a piece, then a piece of the piece. Count how often it still looks the same.
+
+## Words inside words
+
+The body is a tomb. Adam is a temple. There is a god in the jail. In every age people have taken a word apart and found another one waiting inside.
+
+- Socrates explains names by the words he hears inside them: the body, soma, is the tomb of the soul, sema. Note: He plays and means it, both at once. He also gives the warning himself: if letters may be put in and taken out at will, any name can be made to fit anything. [Single witness. Taught or told] For: Plato, Cratylus, translated by Benjamin Jowett, 400c, and 414d on adding and dropping letters.
+- Say an English word slowly and an older name sounds inside it: El, the old god, in jail, sale, veil and real. Note: A modern teaching. The dictionaries go another way: the book hears 'demon' in 'democratic', but the word comes from the Greek demos, the people. See the pattern 'Words inside words' for a test. [Disputed. Taught or told] For: James Evans Bomar III, The Code to the Matrix, first edition, pp. 76-83. Against: Merriam-Webster, Demos, in the online dictionary.
+- Adam is 46 in Greek letters, and the Temple was forty-six years in the building. So the first human being is an image of the Temple. Note: 1 + 4 + 1 + 40 = 46. The four letters also begin the Greek names of east, west, north and south, so Adam stands for people everywhere. [Repeated. Taught or told] For: Augustine, Tractates on the Gospel of John, tractate 10, paragraph 12; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 390, after Augustine.
+- The four letters over the cross, I N R I, name the elements in Hebrew: water, fire, air and earth. Note: The Gospel of John gives the plain meaning: Jesus of Nazareth, King of the Jews. [Single witness. Taught or told] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 324.
+- The letters of Abraxas add up to 365, the days of the year, and so do those of Mithras. Note: Hall takes this from Godfrey Higgins. The sum for Mithras depends on the spelling chosen. Irenaeus tells it of Abraxas only: 1 + 2 + 100 + 1 + 60 + 1 + 200 = 365. [Several witnesses. Can be worked out] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 58; Irenaeus of Lyon, Against Heresies, book I, book I, ch. 24, 7.
+
+Why it may be so:
+
+- History: Some words really do share a root, and then the likeness tells a true story. Old spellings show which ones.
+- Memory: A play on words sticks. 'Body, tomb' holds a whole teaching in two sounds, whether or not the words are family.
+- Chance: A language has few sounds and many short words. We took 21 first sounds of English, any vowel, and an L at the end. All 21 gave a word or a name. So did endings in K, M, N, R, S, T and Z. A search that cannot fail tells us nothing about L.
+
+How to test it: Before you look, write down what would count as a miss. Then try the same search with another ending. If it finds just as much, the finding came from the method.
+
+Try it: Take your own name and listen for words in it. Then do the same with the name of someone you do not like. Notice which words you choose to keep.

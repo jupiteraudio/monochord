@@ -279,6 +279,8 @@
 - Numbers: Their Occult Power and Mystic Virtues, W. Wynn Westcott, 1890, third edition 1911. Still to read. One chapter for each number to thirteen, then higher ones. Hall leans on it. https://archive.org/details/numberstheiroccu1911west
 - Amphitheatrum sapientiae aeternae, Heinrich Khunrath, 1595; 1609. Read whole. In Latin, with some German. 365 verses from the Bible, one for each day of a year, in seven steps, with large engraved plates. Read from a poor scan: the Hebrew, the Greek and the black letter could not be read. https://archive.org/details/amphitheatrvmsap00khun
 - Timaeus, Plato, tr. Benjamin Jowett, c. 360 BCE. Still to read. The world made by number, ratio and five solids. Parts of it are cited here in other editions. https://www.gutenberg.org/ebooks/1572
+- The Code to the Matrix, James Evans Bomar III, 2010. Read whole. Reads English words by sound and joins Sumerian, biblical and Egyptian names into one story of hidden rulers. Useful as a document of its time and for its pictures: the 1483 woodcuts and the tables of alphabets. Read with care. It blames whole peoples and faiths, gives unsafe advice on medicine and vaccines, and dates a great change to 2010 or 2012 that did not come. We take none of that as evidence.
+- The Legendary History of the Cross, John Ashton, 1887, woodcuts of 1483. Read in part. Sixty-four pictures that follow one piece of wood from Adam to Heraclius. The notes on the woodcuts were read, not the whole book. https://www.gutenberg.org/ebooks/46800
 - Elements, Book I, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html
 - Elements, subject index (Books I-XIII), Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/subjindex.html
 - Elements, Book XIII, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookXIII/bookXIII.html
@@ -606,3 +608,8 @@
 - Opticks, second edition, Isaac Newton, 1718. Cited in the almanac. https://newtonproject.ox.ac.uk/view/texts/xml/NATP00046
 - Newton's prisms, School of Physics, University of New South Wales, no date given. Cited in the almanac. https://animations.physics.unsw.edu.au/jw/light/Newtons-prisms.htm
 - Eugnostos (Polish translation from the Coptic), Śląskie Studia Historyczno-Teologiczne 39, Eugnostos the Blessed, translated by Wincenty Myszor, about 1st or 2nd century; this translation 2006. Cited in the almanac. https://journals.us.edu.pl/index.php/ssht/article/download/17489/13384
+- The Code to the Matrix, first edition, James Evans Bomar III, 2010. Cited in the almanac. https://search.worldcat.org/search?q=bomar+code+to+the+matrix
+- The Legendary History of the Cross: sixty-four woodcuts from a Dutch book of 1483, John Ashton, 1887, on a book of 1483. Cited in the almanac. https://www.gutenberg.org/ebooks/46800
+- Cratylus, translated by Benjamin Jowett, Plato, 4th century BCE. Cited in the almanac. https://www.gutenberg.org/files/1616/1616-h/1616-h.htm
+- Cassini: Saturn's Perplexing Hexagon, NASA, read 2026. Cited in the almanac. https://science.nasa.gov/mission/cassini/science/saturn/hexagon-in-motion
+- Demos, in the online dictionary, Merriam-Webster, read 2026. Cited in the almanac. https://www.merriam-webster.com/dictionary/demos

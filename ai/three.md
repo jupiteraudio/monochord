@@ -79,3 +79,4 @@ Number > Numbers and their meanings > The number three.
 - [Gematria](gematria.md): Three letters are mothers of the rest: Aleph, Mem and Shin, for air, water and fire.
 - [The number two](two.md): Two stands for strife and boldness, because it was the first to step away from one.
 - [Vortex mathematics](vortex-mathematics.md): 3 and 6 turn into each other, and 9 stays 9. Rodin calls 9 the control, and spirit.
+- [World tree](world-tree.md): Three seeds of the tree of life are laid under the tongue of dead Adam. A cedar, a cypress and a pine grow from them, join into one trunk, and become the wood of the Cross.

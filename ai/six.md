@@ -52,10 +52,12 @@ Etymology still to be read.
 - Small balls lie closest in sixes, six around one. Snow and honeycomb follow. [Several witnesses. Can be tested] For: Philip Ball, Nature 480, On the Six-Cornered Snowflake; International Union of Crystallography, Johannes Kepler: the first scientific crystallographer.
 - The square of the Sun has six rows. Each adds up to 111, and all of it to 666. Note: 6 x 111 = 666, and 1 to 36 add up to 666. [Single witness. Can be worked out] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XXII.
 - Soap films always meet in threes, at 120 degrees. Cells of six sides cut a surface into equal parts with the least wall. Note: Three equal angles share a full circle, and that is the corner of a hexagon. People guessed the second part since antiquity. Thomas Hales proved it in 1999. [Several witnesses. Can be worked out] For: Trinity College Dublin, Plateau's rules; Aladár Heppes and Frank Morgan, Planar Clusters, on the theorem of Hales; David Wakeham, Why is a soap bubble like a railway?.
+- A jet stream with six sides runs around the north pole of Saturn. Note: It is about 30,000 km across. In a turning tank of water the same kind of wave makes squares and octagons too, so six is what the speed gives and no signature. Some books put a hexagon at both poles. The south has none, and nobody knows yet why. [Single witness. Can be tested] For: NASA, Cassini: Saturn's Perplexing Hexagon.
 
 ## History
 
 - early 5th century: Augustine explains the six days of the world by the perfection of six. (Augustine of Hippo, tr. M. Dods, The City of God, book XI)
+- 1980 and 1981: The Voyager craft pass Saturn and see a six-sided stream of cloud at its north pole. (NASA, Cassini: Saturn's Perplexing Hexagon)
 
 ## Its place
 
@@ -78,3 +80,5 @@ Number > Numbers and their meanings > The number six.
 - [Crystals](crystals.md): Small balls lie closest in sixes, six around one. Snow and honeycomb follow.
 - [Flower of life](flower-of-life.md): Small balls lie closest in sixes, six around one. Snow and honeycomb follow.
 - [Squares of the planets](planetary-squares.md): The square of the Sun has six rows. Each adds up to 111, and all of it to 666.
+- [Patterns that make themselves](self-made-patterns.md): A jet stream with six sides runs around the north pole of Saturn.
+- [Resonance](resonance.md): A jet stream with six sides runs around the north pole of Saturn.

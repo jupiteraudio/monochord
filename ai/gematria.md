@@ -41,10 +41,13 @@ The path is debated: the same page also gives Greek grammatia and 'gamma tria', 
 - The number 318 is a sign for Christ. It is also how wide a circle is that measures 1,000 around. Note: Both hold on their own: the first is an old Christian reading, and 1,000 divided by pi is 318.3. That the one explains the other is Skinner's idea. [Single witness. Taught or told] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 85 and 233-234.
 - The four letters over the cross, I N R I, name the elements in Hebrew: water, fire, air and earth. Note: The Gospel of John gives the plain meaning: Jesus of Nazareth, King of the Jews. [Single witness. Taught or told] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 324.
 - The Hebrew word for year adds up to 355, the days of a long year of twelve moons. Note: The sum is right. Twelve moons take a little over 354 days, and the Hebrew calendar has years of 353, 354 and 355 days. [Single witness. Can be worked out] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 208.
+- Socrates explains names by the words he hears inside them: the body, soma, is the tomb of the soul, sema. Note: He plays and means it, both at once. He also gives the warning himself: if letters may be put in and taken out at will, any name can be made to fit anything. [Single witness. Taught or told] For: Plato, Cratylus, translated by Benjamin Jowett, 400c, and 414d on adding and dropping letters.
+- Say an English word slowly and an older name sounds inside it: El, the old god, in jail, sale, veil and real. Note: A modern teaching. The dictionaries go another way: the book hears 'demon' in 'democratic', but the word comes from the Greek demos, the people. See the pattern 'Words inside words' for a test. [Disputed. Taught or told] For: James Evans Bomar III, The Code to the Matrix, first edition, pp. 76-83. Against: Merriam-Webster, Demos, in the online dictionary.
 
 ## History
 
 - 8th century BCE: An inscription of Sargon II gives a wall the length of the number of his name. (Wikipedia, Gematria)
+- 4th century BCE: Plato lets Socrates hunt for the words hidden in names, half in play. (Plato, Cratylus, translated by Benjamin Jowett)
 - by 79 CE: A wall in Pompeii says: I love her whose number is 545. (Wikipedia, Isopsephy)
 - 1523: John Skelton uses an English letter code in a poem. (Wikipedia, Gematria)
 - 1976: James Lees makes the English Qaballa to read Crowley's Book of the Law. (Wikipedia, Gematria)
@@ -70,6 +73,7 @@ Number > Gematria.
 - [Resonance](resonance.md): God made the world with numbers, letters and sounds, and in him the three are one.
 - [Circle](circle.md): The number 318 is a sign for Christ. It is also how wide a circle is that measures 1,000 around.
 - [Orbits in step](orbits-in-step.md): The Hebrew word for year adds up to 355, the days of a long year of twelve moons.
+- [Vortex mathematics](vortex-mathematics.md): Say an English word slowly and an older name sounds inside it: El, the old god, in jail, sale, veil and real.
 - [Numbers and their meanings](numbers.md): Add the digits of any number until one is left. So every number goes back to one of the first nine.
 - [The number one](one.md): The first of the ten Sefirot is the Spirit of the living God.
 - [Pentagram](pentagram.md): The Pythagoreans wrote the letters of the Greek word for health in the inner angles of the star.
@@ -78,4 +82,3 @@ Number > Gematria.
 - [The number three](three.md): Three letters are mothers of the rest: Aleph, Mem and Shin, for air, water and fire.
 - [Transduction](transduction.md): Give each letter its own note, and two musicians can talk through their instruments.
 - [The number twelve](twelve.md): Twelve simple letters made the signs, the months and the limbs of the body.
-- [Vortex mathematics](vortex-mathematics.md): Rodin's search began with a name: Abha, a holy name of the Bahá'í Faith, whose Arabic letters add up to nine.

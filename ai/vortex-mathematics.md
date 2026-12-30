@@ -37,6 +37,7 @@ Number > Ways of counting > Vortex mathematics.
 ## Connected to
 
 - [Ways of counting](counting-systems.md): A digit sum belongs to counting in tens. Count in twelves, and the same number leads to another digit.
+- [Gematria](gematria.md): Say an English word slowly and an older name sounds inside it: El, the old god, in jail, sale, veil and real.
 - [The number nine](nine.md): Nine multiplied by any number leads back to nine.
 - [Numbers and their meanings](numbers.md): Add the digits of any number until one is left. So every number goes back to one of the first nine.
 - [The number seven](seven.md): Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729.
@@ -44,4 +45,3 @@ Number > Ways of counting > Vortex mathematics.
 - [Nikola Tesla](tesla.md): As a boy he counted his steps, and every repeated act had to be divisible by three.
 - [The number two](two.md): Double one again and again, add the digits, and the result runs 1, 2, 4, 8, 7, 5 and starts anew.
 - [The number three](three.md): 3 and 6 turn into each other, and 9 stays 9. Rodin calls 9 the control, and spirit.
-- [Gematria](gematria.md): Rodin's search began with a name: Abha, a holy name of the Bahá'í Faith, whose Arabic letters add up to nine.
