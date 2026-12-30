@@ -4333,5 +4333,181 @@
     "rights": "Free to read online",
     "url": "https://bkv.unifr.ch/en/works/cpg-1306/versions/against-heresies/divisions/103",
     "witness": "irenaeus"
+  },
+  {
+    "id": "mcclung-scarab",
+    "author": "Elaine Altman Evans, McClung Museum",
+    "title": "The Sacred Scarab",
+    "year": 1996,
+    "when": "1996",
+    "kind": "scholarship",
+    "rights": "Free to read online",
+    "url": "https://mcclungmuseum.utk.edu/1996/01/01/sacred-scarab/",
+    "witness": "mcclung-scarab"
+  },
+  {
+    "id": "cooney-scarab",
+    "author": "Kathlyn M. Cooney",
+    "title": "Scarab, UCLA Encyclopedia of Egyptology",
+    "year": 2008,
+    "when": "2008",
+    "kind": "scholarship",
+    "rights": "Free to read online",
+    "url": "https://journalpub.escholarship.org/nelc_uee/article/3956/galley/2532/download",
+    "witness": "cooney-scarab"
+  },
+  {
+    "id": "gem-lotus",
+    "author": "Global Egyptian Museum",
+    "title": "Glossary: Lotus",
+    "year": 2005,
+    "when": "no date given",
+    "kind": "reference",
+    "rights": "Free to read online",
+    "url": "https://globalegyptianmuseum.org/glossary.aspx?id=225",
+    "witness": "gem-lotus"
+  },
+  {
+    "id": "tricycle-lotus",
+    "author": "Tricycle",
+    "title": "The Lotus",
+    "year": 2000,
+    "when": "no date given",
+    "kind": "reference",
+    "rights": "Free to read online",
+    "url": "https://tricycle.org/magazine/the-lotus/",
+    "witness": "tricycle-lotus"
+  },
+  {
+    "id": "newgrange-trispiral",
+    "author": "Newgrange.com",
+    "title": "Newgrange Tri-Spiral",
+    "year": 2020,
+    "when": "no date given",
+    "kind": "reference",
+    "rights": "Free to read online",
+    "url": "https://www.newgrange.com/tri-spiral.htm",
+    "witness": "newgrange-trispiral"
+  },
+  {
+    "id": "bas-menorah-coin",
+    "author": "Biblical Archaeology Society Library, photograph by Yaakov Meshorer",
+    "title": "Bronze coin of Mattathias Antigonus with a menorah",
+    "year": 2020,
+    "when": "no date given",
+    "kind": "reference",
+    "rights": "Free to read online",
+    "url": "https://library.biblicalarchaeology.org/images/bsba050504923ljpg/",
+    "witness": "bas-menorah-coin"
+  },
+  {
+    "id": "livescience-magdala",
+    "author": "Live Science",
+    "title": "Magdala stone: carving of a menorah",
+    "year": 2025,
+    "when": "no date given",
+    "kind": "reference",
+    "rights": "Free to read online",
+    "url": "https://www.livescience.com/archaeology/magdala-stone-2-000-year-old-carving-from-jerusalem-is-worlds-oldest-known-depiction-of-a-menorah",
+    "witness": "livescience-magdala"
+  },
+  {
+    "id": "till-hypogeum",
+    "author": "Rupert Till",
+    "title": "An archaeoacoustic study of the Ħal Saflieni Hypogeum on Malta, Antiquity 91",
+    "year": 2017,
+    "when": "2017",
+    "kind": "scholarship",
+    "rights": "Free to read online",
+    "url": "https://eprints.hud.ac.uk/id/eprint/30678/1/archaeoacoustic%20Study%20of%20Hypogeum_Till%20author%20copy.pdf",
+    "witness": "till-hypogeum"
+  },
+  {
+    "id": "wolfe-hypogeum",
+    "author": "Kristina Wolfe, Douglas Swanson, Rupert Till",
+    "title": "The Frequency Spectrum and Geometry of the Ħal Saflieni Hypogeum Appear Tuned",
+    "year": 2020,
+    "when": "2020",
+    "kind": "scholarship",
+    "rights": "Free to read online",
+    "url": "https://ar5iv.labs.arxiv.org/html/2010.13697",
+    "witness": "wolfe-hypogeum"
+  },
+  {
+    "id": "debertolis-hypogeum",
+    "author": "Paolo Debertolis, Fernando Coimbra, Linda Eneix",
+    "title": "Archaeoacoustic Analysis of the Ħal Saflieni Hypogeum in Malta",
+    "year": 2015,
+    "when": "2015",
+    "kind": "scholarship",
+    "rights": "Free to read online",
+    "url": "https://www.um.edu.mt/library/oar/handle/123456789/16630",
+    "witness": "debertolis-hypogeum"
+  },
+  {
+    "id": "tue-epidaurus",
+    "author": "Cursor, Eindhoven University of Technology",
+    "title": "Superb acoustics Greek theaters proven mythical",
+    "year": 2017,
+    "when": "2017",
+    "kind": "reference",
+    "rights": "Free to read online",
+    "url": "https://cursor.tue.nl/en/news/2017/oktober/superb-acoustics-greek-theaters-proven-mythical",
+    "witness": "tue-epidaurus"
+  },
+  {
+    "id": "shaltout-belmonte",
+    "author": "Mosalam Shaltout and Juan Antonio Belmonte",
+    "title": "On the Orientation of Ancient Egyptian Temples: (1) Upper Egypt and Lower Nubia",
+    "year": 2005,
+    "when": "2005",
+    "kind": "scholarship",
+    "rights": "Free to read online",
+    "url": "https://webs.um.es/bussons/arqueoastronomia.pdf",
+    "witness": "shaltout-belmonte"
+  },
+  {
+    "id": "greekreporter-simbel",
+    "author": "Greek Reporter",
+    "title": "Rare Solar Event Lights Up 3,000-Year-Old Ramses II Temple",
+    "year": 2026,
+    "when": "2026",
+    "kind": "reference",
+    "rights": "Free to read online",
+    "url": "https://greekreporter.com/2026/10/23/rare-solar-event-ramses-ii-temple-egypt/",
+    "witness": "greekreporter-simbel"
+  },
+  {
+    "id": "hao-sundagger",
+    "author": "High Altitude Observatory",
+    "title": "The Sun Dagger",
+    "year": 2020,
+    "when": "no date given",
+    "kind": "reference",
+    "rights": "Free to read online",
+    "url": "https://www2.hao.ucar.edu/Education/SolarAstronomy/sun-dagger",
+    "witness": "hao-sundagger"
+  },
+  {
+    "id": "schaefer-sundagger",
+    "author": "Bradley E. Schaefer and James Stamm",
+    "title": "The Picture Rocks Sun Dagger",
+    "year": 2020,
+    "when": "about 2020",
+    "kind": "scholarship",
+    "rights": "Free to read online",
+    "url": "https://arxiv.org/pdf/2012.10834",
+    "witness": "schaefer-sundagger"
+  },
+  {
+    "id": "religionfacts-spiral",
+    "author": "ReligionFacts",
+    "title": "Triple spiral",
+    "year": 2020,
+    "when": "no date given",
+    "kind": "reference",
+    "rights": "Free to read online",
+    "url": "https://religionfacts.com/triple-spiral",
+    "witness": "religionfacts-spiral"
   }
 ]

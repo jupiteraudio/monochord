@@ -18,6 +18,10 @@ triangle:()=>pg(P(3,46,-90,50,58),"none",st(R,6)),
 cross:()=>[[50,14],[50,38],[26,38],[74,38],[50,62],[50,86]].map((p,i)=>pg([[p[0]-12,p[1]-12],[p[0]+12,p[1]-12],[p[0]+12,p[1]+12],[p[0]-12,p[1]+12]],i==1?R:B,st(W,2))).join(""),
 vesica:()=>F["vesica-piscis"](),
 lyre:()=>`<path d="M22 10Q8 60 34 84H66Q92 60 78 10" fill="none" ${st(B,7)}/>`+ln([20,24],[80,24],K,5)+[34,42,50,58,66].map(x=>ln([x,24],[x,84],R,2)).join(""),
+scarab:()=>ci(50,16,11,R)+`<path d="M34 44Q20 36 22 20M66 44Q80 36 78 20M28 58H10M72 58H90M32 74Q20 80 18 94M68 74Q80 80 82 94" fill="none" ${st(K,4.5)}/><ellipse cx="50" cy="64" rx="24" ry="29" fill="${B}"/><path d="M36 38A15 12 0 0 1 64 38Z" fill="${K}"/><path d="M27 53H73M50 53V93" fill="none" ${st(W,2.5)}/>`,
+lotus:()=>[[-62,B],[62,B],[-34,R],[34,R],[0,B]].map(([a,c])=>`<path d="M50 78Q32 46 50 12Q68 46 50 78Z" transform="rotate(${a} 50 78)" fill="${c}" ${st(W,2)}/>`).join("")+`<path d="M8 86Q22 78 36 86T64 86T92 86" fill="none" ${st(K,4)}/>`,
+"triple-spiral":()=>[-90,30,150].map((a,k)=>{const r=a*Math.PI/180,X=50+24*Math.cos(r),Y0=50+(24*Math.sin(r))+4,d=[];for(let i=0;i<=80;i++){const u=i/80,q=r+Math.PI+u*Math.PI*5,z=24*(1-u)+1.5;d.push((X+z*Math.cos(q)).toFixed(1)+" "+(Y0+z*Math.sin(q)).toFixed(1))}return`<path d="M${d.join("L")}" fill="none" ${st([B,R,K][k],4)}/>`}).join(""),
+menorah:()=>[12,24,36].map((r,i)=>`<path d="M${50-r} 26A${r} ${r+6} 0 0 0 ${50+r} 26" fill="none" ${st([K,R,B][i],5)}/>`).join("")+ln([50,26],[50,90],K,5)+ln([32,92],[68,92],K,6)+[14,26,38,50,62,74,86].map(x=>ci(x,17,4.5,R)).join(""),
 "seven-sided":()=>pg(P(7,45),K)+pg(P(7,36),W)+ci(50,50,13,Y,st(K,1.5))+P(7,30).map(a=>ln([50+(a[0]-50)*.6,50+(a[1]-50)*.6],a,R,2.5)).join("")
 };
 const sfig=(id,w)=>`<svg viewBox="0 0 100 100" width="${w}" height="${w}" aria-hidden="true">${SG[id]?.()||""}</svg>`;

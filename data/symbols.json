@@ -1,5 +1,5 @@
 {
-  "note": "A symbol does not have one true meaning. Each reading here has a place, a time and a source. This is the first part of a long search: nineteen signs, with many more to come.",
+  "note": "A symbol does not have one true meaning. Each reading here has a place, a time and a source. This is the first part of a long search: twenty-three signs, with many more to come.",
   "list": [
     {
       "id": "ouroboros",
@@ -400,6 +400,86 @@
       "why": "Five signs on this page meet in one drawing. It is a collection and a claim at once: all of these belong together.",
       "ask": "If you put five old signs into one, do you keep five meanings, or make a sixth?",
       "concept": "theosophy"
+    },
+    {
+      "id": "scarab",
+      "name": "Scarab",
+      "see": "A beetle, often with a ball or the disk of the Sun.",
+      "readings": [
+        {
+          "who": "Egypt, the morning Sun",
+          "text": "The god Khepri is the young Sun at dawn. His name is close to the word for becoming.",
+          "source": "mcclung-scarab"
+        },
+        {
+          "who": "Egypt, the grave",
+          "text": "The Sun brings about its own birth, and the dead hope for the same. A large scarab was laid at the heart.",
+          "source": "cooney-scarab"
+        }
+      ],
+      "why": "A dung beetle rolls a ball, and young beetles come out of the earth. Someone watched this and saw a sunrise.",
+      "ask": "What small thing near you does the same work as the sky?",
+      "concept": "macrocosm-and-microcosm"
+    },
+    {
+      "id": "lotus",
+      "name": "Lotus",
+      "see": "A water flower with pointed petals, open above the water.",
+      "readings": [
+        {
+          "who": "Egypt",
+          "text": "The flower shuts at night and opens in the morning, like the Sun that is born each day.",
+          "source": "gem-lotus"
+        },
+        {
+          "who": "A Hindu story of creation",
+          "text": "A golden lotus rises from the first water. Three gods come out of its centre.",
+          "source": "tricycle-lotus"
+        }
+      ],
+      "why": "It comes from dark water and opens clean in the light. The two plants are not the same: the flower of Egypt is a water lily.",
+      "ask": "Two peoples, two plants, one story. Did it travel, or did the flower tell it twice?",
+      "concept": "self-made-patterns"
+    },
+    {
+      "id": "triple-spiral",
+      "name": "Triple spiral",
+      "see": "Three spirals that run into each other.",
+      "readings": [
+        {
+          "who": "Newgrange, Ireland, about 3200 BCE",
+          "text": "Cut into a stone at the back of the chamber. It is about 2,500 years older than the Celts in Ireland.",
+          "source": "newgrange-trispiral"
+        },
+        {
+          "who": "Today",
+          "text": "Its meaning is very hard to know, because it is older than writing there. It had a place in the rites of burial.",
+          "source": "religionfacts-spiral"
+        }
+      ],
+      "why": "One line leads the eye in, round and out again, three times. You can follow it with a finger in the dark.",
+      "ask": "Can a sign keep its power when its meaning is lost?",
+      "concept": "three"
+    },
+    {
+      "id": "menorah",
+      "name": "Lampstand with seven arms",
+      "see": "A stem with three arms on each side, and seven lamps.",
+      "readings": [
+        {
+          "who": "Jerusalem, 40 to 37 BCE",
+          "text": "On a bronze coin of Mattathias Antigonus, the last Hasmonean king. It is the oldest sure image known to this source.",
+          "source": "bas-menorah-coin"
+        },
+        {
+          "who": "Magdala, before 70 CE",
+          "text": "Carved on a stone block in a synagogue, while the Temple still stood.",
+          "source": "livescience-magdala"
+        }
+      ],
+      "why": "It is a lamp and a tree at once: stem, branches, buds and light.",
+      "ask": "Three, one and three. What stands in the middle of your seven?",
+      "concept": "seven"
     }
   ]
 }

@@ -585,3 +585,19 @@
 - Jacob Bernoulli's tomb in Basel, J. J. O'Connor and E. F. Robertson, MacTutor, read 2026. Cited in the almanac. https://mathshistory.st-andrews.ac.uk/Extras/Bernoulli_tomb/
 - Finger-counting among the Romans in the Fourth Century, Classical Philology 4, Edward A. Bechtel, 1909. Cited in the almanac. https://penelope.uchicago.edu/Thayer/E/Journals/CP/4/1/Fingercounting_among_the_Romans_in_the_Fourth_Century*.html
 - Against Heresies, book I, chapter 16, Irenaeus of Lyon, about AD 180; English translation. Cited in the almanac. https://bkv.unifr.ch/en/works/cpg-1306/versions/against-heresies/divisions/103
+- The Sacred Scarab, Elaine Altman Evans, McClung Museum, 1996. Cited in the almanac. https://mcclungmuseum.utk.edu/1996/01/01/sacred-scarab/
+- Scarab, UCLA Encyclopedia of Egyptology, Kathlyn M. Cooney, 2008. Cited in the almanac. https://journalpub.escholarship.org/nelc_uee/article/3956/galley/2532/download
+- Glossary: Lotus, Global Egyptian Museum, no date given. Cited in the almanac. https://globalegyptianmuseum.org/glossary.aspx?id=225
+- The Lotus, Tricycle, no date given. Cited in the almanac. https://tricycle.org/magazine/the-lotus/
+- Newgrange Tri-Spiral, Newgrange.com, no date given. Cited in the almanac. https://www.newgrange.com/tri-spiral.htm
+- Bronze coin of Mattathias Antigonus with a menorah, Biblical Archaeology Society Library, photograph by Yaakov Meshorer, no date given. Cited in the almanac. https://library.biblicalarchaeology.org/images/bsba050504923ljpg/
+- Magdala stone: carving of a menorah, Live Science, no date given. Cited in the almanac. https://www.livescience.com/archaeology/magdala-stone-2-000-year-old-carving-from-jerusalem-is-worlds-oldest-known-depiction-of-a-menorah
+- An archaeoacoustic study of the Ħal Saflieni Hypogeum on Malta, Antiquity 91, Rupert Till, 2017. Cited in the almanac. https://eprints.hud.ac.uk/id/eprint/30678/1/archaeoacoustic%20Study%20of%20Hypogeum_Till%20author%20copy.pdf
+- The Frequency Spectrum and Geometry of the Ħal Saflieni Hypogeum Appear Tuned, Kristina Wolfe, Douglas Swanson, Rupert Till, 2020. Cited in the almanac. https://ar5iv.labs.arxiv.org/html/2010.13697
+- Archaeoacoustic Analysis of the Ħal Saflieni Hypogeum in Malta, Paolo Debertolis, Fernando Coimbra, Linda Eneix, 2015. Cited in the almanac. https://www.um.edu.mt/library/oar/handle/123456789/16630
+- Superb acoustics Greek theaters proven mythical, Cursor, Eindhoven University of Technology, 2017. Cited in the almanac. https://cursor.tue.nl/en/news/2017/oktober/superb-acoustics-greek-theaters-proven-mythical
+- On the Orientation of Ancient Egyptian Temples: (1) Upper Egypt and Lower Nubia, Mosalam Shaltout and Juan Antonio Belmonte, 2005. Cited in the almanac. https://webs.um.es/bussons/arqueoastronomia.pdf
+- Rare Solar Event Lights Up 3,000-Year-Old Ramses II Temple, Greek Reporter, 2026. Cited in the almanac. https://greekreporter.com/2026/10/23/rare-solar-event-ramses-ii-temple-egypt/
+- The Sun Dagger, High Altitude Observatory, no date given. Cited in the almanac. https://www2.hao.ucar.edu/Education/SolarAstronomy/sun-dagger
+- The Picture Rocks Sun Dagger, Bradley E. Schaefer and James Stamm, about 2020. Cited in the almanac. https://arxiv.org/pdf/2012.10834
+- Triple spiral, ReligionFacts, no date given. Cited in the almanac. https://religionfacts.com/triple-spiral

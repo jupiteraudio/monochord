@@ -265,6 +265,21 @@
       "against": [],
       "note": "Skinner gives 34.38 by 17.19 feet, and a height of about 19.1 feet.",
       "sort": "tested"
+    },
+    {
+      "text": "The Hypogeum of Malta has nine clear low tones. Most steps between them are close to a whole tone.",
+      "sources": [
+        {
+          "id": "wolfe-hypogeum",
+          "at": "abstract and results"
+        }
+      ],
+      "links": [
+        "music-of-the-spheres"
+      ],
+      "against": [],
+      "note": "The tones are 37.2, 41.0, 46.1, 50.4, 57.1, 64.3, 72.7, 81.8 and 92.5 Hz. The authors think chance is unlikely, but say that they cannot prove intention. An older study gave 70 and 114 Hz; Till, in 2017, found other main tones.",
+      "sort": "tested"
     }
   ]
 }

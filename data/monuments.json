@@ -233,6 +233,70 @@
         "magli-cusco"
       ],
       "concept": "ley-lines"
+    },
+    {
+      "id": "hypogeum",
+      "name": "Ħal Saflieni Hypogeum",
+      "place": "Malta",
+      "region": "Europe",
+      "year": -3300,
+      "when": "about 3600 to 2500 BCE",
+      "know": "Halls cut into the rock, on three levels. Low tones ring for up to 16 seconds. One team measured nine tones from 37 to 92 Hz, each about a whole tone above the last.",
+      "said": "Tuned to 110 or 114 Hz, and made for chanting. Later measurements found other main tones. The team that calls it tuned also says this does not prove intention.",
+      "ask": "If you cut a hall and it began to sing, would you go on cutting until the note was right?",
+      "sources": [
+        "till-hypogeum",
+        "wolfe-hypogeum",
+        "debertolis-hypogeum"
+      ],
+      "concept": "resonant-room"
+    },
+    {
+      "id": "abu-simbel",
+      "name": "Abu Simbel",
+      "place": "Egypt",
+      "region": "Africa",
+      "year": -1260,
+      "when": "13th century BCE",
+      "know": "Near 22 February and 22 October, sunrise reaches the statues at the far end of the temple. In the time of Ramesses II, those days could mark the start of two seasons in the calendar.",
+      "said": "The days are the birthday and the crowning of the king. Historians have not confirmed it.",
+      "ask": "Which story would you rather tell a visitor, and which one could you defend?",
+      "sources": [
+        "shaltout-belmonte",
+        "greekreporter-simbel"
+      ],
+      "concept": "measured-temples"
+    },
+    {
+      "id": "epidaurus",
+      "name": "Theatre of Epidaurus",
+      "place": "Greece",
+      "region": "Europe",
+      "year": -350,
+      "when": "4th century BCE",
+      "know": "Loud, trained speech is clear up to the highest seats. A falling coin can be heard about halfway up, and a whisper only in the front row.",
+      "said": "Guides say that you hear a whisper or a coin from every seat.",
+      "ask": "Why do we add a miracle to something that is already good?",
+      "sources": [
+        "tue-epidaurus"
+      ],
+      "concept": "resonant-room"
+    },
+    {
+      "id": "chaco",
+      "name": "Sun Dagger of Chaco Canyon",
+      "place": "New Mexico, United States",
+      "region": "Americas",
+      "year": 1000,
+      "when": "date unsure, here placed near 1000 CE",
+      "know": "Three slabs of stone throw a blade of light on a carved spiral. On midsummer morning, shortly after eleven, it cut the spiral in two. By 1989 the slabs had moved, and it no longer does.",
+      "said": "It marks solstices, equinoxes and the long cycle of the Moon. Two astronomers warn that light falls on many carvings by chance, and doubt the part about the Moon.",
+      "ask": "How many carvings with no light on them would you have to count before you believe the one that has it?",
+      "sources": [
+        "hao-sundagger",
+        "schaefer-sundagger"
+      ],
+      "concept": "circle"
     }
   ]
 }
