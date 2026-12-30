@@ -62,6 +62,7 @@ Cosmos > As above, so below.
 - [Cosmic octave](cosmic-octave.md): The year, doubled 32 times, is a C sharp at 136.10 Hz.
 - [Cube](cube.md): The holiest room in the tent of Moses was a cube, ten cubits each way.
 - [The number five](five.md): Two arms, two legs and a head: five is the sign of the human being.
+- [The number four](four.md): The harvest needs earth, water, wind and light. In the same way the soul needs faith to root in, hope to drink, love to grow in and knowledge to ripen.
 - [Fractals](fractals.md): Every drop of a pond is a pond again, and every branch of a plant is a garden.
 - [Gematria](gematria.md): The measures of a building can be read like the letters of a word. They tell what it was made for.
 - [Golden ratio](golden-ratio.md): The ideal human face and body are built on the golden ratio.
@@ -78,7 +79,6 @@ Cosmos > As above, so below.
 - [The number three](three.md): There are three worlds, elementary, celestial and intellectual, and each lower one is ruled by the one above.
 - [The resonant room](resonant-room.md): The tent of Moses is a small universe: two parts for land and sea, one for heaven, seven lamps for the planets and twelve loaves for the months.
 - [Numbers and their meanings](numbers.md): Skin is like the sky, flesh like the earth, bones like mountains, veins like rivers, blood like the sea and hair like plants.
-- [The number four](four.md): The world was made from the body of one giant being, Purusha: the Moon from his mind, the Sun from his eye. One quarter of him is all creatures, and three quarters are immortal in heaven.
 - [The number one](one.md): The world was made from the body of one giant being, Purusha: the Moon from his mind, the Sun from his eye. One quarter of him is all creatures, and three quarters are immortal in heaven.
 - [Equilateral triangle](triangle.md): Three books teach the same thing: Scripture, nature and yourself. Each one explains the others.
 - [Measured temples](measured-temples.md): Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep.

@@ -47,6 +47,7 @@ Etymology still to be read.
 - In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. IV.
 - The first of the ten Sefirot is the Spirit of the living God. Note: His version of the Sefer Yetzirah. [Repeated. Taught or told] For: anonymous, tr. W. W. Westcott (1887), Sepher Yetzirah, or the Book of Creation, ch. I, 9; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 352, his version.
 - The One is a harmony that holds all things: at peace and at war with itself, simple and made of parts at once. Note: Reported by an opponent. [Single witness. Taught or told] For: Hippolytus of Rome, tr. J. H. Macmahon, The Refutation of All Heresies, book VIII: Monoimus the Arabian, ch. 5, on Monoimus.
+- White light holds many colours. A prism spreads them, a lens gathers them, and the light is white again. Note: About fifteen centuries earlier, the Gospel of Philip told of 72 colours that come out white. One is a parable and one is an experiment. That they look alike does not make one the source of the other. [Several witnesses. Can be tested] For: Isaac Newton, Opticks, second edition, the experiment with a prism and a lens; School of Physics, University of New South Wales, Newton's prisms, recombination into white light.
 
 ## History
 
@@ -58,6 +59,7 @@ Number > Numbers and their meanings > The number one.
 
 ## Connected to
 
+- [Numbers beyond twelve](beyond-twelve.md): 72: the colours that go into one vat at the dye works, and come out white.
 - [Ways of counting](counting-systems.md): Ninety-nine lacks one, so it stands on the left. Find the one, and the whole passes to the right.
 - [The number four](four.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
 - [As above, so below](macrocosm-and-microcosm.md): The world was made from the body of one giant being, Purusha: the Moon from his mind, the Sun from his eye. One quarter of him is all creatures, and three quarters are immortal in heaven.
@@ -71,5 +73,6 @@ Number > Numbers and their meanings > The number one.
 - [Gematria](gematria.md): The first of the ten Sefirot is the Spirit of the living God.
 - [The number ten](ten.md): The first of the ten Sefirot is the Spirit of the living God.
 - [Music of the spheres](music-of-the-spheres.md): The One is a harmony that holds all things: at peace and at war with itself, simple and made of parts at once.
+- [The number seven](seven.md): White light holds many colours. A prism spreads them, a lens gathers them, and the light is white again.
 - [Sphere](sphere.md): The first human beings were round, with four arms, four legs and two faces. They were cut in half, and each half still looks for the other.
 - [World tree](world-tree.md): An eternal tree grows upside down, with its roots above and its branches below. All worlds rest in it.

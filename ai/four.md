@@ -55,6 +55,7 @@ Etymology still to be read.
 - One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed. Note: Jung signed the text with the name of Basilides, a Gnostic teacher of the 2nd century, but wrote it himself. Most other sources on this page see four as solid and just. [Single witness. Taught or told] For: C. G. Jung, Seven Sermons to the Dead, Sermon IV.
 - One becomes two, two becomes three, and out of the third comes the one as the fourth. Note: Said to come from Maria, an early alchemist. Her own books are lost, and later writers quote the saying in more than one form. [Single witness. Taught or told] For: Wikipedia, Axiom of Maria, overview.
 - Put away the two, and through the four lead the three back to the one. Note: The words run round a circle that holds a square, and in the square a triangle with the human being in it. The same steps are told for the soul and for the stone. [Single witness. Taught or told] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), circular plate of the square and triangle; also p. 70.
+- The harvest needs earth, water, wind and light. In the same way the soul needs faith to root in, hope to drink, love to grow in and knowledge to ripen. Note: From the Gospel of Philip. The fourth element is light here, where most lists say fire. [Single witness. Taught or told] For: Gospel of Philip, translated by Mark M. Mattison, The Gospel of Philip, page 79.
 
 ## History
 
@@ -78,8 +79,8 @@ Number > Numbers and their meanings > The number four.
 - [The number two](two.md): Two forms produced four symbols: the whole and the broken line, each set over both.
 - [The number one](one.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
 - [The number three](three.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
+- [As above, so below](macrocosm-and-microcosm.md): The harvest needs earth, water, wind and light. In the same way the soul needs faith to root in, hope to drink, love to grow in and knowledge to ripen.
 - [Law of octaves](law-of-octaves.md): The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number.
-- [As above, so below](macrocosm-and-microcosm.md): The world was made from the body of one giant being, Purusha: the Moon from his mind, the Sun from his eye. One quarter of him is all creatures, and three quarters are immortal in heaven.
 - [Phi, pi and four](phi-pi-four.md): Four goes into pi in another way: 4 less 4/3, plus 4/5, less 4/7, and on without end.
 - [One law, many bodies](same-law.md): Light, sound, gravity and electric force from a point fade with the square of the distance.
 - [The number seven](seven.md): The year has four parts of three months, and one extra day stands at the head of each part: 360 and 4 make 364.

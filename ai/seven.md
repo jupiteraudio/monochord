@@ -61,6 +61,7 @@ Etymology still to be read.
 - The year has four parts of three months, and one extra day stands at the head of each part: 360 and 4 make 364. Note: 364 is 4 times 91, and 91 is 13 weeks. The Sun takes about 365.24 days, so such a year drifts by a month in some 24 years. [Single witness. Taught or told] For: Book of Enoch, tr. R. H. Charles, The Book of Enoch, part III: the heavenly luminaries, ch. 82, v. 4-11.
 - Seven joins soul and body, because it is three and four together. Note: Three for the soul, four for the body. [Several witnesses. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. X; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 213.
 - Seven letters are double: they can be said hard or soft. With them the planets, the days and the gates of the head were made. [Repeated. Taught or told] For: anonymous, tr. W. W. Westcott (1887), Sepher Yetzirah, or the Book of Creation, ch. IV, 1-4; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 355-356, his version.
+- The old rainbow had five colours. Newton added orange and indigo, so that it would be divided like a musical scale. Note: The rainbow has no borders. Seven came from music, and it stayed. [Single witness. About the past] For: School of Physics, University of New South Wales, Newton's prisms, on the number of colours.
 
 ## History
 
@@ -81,6 +82,7 @@ Number > Numbers and their meanings > The number seven.
 - [Law of octaves](law-of-octaves.md): Put the elements in order of weight, and every eighth one is like the first, as in a scale.
 - [As above, so below](macrocosm-and-microcosm.md): A human being is a small heaven that lives a short time, and carries starlike natures within.
 - [Measured temples](measured-temples.md): The Great Pyramid was planned 280 cubits high on a side of 440: seven parts up for eleven along each side.
+- [The number one](one.md): White light holds many colours. A prism spreads them, a lens gathers them, and the light is white again.
 - [Squares of the planets](planetary-squares.md): Each planet has its square: Saturn three rows, Jupiter four, Mars five, the Sun six, Venus seven, Mercury eight, the Moon nine.
 - [Western esotericism](western-esotericism.md): Seven is the birthday of the world: a feast for all the Earth, not for one city.
 - [Tetractys](tetractys.md): Within ten, seven neither makes another number nor is made by one. So it was called motherless, and likened to the ruler of all.
