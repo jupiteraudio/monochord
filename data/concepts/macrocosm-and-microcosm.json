@@ -429,6 +429,37 @@
       "against": [],
       "sort": "tested",
       "note": "Leave out helium and neon, which bind with nothing. Across 13 elements the body is more like the Sun than like the rock we stand on. The match is far from perfect: we hold much more calcium and phosphorus."
+    },
+    {
+      "text": "What is inside you is what is outside you. One hand shaped both.",
+      "sources": [
+        {
+          "id": "robinson-nhl",
+          "at": "The Thunder, Perfect Mind, VI 20"
+        }
+      ],
+      "links": [
+        "one",
+        "gospel-of-thomas"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "What you see without, she says, you see within: it is your garment. The Gospel of Thomas, found in the same jar, says it nearly in the same way."
+    },
+    {
+      "text": "Egypt is the image of heaven, and its temples are the temple of the whole world.",
+      "sources": [
+        {
+          "id": "robinson-nhl",
+          "at": "Asclepius, VI 70"
+        }
+      ],
+      "links": [
+        "measured-temples"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The praise turns into a lament. The gods will leave, the river will run with blood, and of all the holy things only stories will remain. It was written when the old temples were still open."
     }
   ]
 }

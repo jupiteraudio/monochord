@@ -3512,10 +3512,14 @@
       "regions": [
         "Africa"
       ],
-      "concepts": [],
+      "concepts": [
+        "music-of-the-spheres",
+        "eight",
+        "two"
+      ],
       "url": "",
       "read": "part",
-      "note": "The Coptic books found in 1945, with introductions. Being read in order.",
+      "note": "The Coptic books found in 1945, with introductions. Read in order up to the Second Treatise of the Great Seth (page 387 of the scan). Best place to start: The Thunder, and The Eighth and Ninth.",
       "pages": 581,
       "find": {
         "crystals": [

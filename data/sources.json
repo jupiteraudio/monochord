@@ -6226,5 +6226,17 @@
     "url": "https://arxiv.org/abs/2207.10364",
     "witness": "charge-exchange",
     "short": "Paper on glowing clouds of gas"
+  },
+  {
+    "id": "robinson-nhl",
+    "author": "James M. Robinson and others",
+    "short": "Robinson",
+    "title": "The Nag Hammadi Library in English, 3rd ed.",
+    "year": 1990,
+    "when": "1990, texts from the 2nd to 4th century",
+    "kind": "primary",
+    "rights": "In copyright, own copy, being read in order",
+    "url": "",
+    "witness": "robinson-nhl"
   }
 ]

@@ -167,6 +167,21 @@
       "against": [],
       "note": "The book compares it with paint (white and black), with music (high and low notes) and with writing (vowels and consonants), and quotes Heraclitus for it.",
       "sort": "taught"
+    },
+    {
+      "text": "One voice says: I am the first and the last, honoured and scorned, war and peace, silence and many words.",
+      "sources": [
+        {
+          "id": "robinson-nhl",
+          "at": "The Thunder, Perfect Mind, VI 13 to 19"
+        }
+      ],
+      "links": [
+        "one"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "It is the voice of a woman, and she never gives her name except as Thunder. She does not choose between the two sides and does not blend them. She is both. The scholars who edited the text found something like it in old Indian hymns, but no source."
     }
   ]
 }

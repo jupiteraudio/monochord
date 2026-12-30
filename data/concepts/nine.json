@@ -167,6 +167,21 @@
       "against": [],
       "sort": "taught",
       "note": "The first half is plain arithmetic: 17 gives 8, and so does 26. It works because we count in tens. The second half is his reading."
+    },
+    {
+      "text": "A city has nine gates, and the tenth is the head.",
+      "sources": [
+        {
+          "id": "robinson-nhl",
+          "at": "The Acts of Peter and the Twelve Apostles, VI 5 to 6"
+        }
+      ],
+      "links": [
+        "ten"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "A stranger offers a pearl for nothing to anyone who comes to his city. The road is easy only for those who carry nothing: dogs come for the bread, robbers for the coat, lions for the meat. Whoever fears for something is caught by it."
     }
   ]
 }

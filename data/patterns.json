@@ -370,6 +370,10 @@
         {
           "concept": "chakras",
           "claim": "Six lotuses stand"
+        },
+        {
+          "concept": "nine",
+          "claim": "A city has nine gates"
         }
       ],
       "why": [
@@ -478,6 +482,10 @@
         {
           "concept": "electric-body",
           "claim": "Galvani found"
+        },
+        {
+          "concept": "two",
+          "claim": "One voice says"
         }
       ],
       "why": [
@@ -618,6 +626,10 @@
         {
           "concept": "resonance",
           "claim": "Chanted names"
+        },
+        {
+          "concept": "seven",
+          "claim": "A prayer of Hermes"
         }
       ],
       "why": [
@@ -850,6 +862,10 @@
         {
           "concept": "chinese-medicine",
           "claim": "A day is a small year"
+        },
+        {
+          "concept": "macrocosm-and-microcosm",
+          "claim": "Egypt is the image"
         }
       ],
       "why": [
@@ -990,6 +1006,10 @@
         {
           "concept": "chinese-medicine",
           "claim": "The breath goes round"
+        },
+        {
+          "concept": "counting-systems",
+          "claim": "The powers of this world"
         }
       ],
       "why": [

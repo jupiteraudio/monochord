@@ -161,6 +161,21 @@
       "against": [],
       "note": "The Gospel of Truth tells it of the shepherd and his lost sheep. Irenaeus reports the same idea among the followers of Marcus, in order to reject it. A way of counting on the hands had become a picture of being made whole.",
       "sort": "taught"
+    },
+    {
+      "text": "The powers of this world were given 1,460 years.",
+      "sources": [
+        {
+          "id": "robinson-nhl",
+          "at": "The Concept of Our Great Power, VI 46"
+        }
+      ],
+      "links": [
+        "numbers"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The text does not explain the number. But four times 365 is 1,460. The Egyptian year had 365 days and no leap day, so it slipped by one day in four years and came round again after 1,460. It may well be that great year."
     }
   ]
 }

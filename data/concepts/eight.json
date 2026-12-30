@@ -146,6 +146,23 @@
       "against": [],
       "note": "A scale has seven different notes. The octave counts both ends.",
       "sort": "tested"
+    },
+    {
+      "text": "Above the seven planets the eighth sphere sings to the ninth, and it sings without a sound.",
+      "sources": [
+        {
+          "id": "robinson-nhl",
+          "at": "The Eighth and Ninth, VI 58 to 59"
+        }
+      ],
+      "links": [
+        "nine",
+        "seven",
+        "music-of-the-spheres"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The teacher sees it first, then the pupil. Asked how one sings such a hymn, the pupil falls silent, and this is the answer."
     }
   ]
 }
