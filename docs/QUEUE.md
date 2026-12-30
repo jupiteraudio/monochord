@@ -103,3 +103,10 @@ Update `data/readings.json` (how far each book was read) and `data/map.json` (da
 ## Keep it short on the page
 
 Under a claim: only the names of the sources, each a link, and a Details button for the rest. A new source with a long author name gets a `short` field. Numbers above twelve all live in `beyond-twelve`: the claim starts with the number and a colon, and the number has a name under `beyond` in `data/numbers.json`.
+
+## Chinese medicine
+
+- Read the Inner Classic whole, Suwen and Lingshu, 162 chapters, in an edition that may be read by machines. ctext.org asks not to be read that way, so we do not.
+- First: the five tones and the five organs (Suwen 5), then the six pitch pipes, the nine needles and the yellow bell (Lingshu 71 and 78). That ties this page to sound.
+- Then: Classic of Difficulties, Treatise on Cold Damage, Divine Farmer's Materia Medica, Li Shizhen, moxibustion, pulse, qigong and taiji trials, the circulation of qi in fifty rounds.
+- Compare with Ayurveda, the four humours of Galen and Avicenna, and Tibetan medicine.

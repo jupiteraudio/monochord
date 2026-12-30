@@ -554,6 +554,10 @@
         {
           "concept": "chakras",
           "claim": "In the old text the elements"
+        },
+        {
+          "concept": "chinese-medicine",
+          "claim": "The one system called"
         }
       ],
       "why": [
@@ -602,6 +606,10 @@
         {
           "concept": "fractals",
           "claim": "In music the rise"
+        },
+        {
+          "concept": "chinese-medicine",
+          "claim": "The body is a country"
         }
       ],
       "why": [
@@ -704,6 +712,54 @@
       ],
       "test": "Before you look up a fourth tradition, write down which shape you expect for earth and for fire. If it says something else, the pattern is weaker than it seems.",
       "try": "Ask five people to draw earth, water, fire and air as simple shapes, without telling them why. Count how many draw earth as a block and fire as a point."
+    },
+    {
+      "id": "calendar",
+      "name": "The body as a calendar",
+      "figure": "chinese-medicine",
+      "lead": "Twelve months, twelve channels, twelve signs, 365 days, 365 joints. From China to the Mediterranean people counted the year and then found it again in themselves.",
+      "see": [
+        {
+          "concept": "chinese-medicine",
+          "claim": "Twelve channels run"
+        },
+        {
+          "concept": "chinese-medicine",
+          "claim": "A person has 365"
+        },
+        {
+          "concept": "chinese-medicine",
+          "claim": "The oldest books on the channels"
+        },
+        {
+          "concept": "twelve",
+          "claim": "Twelve signs of the sky"
+        },
+        {
+          "concept": "twelve",
+          "claim": "Twelve simple letters"
+        },
+        {
+          "concept": "beyond-twelve",
+          "claim": "365: the letters of Abraxas"
+        }
+      ],
+      "why": [
+        {
+          "by": "Life",
+          "text": "A body does keep time. We sleep, wake, warm up and grow old in step with days and seasons."
+        },
+        {
+          "by": "Order",
+          "text": "The year is the best count that everyone shares. If the body has the same number, it belongs to the same order, and that is a comfort."
+        },
+        {
+          "by": "The count was bent",
+          "text": "China shows how it happens. First there were ten or eleven channels, later twelve. The number came from the sky, and the body was made to fit."
+        }
+      ],
+      "test": "Ask what was counted first. If the number stands in the calendar long before anyone looked at the body, the body has not confirmed it.",
+      "try": "Count something in your own body: ribs, teeth, steps in a minute. Write the number down before you look for a meaning. How long does it take you to find one?"
     }
   ]
 }

@@ -7022,6 +7022,27 @@
       "read": "whole",
       "pages": 290,
       "note": "Can a person be free, and how would we know? Steiner starts from thinking, the one thing we make ourselves and can still look at. Slow reading, and worth it. His later teaching on races goes against the chapter on the individual in this book."
+    },
+    {
+      "title": "The Inner Classic of the Yellow Emperor (Huangdi neijing)",
+      "author": "Anonymous",
+      "when": "c. 100 BCE",
+      "theme": "Healing and breath",
+      "kind": "Original text",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "East Asia"
+      ],
+      "concepts": [
+        "chinese-medicine",
+        "five",
+        "twelve"
+      ],
+      "url": "https://zh.wikisource.org/wiki/素問",
+      "read": "part",
+      "note": "The root of all Chinese medicine, in two halves of 81 chapters: Suwen and Lingshu. So far we have only used passages from chapters 8, 9 and 67 of the first and 12 of the second, in Chinese."
     }
   ]
 }

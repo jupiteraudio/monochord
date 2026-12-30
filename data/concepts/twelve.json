@@ -133,6 +133,22 @@
       ],
       "against": [],
       "sort": "worked"
+    },
+    {
+      "text": "Twelve signs of the sky rule the body from head to foot: the Ram has the head, the Fishes the feet.",
+      "sources": [
+        {
+          "id": "yale-zodiac",
+          "at": ""
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm",
+        "chinese-medicine"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Doctors in Europe looked at this figure before they let blood. China did the same with twelve channels."
     }
   ]
 }

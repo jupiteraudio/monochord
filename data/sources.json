@@ -4764,5 +4764,148 @@
     "rights": "Public domain in the translation of 1916",
     "url": "https://gutenberg.org/files/55761/55761-h/55761-h.htm",
     "witness": "steiner-freedom"
+  },
+  {
+    "id": "suwen",
+    "author": "Anonymous",
+    "title": "The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), chapters 8 and 9",
+    "year": -100,
+    "when": "c. 100 BCE",
+    "kind": "primary",
+    "rights": "Public domain, in Chinese",
+    "url": "https://zh.wikisource.org/wiki/黃帝內經/素問第三卷",
+    "witness": "neijing"
+  },
+  {
+    "id": "suwen-67",
+    "author": "Anonymous",
+    "title": "The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), chapter 67",
+    "year": 762,
+    "when": "edition of 762",
+    "kind": "primary",
+    "rights": "Public domain, in Chinese",
+    "url": "https://zh.wikisource.org/wiki/黃帝內經/素問第十九卷",
+    "witness": "neijing"
+  },
+  {
+    "id": "lingshu-12",
+    "author": "Anonymous",
+    "title": "The Inner Classic of the Yellow Emperor, Lingshu, chapter 12",
+    "year": -100,
+    "when": "c. 100 BCE",
+    "kind": "primary",
+    "rights": "Public domain, in Chinese",
+    "url": "https://zh.wikisource.org/wiki/黃帝內經/靈樞第三卷",
+    "witness": "neijing"
+  },
+  {
+    "id": "fruehauf-classics",
+    "author": "Various, tr. Heiner Fruehauf",
+    "title": "Between Heaven and Earth: Selected Translations from the Classics",
+    "year": -120,
+    "when": "2nd century BCE and later",
+    "kind": "primary",
+    "rights": "Link only",
+    "url": "https://classicalchinesemedicine.org/between-heaven-earth-selected-translations-from-the-classics/",
+    "witness": "fruehauf-classics"
+  },
+  {
+    "id": "early-china-figurine",
+    "author": "He Zhiguo and Vivienne Lo",
+    "title": "The Channels: A Preliminary Examination of a Lacquered Figurine from the Western Han Period, in Early China",
+    "year": 1996,
+    "when": "1996",
+    "kind": "scholarship",
+    "rights": "Link only",
+    "url": "https://www.cambridge.org/core/product/C264C55681F0B94B983C089383D268A6",
+    "witness": "early-china-figurine"
+  },
+  {
+    "id": "fang-tcm",
+    "author": "Xiaoping Fang",
+    "title": "Communist Medicine: the emergence of TCM and barefoot doctors",
+    "year": 2022,
+    "when": "2022",
+    "kind": "scholarship",
+    "rights": "Link only",
+    "url": "https://dr.ntu.edu.sg/server/api/core/bitstreams/b270bd05-6252-4298-b749-a8afe5701658/content",
+    "witness": "fang-tcm"
+  },
+  {
+    "id": "easts-tcm",
+    "author": "East Asian Science, Technology and Society",
+    "title": "Outline of the History of Chinese Medicine in the People's Republic of China",
+    "year": 2008,
+    "when": "2008",
+    "kind": "scholarship",
+    "rights": "Link only",
+    "url": "https://informahealthcare.com/doi/abs/10.1215/s12280-009-9072-y",
+    "witness": "easts-tcm"
+  },
+  {
+    "id": "su-artemisinin",
+    "author": "Xin-zhuan Su and Louis H. Miller",
+    "title": "The discovery of artemisinin and the Nobel Prize in Physiology or Medicine",
+    "year": 2015,
+    "when": "2015",
+    "kind": "scholarship",
+    "rights": "Free to read",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4966551",
+    "witness": "su-artemisinin"
+  },
+  {
+    "id": "nobel-tu",
+    "author": "The Nobel Prize",
+    "title": "Tu Youyou, in Women who changed science",
+    "year": 2015,
+    "when": "2015",
+    "kind": "reference",
+    "rights": "Link only",
+    "url": "https://www.nobelprize.org/stories/women-who-changed-science/tu-youyou/",
+    "witness": "nobel-tu"
+  },
+  {
+    "id": "vickers-2012",
+    "author": "A. J. Vickers and others",
+    "title": "Acupuncture for chronic pain: individual patient data meta-analysis",
+    "year": 2012,
+    "when": "2012, updated 2018",
+    "kind": "scholarship",
+    "rights": "Abstract at the link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22965186/",
+    "witness": "vickers-2012"
+  },
+  {
+    "id": "ahn-points",
+    "author": "A. C. Ahn and others",
+    "title": "Electrical properties of acupuncture points and meridians: a systematic review",
+    "year": 2008,
+    "when": "2008",
+    "kind": "scholarship",
+    "rights": "Abstract at the link",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18240287/",
+    "witness": "ahn-points"
+  },
+  {
+    "id": "aristolochic",
+    "author": "Review article, doi 10.1155/2014/569325",
+    "title": "Chinese Herbs Containing Aristolochic Acid Associated with Renal Failure and Urothelial Carcinoma",
+    "year": 2014,
+    "when": "2014",
+    "kind": "scholarship",
+    "rights": "Free to read",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4241283/",
+    "witness": "aristolochic"
+  },
+  {
+    "id": "yale-zodiac",
+    "author": "Yale University Library",
+    "title": "Medical Astrology: Astrological Anatomy",
+    "year": 2020,
+    "when": "2020",
+    "kind": "reference",
+    "rights": "Link only",
+    "url": "https://onlineexhibits.library.yale.edu/s/medicalastrology/page/astrological-anatomy",
+    "witness": "yale-zodiac"
   }
 ]

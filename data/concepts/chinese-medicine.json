@@ -1,0 +1,296 @@
+{
+  "id": "chinese-medicine",
+  "name": "Chinese medicine",
+  "also": [
+    "TCM",
+    "acupuncture",
+    "channels",
+    "meridians",
+    "qi",
+    "five phases",
+    "Neijing",
+    "Yellow Emperor"
+  ],
+  "numbers": [
+    5,
+    12
+  ],
+  "summary": "The body as a small country and a small year: old books from the Han, a young name, and a few things that were tested.",
+  "roots": [],
+  "roots_source": "",
+  "roots_note": "The words qi (breath, vapour) and mai (vessel, channel) are still to be traced.",
+  "timeline": [
+    {
+      "year": -120,
+      "when": "c. 120 BCE",
+      "text": "The Huainanzi compares the round head with heaven and the square feet with earth.",
+      "source": "fruehauf-classics",
+      "lane": "esoteric"
+    },
+    {
+      "year": -100,
+      "when": "c. 100 BCE",
+      "text": "The Inner Classic of the Yellow Emperor takes shape as talks between a ruler and his doctors.",
+      "source": "suwen",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1956,
+      "when": "mid-1950s",
+      "text": "The Chinese state turns many schools of healing into one taught system, now called Traditional Chinese Medicine.",
+      "source": "fang-tcm",
+      "lane": "wider"
+    },
+    {
+      "year": 1971,
+      "when": "1971",
+      "text": "Tu Youyou reads an old recipe again, leaves out the boiling, and finds a drug against malaria.",
+      "source": "nobel-tu",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Twelve channels run through the body like twelve rivers through the land. Each has its own river and its own organ.",
+      "sources": [
+        {
+          "id": "lingshu-12",
+          "at": "the opening"
+        }
+      ],
+      "links": [
+        "twelve",
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The channel of the bladder, for one, is the river Qing. China was a land of dams and canals, and its medicine speaks of flow, flood and blockage."
+    },
+    {
+      "text": "The oldest books on the channels know eleven, not twelve. A small lacquered figure from the same time shows ten lines.",
+      "sources": [
+        {
+          "id": "early-china-figurine",
+          "at": ""
+        }
+      ],
+      "links": [
+        "twelve"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "They come from tombs of the 2nd century BCE. We read it like this: twelve is the number of the months, and in time the body was made to match."
+    },
+    {
+      "text": "A person has 365 joints, as the year has 365 days.",
+      "sources": [
+        {
+          "id": "suwen",
+          "at": "ch. 9"
+        },
+        {
+          "id": "fruehauf-classics",
+          "at": "Huainanzi, with 366"
+        }
+      ],
+      "links": [
+        "beyond-twelve",
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "A grown body has about 206 bones. So nobody counted here. The year gave the number."
+    },
+    {
+      "text": "Five days make a step, three steps a breath of the year, six breaths a season, four seasons a year.",
+      "sources": [
+        {
+          "id": "suwen",
+          "at": "ch. 9"
+        }
+      ],
+      "links": [
+        "beyond-twelve",
+        "five"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "5 times 3 times 6 times 4 is 360. The round year comes out, and five days are left over, as in Egypt."
+    },
+    {
+      "text": "The head is round like heaven and the feet are square like the earth.",
+      "sources": [
+        {
+          "id": "fruehauf-classics",
+          "at": "Huainanzi"
+        }
+      ],
+      "links": [
+        "circle",
+        "square",
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Four limbs go with four seasons, and nine openings with the nine parts of heaven."
+    },
+    {
+      "text": "The body is a country. The heart is its ruler, the lungs the minister, the liver the general who makes the plans.",
+      "sources": [
+        {
+          "id": "suwen",
+          "at": "ch. 8"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The stomach keeps the granary and the gall bladder decides. When the ruler is clear, says the chapter, those below are at peace."
+    },
+    {
+      "text": "Wood, wind, sour, blue-green, sinews, liver and anger belong together. So it goes round through all five phases.",
+      "sources": [
+        {
+          "id": "suwen-67",
+          "at": "the east"
+        }
+      ],
+      "links": [
+        "five",
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "It is a net of likenesses. Its use was to remember and to think. It was not found by measuring, and it does not tell you what a sick liver needs."
+    },
+    {
+      "text": "Anger hurts the liver, and grief overcomes anger.",
+      "sources": [
+        {
+          "id": "suwen-67",
+          "at": "the east"
+        }
+      ],
+      "links": [
+        "five"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "One feeling is moved by another. That a feeling acts on the body is an old insight, and we still know it from a bad night."
+    },
+    {
+      "text": "Blood follows the Moon like the tide: full at full moon, thin at new moon.",
+      "sources": [
+        {
+          "id": "fruehauf-classics",
+          "at": "Lingshu, The Dew of the Year"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The sea does answer the Moon. That blood does the same is told here and not shown."
+    },
+    {
+      "text": "They also looked inside. A living person can be measured from outside, says the classic, and a dead one can be opened and seen.",
+      "sources": [
+        {
+          "id": "lingshu-12",
+          "at": ""
+        }
+      ],
+      "links": [
+        "alchemy"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "So this medicine had eyes and rulers as well as likenesses. The chapter then speaks of the size of the organs and the length of the vessels."
+    },
+    {
+      "text": "The one system called Traditional Chinese Medicine was put together in the 1950s.",
+      "sources": [
+        {
+          "id": "fang-tcm",
+          "at": ""
+        },
+        {
+          "id": "easts-tcm",
+          "at": ""
+        }
+      ],
+      "links": [
+        "western-esotericism"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The texts are two thousand years old. Before that time there were many schools side by side, and they often disagreed. The state chose, joined and taught one version."
+    },
+    {
+      "text": "An old recipe against fever led to one of the best drugs against malaria.",
+      "sources": [
+        {
+          "id": "su-artemisinin",
+          "at": ""
+        },
+        {
+          "id": "nobel-tu",
+          "at": ""
+        }
+      ],
+      "links": [
+        "alchemy"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Ge Hong, the alchemist, had soaked sweet wormwood in cold water where others boiled it. Tu Youyou saw that heat might destroy what worked. Her team tried many hundreds of recipes, and most led nowhere. The book gave the hint, and the test gave the drug."
+    },
+    {
+      "text": "Needles ease long-lasting pain a little more than sham needles do.",
+      "sources": [
+        {
+          "id": "vickers-2012",
+          "at": ""
+        }
+      ],
+      "links": [
+        "homeopathy"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "This rests on 29 trials with 17,922 people with pain in back, neck, knee or head. The gap to sham is small. Against no needles at all it is larger, so much of the help comes from the whole visit. It says nothing about other illnesses."
+    },
+    {
+      "text": "No one has shown that the points and channels carry electricity differently from the skin beside them.",
+      "sources": [
+        {
+          "id": "ahn-points",
+          "at": "18 studies"
+        }
+      ],
+      "links": [
+        "transduction",
+        "resonance"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Some studies found a difference and others did not. They were small, and of mixed quality. The authors call the question open."
+    },
+    {
+      "text": "Natural does not mean harmless. A herb in slimming pills destroyed the kidneys of women in Belgium and caused cancer.",
+      "sources": [
+        {
+          "id": "aristolochic",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": [],
+      "sort": "tested",
+      "note": "The plant belongs to the birthworts and holds aristolochic acid. If you take herbs, tell your doctor and your pharmacist, and never stop a treatment for them."
+    }
+  ]
+}
