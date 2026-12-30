@@ -54,6 +54,7 @@ Sound > Resonance. Holds: Cymatics, Transduction, The resonant room.
 - [Chinese medicine](chinese-medicine.md): Each of the five organs has a tone: liver jue, heart zhi, spleen gong, lungs shang, kidneys yu.
 - [Circle](circle.md): Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this.
 - [Cymatics](cymatics.md): Sand on a sounding plate moves to the lines that stay still.
+- [The electric body](electric-body.md): Take a hand, and your heartbeat can be found on the other person's skin. At 45 centimetres a trace is left. At 1.2 metres it is gone.
 - [Flying saucers](flying-saucers.md): A closed cavity in resonance can push itself forward.
 - [Fractals](fractals.md): In music the rise and fall of loudness and pitch follows a pattern that is alike on short and long times.
 - [Gematria](gematria.md): God made the world with numbers, letters and sounds, and in him the three are one.

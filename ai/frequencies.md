@@ -43,6 +43,9 @@
 - Black hole in Perseus, 3.3e-15 Hz: Sound in the hot gas of a galaxy cluster, about 57 octaves below middle C. (NASA, Chandra X-ray Observatory, Chandra 'Hears' A Black Hole For The First Time)
 - The Sun's own ringing, 0.003 Hz: The surface rises and falls about every five minutes. (Stanford Solar Center, L-NU Diagrams)
 - Two black holes merging, 35 to 250 Hz: The first gravitational wave ever measured, a tone that climbs within 0.2 seconds. (LIGO Scientific and Virgo Collaborations, Observation of Gravitational Waves from a Binary Black Hole Merger)
+- Prayer and mantra, 0.1 Hz: The Latin Ave Maria and a mantra both bring the breath to six a minute. (Luciano Bernardi and others, Effect of rosary prayer and yoga mantras on autonomic cardiovascular rhythms, BMJ 323)
+- Water in the Earth's field, 2100 Hz: Hydrogen turns at this pace in the magnetic field of the Earth. A coil makes it audible. (J. G. Powles and D. Cutler, Audio-frequency Nuclear-resonance Echoes, Nature 180)
+- Warmth of the skin, 32000000000000 Hz: The body shines most strongly here, as heat. (Rod Nave, Radiation Cooling of Body, HyperPhysics)
 
 ## As above, so below
 
@@ -54,5 +57,5 @@
 - The six corners of a snowflake / The packing of its smallest parts (Same mathematics): Kepler saw that equal spheres, packed tightly, fall into sixes. The large shape shows the small order. Where it ends: Kepler himself was not sure he had found the cause. Every arm still grows its own way.
 - Planets round the Sun / Electrons round the nucleus (Told as a likeness): Bohr's model of 1913 pictured the atom as a small solar system. Tesla had used the image in a lecture of 1891. Where it ends: In the 1920s fixed orbits were given up. The electron is now drawn as a cloud of probability.
 - The seven planets / The organs of the body (Told as a likeness): The Sun is the heart. Paracelsus built a medicine on such pairs. Where it ends: The pairs are read as meaning. No rhythm is measured.
-- The Earth's resonance, 7.83 Hz / Brain rhythms, 4 to 12 Hz (Told as a likeness): The numbers lie close together. Where it ends: One is a field round the planet, the other comes from nerve cells. We have not yet read a source that joins them.
+- The Earth's resonance, 7.83 Hz / Brain rhythms, 4 to 12 Hz (Same mathematics): Both follow from a speed and a size: light round the Earth, slow waves in the sheet of the brain. Where it ends: The same rule is no contact. Some report that the two swing together, others call it chance. Nobody has shown that one steers the other.
 - Moons of Jupiter, 1:2:4 / The octaves of a string (Same mathematics): Whole-number ratios keep returning, because a push at the right moment adds up. Where it ends: On a string the ratios come from its two fixed ends. Among moons they come from their pull on each other.

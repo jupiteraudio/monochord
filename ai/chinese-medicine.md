@@ -80,4 +80,5 @@ Cosmos > As above, so below > Chinese medicine. Holds: Reiki.
 - [The number seven](seven.md): A girl changes in steps of seven years, a boy in steps of eight.
 - [The number eight](eight.md): A girl changes in steps of seven years, a boy in steps of eight.
 - [The number two](two.md): At its height yin becomes yang, and yang becomes yin.
+- [The electric body](electric-body.md): The body gives off light, a thousand times too weak for the eye. It is brightest in the late afternoon, and on the face.
 - [Reiki](reiki.md): A life force flows through the hands to whoever needs it. The healer only lets it pass.

@@ -297,6 +297,11 @@
 - The Science and Practice of Iridology, Bernard Jensen, 1952. Still to read. The chart that most iris readers use today.
 - Alternate Currents: Reiki’s Circulation in the Twentieth-Century North Pacific, Justin B. Stein, 2023. Still to read. The history of Reiki by a historian of religion.
 - The Original Reiki Handbook of Dr. Mikao Usui, Mikao Usui, ed. Frank Arjava Petter, 1999. Still to read. The handbook used in Usui’s society, in translation.
+- Biomagnetism: The First Sixty Years, Bradley J. Roth, 2023. Read in part. How the fields of heart and brain were found. Clear and free. The part on weak fields and health is still to be read. https://pmc.ncbi.nlm.nih.gov/articles/PMC10181075/
+- Report of the Commissioners on Animal Magnetism, Benjamin Franklin, Antoine Lavoisier and others, 1784. Still to read. The first blind test in medicine. Short, sharp and fair. https://founders.archives.gov/documents/Franklin/01-42-02-0304
+- De viribus electricitatis in motu musculari, Luigi Galvani, 1791. Still to read. The frogs of Bologna.
+- The Body Electric, Robert O. Becker and Gary Selden, 1985. Still to read. A surgeon on electricity, bones and healing, with strong claims beside solid work.
+- Popular Superstitions, and the Truths Contained Therein, Herbert Mayo, 1851. Still to read. A doctor on mesmerism, the divining rod and the Od of Reichenbach. https://www.gutenberg.org/ebooks/58197
 - Elements, Book I, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html
 - Elements, subject index (Books I-XIII), Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/subjindex.html
 - Elements, Book XIII, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookXIII/bookXIII.html
@@ -673,3 +678,20 @@
 - Water Dowsing, United States Geological Survey, web page. Cited in the almanac. https://www.usgs.gov/special-topics/water-science-school/science/water-dowsing
 - Radiesthesia, Wikipedia contributors, 2026. Cited in the almanac. https://en.wikipedia.org/wiki/Radiesthesia
 - Roman History, book 37, chapters 17 to 19, tr. Earnest Cary, Cassius Dio, c. 220. Cited in the almanac. https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Cassius_Dio/37*.html
+- Biomagnetism: The First Sixty Years, Sensors 23, Bradley J. Roth, 2023. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC10181075/
+- Animal electricity and the birth of electrophysiology: the legacy of Luigi Galvani, Marco Piccolino, 1998. Cited in the almanac. https://doi.org/10.1016/S0361-9230(98)00026-4
+- Endogenous electric fields as guiding cue for cell migration, Frontiers in Physiology 6, Richard Funk, 2015. Cited in the almanac. https://doi.org/10.3389/fphys.2015.00143
+- Electrical signals control wound healing, Nature 442, Min Zhao and others, 2006. Cited in the almanac. https://www.nature.com/articles/nature04925
+- Imaging of Ultraweak Spontaneous Photon Emission from Human Body Displaying Diurnal Rhythm, Masaki Kobayashi, Daisuke Kikuchi and Hitoshi Okamura, 2009. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC2707605/
+- Radiation Cooling of Body, HyperPhysics, Rod Nave, web page. Cited in the almanac. https://hyperphysics.gsu.edu/hbase/thermo/bodrad.html
+- Transduction of the Geomagnetic Field as Evidenced from alpha-Band Activity in the Human Brain, eNeuro 6, Connie Wang, Joseph Kirschvink and others, 2019. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC6494972
+- The Electricity of Touch, Rollin McCraty and others, 1998. Cited in the almanac. https://heartmath.org/research/research-library/energetics/electricity-of-touch/5
+- The Energetic Heart, Rollin McCraty, 2003. Cited in the almanac. https://www.heartmath.org/assets/uploads/2015/01/energetic-heart.pdf
+- Idiopathic environmental intolerance attributed to electromagnetic fields: an updated systematic review of provocation studies, G. James Rubin and others, 2010. Cited in the almanac. https://pubmed.ncbi.nlm.nih.gov/19681059/
+- Radiation: Electromagnetic fields, questions and answers, World Health Organization, 2016. Cited in the almanac. https://www.who.int/news-room/q-a-detail/electromagnetic-fields
+- Effect of rosary prayer and yoga mantras on autonomic cardiovascular rhythms, BMJ 323, Luciano Bernardi and others, 2001. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC61046
+- Asteroid impact, Schumann resonances and the end of dinosaurs, Z. K. Silagadze, 2020. Cited in the almanac. https://arxiv.org/abs/2007.15463
+- Similar Spectral Power Densities Within the Schumann Resonance and a Large Population of Quantitative Electroencephalographic Profiles, Kevin Saroka, David Vares and Michael Persinger, 2016. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC4718669
+- Audio-frequency Nuclear-resonance Echoes, Nature 180, J. G. Powles and D. Cutler, 1957. Cited in the almanac. https://www.nature.com/articles/1801344a0
+- Piezoelectric properties of biological polymers, Eiichi Fukada, 1983. Cited in the almanac. https://doi.org/10.1017/S0033583500004923
+- Electrical Properties of Bone, a review, Roderic Lakes, web page. Cited in the almanac. https://lakeslab.ep.wisc.edu/BoneElectr.html

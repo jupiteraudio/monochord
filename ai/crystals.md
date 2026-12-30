@@ -105,6 +105,7 @@ Matter > Crystals.
 - [Solfeggio tones](solfeggio-tones.md): Crystals heal.
 - [Golden ratio](golden-ratio.md): In quasicrystals the distances between atoms are tied to the golden ratio, and the pattern never repeats.
 - [The number seven](seven.md): Each planet and each sign of the zodiac has its own stones, but the old lists do not agree. The emerald, for one, goes to Jupiter and also to Venus.
+- [The electric body](electric-body.md): Bone gives a voltage when it bends.
 - [Fractals](fractals.md): Nature is fractal.
 - [Floating bodies](levitation.md): A magnet floats above a very cold superconductor, which pushes its field out.
 - [As above, so below](macrocosm-and-microcosm.md): Every compound body has a number, and without number nothing can be put together or dissolved.

@@ -37,6 +37,7 @@ Matter > One law, many bodies > Patterns that make themselves.
 
 ## Connected to
 
+- [The electric body](electric-body.md): Skin makes an electric field where it is cut. Cells follow it into the wound.
 - [Cymatics](cymatics.md): Two chemicals that react and spread can make spots and stripes from an even mixture.
 - [The number two](two.md): Two chemicals that react and spread can make spots and stripes from an even mixture.
 - [Crystals](crystals.md): The patterns appeared in a real mixture, almost forty years after the paper.

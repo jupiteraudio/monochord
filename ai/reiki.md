@@ -41,6 +41,7 @@ Cosmos > As above, so below > Chinese medicine > Reiki.
 
 ## Connected to
 
+- [The electric body](electric-body.md): Take a hand, and your heartbeat can be found on the other person's skin. At 45 centimetres a trace is left. At 1.2 metres it is gone.
 - [Chinese medicine](chinese-medicine.md): A life force flows through the hands to whoever needs it. The healer only lets it pass.
 - [Chakras](chakras.md): A life force flows through the hands to whoever needs it. The healer only lets it pass.
 - [The number five](five.md): Five rules, for today only: no anger, no worry, be thankful, work hard, be kind.
