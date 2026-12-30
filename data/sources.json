@@ -4311,5 +4311,27 @@
     "rights": "Link only",
     "url": "https://mathshistory.st-andrews.ac.uk/Extras/Bernoulli_tomb/",
     "witness": "mactutor-bernoulli-tomb"
+  },
+  {
+    "id": "bechtel-fingers",
+    "author": "Edward A. Bechtel",
+    "title": "Finger-counting among the Romans in the Fourth Century, Classical Philology 4",
+    "year": 1909,
+    "when": "1909",
+    "kind": "scholarship",
+    "rights": "Public domain",
+    "url": "https://penelope.uchicago.edu/Thayer/E/Journals/CP/4/1/Fingercounting_among_the_Romans_in_the_Fourth_Century*.html",
+    "witness": "bechtel-fingers"
+  },
+  {
+    "id": "irenaeus-heresies-1-16",
+    "author": "Irenaeus of Lyon",
+    "title": "Against Heresies, book I, chapter 16",
+    "year": 180,
+    "when": "about AD 180; English translation",
+    "kind": "primary",
+    "rights": "Free to read online",
+    "url": "https://bkv.unifr.ch/en/works/cpg-1306/versions/against-heresies/divisions/103",
+    "witness": "irenaeus"
   }
 ]

@@ -58,6 +58,7 @@ Number > Numbers and their meanings > The number one.
 
 ## Connected to
 
+- [Ways of counting](counting-systems.md): Ninety-nine lacks one, so it stands on the left. Find the one, and the whole passes to the right.
 - [The number four](four.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
 - [As above, so below](macrocosm-and-microcosm.md): The world was made from the body of one giant being, Purusha: the Moon from his mind, the Sun from his eye. One quarter of him is all creatures, and three quarters are immortal in heaven.
 - [Numbers and their meanings](numbers.md): Numbers have powers of their own, hidden in things and at work in nature.

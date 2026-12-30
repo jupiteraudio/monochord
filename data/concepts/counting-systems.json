@@ -126,6 +126,37 @@
       "against": [],
       "note": "666 leads to 9 in tens. In twelves it is written 4, 7, 6 and leads to 6. Try it in the decoder.",
       "sort": "worked"
+    },
+    {
+      "text": "Romans counted on their fingers: one to ninety-nine on the left hand. At a hundred the count moved to the right.",
+      "sources": [
+        {
+          "id": "bechtel-fingers",
+          "at": "pp. 25 to 31, with passages from Augustine and Jerome"
+        }
+      ],
+      "links": [
+        "ten"
+      ],
+      "against": [],
+      "note": "Bede describes the same method later. The signs for a hundred on the right hand copy those for ten on the left.",
+      "sort": "past"
+    },
+    {
+      "text": "Ninety-nine lacks one, so it stands on the left. Find the one, and the whole passes to the right.",
+      "sources": [
+        {
+          "id": "irenaeus-heresies-1-16",
+          "at": "I.16.2"
+        }
+      ],
+      "links": [
+        "one",
+        "gematria"
+      ],
+      "against": [],
+      "note": "Followers of Marcus the Gnostic read the lost sheep this way. Irenaeus reports it in order to reject it. A way of counting on the hands had become a picture of being made whole.",
+      "sort": "taught"
     }
   ]
 }

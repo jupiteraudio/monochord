@@ -583,3 +583,5 @@
 - Learned Failure and the Untutored Mind: Emblem 21 of Atalanta fugiens, Richard J. Oosterhoff, digital edition of a book of 1617/1618. Cited in the almanac. https://furnaceandfugue.org/essays/oosterhoff
 - Life of Romulus, translated by Bernadotte Perrin, Plutarch, about 100 AD; this translation 1914. Cited in the almanac. https://lexundria.com/plut_rom/11/prr
 - Jacob Bernoulli's tomb in Basel, J. J. O'Connor and E. F. Robertson, MacTutor, read 2026. Cited in the almanac. https://mathshistory.st-andrews.ac.uk/Extras/Bernoulli_tomb/
+- Finger-counting among the Romans in the Fourth Century, Classical Philology 4, Edward A. Bechtel, 1909. Cited in the almanac. https://penelope.uchicago.edu/Thayer/E/Journals/CP/4/1/Fingercounting_among_the_Romans_in_the_Fourth_Century*.html
+- Against Heresies, book I, chapter 16, Irenaeus of Lyon, about AD 180; English translation. Cited in the almanac. https://bkv.unifr.ch/en/works/cpg-1306/versions/against-heresies/divisions/103
