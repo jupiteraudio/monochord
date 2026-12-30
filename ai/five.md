@@ -48,6 +48,7 @@ Etymology still to be read.
 - Wood overcomes earth, earth water, water fire, fire metal, and metal wood. Note: Draw the five on a circle in the order in which each feeds the next, and this order makes a five-pointed star. [Single witness. Taught or told] For: Paul Carus, Chinese Occultism: the five elements.
 - The five-pointed star was the sign of health for the Pythagoreans. [Several witnesses. About the past] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212 and 303; Lucian of Samosata, A Slip of the Tongue in Greeting, tr. Fowler & Fowler (1905), 5.
 - Two arms, two legs and a head: five is the sign of the human being. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 221.
+- A stone tower in Japan stacks five shapes: a cube for earth, a sphere for water, a pyramid for fire, a half-moon for wind and a jewel for space. Note: It stands on graves and in gardens. The order is the same as in the lotuses of India, and the idea came with Buddhism. [Single witness. Taught or told] For: JAANUS, Japanese Architecture and Art Net Users System, Gorinto, the five-ring tower.
 
 ## History
 
@@ -60,6 +61,7 @@ Number > Numbers and their meanings > The number five.
 ## Connected to
 
 - [Numbers beyond twelve](beyond-twelve.md): 72: the sacred names of God, one for every five degrees of the sky.
+- [Chakras](chakras.md): Each of the five lower lotuses holds an element, and each element has a shape: a square for earth, a crescent for water, a triangle for fire, a six-pointed star for air, a circle for space.
 - [Ways of counting](counting-systems.md): The Maya counted in twenties, on fingers and toes. Five has a sign of its own.
 - [The number two](two.md): Five is marriage, because it joins the first even number with the first odd one.
 - [The number three](three.md): Five is marriage, because it joins the first even number with the first odd one.
@@ -68,6 +70,9 @@ Number > Numbers and their meanings > The number five.
 - [The number ten](ten.md): Five holds the middle of ten and shares it in two equal halves. So it was called justice.
 - [Pentagram](pentagram.md): Wood overcomes earth, earth water, water fire, fire metal, and metal wood.
 - [As above, so below](macrocosm-and-microcosm.md): Two arms, two legs and a head: five is the sign of the human being.
+- [Cube](cube.md): A stone tower in Japan stacks five shapes: a cube for earth, a sphere for water, a pyramid for fire, a half-moon for wind and a jewel for space.
+- [Sphere](sphere.md): A stone tower in Japan stacks five shapes: a cube for earth, a sphere for water, a pyramid for fire, a half-moon for wind and a jewel for space.
+- [Platonic solids](platonic-solids.md): A stone tower in Japan stacks five shapes: a cube for earth, a sphere for water, a pyramid for fire, a half-moon for wind and a jewel for space.
 - [The number nine](nine.md): One to nine in a square give fifteen in every row, column and diagonal. A turtle brought the figure out of the river Luo.
 - [Numbers and their meanings](numbers.md): Heaven gave a wise king a plan of rule in nine numbered parts.
 - [Phi, pi and four](phi-pi-four.md): Phi is twice the cosine of a fifth of pi. That is exact.

@@ -62,12 +62,14 @@ Number > Numbers and their meanings > The number two.
 ## Connected to
 
 - [Alchemy](alchemy.md): The Work told as a wedding: king and queen die, are dissolved, become an egg, a bird and ash, and wake again.
+- [Chakras](chakras.md): Power sleeps at the root like a snake, coiled three and a half times. When she wakes she climbs to the crown and meets stillness there.
 - [Ways of counting](counting-systems.md): The Book of Changes is built by doubling: 1, 2, 4, 8, and on to 64.
 - [The number eight](eight.md): Four symbols produced eight trigrams, and from them come 64 hexagrams.
 - [The number five](five.md): Five is marriage, because it joins the first even number with the first odd one.
 - [The number four](four.md): Two forms produced four symbols: the whole and the broken line, each set over both.
 - [Gospel of Thomas](gospel-of-thomas.md): The soul is a king's child sent to a far country for a pearl. It falls asleep there, and a letter from home wakes it.
 - [Law of octaves](law-of-octaves.md): The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number.
+- [As above, so below](macrocosm-and-microcosm.md): Life swings like a pendulum. Thinking carries us out into the whole, feeling brings us back to ourselves.
 - [Music of the spheres](music-of-the-spheres.md): God is like the leader of a choir: he gives the sign, and the whole sky moves and sings as one.
 - [Numbers and their meanings](numbers.md): Odd numbers are male and even ones female.
 - [The number one](one.md): One is both odd and even. Added to an even number it makes it odd, and added to an odd one it makes it even.
@@ -79,6 +81,5 @@ Number > Numbers and their meanings > The number two.
 - [The Theosophical Society](theosophy.md): Of the seven parts of a human being, desire is the fourth and the middle one. Like a pair of scales, it can tip up or down.
 - [The number three](three.md): Two stands for strife and boldness, because it was the first to step away from one.
 - [Tetractys](tetractys.md): Two is the line, drawn out from the point.
-- [As above, so below](macrocosm-and-microcosm.md): Sun and Moon in the sky, earth and water below, heart and brain in the body: the scale of two.
 - [Cosmic octave](cosmic-octave.md): Half a string sounds the octave. Two to one is the first interval of all.
 - [Vortex mathematics](vortex-mathematics.md): Double one again and again, add the digits, and the result runs 1, 2, 4, 8, 7, 5 and starts anew.

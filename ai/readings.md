@@ -64,7 +64,7 @@
 - The Arabic Hermes, Kevin van Bladel, 2009. Still to read.
 - The Philosophy of Illumination, Suhrawardi, tr. Walbridge and Ziai, 1186; tr. 1999. Still to read.
 - Epistles of the Brethren of Purity (Rasa'il Ikhwan al-Safa'), Ikhwan al-Safa', 10th century. Still to read.
-- The Serpent Power, John Woodroffe (Arthur Avalon), 1919. Still to read.
+- The Serpent Power, Arthur Avalon (Sir John Woodroffe), 1577, tr. 1919. Read in part. The Sanskrit source behind almost every modern book on chakras, with a long introduction. Read so far: parts of the introduction and the chapter on the centres. https://archive.org/details/x-the-serpent-power
 - I Ching (Yijing), anonymous; tr. James Legge 1882, 1st millennium BCE. Still to read.
 - Kabbala denudata, Christian Knorr von Rosenroth, 1677-84. Still to read.
 - Sefer Yetzirah, critical edition, ed. A. Peter Hayman, 2004. Still to read.
@@ -283,6 +283,8 @@
 - The Legendary History of the Cross, John Ashton, 1887, woodcuts of 1483. Read in part. Sixty-four pictures that follow one piece of wood from Adam to Heraclius. The notes on the woodcuts were read, not the whole book. https://www.gutenberg.org/ebooks/46800
 - Theosophic Correspondence, Louis Claude de Saint-Martin and N. A. Kirchberger, 1792-97, tr. 1863. Read whole. Two friends who never met, 110 letters. Kirchberger wants visions and proofs. Saint-Martin keeps sending him back to the inner work. Very good on what numbers can and cannot do. This edition leaves out the last five letters. http://www.theosociety.org/pasadena/stmartin/stm-hp.htm
 - The Ocean of Theosophy, William Q. Judge, 1893. Read whole. The shortest clear account of the teaching by one of the founders. It says of itself that it proves nothing here. Some pages rank peoples as young or dying races, as many books of that time did. We do not follow that. https://www.gutenberg.org/ebooks/54268
+- Wheels of Life, Anodea Judith, 1987, second edition 1999. Read whole. The best known western book on chakras. It is warm and practical, and honest about what is her own addition: light and thought as elements are hers. Do not use it to judge an illness. The parts on healing with colour and on photographs of the aura do not hold up. https://search.worldcat.org/search?q=Anodea+Judith+Wheels+of+Life
+- The Philosophy of Freedom, Rudolf Steiner, 1894, revised 1918. Read whole. Can a person be free, and how would we know? Steiner starts from thinking, the one thing we make ourselves and can still look at. Slow reading, and worth it. His later teaching on races goes against the chapter on the individual in this book. https://gutenberg.org/files/55761/55761-h/55761-h.htm
 - Elements, Book I, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html
 - Elements, subject index (Books I-XIII), Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/subjindex.html
 - Elements, Book XIII, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookXIII/bookXIII.html
@@ -617,3 +619,13 @@
 - Demos, in the online dictionary, Merriam-Webster, read 2026. Cited in the almanac. https://www.merriam-webster.com/dictionary/demos
 - The Ocean of Theosophy, second edition, William Q. Judge, 1893. Cited in the almanac. https://www.gutenberg.org/ebooks/54268
 - Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863), Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, 1792 to 1797. Cited in the almanac. http://www.theosociety.org/pasadena/stmartin/stm-hp.htm
+- The Serpent Power, with the Description of the Six Centres of Purnananda, Arthur Avalon (Sir John Woodroffe), 1577, tr. 1919. Cited in the almanac. https://archive.org/stream/x-the-serpent-power/x%20%20The%20serpent%20power_djvu.txt
+- Cakras, Encyclopedia of Religion, 2005. Cited in the almanac. https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/cakras
+- The Rainbow Body: How the Western Chakra System Came to Be, Kurt Leland, 2017. Cited in the almanac. https://www.theosophical.org/publications/quest-magazine/the-rainbow-body-how-the-western-chakra-system-came-to-be
+- Wheels of Life, second edition, Anodea Judith, 1987, second edition 1999. Cited in the almanac. https://search.worldcat.org/search?q=Anodea+Judith+Wheels+of+Life
+- Image modulation in corona discharge photography, in Science 194, J. O. Pehek, H. J. Kyler and D. L. Faust, 1976. Cited in the almanac. https://pubmed.ncbi.nlm.nih.gov/968480
+- Gorinto, the five-ring tower, JAANUS, Japanese Architecture and Art Net Users System, 2001. Cited in the almanac. https://projects.mcah.columbia.edu/jaanus/record/gorintō
+- Statement on Race and Racism, American Association of Biological Anthropologists, 2019. Cited in the almanac. https://bioanth.org/about/aaba-statement-on-race-racism/
+- Theosophy, Race, and the Study of Esotericism, in Journal of the American Academy of Religion 89, Julian Strube, 2021. Cited in the almanac. https://academic.oup.com/jaar/article/89/4/1180/6500917
+- Anthroposophy and Racism, in Aura 14, Sven Ove Hansson, 2025. Cited in the almanac. https://journals.uis.no/index.php/AURA/article/download/791/482/3309
+- The Philosophy of Freedom, also called The Philosophy of Spiritual Activity, Rudolf Steiner, 1894. Cited in the almanac. https://gutenberg.org/files/55761/55761-h/55761-h.htm

@@ -42,6 +42,7 @@ No etymology read yet.
 - The human being stands in the middle of the world with no fixed nature, free to shape itself. Note: This is a claim about freedom, not about a place in space. [Single witness. Taught or told] For: Giovanni Pico della Mirandola, Oration on the Dignity of Man (excerpt in English), God speaks to Adam.
 - Three books teach the same thing: Scripture, nature and yourself. Each one explains the others. Note: Khunrath asks the reader to check what one book says against the other two. [Single witness. Taught or told] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), introductions to the second and third figures, pp. 189 to 190; corollary 4, p. 207.
 - One soul fills the world. Its sparks lie scattered through all matter, each in its own place. Note: Khunrath reads the spirit over the waters in Genesis in this way. [Single witness. Taught or told] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), introduction to the third figure, question IV, pp. 195 to 196.
+- Life swings like a pendulum. Thinking carries us out into the whole, feeling brings us back to ourselves. Note: At one end we lose ourselves, at the other we lose the world. A person grows by reaching far out and still feeling it as their own. [Single witness. Taught or told] For: Rudolf Steiner, The Philosophy of Freedom, also called The Philosophy of Spiritual Activity, ch. 6.
 
 ## History
 
@@ -53,12 +54,13 @@ No etymology read yet.
 
 ## Its place
 
-Cosmos > As above, so below.
+Cosmos > As above, so below. Holds: Chakras.
 
 ## Connected to
 
 - [Alchemy](alchemy.md): The same three make up the human being. Salt is the body.
 - [Numbers beyond twelve](beyond-twelve.md): 360: twelve powers give rise to seventy-two, and each of these to five. The year is their picture, with its twelve months and 360 days.
+- [Chakras](chakras.md): Two currents meet in every wheel. The one going up sets free, the one going down makes real: an idea becomes a picture, a word, a plan, a house.
 - [Circle](circle.md): The stone temples of the Druids are round because the circle stands for the universe.
 - [Cosmic octave](cosmic-octave.md): The year, doubled 32 times, is a C sharp at 136.10 Hz.
 - [Cube](cube.md): The holiest room in the tent of Moses was a cube, ten cubits each way.
@@ -82,6 +84,7 @@ Cosmos > As above, so below.
 - [Numbers and their meanings](numbers.md): Skin is like the sky, flesh like the earth, bones like mountains, veins like rivers, blood like the sea and hair like plants.
 - [The number one](one.md): The world was made from the body of one giant being, Purusha: the Moon from his mind, the Sun from his eye. One quarter of him is all creatures, and three quarters are immortal in heaven.
 - [Equilateral triangle](triangle.md): Three books teach the same thing: Scripture, nature and yourself. Each one explains the others.
+- [The number two](two.md): Life swings like a pendulum. Thinking carries us out into the whole, feeling brings us back to ourselves.
 - [Measured temples](measured-temples.md): Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep.
 - [The number nine](nine.md): Nine is the number of the human being, after the nine months in the womb.
 - [Patterns that make themselves](self-made-patterns.md): Ripples in sand and stripes of a zebra follow the same kind of rule.
@@ -91,5 +94,4 @@ Cosmos > As above, so below.
 - [The Theosophical Society](theosophy.md): A human being has seven parts, from the body up to pure spirit.
 - [Transduction](transduction.md): Iron rings hang from a magnet in a chain, and each holds more weakly than the one before. So every copy is fainter than its model.
 - [The number twelve](twelve.md): Twelve simple letters made the signs, the months and the limbs of the body.
-- [The number two](two.md): Sun and Moon in the sky, earth and water below, heart and brain in the body: the scale of two.
 - [World tree](world-tree.md): The human being is a plant of heaven, not of earth. The head is its root, and it hangs from the sky.

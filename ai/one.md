@@ -48,6 +48,7 @@ Etymology still to be read.
 - The first of the ten Sefirot is the Spirit of the living God. Note: His version of the Sefer Yetzirah. [Repeated. Taught or told] For: anonymous, tr. W. W. Westcott (1887), Sepher Yetzirah, or the Book of Creation, ch. I, 9; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 352, his version.
 - The One is a harmony that holds all things: at peace and at war with itself, simple and made of parts at once. Note: Reported by an opponent. [Single witness. Taught or told] For: Hippolytus of Rome, tr. J. H. Macmahon, The Refutation of All Heresies, book VIII: Monoimus the Arabian, ch. 5, on Monoimus.
 - White light holds many colours. A prism spreads them, a lens gathers them, and the light is white again. Note: About fifteen centuries earlier, the Gospel of Philip told of 72 colours that come out white. One is a parable and one is an experiment. That they look alike does not make one the source of the other. [Several witnesses. Can be tested] For: Isaac Newton, Opticks, second edition, the experiment with a prism and a lens; School of Physics, University of New South Wales, Newton's prisms, recombination into white light.
+- An act is free when you know why you do it and love the thing itself. Nobody else has to order it. Note: Spinoza had said that a thrown stone, if it could think, would believe it flies by choice. Steiner answers: a stone does not know its reasons, and we can. [Single witness. Taught or told] For: Rudolf Steiner, The Philosophy of Freedom, also called The Philosophy of Spiritual Activity, ch. 9.
 
 ## History
 
@@ -75,4 +76,6 @@ Number > Numbers and their meanings > The number one.
 - [Music of the spheres](music-of-the-spheres.md): The One is a harmony that holds all things: at peace and at war with itself, simple and made of parts at once.
 - [The number seven](seven.md): White light holds many colours. A prism spreads them, a lens gathers them, and the light is white again.
 - [Sphere](sphere.md): The first human beings were round, with four arms, four legs and two faces. They were cut in half, and each half still looks for the other.
+- [The Theosophical Society](theosophy.md): In 1894 Rudolf Steiner wrote that you cannot understand a person through their people, family or sex. Each one is a riddle of their own.
+- [Equilateral triangle](triangle.md): The triangle in your head and the triangle in mine are one triangle, although we are two.
 - [World tree](world-tree.md): An eternal tree grows upside down, with its roots above and its branches below. All worlds rest in it.

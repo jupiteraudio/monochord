@@ -72,6 +72,7 @@ A soul, a goddess or a seeker goes through seven gates, and gives something up o
 - Above the seven planets lies an eighth nature. The soul lays down one fault at each sphere and enters it free, singing. [Single witness. Taught or told] For: Corpus Hermeticum, Books I and XIII (Italian edition), I, 25-26.
 - On the way up to the highest god, the seeker greets seven maidens of fate with the faces of snakes, then seven young lords of the pole with the faces of bulls, each by name. Note: The usual name is Mithras Liturgy. Many scholars now doubt that it belonged to the cult of Mithras. [Single witness. Taught or told] For: Paris magical papyrus, tr. G. R. S. Mead, A Mithriac Ritual (the Mithras Liturgy), lines 657-692 of the papyrus.
 - The metals form a rising scale of purity that ends in gold. [Single witness. Taught or told] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 242-243.
+- Six lotuses stand one above the other along the spine, and a seventh, with a thousand petals, crowns the head. Note: The old text calls itself a description of six. Woodroffe adds that the crown is not called a wheel at all. So seven is a way of counting, and other schools count four, five or more. [Several witnesses. Taught or told] For: Arthur Avalon (Sir John Woodroffe), The Serpent Power, with the Description of the Six Centres of Purnananda, verses 1-49; Encyclopedia of Religion, Cakras.
 
 Why it may be so:
 
@@ -93,6 +94,7 @@ The Sun between two octaves, five in the square of nine, fire among seven powers
 - Nature works through seven properties: drawing in, pushing back, circling, fire, light, sound and body. Fire stands in the middle, and body holds the other six at rest. [Single witness. Taught or told] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 39-40.
 - Five holds the middle of ten and shares it in two equal halves. So it was called justice. [Several witnesses. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. VIII; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212.
 - The human being stands in the middle of the world with no fixed nature, free to shape itself. Note: This is a claim about freedom, not about a place in space. [Single witness. Taught or told] For: Giovanni Pico della Mirandola, Oration on the Dignity of Man (excerpt in English), God speaks to Adam.
+- The heart is called 'unstruck': a sound that no two things made by hitting each other. Note: It is the fourth of seven, so three lie below it and three above. Its star is two triangles, one pointing up and one down. [Repeated. Taught or told] For: Arthur Avalon (Sir John Woodroffe), The Serpent Power, with the Description of the Six Centres of Purnananda, pp. 119-121; Anodea Judith, Wheels of Life, second edition, pdf pp. 273-274.
 
 Why it may be so:
 
@@ -239,6 +241,7 @@ Some of the best known "ancient" ideas are younger than the railway. The thing m
 - The Egyptian story is as old as the pyramids. Note: The version written before 871 tells of the building without moving stones. They appear only in the later one. [No source found. About the past] Against: Jason Colavito, Following Up on the Westford Knight and Levitating Pyramid Stones.
 - The noun is young: it was coined in the late 18th century, long after most of the currents it describes. [Repeated. About the past] For: Marco Pasi, Esotericism Emergent, Origin of the term; Wikipedia, Western esotericism, Etymology.
 - They are the notes of the old hymn to John the Baptist. [Disputed. About the past] For: Brendan Murphy, The Mysterious Solfeggio Tones, reports the claim and its critics; Meer, Solfeggio frequencies. Against: Ian Le Guillou, Science Feedback, Review of a claim about Solfeggio frequencies, apart from the name, the two are unrelated.
+- In the old text the elements are yellow, white, red, smoky and white. The rainbow, red below and violet above, came in the 1930s. Note: Judith uses the rainbow and says openly that the Tantric texts have other colours. The seven colours of the rainbow are themselves a choice made by Newton. [Several witnesses. About the past] For: Arthur Avalon (Sir John Woodroffe), The Serpent Power, with the Description of the Six Centres of Purnananda, pp. 141-142; Kurt Leland, The Rainbow Body: How the Western Chakra System Came to Be.
 
 Why it may be so:
 
@@ -290,3 +293,22 @@ Why it may be so:
 How to test it: Before you look, write down what would count as a miss. Then try the same search with another ending. If it finds just as much, the finding came from the method.
 
 Try it: Take your own name and listen for words in it. Then do the same with the name of someone you do not like. Notice which words you choose to keep.
+
+## Earth is square, fire is pointed
+
+Plato in Greece, the lotuses of India and a grave tower in Japan all give the elements a shape. For earth and fire they agree.
+
+- Fire is the tetrahedron, air the octahedron, water the icosahedron, earth the cube. [Single witness. Taught or told] For: Plato, Timaeus 53-56, tr. R. G. Bury (1929), 55-56.
+- The square is the more stable face, which is why the cube is given to earth. [Single witness. Taught or told] For: Plato, Timaeus 53-56, tr. R. G. Bury (1929), 55-56.
+- Each of the five lower lotuses holds an element, and each element has a shape: a square for earth, a crescent for water, a triangle for fire, a six-pointed star for air, a circle for space. Note: From the bottom up things get lighter: solid, flowing, burning, moving, open. [Single witness. Taught or told] For: Arthur Avalon (Sir John Woodroffe), The Serpent Power, with the Description of the Six Centres of Purnananda, pp. 115-122 and 141.
+- A stone tower in Japan stacks five shapes: a cube for earth, a sphere for water, a pyramid for fire, a half-moon for wind and a jewel for space. Note: It stands on graves and in gardens. The order is the same as in the lotuses of India, and the idea came with Buddhism. [Single witness. Taught or told] For: JAANUS, Japanese Architecture and Art Net Users System, Gorinto, the five-ring tower.
+
+Why it may be so:
+
+- The hand: A block stays where you put it. A flame runs to a point. Anyone who has built a wall and lit a fire knows these two shapes.
+- Contact: The Japanese tower came from India with Buddhism. So India and Japan are one witness here, and Greece is the other.
+- The limit: For water and air the three do not agree: crescent, ball or twenty faces, star, half-moon or eight faces. Where the hand has no clear answer, each culture chose its own.
+
+How to test it: Before you look up a fourth tradition, write down which shape you expect for earth and for fire. If it says something else, the pattern is weaker than it seems.
+
+Try it: Ask five people to draw earth, water, fire and air as simple shapes, without telling them why. Count how many draw earth as a block and fire as a point.

@@ -52,6 +52,7 @@ Teachings > Western esotericism. Holds: Alchemy, The Theosophical Society, Gospe
 
 - [Alchemy](alchemy.md): Making gold is part of the art, but not the best or most needed part.
 - [Numbers beyond twelve](beyond-twelve.md): 42: judges of the dead. Before each of them the dead in Egypt declare that they are innocent of one fault.
+- [Chakras](chakras.md): Grounding, feeling, power, love, speech, sight and knowing: this list of meanings is modern. In 1977 it was joined to the rainbow.
 - [Circle](circle.md): Truth stands at the centre, and falsehood on the rim.
 - [The number eight](eight.md): Orpheus swore by eight gods.
 - [Law of octaves](law-of-octaves.md): The Chemical Society did not print his paper, and one listener mocked it.

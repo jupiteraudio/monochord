@@ -48,6 +48,7 @@ Etymology still to be read.
 - 42: the ways to split ten into whole numbers. Note: Counted again here. A figure with seven sides can also be cut into triangles in forty-two ways. [Single witness. Can be worked out] For: Wikipedia, 42 (number).
 - 42: the answer to life, the universe and everything. Note: A joke by Douglas Adams, on radio in 1978. He said that he only wanted an ordinary, smallish number. [Several witnesses. Taught or told] For: John Baez, 42; MIT News, The answer to life, the universe, and everything.
 - 42: the oldest rule in the book, says the King to Alice. Note: Lewis Carroll, 1865. The post adds that the first Alice has forty-two pictures. [Single witness. About the past] For: Oxford University Press blog, On Alice and forty-two.
+- 50: the petals of the six lower lotuses, one for each letter of Sanskrit. Note: 4, 6, 10, 12, 16 and 2. Twenty rounds of them make a thousand. [Single witness. Can be worked out] For: Arthur Avalon (Sir John Woodroffe), The Serpent Power, with the Description of the Six Centres of Purnananda, p. 126.
 
 ## History
 
@@ -81,5 +82,6 @@ Number > Numbers and their meanings > Numbers beyond twelve.
 - [The number seven](seven.md): 42: a prayer hides that name in seven lines of six words. The first letters of the words spell it.
 - [Resonance](resonance.md): 42: the degrees between a rainbow and the point opposite the Sun.
 - [Cube](cube.md): 42: the last number under a hundred to be written as a sum of three cubes. It took until 2019 and the spare time of 400,000 computers.
+- [Chakras](chakras.md): 50: the petals of the six lower lotuses, one for each letter of Sanskrit.
 - [The number eleven](eleven.md): Eleven and twenty-two are master numbers and are not added up to one digit.
 - [Orbits in step](orbits-in-step.md): After 600 years the Sun and the Moon stand together again at the same place.
