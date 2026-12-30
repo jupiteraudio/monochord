@@ -1156,22 +1156,25 @@
     },
     {
       "title": "The Serpent Power",
-      "author": "John Woodroffe (Arthur Avalon)",
-      "when": "1919",
+      "author": "Arthur Avalon (Sir John Woodroffe)",
+      "when": "1577, tr. 1919",
       "theme": "World traditions",
       "kind": "Original text",
       "eras": [
-        "modern"
+        "renaissance"
       ],
       "regions": [
         "South Asia"
       ],
       "concepts": [
+        "chakras",
+        "seven",
+        "five",
         "macrocosm-and-microcosm"
       ],
-      "url": "",
-      "read": "no",
-      "note": ""
+      "url": "https://archive.org/details/x-the-serpent-power",
+      "read": "part",
+      "note": "The Sanskrit source behind almost every modern book on chakras, with a long introduction. Read so far: parts of the introduction and the chapter on the centres."
     },
     {
       "title": "I Ching (Yijing)",
@@ -6972,6 +6975,53 @@
       "read": "whole",
       "pages": 181,
       "note": "The shortest clear account of the teaching by one of the founders. It says of itself that it proves nothing here. Some pages rank peoples as young or dying races, as many books of that time did. We do not follow that."
+    },
+    {
+      "title": "Wheels of Life",
+      "author": "Anodea Judith",
+      "when": "1987, second edition 1999",
+      "theme": "Healing and breath",
+      "kind": "Modern teaching",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Americas",
+        "South Asia"
+      ],
+      "concepts": [
+        "chakras",
+        "seven",
+        "macrocosm-and-microcosm",
+        "cymatics"
+      ],
+      "url": "https://search.worldcat.org/search?q=Anodea+Judith+Wheels+of+Life",
+      "read": "whole",
+      "pages": 597,
+      "note": "The best known western book on chakras. It is warm and practical, and honest about what is her own addition: light and thought as elements are hers. Do not use it to judge an illness. The parts on healing with colour and on photographs of the aura do not hold up."
+    },
+    {
+      "title": "The Philosophy of Freedom",
+      "author": "Rudolf Steiner",
+      "when": "1894, revised 1918",
+      "theme": "Consciousness",
+      "kind": "Original text",
+      "eras": [
+        "romantic"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "one",
+        "triangle",
+        "macrocosm-and-microcosm",
+        "theosophy"
+      ],
+      "url": "https://gutenberg.org/files/55761/55761-h/55761-h.htm",
+      "read": "whole",
+      "pages": 290,
+      "note": "Can a person be free, and how would we know? Steiner starts from thinking, the one thing we make ourselves and can still look at. Slow reading, and worth it. His later teaching on races goes against the chapter on the individual in this book."
     }
   ]
 }

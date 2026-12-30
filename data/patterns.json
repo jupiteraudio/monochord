@@ -162,6 +162,10 @@
         {
           "concept": "alchemy",
           "claim": "The metals form"
+        },
+        {
+          "concept": "chakras",
+          "claim": "Six lotuses stand"
         }
       ],
       "why": [
@@ -210,6 +214,10 @@
         {
           "concept": "macrocosm-and-microcosm",
           "claim": "The human being stands"
+        },
+        {
+          "concept": "chakras",
+          "claim": "The heart is called"
         }
       ],
       "why": [
@@ -542,6 +550,10 @@
         {
           "concept": "solfeggio-tones",
           "claim": "They are the notes"
+        },
+        {
+          "concept": "chakras",
+          "claim": "In the old text the elements"
         }
       ],
       "why": [
@@ -652,6 +664,46 @@
       ],
       "test": "Before you look, write down what would count as a miss. Then try the same search with another ending. If it finds just as much, the finding came from the method.",
       "try": "Take your own name and listen for words in it. Then do the same with the name of someone you do not like. Notice which words you choose to keep."
+    },
+    {
+      "id": "shapes",
+      "name": "Earth is square, fire is pointed",
+      "figure": "chakras",
+      "lead": "Plato in Greece, the lotuses of India and a grave tower in Japan all give the elements a shape. For earth and fire they agree.",
+      "see": [
+        {
+          "concept": "platonic-solids",
+          "claim": "Fire is the tetrahedron"
+        },
+        {
+          "concept": "square",
+          "claim": "The square is the more stable"
+        },
+        {
+          "concept": "chakras",
+          "claim": "Each of the five lower"
+        },
+        {
+          "concept": "five",
+          "claim": "A stone tower"
+        }
+      ],
+      "why": [
+        {
+          "by": "The hand",
+          "text": "A block stays where you put it. A flame runs to a point. Anyone who has built a wall and lit a fire knows these two shapes."
+        },
+        {
+          "by": "Contact",
+          "text": "The Japanese tower came from India with Buddhism. So India and Japan are one witness here, and Greece is the other."
+        },
+        {
+          "by": "The limit",
+          "text": "For water and air the three do not agree: crescent, ball or twenty faces, star, half-moon or eight faces. Where the hand has no clear answer, each culture chose its own."
+        }
+      ],
+      "test": "Before you look up a fourth tradition, write down which shape you expect for earth and for fire. If it says something else, the pattern is weaker than it seems.",
+      "try": "Ask five people to draw earth, water, fire and air as simple shapes, without telling them why. Count how many draw earth as a block and fire as a point."
     }
   ]
 }

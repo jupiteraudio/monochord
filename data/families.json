@@ -119,7 +119,12 @@
       "study": "Astronomy",
       "summary": "Size in motion: the turning sky, and the human being as its image.",
       "holds": [
-        "macrocosm-and-microcosm",
+        [
+          "macrocosm-and-microcosm",
+          [
+            "chakras"
+          ]
+        ],
         [
           "music-of-the-spheres",
           [

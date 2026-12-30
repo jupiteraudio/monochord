@@ -23,6 +23,7 @@ Not filled in yet: no etymology source has been read for this word. Contribution
 - An equilateral triangle can be constructed on any given straight line. [Single witness. Can be worked out] For: Euclid, Elements, Book I, Prop. 1.
 - Two half-equilateral triangles joined give the equilateral triangle; the faces of the solids of fire, air and water are made from them. [Single witness. Taught or told] For: Plato, Timaeus 53-56, tr. R. G. Bury (1929), 53-55.
 - The numbers 1, 2, 3 and 4 laid out in rows form a perfect triangle. [Repeated. Can be worked out] For: Lucian of Samosata, Philosophies for Sale 4, tr. A. M. Harmon (1915), 4; Joel Kalvesmaki, The Theology of Arithmetic, Excursus B, Excursus B.
+- The triangle in your head and the triangle in mine are one triangle, although we are two. Note: Steiner builds on this. Feeling draws each of us back into ourselves, thinking leads us to what we share. Plato would have nodded. [Single witness. Taught or told] For: Rudolf Steiner, The Philosophy of Freedom, also called The Philosophy of Spiritual Activity, ch. 5.
 
 ## History
 
@@ -36,6 +37,7 @@ Form > Equilateral triangle.
 ## Connected to
 
 - [Alchemy](alchemy.md): All things consist of three principles: sulphur burns, mercury flows, salt remains.
+- [Chakras](chakras.md): Each of the five lower lotuses holds an element, and each element has a shape: a square for earth, a crescent for water, a triangle for fire, a six-pointed star for air, a circle for space.
 - [Circle](circle.md): Two circles, each centred on the end of the other's radius, give the equilateral triangle.
 - [Fractals](fractals.md): A shape can have a dimension between one and two.
 - [As above, so below](macrocosm-and-microcosm.md): Three books teach the same thing: Scripture, nature and yourself. Each one explains the others.
@@ -45,3 +47,4 @@ Form > Equilateral triangle.
 - [The number three](three.md): Three is the first true odd number, and one and two together make it. So the triangle is its sign.
 - [Vesica piscis](vesica-piscis.md): An equilateral triangle can be constructed on any given straight line.
 - [Platonic solids](platonic-solids.md): Two half-equilateral triangles joined give the equilateral triangle; the faces of the solids of fire, air and water are made from them.
+- [The number one](one.md): The triangle in your head and the triangle in mine are one triangle, although we are two.

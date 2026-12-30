@@ -54,6 +54,7 @@ Matter > Nikola Tesla.
 
 ## Connected to
 
+- [Chakras](chakras.md): A Kirlian photograph does not show the subtle body. The glow changes with the moisture on the skin.
 - [Circle](circle.md): Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this.
 - [Cymatics](cymatics.md): A thread of light in thin gas can swing like a string, with points that stay still.
 - [Flying saucers](flying-saucers.md): A disc under high voltage loses weight. This is how saucers fly.

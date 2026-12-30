@@ -66,6 +66,7 @@ Number > Numbers and their meanings > The number six.
 ## Connected to
 
 - [Numbers beyond twelve](beyond-twelve.md): 42: the books of Hermes, with all the wisdom of the Egyptian priests: thirty-six of philosophy and six of medicine.
+- [Chakras](chakras.md): Six lotuses stand one above the other along the spine, and a seventh, with a thousand petals, crowns the head.
 - [Gematria](gematria.md): 666 is the emperor Nero, written in Hebrew letters.
 - [Measured temples](measured-temples.md): Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep.
 - [Numbers and their meanings](numbers.md): Number is like measure in all God made. For that reason the science of numbers should not be despised.

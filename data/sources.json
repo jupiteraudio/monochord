@@ -4654,5 +4654,115 @@
     "rights": "Public domain",
     "url": "http://www.theosociety.org/pasadena/stmartin/stm-hp.htm",
     "witness": "stmartin-letters"
+  },
+  {
+    "id": "serpent-power",
+    "author": "Arthur Avalon (Sir John Woodroffe)",
+    "title": "The Serpent Power, with the Description of the Six Centres of Purnananda",
+    "year": 1919,
+    "when": "1577, tr. 1919",
+    "kind": "primary",
+    "rights": "Read at the link",
+    "url": "https://archive.org/stream/x-the-serpent-power/x%20%20The%20serpent%20power_djvu.txt",
+    "witness": "serpent-power"
+  },
+  {
+    "id": "enc-cakras",
+    "author": "Encyclopedia of Religion",
+    "title": "Cakras",
+    "year": 2005,
+    "when": "2005",
+    "kind": "reference",
+    "rights": "Link only",
+    "url": "https://encyclopedia.com/environment/encyclopedias-almanacs-transcripts-and-maps/cakras",
+    "witness": "enc-cakras"
+  },
+  {
+    "id": "leland-rainbow",
+    "author": "Kurt Leland",
+    "title": "The Rainbow Body: How the Western Chakra System Came to Be",
+    "year": 2017,
+    "when": "2017",
+    "kind": "scholarship",
+    "rights": "Link only",
+    "url": "https://www.theosophical.org/publications/quest-magazine/the-rainbow-body-how-the-western-chakra-system-came-to-be",
+    "witness": "leland-rainbow"
+  },
+  {
+    "id": "judith-wheels",
+    "author": "Anodea Judith",
+    "title": "Wheels of Life, second edition",
+    "year": 1999,
+    "when": "1987, second edition 1999",
+    "kind": "modern",
+    "rights": "Link only, in copyright",
+    "url": "https://search.worldcat.org/search?q=Anodea+Judith+Wheels+of+Life",
+    "witness": "judith-wheels"
+  },
+  {
+    "id": "pehek-kirlian",
+    "author": "J. O. Pehek, H. J. Kyler and D. L. Faust",
+    "title": "Image modulation in corona discharge photography, in Science 194",
+    "year": 1976,
+    "when": "1976",
+    "kind": "scholarship",
+    "rights": "Link only",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/968480",
+    "witness": "pehek-kirlian"
+  },
+  {
+    "id": "jaanus-gorinto",
+    "author": "JAANUS, Japanese Architecture and Art Net Users System",
+    "title": "Gorinto, the five-ring tower",
+    "year": 2001,
+    "when": "2001",
+    "kind": "reference",
+    "rights": "Link only",
+    "url": "https://projects.mcah.columbia.edu/jaanus/record/gorintō",
+    "witness": "jaanus-gorinto"
+  },
+  {
+    "id": "aaba-race",
+    "author": "American Association of Biological Anthropologists",
+    "title": "Statement on Race and Racism",
+    "year": 2019,
+    "when": "2019",
+    "kind": "scholarship",
+    "rights": "Link only",
+    "url": "https://bioanth.org/about/aaba-statement-on-race-racism/",
+    "witness": "aaba-race"
+  },
+  {
+    "id": "strube-race",
+    "author": "Julian Strube",
+    "title": "Theosophy, Race, and the Study of Esotericism, in Journal of the American Academy of Religion 89",
+    "year": 2021,
+    "when": "2021",
+    "kind": "scholarship",
+    "rights": "Link only",
+    "url": "https://academic.oup.com/jaar/article/89/4/1180/6500917",
+    "witness": "strube-race"
+  },
+  {
+    "id": "hansson-steiner",
+    "author": "Sven Ove Hansson",
+    "title": "Anthroposophy and Racism, in Aura 14",
+    "year": 2025,
+    "when": "2025",
+    "kind": "scholarship",
+    "rights": "Link only",
+    "url": "https://journals.uis.no/index.php/AURA/article/download/791/482/3309",
+    "witness": "hansson-steiner"
+  },
+  {
+    "id": "steiner-freedom",
+    "author": "Rudolf Steiner",
+    "title": "The Philosophy of Freedom, also called The Philosophy of Spiritual Activity",
+    "year": 1894,
+    "when": "1894",
+    "kind": "primary",
+    "rights": "Public domain in the translation of 1916",
+    "url": "https://gutenberg.org/files/55761/55761-h/55761-h.htm",
+    "witness": "steiner-freedom"
   }
 ]

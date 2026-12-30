@@ -39,9 +39,11 @@ Form > Sphere > Platonic solids.
 
 ## Connected to
 
+- [Chakras](chakras.md): Each of the five lower lotuses holds an element, and each element has a shape: a square for earth, a crescent for water, a triangle for fire, a six-pointed star for air, a circle for space.
 - [Close packing](close-packing.md): In that stack each ball touches twelve others.
 - [Crystals](crystals.md): The regular solids of Plato and the shapes of crystals share a principle: order fixes the form.
 - [Cube](cube.md): Earth is made of cubes, because it is the least mobile element and has the most stable bases.
+- [The number five](five.md): A stone tower in Japan stacks five shapes: a cube for earth, a sphere for water, a pyramid for fire, a half-moon for wind and a jewel for space.
 - [The number four](four.md): Four elements and four seasons make the world and its year.
 - [As above, so below](macrocosm-and-microcosm.md): The world was first a plan in the mind of God, as a city is first a plan in its architect.
 - [Music of the spheres](music-of-the-spheres.md): Kepler tied the spacing of the planets to the five regular solids and their speeds to musical ratios.

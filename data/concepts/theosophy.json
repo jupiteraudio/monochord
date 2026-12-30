@@ -55,6 +55,13 @@
       "lane": "esoteric"
     },
     {
+      "year": 1894,
+      "when": "1894",
+      "text": "Rudolf Steiner prints The Philosophy of Freedom, years before he joins the Theosophists.",
+      "source": "steiner-freedom",
+      "lane": "wider"
+    },
+    {
       "year": 1912,
       "when": "1912",
       "text": "Rudolf Steiner breaks away and founds the Anthroposophical Society.",
@@ -194,19 +201,64 @@
       "note": "The report of 1885 by Richard Hodgson called it fraud, and said she wrote them herself. In 1986 Vernon Harrison, who had worked on forged documents, found the report unfair and full of guesses. He did not prove that the Masters exist."
     },
     {
-      "text": "Humanity moves through seven root races.",
+      "text": "Humanity grows through seven long ages, and each age opens a new power in us. Theosophy called them root races.",
       "sources": [
         {
           "id": "blavatsky-sd2",
           "at": "the whole volume"
+        },
+        {
+          "id": "judge-ocean",
+          "at": "pp. 26, 84-85 and 124"
         }
       ],
       "links": [
-        "seven"
+        "seven",
+        "chakras"
+      ],
+      "against": [
+        {
+          "id": "aaba-race",
+          "at": "against races as steps"
+        }
+      ],
+      "sort": "taught",
+      "note": "One idea in it is worth keeping: consciousness has a history, and we share it. But the same books put living peoples on the steps, some as young, some as dying. Genetics finds no such steps. We share about 99.9 per cent of our DNA, and no people was ever 'pure'. So we keep the ages and drop the ranking, and we say why."
+    },
+    {
+      "text": "The teaching on races was not only about far-off ages. It also shaped how members treated each other.",
+      "sources": [
+        {
+          "id": "strube-race",
+          "at": ""
+        }
+      ],
+      "links": [
+        "western-esotericism"
       ],
       "against": [],
-      "sort": "taught",
-      "note": "We quote it as history. It places living peoples on a ladder of progress, and biology knows no such ladder."
+      "sort": "past",
+      "note": "Some Indians found new pride in it. Others were let down. One of them, Srishchandra Basu, wrote that the brotherhood was only 'lip-deep'."
+    },
+    {
+      "text": "In 1894 Rudolf Steiner wrote that you cannot understand a person through their people, family or sex. Each one is a riddle of their own.",
+      "sources": [
+        {
+          "id": "steiner-freedom",
+          "at": "ch. 14, The Individual and the Genus"
+        }
+      ],
+      "links": [
+        "one"
+      ],
+      "against": [
+        {
+          "id": "hansson-steiner",
+          "at": "on what he taught later"
+        }
+      ],
+      "sort": "past",
+      "note": "Later he took over the root races and ranked living peoples with them. His own early book is a good answer to that."
     },
     {
       "text": "A thought has a colour and a shape, and music builds forms in the air.",

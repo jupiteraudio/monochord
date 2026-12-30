@@ -56,6 +56,7 @@ Form > Square > Cube.
 - [The number seven](seven.md): The Kaaba in Mecca is built close to a cube, though its sides are not quite equal.
 - [The number eight](eight.md): Eight is the first cube.
 - [The number eleven](eleven.md): Eleven curtains of goat hair covered the tent of Moses, a sign of penance.
+- [The number five](five.md): A stone tower in Japan stacks five shapes: a cube for earth, a sphere for water, a pyramid for fire, a half-moon for wind and a jewel for space.
 - [Measured temples](measured-temples.md): The ark of the covenant was two and a half cubits long, one and a half wide and one and a half high.
 - [The number six](six.md): Six directions hold the world: up, down, east, west, north and south.
 - [Solomon's temple](solomons-temple.md): The house was 60 cubits long, 20 wide and 30 high.

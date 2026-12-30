@@ -177,6 +177,21 @@
       "against": [],
       "note": "About fifteen centuries earlier, the Gospel of Philip told of 72 colours that come out white. One is a parable and one is an experiment. That they look alike does not make one the source of the other.",
       "sort": "tested"
+    },
+    {
+      "text": "An act is free when you know why you do it and love the thing itself. Nobody else has to order it.",
+      "sources": [
+        {
+          "id": "steiner-freedom",
+          "at": "ch. 9"
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Spinoza had said that a thrown stone, if it could think, would believe it flies by choice. Steiner answers: a stone does not know its reasons, and we can."
     }
   ]
 }

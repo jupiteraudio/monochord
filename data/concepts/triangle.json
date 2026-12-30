@@ -74,6 +74,21 @@
       ],
       "against": [],
       "sort": "worked"
+    },
+    {
+      "text": "The triangle in your head and the triangle in mine are one triangle, although we are two.",
+      "sources": [
+        {
+          "id": "steiner-freedom",
+          "at": "ch. 5"
+        }
+      ],
+      "links": [
+        "one"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Steiner builds on this. Feeling draws each of us back into ourselves, thinking leads us to what we share. Plato would have nodded."
     }
   ]
 }

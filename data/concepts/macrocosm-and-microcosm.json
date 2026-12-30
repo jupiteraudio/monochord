@@ -377,6 +377,22 @@
       "against": [],
       "note": "Khunrath reads the spirit over the waters in Genesis in this way.",
       "sort": "taught"
+    },
+    {
+      "text": "Life swings like a pendulum. Thinking carries us out into the whole, feeling brings us back to ourselves.",
+      "sources": [
+        {
+          "id": "steiner-freedom",
+          "at": "ch. 6"
+        }
+      ],
+      "links": [
+        "two",
+        "one"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "At one end we lose ourselves, at the other we lose the world. A person grows by reaching far out and still feeling it as their own."
     }
   ]
 }

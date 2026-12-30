@@ -39,6 +39,7 @@ Form > Square. Holds: Cube.
 
 ## Connected to
 
+- [Chakras](chakras.md): Each of the five lower lotuses holds an element, and each element has a shape: a square for earth, a crescent for water, a triangle for fire, a six-pointed star for air, a circle for space.
 - [Circle](circle.md): Take the height of the Great Pyramid as a radius: the circle has the same length as the four sides of the base.
 - [Cube](cube.md): Earth is made of cubes, because it is the least mobile element and has the most stable bases.
 - [Cymatics](cymatics.md): The shape of the plate decides which figures can appear. The tone only picks one of them.

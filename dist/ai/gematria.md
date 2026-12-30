@@ -60,6 +60,7 @@ Number > Gematria.
 ## Connected to
 
 - [Numbers beyond twelve](beyond-twelve.md): 22: the letters of the Hebrew alphabet, from which everything made and still to be made was formed.
+- [Chakras](chakras.md): Count the petals: 4, 6, 10, 12, 16 and 2 make 50, one for each letter of Sanskrit. Say them twenty times and you have the thousand of the crown.
 - [Ways of counting](counting-systems.md): Hebrew and Greek had no separate digits. Letters were numbers, so every word had a sum.
 - [The number eleven](eleven.md): Ten and not eleven: the Sefer Yetzirah warns against one more Sefira.
 - [The number four](four.md): The holiest name of God has four letters.

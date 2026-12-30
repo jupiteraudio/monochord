@@ -55,6 +55,7 @@ Form > Circle. Holds: Vesica piscis.
 ## Connected to
 
 - [Numbers beyond twelve](beyond-twelve.md): 360: the degrees of the circle come from Babylonian astronomy.
+- [Chakras](chakras.md): Each of the five lower lotuses holds an element, and each element has a shape: a square for earth, a crescent for water, a triangle for fire, a six-pointed star for air, a circle for space.
 - [Sphere](sphere.md): A circle is a plane figure bounded by one line, with all straight lines from one inner point to that line equal.
 - [Equilateral triangle](triangle.md): Two circles, each centred on the end of the other's radius, give the equilateral triangle.
 - [Vesica piscis](vesica-piscis.md): Two circles, each centred on the end of the other's radius, give the equilateral triangle.

@@ -156,6 +156,24 @@
       ],
       "against": [],
       "sort": "taught"
+    },
+    {
+      "text": "A stone tower in Japan stacks five shapes: a cube for earth, a sphere for water, a pyramid for fire, a half-moon for wind and a jewel for space.",
+      "sources": [
+        {
+          "id": "jaanus-gorinto",
+          "at": ""
+        }
+      ],
+      "links": [
+        "cube",
+        "sphere",
+        "chakras",
+        "platonic-solids"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "It stands on graves and in gardens. The order is the same as in the lotuses of India, and the idea came with Buddhism."
     }
   ]
 }

@@ -44,6 +44,7 @@ Sound > Resonance > Cymatics.
 
 ## Connected to
 
+- [Chakras](chakras.md): Every lotus has a seed sound: lam, vam, ram, yam, ham. The opening changes from step to step, and the vowel stays the same.
 - [Resonance](resonance.md): Sand on a sounding plate moves to the lines that stay still.
 - [Transduction](transduction.md): Sand on a sounding plate moves to the lines that stay still.
 - [Circle](circle.md): The shape of the plate decides which figures can appear. The tone only picks one of them.

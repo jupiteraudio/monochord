@@ -3,6 +3,10 @@
   "updated": "30 December 2026",
   "changes": [
     {
+      "when": "30 December 2026, evening",
+      "text": "Wheels of Life and The Philosophy of Freedom read whole. The first goes to step 10 together with The Serpent Power, its Indian source. The second goes to step 1, because it asks how we know anything at all."
+    },
+    {
       "when": "30 December 2026, third round",
       "text": "Two books read whole and added to step 10: the letters of Saint-Martin and Kirchberger, and The Ocean of Theosophy."
     },
@@ -32,6 +36,10 @@
         {
           "title": "The Western Esoteric Traditions",
           "why": "The same ground as a story, with names and dates."
+        },
+        {
+          "title": "The Philosophy of Freedom",
+          "why": "How do I know what I know, and when is an act really mine? For when you want to go slowly."
         }
       ],
       "do": "Take one claim that you love. Write down who first said it, and what would prove it wrong.",
@@ -274,6 +282,14 @@
           "why": "What the Theosophical Society taught, short and from the source."
         },
         {
+          "title": "The Serpent Power",
+          "why": "The six lotuses in their own words, before the rainbow."
+        },
+        {
+          "title": "Wheels of Life",
+          "why": "What the West made of them. Read it after the source and compare."
+        },
+        {
           "title": "The Secret Teachings of All Ages",
           "why": "Huge and rich, and often wrong. By now you can tell where."
         },
@@ -291,7 +307,8 @@
       "ideas": [
         "theosophy",
         "tesla",
-        "resonance"
+        "resonance",
+        "chakras"
       ]
     }
   ]
