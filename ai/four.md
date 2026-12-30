@@ -81,6 +81,7 @@ Number > Numbers and their meanings > The number four.
 - [The number three](three.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
 - [As above, so below](macrocosm-and-microcosm.md): The harvest needs earth, water, wind and light. In the same way the soul needs faith to root in, hope to drink, love to grow in and knowledge to ripen.
 - [Law of octaves](law-of-octaves.md): The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number.
+- [Numbers and their meanings](numbers.md): All things are alike and none are equal. 22, 31 and 1,111 all come down to four, but each is four in its own way.
 - [Phi, pi and four](phi-pi-four.md): Four goes into pi in another way: 4 less 4/3, plus 4/5, less 4/7, and on without end.
 - [One law, many bodies](same-law.md): Light, sound, gravity and electric force from a point fade with the square of the distance.
 - [The number seven](seven.md): The year has four parts of three months, and one extra day stands at the head of each part: 360 and 4 make 364.

@@ -33,11 +33,16 @@ The word is much older than the Society. Neoplatonists used it, and it also name
 - A thought has a colour and a shape, and music builds forms in the air. Note: The book Thought-Forms shows the music of Mendelssohn, Gounod and Wagner as coloured clouds. The authors said they saw it with an inner sight. Nobody has measured it. Chladni figures are something else: there the sand really moves. [Several witnesses. Taught or told] For: Nicholas Goodrick-Clarke, The Western Esoteric Traditions, chapters 11 and 12, ch. 12, on Besant and Leadbeater; Zoe Alderton, Colour, Shape, and Music: the presence of thought forms in abstract art.
 - Kandinsky and Mondrian took part of their way to abstract painting from Theosophy. Note: Mondrian joined in 1909. If form and colour can speak without showing a thing, a painting does not need a thing. [Several witnesses. About the past] For: Charles Cramer and Kim Grant, Smarthistory, Abstract art and Theosophy; Zoe Alderton, Colour, Shape, and Music: the presence of thought forms in abstract art; Nicholas Goodrick-Clarke, The Western Esoteric Traditions, chapters 11 and 12, ch. 12.
 - In 1929 the World Teacher sent his followers home. Krishnamurti said that truth is a land without paths. Note: The leaders of the Society had chosen him as a boy. He gave back the money and the land. It is a rare event: the teacher closes the school. [Several witnesses. About the past] For: J. Krishnamurti, Dissolution of the Order of the Star; Joy Dixon, Divine Feminine, conclusion.
+- The word is older than the Society. A hundred years before, theosophers were the readers of Jacob Boehme, such as Saint-Martin in France. Note: For them it meant one inner work: to be born again in the heart. Masters in Tibet and root races came later, with Blavatsky. [Single witness. About the past] For: Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863), preface, and the letters.
+- Of the seven parts of a human being, desire is the fourth and the middle one. Like a pair of scales, it can tip up or down. Note: So desire is not the enemy. Without it nobody would start, not even toward the good. [Single witness. Taught or told] For: William Q. Judge, The Ocean of Theosophy, second edition, pp. 46-47.
+- Karma is a law of balance. What has been disturbed must come back to harmony. Note: Judge says it is a law and no judge in the sky. He also uses it to say that people earned their illness or their poverty in an earlier life. That can be cruel, and nothing in it can be tested. [Single witness. Taught or told] For: William Q. Judge, The Ocean of Theosophy, second edition, pp. 89-90 and 96.
 
 ## History
 
+- 22 May 1792: Kirchberger, a councillor of Bern, writes to the 'Unknown Philosopher'. For five years Saint-Martin and he exchange letters through the French Revolution. They never meet. (Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863))
 - 17 November 1875: Helena Blavatsky, Henry Olcott, William Judge and others found the Theosophical Society in New York. (Encyclopedia of Religion, Theosophical Society)
 - 1888: Blavatsky prints The Secret Doctrine. (H. P. Blavatsky, The Secret Doctrine, volume 1)
+- 1893: William Judge puts the teachings of the Society into one short book for everyone. (William Q. Judge, The Ocean of Theosophy, second edition)
 - 1912: Rudolf Steiner breaks away and founds the Anthroposophical Society. (Nicholas Goodrick-Clarke, The Western Esoteric Traditions, chapters 11 and 12)
 - 3 August 1929: At Ommen in the Netherlands, Krishnamurti dissolves the order that had been built around him. (J. Krishnamurti, Dissolution of the Order of the Star)
 
@@ -58,3 +63,4 @@ Teachings > Western esotericism > The Theosophical Society.
 - [Cymatics](cymatics.md): A thought has a colour and a shape, and music builds forms in the air.
 - [Transduction](transduction.md): A thought has a colour and a shape, and music builds forms in the air.
 - [Golden ratio](golden-ratio.md): Kandinsky and Mondrian took part of their way to abstract painting from Theosophy.
+- [The number two](two.md): Of the seven parts of a human being, desire is the fourth and the middle one. Like a pair of scales, it can tip up or down.

@@ -62,6 +62,7 @@ Etymology still to be read.
 - Seven joins soul and body, because it is three and four together. Note: Three for the soul, four for the body. [Several witnesses. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. X; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 213.
 - Seven letters are double: they can be said hard or soft. With them the planets, the days and the gates of the head were made. [Repeated. Taught or told] For: anonymous, tr. W. W. Westcott (1887), Sepher Yetzirah, or the Book of Creation, ch. IV, 1-4; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 355-356, his version.
 - The old rainbow had five colours. Newton added orange and indigo, so that it would be divided like a musical scale. Note: The rainbow has no borders. Seven came from music, and it stayed. [Single witness. About the past] For: School of Physics, University of New South Wales, Newton's prisms, on the number of colours.
+- An eighth planet does not break the seven. Seven are the powers at work, and they may use more bodies than seven. Note: Uranus had been found in 1781, and it troubled people who built on seven planets. Saint-Martin offers this only as an idea. Notice what it does: after this, no new planet could count against the seven. [Single witness. Taught or told] For: Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863), letters 76 and 80, on the planet of Herschel.
 
 ## History
 

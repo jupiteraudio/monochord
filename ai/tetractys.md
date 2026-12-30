@@ -30,6 +30,7 @@ Where the k comes from is unexplained, says the source. Source: Wiktionary, τε
 - One is the point, two the line, three the surface, four the solid. Four nuts show it: three on the floor and one on top. [Single witness. Taught or told] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §49–50.
 - There is a second tetractys, 36: the first four odd numbers plus the first four even ones. It was called the world. Note: Hall quotes Plutarch. 1+3+5+7 is 16, 2+4+6+8 is 20, and together they make 36. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 201 and 211.
 - The four Hindu ages last 1,728,000, 1,296,000, 864,000 and 432,000 years. They stand to each other as 4, 3, 2 and 1. Note: Hall sees the tetractys in this, turned round. Each age is 21,600 times 80, 60, 40 or 20. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 302.
+- A day of Brahma is a thousand great ages: fourteen reigns of 71 ages, and six ages of twilight between them. Note: Checked: 14 times 71 is 994, and 6 more make 1,000. With 4,320,000 years to an age, the day lasts 4,320,000,000 years. [Single witness. Taught or told] For: William Q. Judge, The Ocean of Theosophy, second edition, p. 125.
 
 ## History
 
