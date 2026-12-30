@@ -59,6 +59,7 @@ Number > Numbers and their meanings. Holds: The number one, The number two, The 
 - [The number eleven](eleven.md): Eleven has no scale of its own.
 - [Fractals](fractals.md): A coast has no fixed length. The shorter your ruler, the longer the coast.
 - [Gematria](gematria.md): Three questions for every reading by numbers: who fixed what each one means, why count in this way, and has it ever found anything new?
+- [Law of octaves](law-of-octaves.md): Elements with an even number are more common than their odd neighbours.
 - [Ley lines](ley-lines.md): Scatter enough points on a map, and straight lines through four, five or more appear by chance.
 - [As above, so below](macrocosm-and-microcosm.md): Skin is like the sky, flesh like the earth, bones like mountains, veins like rivers, blood like the sea and hair like plants.
 - [The number nine](nine.md): Add nine to a number, or take nine away, and its last digit sum stays the same. So nine stands for mere appearance.

@@ -50,6 +50,7 @@
 - Tide of the air, 0.0000224 Hz: The Moon lifts the air every 12.4 hours. The air by itself would swing in about ten and a half. (Richard Feynman, The Feynman Lectures on Physics, volume I, chapter 23: Resonance)
 - The light our genes take in, 1150000000000000 Hz: Ultraviolet, near 260 millionths of a millimetre. The same for all life. It harms. (Frederick Gates, A Study of the Bactericidal Action of Ultra Violet Light, III)
 - Fourth overtone of water, 404000000000000 Hz: A faint gap in deep red light. The fifth, sixth and seventh cut the light of the sea into colours. (Maayke Stomp, Jef Huisman and others, Colorful niches of phototrophic microorganisms shaped by vibrations of the water molecule)
+- The first line of hydrogen, 2466000000000000 Hz: Ultraviolet. The most common atom in its most common jump. The end of its series lies a fourth higher. (Monochord, Our own sums, with the code to run them again)
 
 ## As above, so below
 

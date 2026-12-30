@@ -83,6 +83,7 @@ Number > Numbers and their meanings > The number four.
 - [As above, so below](macrocosm-and-microcosm.md): The harvest needs earth, water, wind and light. In the same way the soul needs faith to root in, hope to drink, love to grow in and knowledge to ripen.
 - [Falling into step](in-step.md): In deep sleep the heart often beats exactly four times to one breath.
 - [Law of octaves](law-of-octaves.md): The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number.
+- [Shapes of molecules](molecule-shapes.md): Pairs of electrons around an atom push each other away. Two make a line, three a triangle, four a tetrahedron, six an octahedron.
 - [Numbers and their meanings](numbers.md): All things are alike and none are equal. 22, 31 and 1,111 all come down to four, but each is four in its own way.
 - [Phi, pi and four](phi-pi-four.md): Four goes into pi in another way: 4 less 4/3, plus 4/5, less 4/7, and on without end.
 - [One law, many bodies](same-law.md): Light, sound, gravity and electric force from a point fade with the square of the distance.

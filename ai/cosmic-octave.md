@@ -42,6 +42,7 @@ Sound > Cosmic octave. Holds: Solfeggio tones.
 - [Crystals](crystals.md): Quartz keeps time because pressure and electricity turn into each other in it.
 - [The number eight](eight.md): As in a scale, the eighth is the first again. Newlands saw it in the elements.
 - [The electric body](electric-body.md): The body shines far more strongly in heat, at a colour no eye sees.
+- [Gravity and electricity](gravity-and-charge.md): The strength of the two forces alone gives the size of the largest planet, and nearly that of the Sun.
 - [Law of octaves](law-of-octaves.md): The octave holds for all elements.
 - [Microbes](microbes.md): The largest known bacterium is up to two centimetres long. The smallest are about a fifth of a thousandth of a millimetre.
 - [Orbits in step](orbits-in-step.md): Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves.

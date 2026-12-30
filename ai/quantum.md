@@ -36,17 +36,19 @@ An everyday Latin question, how much, became the name of the smallest step. Sour
 
 ## Its place
 
-Matter > Quantum. Holds: Law of octaves.
+Matter > Quantum. Holds: Law of octaves, The sound of atoms, Shapes of molecules.
 
 ## Connected to
 
 - [Bioresonance](bioresonance.md): There is a real medicine of resonance: the scanner. Hydrogen in the body is tuned by a strong magnet, struck with radio, and answers.
 - [Cymatics](cymatics.md): Chladni found a formula that foretells the figures of round plates.
 - [The electric body](electric-body.md): Water sings in the Earth's field. Its hydrogen turns about 2,000 times a second, a high tone that a coil can make audible.
+- [Gravity and electricity](gravity-and-charge.md): Between a proton and an electron, electricity is stronger than gravity by a two with 39 zeros.
 - [Homeopathy](homeopathy.md): Beyond the step called 12C it is unlikely that one molecule of the substance is left.
 - [Law of octaves](law-of-octaves.md): The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number.
 - [Music of the spheres](music-of-the-spheres.md): The colours of glowing hydrogen follow a simple rule of whole numbers.
 - [Resonance](resonance.md): The whole numbers of the atom arise as they do on a vibrating string, from the number of still points.
 - [Golden ratio](golden-ratio.md): In a magnet near absolute zero, the two lowest tones come close to the golden ratio.
+- [The sound of atoms](sound-of-atoms.md): Hydrogen holds the steps of the old scale. The end of its first series lies above the first line by a fourth, above the second by a whole tone, above the third by a semitone.
 - [Symmetry](symmetry.md): For each smooth symmetry in the laws of nature, something stays the same for ever.
 - [Matter in tune](tuned-matter.md): Every molecule has its own set of swings. Nitrogen has one. Carbon dioxide has three.

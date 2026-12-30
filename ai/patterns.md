@@ -14,6 +14,7 @@ Two moving things that share a space have two ways to last. They fall into step 
 - The golden ratio is the hardest to catch. What must never repeat finds shelter there. Note: We drew twenty thousand numbers by chance, and none was harder to come near with small whole numbers. A leaf that shades no other leaf and an orbit that escapes a rhythmic pull have the same need. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 2.
 - New leaves often stand about 137.5 degrees from the last one: the circle cut in the golden ratio. [Single witness. Can be tested] For: A. Košmrlj, Princeton University, MAE 545, lecture 12: phyllotaxis.
 - Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves. Note: The pull between the moons keeps the ratio in place. [Single witness. Can be tested] For: European Space Agency, The orbits of the Galilean moons.
+- In carbon dioxide one swing is almost exactly the octave of another: 1,337 to 667. The two mix, and the gas holds warmth on a wider band. Note: The numbers count waves in a centimetre. The authors call the octave accidental. About half of what this gas does to the warmth of the Earth rests on it. [Single witness. Can be tested] For: Robin Wordsworth and others, Fermi Resonance and the Quantum Mechanical Basis of Global Warming, the Fermi resonance.
 
 Why it may be so:
 
@@ -228,6 +229,7 @@ Strings, plates, rooms, the Sun and the atom all choose certain tones and refuse
 - Every molecule has its own set of swings. Nitrogen has one. Carbon dioxide has three. Note: Balls on springs are a good picture. Light of the right rhythm is taken in, and a gap in the light shows which molecule was there. This is how we know what distant air is made of. [Single witness. Can be tested] For: UCAR Center for Science Education, Molecules Vibrate, the animation.
 - Water swings, and its overtones cut gaps in the light under the sea. In the colours between the gaps live microbes, each with a pigment that fits. Note: The gaps lie near 742, 605, 514 and 449 millionths of a millimetre: overtones four, five, six and seven. The basic tone lies in the heat light, near 3,000. [Several witnesses. Can be tested] For: Maayke Stomp, Jef Huisman and others, Colorful niches of phototrophic microorganisms shaped by vibrations of the water molecule, the harmonics of water; Tadzio Holtrop, Jef Huisman and others, Vibrational modes of water predict spectral niches for photosynthesis in lakes and oceans, abstract.
 - Put the ratios in the order in which they catch, and you get the order of the consonances. Note: Unison, octave, fifth, fourth, major sixth, major third, minor third, minor sixth, whole tone. Our sum knows nothing of music and gives the same row. One ratio spoils it: 7 to 5 catches better than the minor sixth, and the old schools have no place for it. [Disputed. Can be worked out] For: Inbal Shapira Lots and Lewi Stone, Perception of musical consonance and dissonance: an outcome of neural synchronization, table 1; Monochord, Our own sums, with the code to run them again, question 1. Against: Brian Heffernan and André Longtin, Pulse-coupled neuron models as investigative tools for musical consonance, abstract.
+- Hydrogen holds the steps of the old scale. The end of its first series lies above the first line by a fourth, above the second by a whole tone, above the third by a semitone. Note: 4 to 3, 9 to 8, 16 to 15, then 25 to 24. In music each of these is the difference between two neighbouring intervals: octave less fifth, fifth less fourth, and so on. Both are the same sum, a square over the square less one. In the atom the squares come from its waves. In music they come from dividing one step by the next. [Several witnesses. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 10; Johann Jacob Balmer, Note on the Spectral Lines of Hydrogen, tr. Boorse and Motz, the rule of whole numbers.
 
 Why it may be so:
 
@@ -249,6 +251,7 @@ Leaves, drops, oranges and honeycomb never met, and yet they arrive at the same 
 - Small balls lie closest in sixes, six around one. Snow and honeycomb follow. [Several witnesses. Can be tested] For: Philip Ball, Nature 480, On the Six-Cornered Snowflake; International Union of Crystallography, Johannes Kepler: the first scientific crystallographer.
 - Of all figures with the same outline length, the circle holds the most space. Of the regular ones, the triangle holds the least. Note: This is a known result of geometry. Parker built his own value for the circle on it, and that value does not hold. [Single witness. Can be worked out] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 41-42, after John A. Parker.
 - Quite different things that avoid repeating themselves arrive at this ratio: leaves on a stem, atoms in a quasicrystal. Note: This is a pattern found by comparing sources. No single source here says it of both. [Several witnesses. Can be tested] For: S. Douady and Y. Couder, Phyllotaxis as a Physical Self-Organized Growth Process, leaves; Royal Swedish Academy of Sciences, The Nobel Prize in Chemistry 2011, press release, quasicrystals.
+- Pairs of electrons around an atom push each other away. Two make a line, three a triangle, four a tetrahedron, six an octahedron. Note: We let points push each other about on a ball and wait until they rest. The same figures appear, without any chemistry. [Several witnesses. Can be tested] For: Paul McCord, University of Texas, Tetrahedral molecules, a guide to the repulsion of electron pairs, tetrahedral; Monochord, Our own sums, with the code to run them again, question 8.
 
 Why it may be so:
 
@@ -603,3 +606,44 @@ Why it may be so:
 How to test it: Look for the seam. In a real plan of this kind every part can take the place of any other. Turn the thing: does it look the same?
 
 Try it: Look at a football. Count the pentagons. It is always twelve, however many hexagons there are.
+
+## The square comes back
+
+Light fades with the square. The tone of an element climbs with the square. Shells hold twice a square, and the steps of the scale are squares over squares less one. One small sum, in very distant places.
+
+- Gravity and electricity fade in the same way: twice as far, a quarter as strong. Note: The reason lies in space and not in the force. What spreads evenly from a point must cover a ball, and the skin of a ball grows with the square. [Single witness. Can be tested] For: R. Nave, Georgia State University, Inverse square law, inverse square.
+- Each element has one deep inner tone, in X-rays. From step to step it rises with the square of its place in the table. Note: Henry Moseley found it in 1913, and since then the elements have been numbered and no longer weighed. Take one from the place and double what is left: the tone is two octaves higher. From aluminium to manganese this is right within a sixth of a semitone. [Several witnesses. Can be tested] For: Wikipedia, Moseley's law, the law; Matthew Newville and others, XrayDB, X-ray reference data in SQLite, K alpha lines; Monochord, Our own sums, with the code to run them again, question 9.
+- Hydrogen holds the steps of the old scale. The end of its first series lies above the first line by a fourth, above the second by a whole tone, above the third by a semitone. Note: 4 to 3, 9 to 8, 16 to 15, then 25 to 24. In music each of these is the difference between two neighbouring intervals: octave less fifth, fifth less fourth, and so on. Both are the same sum, a square over the square less one. In the atom the squares come from its waves. In music they come from dividing one step by the next. [Several witnesses. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 10; Johann Jacob Balmer, Note on the Spectral Lines of Hydrogen, tr. Boorse and Motz, the rule of whole numbers.
+- The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number. Note: Twice 1, twice 4, twice 9, twice 16. This is why Newlands saw eights among the light elements and lost them among the heavy ones: later rows are longer. His ear was right for the start of the song. [Single witness. Can be worked out] For: OpenStax, College Physics: the Pauli exclusion principle.
+- Most stay small because food must drift in through the skin. Twice as wide is four times the skin, and eight times the inside. Note: The giant bacterium gets round it with a large bag of water in the middle. Its living part is a thin layer near the skin. [Single witness. Can be worked out] For: James Morris and others, Biology: How Life Works, section 26.4, diffusion.
+
+Why it may be so:
+
+- Space: A surface has two directions. Whatever spreads over it meets the square.
+- Waves: Fit a wave into a box: half the length, four times the energy. So atoms count in squares.
+- Thrift: After the straight line the square is the next simple rule. We may find it often because we try it early.
+
+How to test it: Double the one and measure the other. Four times as much? Then double again. Many curves look like squares over a short stretch.
+
+Try it: Hold a lamp one step from a wall, then two steps. The patch is four times as large and a quarter as bright.
+
+## Same shape, or same cause?
+
+Atom and solar system, body and star, chord and molecule: they look alike. Sometimes one law is behind both. Sometimes the likeness is only in the eye.
+
+- In the first picture of the atom, electrons obey the law of the planets: the square of the time grows with the cube of the distance. Note: It follows because both forces fade with the square. So the likeness of atom and solar system had a true root. But it goes only so far: later it was found that electrons have no paths at all. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 7.
+- The four most common atoms of the body are those of the Sun, in the same order: hydrogen, oxygen, carbon, nitrogen. Note: Leave out helium and neon, which bind with nothing. Across 13 elements the body is more like the Sun than like the rock we stand on. The match is far from perfect: we hold much more calcium and phosphorus. [Several witnesses. Can be tested] For: Aditya Chopra and Charles Lineweaver, The major elemental abundance differences between life, the oceans and the Sun, introduction; Monochord, Our own sums, with the code to run them again, question 14.
+- Elements that bind are in tune with each other. Note: A natural guess, so we tested it. We took 25 common compounds, from salt to bronze, and compared their inner tones. They are no closer to a pure interval than pairs drawn by lot. Binding is done by the outer electrons, and the inner tone knows nothing of them. [No source found. Taught or told] Against: Monochord, Our own sums, with the code to run them again, question 11.
+- The swings of a molecule make a chord, but not a consonant one. Note: Twelve molecules, from water to silane. Shake their tones a little and the chords are as pure as before. The exception is carbon dioxide with its near octave, and there the two swings really do mix. [Several witnesses. Can be worked out] For: Takehiko Shimanouchi, Tables of Molecular Vibrational Frequencies, Consolidated Volume I, tables; Monochord, Our own sums, with the code to run them again, question 12.
+- Marsh gas, one carbon with four hydrogens, has the angle at which the edges of soap foam meet: 109.5 degrees. Note: Both are four directions with equal room. Plato gave the tetrahedron to fire, and marsh gas burns. That is chance: a molecule of the same shape, with chlorine, was once used to put fires out. [Several witnesses. Can be tested] For: Paul McCord, University of Texas, Tetrahedral molecules, a guide to the repulsion of electron pairs, tetrahedral; Monochord, Our own sums, with the code to run them again, question 8.
+- Fold any number by octaves and it soon meets a note. With twelve notes, two of every five numbers land within a fifth of a semitone by chance. Note: So a meeting after octaves proves little. This holds for our own page as well: when we lower a tone by octaves, we do it to make it heard. It is no sign of a tie. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 5.
+
+Why it may be so:
+
+- One law: Where the same rule is at work, the same shapes appear. Size does not matter.
+- Few shapes: There are only so many simple figures. Strangers have to share them.
+- Us: We see faces in clouds. The gift that finds laws also finds things that are not there.
+
+How to test it: Ask what the likeness foretells that you do not know yet. Then look. A true one tells you something new.
+
+Try it: Take two things on this site that look alike. Write down what would prove you wrong, before you search.

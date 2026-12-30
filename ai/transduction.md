@@ -104,6 +104,7 @@ Sound > Resonance > Transduction.
 - [Cymatics](cymatics.md): Sand on a sounding plate moves to the lines that stay still.
 - [The electric body](electric-body.md): The heart has a magnetic field. At the chest it is about half a million times weaker than the Earth's.
 - [Gospel of Thomas](gospel-of-thomas.md): Light is in all things: in split wood and under a lifted stone.
+- [Gravity and electricity](gravity-and-charge.md): Light is electricity and magnetism taking turns. Two numbers measured on a table, with coils and plates, give its speed.
 - [Homeopathy](homeopathy.md): Shaking and diluting raise the power of a remedy.
 - [Floating bodies](levitation.md): A strong magnet lifts a living frog, drops of water and hazelnuts, because almost all matter is weakly pushed away by magnets.
 - [Microbes](microbes.md): A common gut bacterium is about two thousandths of a millimetre long. That is only a few waves of visible light.
@@ -111,6 +112,7 @@ Sound > Resonance > Transduction.
 - [Resonance](resonance.md): A glass can be burst by singing its note.
 - [The resonant room](resonant-room.md): Near 110 Hz, brain activity at the front of the head shifted from the left side to the right.
 - [One law, many bodies](same-law.md): A weight on a spring and a current in a circuit obey the same equation.
+- [The sound of atoms](sound-of-atoms.md): A student gave every element its chord by lowering all the light we can see.
 - [Sounding cosmos](sounding-cosmos.md): Two black holes that fell together gave a rising tone from 35 to 250 Hz, inside the range of hearing.
 - [Symmetry](symmetry.md): Energy is never lost because the laws of today are the laws of tomorrow.
 - [Nikola Tesla](tesla.md): High-frequency currents can warm the human body. Whether they do good remains to be shown.

@@ -58,5 +58,7 @@ Sound > Resonance > Cymatics.
 - [Leaf spirals](leaf-spirals.md): Drops that push each other away make the same spirals without any life.
 - [Floating bodies](levitation.md): Strong sound pushes. In a standing wave it holds small things at the quiet points.
 - [Microbes](microbes.md): Every germ has a tone of its own, and the right tone breaks it.
+- [Shapes of molecules](molecule-shapes.md): The shape decides the chord. A line of three atoms swings differently from a bent one.
 - [Patterns that make themselves](self-made-patterns.md): Two chemicals that react and spread can make spots and stripes from an even mixture.
+- [The sound of atoms](sound-of-atoms.md): The swings of a molecule make a chord, but not a consonant one.
 - [The Theosophical Society](theosophy.md): A thought has a colour and a shape, and music builds forms in the air.

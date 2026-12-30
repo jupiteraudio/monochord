@@ -44,6 +44,7 @@ No etymology read yet.
 - One soul fills the world. Its sparks lie scattered through all matter, each in its own place. Note: Khunrath reads the spirit over the waters in Genesis in this way. [Single witness. Taught or told] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), introduction to the third figure, question IV, pp. 195 to 196.
 - Life swings like a pendulum. Thinking carries us out into the whole, feeling brings us back to ourselves. Note: At one end we lose ourselves, at the other we lose the world. A person grows by reaching far out and still feeling it as their own. [Single witness. Taught or told] For: Rudolf Steiner, The Philosophy of Freedom, also called The Philosophy of Spiritual Activity, ch. 6.
 - A mouse and an elephant have about the same number of heartbeats to spend: near a thousand million. Note: Near means within a few times. Small animals live fast and short, large ones slowly and long. We are an exception and get more than two thousand million. [Single witness. Can be tested] For: Herbert Levine, Rest heart rate and life expectancy, abstract.
+- The four most common atoms of the body are those of the Sun, in the same order: hydrogen, oxygen, carbon, nitrogen. Note: Leave out helium and neon, which bind with nothing. Across 13 elements the body is more like the Sun than like the rock we stand on. The match is far from perfect: we hold much more calcium and phosphorus. [Several witnesses. Can be tested] For: Aditya Chopra and Charles Lineweaver, The major elemental abundance differences between life, the oceans and the Sun, introduction; Monochord, Our own sums, with the code to run them again, question 14.
 
 ## History
 
@@ -72,6 +73,7 @@ Cosmos > As above, so below. Holds: Chakras, Chinese medicine, Iridology, Microb
 - [Gematria](gematria.md): The measures of a building can be read like the letters of a word. They tell what it was made for.
 - [Golden ratio](golden-ratio.md): The ideal human face and body are built on the golden ratio.
 - [Gospel of Thomas](gospel-of-thomas.md): The Kingdom is within you and outside you.
+- [Gravity and electricity](gravity-and-charge.md): The strength of the two forces alone gives the size of the largest planet, and nearly that of the Sun.
 - [Homeopathy](homeopathy.md): Like is healed by like: a remedy is chosen by the signs it causes in the healthy.
 - [Iridology](iridology.md): Every organ has its place in the ring of the iris, as every hour has its place on a clock.
 - [Floating bodies](levitation.md): Whoever holds the mind on the bond of body and space, or on the lightness of cotton, passes through space.

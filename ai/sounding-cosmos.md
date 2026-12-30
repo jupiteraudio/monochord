@@ -41,6 +41,7 @@ Cosmos > Music of the spheres > Sounding cosmos.
 - [Cosmic octave](cosmic-octave.md): Fold any number by octaves and it soon meets a note. With twelve notes, two of every five numbers land within a fifth of a semitone by chance.
 - [Cymatics](cymatics.md): Every sound makes an image at the same moment.
 - [The resonant room](resonant-room.md): Ancient stone chambers were tuned near 110 Hz, to carry a chanting voice.
+- [The sound of atoms](sound-of-atoms.md): A student gave every element its chord by lowering all the light we can see.
 - [Resonance](resonance.md): The Sun rings like a bell, in millions of tones at once.
 - [Music of the spheres](music-of-the-spheres.md): The Sun rings like a bell, in millions of tones at once.
 - [Transduction](transduction.md): Two black holes that fell together gave a rising tone from 35 to 250 Hz, inside the range of hearing.

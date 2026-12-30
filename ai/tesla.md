@@ -59,6 +59,7 @@ Matter > Nikola Tesla.
 - [Cymatics](cymatics.md): A thread of light in thin gas can swing like a string, with points that stay still.
 - [The electric body](electric-body.md): The Earth rings at about 8 a second, and so does the resting brain. So the brain is tuned to the Earth.
 - [Flying saucers](flying-saucers.md): A disc under high voltage loses weight. This is how saucers fly.
+- [Gravity and electricity](gravity-and-charge.md): Light is electricity and magnetism taking turns. Two numbers measured on a table, with coils and plates, give its speed.
 - [Ley lines](ley-lines.md): The lines carry an energy of the Earth.
 - [Radiesthesia](radiesthesia.md): On glass or rubber soles the rod is dead. So the force must be electricity.
 - [Resonance](resonance.md): Every body has a rhythm of its own and answers most to that one.

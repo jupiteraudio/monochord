@@ -71,6 +71,7 @@ Number > Numbers and their meanings > The number two.
 - [The number five](five.md): Five is marriage, because it joins the first even number with the first odd one.
 - [The number four](four.md): Two forms produced four symbols: the whole and the broken line, each set over both.
 - [Gospel of Thomas](gospel-of-thomas.md): The soul is a king's child sent to a far country for a pearl. It falls asleep there, and a letter from home wakes it.
+- [Gravity and electricity](gravity-and-charge.md): And yet the weak one rules the sky. Charges come in two kinds and cancel. Weight comes in one kind and only adds up.
 - [Falling into step](in-step.md): Two clocks on one beam fell into step by themselves.
 - [Law of octaves](law-of-octaves.md): The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number.
 - [As above, so below](macrocosm-and-microcosm.md): Life swings like a pendulum. Thinking carries us out into the whole, feeling brings us back to ourselves.
@@ -81,6 +82,7 @@ Number > Numbers and their meanings > The number two.
 - [Patterns that make themselves](self-made-patterns.md): Two chemicals that react and spread can make spots and stripes from an even mixture.
 - [The number six](six.md): Six joins male and female, because it is two times three.
 - [Solomon's temple](solomons-temple.md): Two bronze pillars stood at the entrance and had names: Jachin and Boaz.
+- [The sound of atoms](sound-of-atoms.md): Put heavy hydrogen into water and every tone sinks by nearly half an octave.
 - [Sphere](sphere.md): The first human beings were round, with four arms, four legs and two faces. They were cut in half, and each half still looks for the other.
 - [The Theosophical Society](theosophy.md): Of the seven parts of a human being, desire is the fourth and the middle one. Like a pair of scales, it can tip up or down.
 - [Matter in tune](tuned-matter.md): In carbon dioxide one swing is almost exactly the octave of another: 1,337 to 667. The two mix, and the gas holds warmth on a wider band.
