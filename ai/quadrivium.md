@@ -38,6 +38,7 @@ Number > Quadrivium.
 
 ## Connected to
 
+- [Chinese medicine](chinese-medicine.md): The five tones come from one length of 81. Take away a third and add a third in turn: 81, 54, 72, 48, 64.
 - [Numbers and their meanings](numbers.md): Numbers act on the soul, figures on the body, and harmony on the whole living being.
 - [Tetractys](tetractys.md): Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion.
 - [Circle](circle.md): Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion.

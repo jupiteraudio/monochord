@@ -37,6 +37,7 @@ Cosmos > Music of the spheres > Orbits in step.
 
 ## Connected to
 
+- [Chinese medicine](chinese-medicine.md): The breath goes round the body fifty times in a day and a night, past 28 marks, as the sky passes its 28 houses.
 - [Gematria](gematria.md): The Hebrew word for year adds up to 355, the days of a long year of twelve moons.
 - [Cosmic octave](cosmic-octave.md): Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves.
 - [Music of the spheres](music-of-the-spheres.md): Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves.

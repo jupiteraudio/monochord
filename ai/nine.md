@@ -63,6 +63,7 @@ Number > Numbers and their meanings > The number nine.
 ## Connected to
 
 - [Numbers beyond twelve](beyond-twelve.md): 108: twelve parts of the sky times nine planets. So the number stands for the universe.
+- [Chinese medicine](chinese-medicine.md): The five tones come from one length of 81. Take away a third and add a third in turn: 81, 54, 72, 48, 64.
 - [Ways of counting](counting-systems.md): A digit sum belongs to counting in tens. Count in twelves, and the same number leads to another digit.
 - [Gematria](gematria.md): The Hebrew word for 'alive', chai, adds up to 18, and 18 became a lucky number.
 - [The number ten](ten.md): Nine is the horizon, because nothing lies beyond it but ten.

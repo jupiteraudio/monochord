@@ -116,6 +116,7 @@ Heavy and light, male and female, above and below. In many texts harmony is not 
 - Make the two one: the inside like the outside, the above like the below. Note: The words stand close to 'as above, so below'. No link between the two texts has been shown here. [Single witness. Taught or told] For: anonymous, Gospel of Thomas (Italian translation), saying 22.
 - The Work told as a wedding: king and queen die, are dissolved, become an egg, a bird and ash, and wake again. [Single witness. Taught or told] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, days 4 to 6.
 - The One is a harmony that holds all things: at peace and at war with itself, simple and made of parts at once. Note: Reported by an opponent. [Single witness. Taught or told] For: Hippolytus of Rome, tr. J. H. Macmahon, The Refutation of All Heresies, book VIII: Monoimus the Arabian, ch. 5, on Monoimus.
+- At its height yin becomes yang, and yang becomes yin. Note: The deepest cold brings heat, says the text, and the greatest heat brings cold. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, ch. 5.
 
 Why it may be so:
 
@@ -265,6 +266,7 @@ A garden in every drop. A tower made of towers. The sky in a human being. Again 
 - A human being has seven parts, from the body up to pure spirit. Note: It sounds Indian, and the names are Sanskrit. But Hindu teaching usually counts five. Goodrick-Clarke traces the seven to Western astrology, alchemy and Kabbalah. [Single witness. Taught or told] For: Nicholas Goodrick-Clarke, The Western Esoteric Traditions, chapters 11 and 12, ch. 11, table of 1881.
 - In music the rise and fall of loudness and pitch follows a pattern that is alike on short and long times. Note: It is called 1/f. It stands between pure chance and full order. Tunes made by it pleased listeners. Tunes of pure chance seemed too random, and those of the strict kind too predictable. You can hear all three on this page. [Repeated. Can be tested] For: Richard Voss and John Clarke, Nature 258, 1/f noise in music and speech; Richard Voss and John Clarke, 1/f noise in music: music from 1/f noise.
 - The body is a country. The heart is its ruler, the lungs the minister, the liver the general who makes the plans. Note: The stomach keeps the granary and the gall bladder decides. When the ruler is clear, says the chapter, those below are at peace. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), chapters 8 and 9, ch. 8.
+- A day is a small year. Morning is spring, noon is summer, sunset is autumn and midnight is winter. Note: So the sick feel best in the morning and worst at night. That many of them do was seen well. The reason given is the calendar. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 44.
 
 Why it may be so:
 
@@ -320,11 +322,12 @@ Try it: Ask five people to draw earth, water, fire and air as simple shapes, wit
 Twelve months, twelve channels, twelve signs, 365 days, 365 joints. From China to the Mediterranean people counted the year and then found it again in themselves.
 
 - Twelve channels run through the body like twelve rivers through the land. Each has its own river and its own organ. Note: The channel of the bladder, for one, is the river Qing. China was a land of dams and canals, and its medicine speaks of flow, flood and blockage. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, chapter 12, the opening.
-- A person has 365 joints, as the year has 365 days. Note: A grown body has about 206 bones. So nobody counted here. The year gave the number. [Several witnesses. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), chapters 8 and 9, ch. 9; Various, tr. Heiner Fruehauf, Between Heaven and Earth: Selected Translations from the Classics, Huainanzi, with 366.
+- A person has 365 joints, as the year has 365 days. Note: A grown body has about 206 bones. So nobody counted here. The year gave the number. Another chapter says 360, the round year. [Several witnesses. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), chapters 8 and 9, ch. 9; Various, tr. Heiner Fruehauf, Between Heaven and Earth: Selected Translations from the Classics, Huainanzi, with 366; Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 71, with 360.
 - The oldest books on the channels know eleven, not twelve. A small lacquered figure from the same time shows ten lines. Note: They come from tombs of the 2nd century BCE. We read it like this: twelve is the number of the months, and in time the body was made to match. [Single witness. About the past] For: He Zhiguo and Vivienne Lo, The Channels: A Preliminary Examination of a Lacquered Figurine from the Western Han Period, in Early China.
 - Twelve signs of the sky rule the body from head to foot: the Ram has the head, the Fishes the feet. Note: Doctors in Europe looked at this figure before they let blood. China did the same with twelve channels. [Single witness. Taught or told] For: Yale University Library, Medical Astrology: Astrological Anatomy.
 - Twelve simple letters made the signs, the months and the limbs of the body. [Several witnesses. Taught or told] For: anonymous, tr. W. W. Westcott (1887), Sepher Yetzirah, or the Book of Creation, ch. V, 2; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 356-357, his version; Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. LXXIV.
 - 365: the letters of Abraxas add up to the days of the year. Note: 1 + 2 + 100 + 1 + 60 + 1 + 200 = 365. [Several witnesses. Can be worked out] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 202; Irenaeus of Lyon, Against Heresies, book I, book I, ch. 24, 7.
+- The breath goes round the body fifty times in a day and a night, past 28 marks, as the sky passes its 28 houses. Note: The road is 162 feet long, and one breath moves it six tenths of a foot. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 15.
 
 Why it may be so:
 
@@ -335,3 +338,23 @@ Why it may be so:
 How to test it: Ask what was counted first. If the number stands in the calendar long before anyone looked at the body, the body has not confirmed it.
 
 Try it: Count something in your own body: ribs, teeth, steps in a minute. Write the number down before you look for a meaning. How long does it take you to find one?
+
+## Two thirds, twice discovered
+
+In Greece a string, in China a pipe. Both shorten it to two thirds, lengthen it by a third, and go on. Both arrive at the same tones, and both hang a universe on them.
+
+- The five tones come from one length of 81. Take away a third and add a third in turn: 81, 54, 72, 48, 64. Note: Taking away a third is the fifth, 3 to 2. Adding a third is the fourth down, 4 to 3. These are the steps of Pythagoras. In order of pitch they give 81, 72, 64, 54, 48: the five-note scale that children still sing. The tone of the spleen, the earth in the middle, is the one all others start from. [Single witness. Can be worked out] For: Zhang Jiebin, Illustrated Supplement to the Classic Arranged by Subject (Leijing tuyi), on the pitch pipes.
+- The numbers of the tetractys give the main consonances: octave 2:1, fifth 3:2, fourth 4:3. [Several witnesses. Can be worked out] For: James Haar, Pythagorean Harmony of the Universe, in Dictionary of the History of Ideas, vol. 4, on Pythagoras, whose own part is unknown; Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §48.
+- Half a string sounds the octave. Two to one is the first interval of all. [Several witnesses. Can be tested] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §48; Nicomachus of Gerasa, Handbook of Harmonics, in Godwin, The Harmony of the Spheres (Google Books preview), VI.26-31.
+- Each of the five organs has a tone: liver jue, heart zhi, spleen gong, lungs shang, kidneys yu. Note: Each also has a voice: the liver calls, the heart laughs, the spleen sings, the lungs weep and the kidneys groan. The book uses the tones to sort and to listen. It does not say that playing a note heals an organ. [Repeated. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, ch. 4 and 5; Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 44.
+- The four strings of the oud answer to the four elements: fire, air, water and earth. [Single witness. Taught or told] For: Yalçın Çetinkaya, Relationship of music and cosmos in the thought of the Ikhwan es-Safa, abstract, on the Brethren of Purity, 10th century.
+
+Why it may be so:
+
+- The ear: A string and its two thirds share many overtones. They sound calm together anywhere on Earth. Whoever cuts strings or pipes and listens will find the fifth.
+- Contact: Some have asked whether one people taught the other. We have not read enough to say. The ear is reason enough.
+- The meanings differ: The oud gives its strings to four elements, China its tones to five organs, Greece its tones to the planets. The ratios are the same and the lists are not. So the ratio is found, and the list is made.
+
+How to test it: Take any culture that tunes by fifths. The ratio should come back every time. If the list of meanings came back too, that would be the surprise.
+
+Try it: Fill a bottle, blow across it, and mark the air inside. Now make the air a third shorter. You have built the second tone of an old Chinese scale.
