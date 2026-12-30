@@ -61,6 +61,7 @@ Number > Numbers and their meanings > The number one.
 ## Connected to
 
 - [Numbers beyond twelve](beyond-twelve.md): 72: the colours that go into one vat at the dye works, and come out white.
+- [Bioresonance](bioresonance.md): Every organ and every illness has its own swing. A machine takes it up at the hands, turns it round, and sends it back until the bad swing is gone.
 - [Ways of counting](counting-systems.md): Ninety-nine lacks one, so it stands on the left. Find the one, and the whole passes to the right.
 - [The electric body](electric-body.md): The heart's field is five thousand times stronger than the brain's, and reaches metres into the room.
 - [The number four](four.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.

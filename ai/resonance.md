@@ -44,12 +44,13 @@ Etymology still to be read.
 
 ## Its place
 
-Sound > Resonance. Holds: Cymatics, Transduction, The resonant room.
+Sound > Resonance. Holds: Cymatics, Transduction, The resonant room, Matter in tune, Bioresonance.
 
 ## Connected to
 
 - [Alchemy](alchemy.md): The human mind holds the signature of all things, like a well made instrument. It only needs the master who can play it.
 - [Numbers beyond twelve](beyond-twelve.md): 42: the degrees between a rainbow and the point opposite the Sun.
+- [Bioresonance](bioresonance.md): Every organ and every illness has its own swing. A machine takes it up at the hands, turns it round, and sends it back until the bad swing is gone.
 - [Chakras](chakras.md): Every lotus has a seed sound: lam, vam, ram, yam, ham. The opening changes from step to step, and the vowel stays the same.
 - [Chinese medicine](chinese-medicine.md): Each of the five organs has a tone: liver jue, heart zhi, spleen gong, lungs shang, kidneys yu.
 - [Circle](circle.md): Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this.
@@ -74,3 +75,4 @@ Sound > Resonance. Holds: Cymatics, Transduction, The resonant room.
 - [The number six](six.md): A jet stream with six sides runs around the north pole of Saturn.
 - [Solfeggio tones](solfeggio-tones.md): The tones heal.
 - [Sounding cosmos](sounding-cosmos.md): The Sun rings like a bell, in millions of tones at once.
+- [Matter in tune](tuned-matter.md): One curve fits a circuit, a salt crystal, a magnet and the nucleus of an atom: little answer, then a peak, then little again.

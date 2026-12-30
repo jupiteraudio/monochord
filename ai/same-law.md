@@ -46,3 +46,4 @@ Matter > One law, many bodies. Holds: Symmetry, Patterns that make themselves.
 - [Quadrivium](quadrivium.md): Mathematics made for one purpose turns out to describe quite another.
 - [Numbers and their meanings](numbers.md): Mathematics made for one purpose turns out to describe quite another.
 - [Circle](circle.md): Mathematics made for one purpose turns out to describe quite another.
+- [Matter in tune](tuned-matter.md): One curve fits a circuit, a salt crystal, a magnet and the nucleus of an atom: little answer, then a peak, then little again.

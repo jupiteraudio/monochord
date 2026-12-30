@@ -62,6 +62,7 @@ Number > Numbers and their meanings > The number two.
 ## Connected to
 
 - [Alchemy](alchemy.md): The Work told as a wedding: king and queen die, are dissolved, become an egg, a bird and ash, and wake again.
+- [Bioresonance](bioresonance.md): A wave and its mirror cancel out. So a mirrored swing can silence an illness.
 - [Chakras](chakras.md): Power sleeps at the root like a snake, coiled three and a half times. When she wakes she climbs to the crown and meets stillness there.
 - [Chinese medicine](chinese-medicine.md): At its height yin becomes yang, and yang becomes yin.
 - [Ways of counting](counting-systems.md): The Book of Changes is built by doubling: 1, 2, 4, 8, and on to 64.
@@ -81,6 +82,7 @@ Number > Numbers and their meanings > The number two.
 - [Solomon's temple](solomons-temple.md): Two bronze pillars stood at the entrance and had names: Jachin and Boaz.
 - [Sphere](sphere.md): The first human beings were round, with four arms, four legs and two faces. They were cut in half, and each half still looks for the other.
 - [The Theosophical Society](theosophy.md): Of the seven parts of a human being, desire is the fourth and the middle one. Like a pair of scales, it can tip up or down.
+- [Matter in tune](tuned-matter.md): In carbon dioxide one swing is almost exactly the octave of another: 1,337 to 667. The two mix, and the gas holds warmth on a wider band.
 - [The number three](three.md): Two stands for strife and boldness, because it was the first to step away from one.
 - [Tetractys](tetractys.md): Two is the line, drawn out from the point.
 - [Cosmic octave](cosmic-octave.md): Half a string sounds the octave. Two to one is the first interval of all.

@@ -46,6 +46,8 @@
 - Prayer and mantra, 0.1 Hz: The Latin Ave Maria and a mantra both bring the breath to six a minute. (Luciano Bernardi and others, Effect of rosary prayer and yoga mantras on autonomic cardiovascular rhythms, BMJ 323)
 - Water in the Earth's field, 2100 Hz: Hydrogen turns at this pace in the magnetic field of the Earth. A coil makes it audible. (J. G. Powles and D. Cutler, Audio-frequency Nuclear-resonance Echoes, Nature 180)
 - Warmth of the skin, 32000000000000 Hz: The body shines most strongly here, as heat. (Rod Nave, Radiation Cooling of Body, HyperPhysics)
+- Carbon dioxide bends, 20000000000000 Hz: The swing that holds back warmth. Its stretch lies almost an octave higher. (Robin Wordsworth and others, Fermi Resonance and the Quantum Mechanical Basis of Global Warming)
+- Tide of the air, 0.0000224 Hz: The Moon lifts the air every 12.4 hours. The air by itself would swing in about ten and a half. (Richard Feynman, The Feynman Lectures on Physics, volume I, chapter 23: Resonance)
 
 ## As above, so below
 

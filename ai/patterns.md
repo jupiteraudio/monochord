@@ -32,6 +32,7 @@ One, two, four, eight. The same step makes octaves, hexagrams, the orbits of moo
 - Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves. Note: The pull between the moons keeps the ratio in place. [Single witness. Can be tested] For: European Space Agency, The orbits of the Galilean moons.
 - Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729. Note: This can be checked: 64 is 8 × 8 and 4 × 4 × 4. [Single witness. Can be worked out] For: Philo of Alexandria, tr. C. D. Yonge, On the Creation of the World (De opificio mundi), §91–94.
 - Double one again and again, add the digits, and the result runs 1, 2, 4, 8, 7, 5 and starts anew. [Several witnesses. Can be worked out] For: Rodin Aerodynamics, Vortex Based Mathematics; Paper on Academia.edu, author still to be noted, Vortex-Based Mathematics is Modular Arithmetic; Wikipedia, Digital root, rule for multiplication.
+- In carbon dioxide one swing is almost exactly the octave of another: 1,337 to 667. The two mix, and the gas holds warmth on a wider band. Note: The numbers count waves in a centimetre. The authors call the octave accidental. About half of what this gas does to the warmth of the Earth rests on it. [Single witness. Can be tested] For: Robin Wordsworth and others, Fermi Resonance and the Quantum Mechanical Basis of Global Warming, the Fermi resonance.
 
 Why it may be so:
 
@@ -201,6 +202,7 @@ Strings, plates, rooms, the Sun and the atom all choose certain tones and refuse
 - The Sun rings like a bell, in millions of tones at once. Note: Most of the power lies near one swing in five minutes, far below hearing. [Several witnesses. Can be tested] For: Max Planck Institute for Solar System Research, The sound of the Sun; Stanford Solar Center, L-NU Diagrams.
 - The whole numbers of the atom arise as they do on a vibrating string, from the number of still points. [Single witness. Can be tested] For: Erwin Schrödinger, Quantisation as an eigenvalue problem, in M. Longair, Quantum Concepts in Physics, ch. 14, first paragraph.
 - The colours of glowing hydrogen follow a simple rule of whole numbers. Note: Balmer multiplied one basic length by 9/5, 4/3, 25/21 and 9/8 and met the four visible lines. [Single witness. Can be tested] For: Johann Jacob Balmer, Note on the Spectral Lines of Hydrogen, tr. Boorse and Motz.
+- Every molecule has its own set of swings. Nitrogen has one. Carbon dioxide has three. Note: Balls on springs are a good picture. Light of the right rhythm is taken in, and a gap in the light shows which molecule was there. This is how we know what distant air is made of. [Single witness. Can be tested] For: UCAR Center for Science Education, Molecules Vibrate, the animation.
 
 Why it may be so:
 
@@ -372,6 +374,7 @@ A pendulum, a healing hand, a photograph of an eye, a needle, a drop of water. A
 - Needles ease long-lasting pain a little more than sham needles do. Note: This rests on 29 trials with 17,922 people with pain in back, neck, knee or head. The gap to sham is small. Against no needles at all it is larger, so much of the help comes from the whole visit. It says nothing about other illnesses. [Single witness. Can be tested] For: A. J. Vickers and others, Acupuncture for chronic pain: individual patient data meta-analysis.
 - On glass or rubber soles the rod is dead. So the force must be electricity. Note: Latimer, a railway engineer, stood on four ink bottles. But he knew that he stood on them. Professor Henry of the Smithsonian told him that the force was he himself. [Disputed. Taught or told] For: Charles Latimer, The Divining Rod, p. 1 and conclusion. Against: Sabine Baring-Gould, Curious Myths of the Middle Ages, on the divining rod, on Bleton, who failed this test in Paris.
 - Some people fall ill near phones and power lines. In 46 tests, with 1,175 of them, they could not tell when the field was on. Note: The illness is real. The field does not seem to be its cause. Strong fields do act on the body, and there are limits for them. [Single witness. Can be tested] For: G. James Rubin and others, Idiopathic environmental intolerance attributed to electromagnetic fields: an updated systematic review of provocation studies, abstract.
+- Three testers with a Vega machine could not tell who was allergic, in more than 1,500 tries on thirty people. Note: A skin test had shown before who was allergic and who was not. No tester did better than the others. [Single witness. Can be tested] For: George Lewith and others, Is electrodermal testing as effective as skin prick tests for diagnosing allergies? BMJ 322, results.
 
 Why it may be so:
 
@@ -415,6 +418,7 @@ Qi, ki, prana, rays, the force of the magnet. Again and again a teaching says th
 - Twelve channels run through the body like twelve rivers through the land. Each has its own river and its own organ. Note: The channel of the bladder, for one, is the river Qing. China was a land of dams and canals, and its medicine speaks of flow, flood and blockage. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, chapter 12, the opening.
 - Power sleeps at the root like a snake, coiled three and a half times. When she wakes she climbs to the crown and meets stillness there. Note: Her name, Kundalini, comes from a word for coiled. The texts ask for a teacher and for years of practice. People who go through strong states like this alone should not stay alone with them. [Single witness. Taught or told] For: Arthur Avalon (Sir John Woodroffe), The Serpent Power, with the Description of the Six Centres of Purnananda, verses 10-13.
 - Energy moves through all space. One day machines will run on it at any point of the universe. Note: He names his own condition: this works only if that energy moves. If it stands still, the hope is in vain. [Single witness. Taught or told] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVII, the London lecture of 1892.
+- Every organ and every illness has its own swing. A machine takes it up at the hands, turns it round, and sends it back until the bad swing is gone. Note: Franz Morell and Erich Rasche built the first machine in Germany in 1977 and named it MORA after themselves. Nobody has measured such swings of an illness. [Disputed. Taught or told] For: Wikipedia contributors, Bioresonance therapy, history and method; Memorial Sloan Kettering Cancer Center, BioResonance Therapy, overview. Against: Kenneth Foster and James Baish, Viscous Damping of Vibrations in Microtubules, abstract.
 
 Why it may be so:
 
@@ -487,3 +491,45 @@ Why it may be so:
 How to test it: Compare the details, and not the word. Did the old teaching say how strong, where and when? Where it did, check that.
 
 Try it: Write down what you would expect of an aura: colour, reach, what changes it. Then read the claim about the light of the body, and mark what fits.
+
+## What lets it ring
+
+Two things decide whether something sings: that it can swing, and that nothing stops it. Teachers of tuning like to speak of the first. The second explains more.
+
+- In water very small things can hardly ring. The water takes the swing away before it has begun. Note: Foster and Baish worked it out for the fine tubes in a cell. The brake is many times too strong. Think of a bell in honey. The swings inside a single molecule are much faster, and they do exist. [Several witnesses. Can be worked out] For: Kenneth Foster and James Baish, Viscous Damping of Vibrations in Microtubules, abstract; Robert Adair, Vibrational resonances in biological systems at microwave frequencies, abstract.
+- The longer a thing rings, the finer it chooses its tone. What falls silent at once answers to almost anything. Note: The two cannot be had apart. A bell is picky, a drum with a pillow in it is not. One iron nucleus is so choosy that a few centimetres a second of movement put it out of tune. [Single witness. Can be worked out] For: Richard Feynman, The Feynman Lectures on Physics, volume I, chapter 23: Resonance, width and Q.
+- Losses always hold resonance back. It cannot grow without end. [Single witness. Can be tested] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVIII, the lecture of 1893.
+- Perfect resonance cannot exist in nature. As a vibration grows, its losses grow too and hold it back. [Single witness. Can be tested] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVIII, the lecture of 1893, on electrical resonance.
+- Many light taps keep a bell sounding with less energy than a few heavy blows. Light should be made the same way. [Single witness. Can be tested] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVII, the London lecture of 1892, on lamps.
+- There is a real medicine of resonance: the scanner. Hydrogen in the body is tuned by a strong magnet, struck with radio, and answers. Note: Here the tone is known to many decimals, and it follows from the magnet. It draws a picture and heals nothing by itself. [Single witness. Can be tested] For: Richard Feynman, The Feynman Lectures on Physics, volume I, chapter 23: Resonance, magnetic resonance.
+
+Why it may be so:
+
+- Physics: Each swing pays a toll to what surrounds it. In thin air a bell pays little. In honey it pays everything at once.
+- Size: The smaller a thing, the more skin it has for its weight, and the harder water holds it.
+- Trade: What rings long hears only one tone. What rings short hears many, and none of them well. The ear lives between the two.
+
+How to test it: Before you ask for the frequency of something, ask how long it would ring after one tap. If the answer is less than one swing, it has no tone to speak of.
+
+Try it: Tap a wine glass in the air, then hold it under water and tap again.
+
+## One word, many things
+
+Resonance is a swing that grows, a state of rest in benzene, a hiss that helps a crayfish, a machine in a practice, and what a friend's story does to you. One word walks through all of them.
+
+- In chemistry the word means something else. In benzene nothing swings to and fro. One state of rest lies between two drawings of it. Note: The name came from Heisenberg in 1926. He compared the mathematics with two swings that are joined. The word stayed, and has misled students ever since. [Several witnesses. About the past] For: Wikipedia contributors, Resonance (chemistry), definition; Encyclopædia Universalis, Résonance, chimie, opening.
+- A little noise can help a weak signal. Hairs on the tail of a crayfish feel a faint movement better in slightly restless water. Note: It is called stochastic resonance, though nothing here is tuned. Too little noise, and the signal stays under the threshold. Too much, and it drowns. [Single witness. Can be tested] For: John Douglass, Frank Moss and others, Noise enhancement of information transfer in crayfish mechanoreceptors by stochastic resonance, Nature 365, abstract.
+- A microwave oven works because it hits the resonance of water. Note: A common belief. The waves push the water to turn, and the pushing warms it. The oven swings at 2.45 thousand million a second, well below where water takes in most, so that the waves reach the inside of the food. [No source found. Taught or told] Against: Christopher Baird, Why are the microwaves in a microwave oven tuned to water?, first answer.
+- Every organ and every illness has its own swing. A machine takes it up at the hands, turns it round, and sends it back until the bad swing is gone. Note: Franz Morell and Erich Rasche built the first machine in Germany in 1977 and named it MORA after themselves. Nobody has measured such swings of an illness. [Disputed. Taught or told] For: Wikipedia contributors, Bioresonance therapy, history and method; Memorial Sloan Kettering Cancer Center, BioResonance Therapy, overview. Against: Kenneth Foster and James Baish, Viscous Damping of Vibrations in Microtubules, abstract.
+- The octave holds for all elements. Note: The idea of a returning pattern was right. The fixed step of seven was not: the rows grow longer. [No source found. Can be tested] Against: Purdue University, John Newlands, he forced elements into the pattern; Royal Society of Chemistry, Periodic Table: development of the table, the noble gases were still unknown.
+- The rods of Moses, Hermes and Circe are not this rod. No ancient writer on finding water names it. Note: Romans had a word for a divining rod and used it for casting lots. The twig of the miners is known from the 16th century. [Disputed. About the past] For: Herbert and Lou Hoover, Notes to De Re Metallica, book II, note 21. Against: Charles Latimer, The Divining Rod, the opening.
+
+Why it may be so:
+
+- Borrowing: A new find needs a name, and an old one is at hand. Heisenberg did it, and so did the makers of machines.
+- Force of a word: A word from physics carries trust with it. Sometimes the trust travels further than the physics.
+- A good picture: Some borrowed words are true pictures. That a story resonates says something no other word says.
+
+How to test it: Ask three questions in each case: what swings, how fast, and what happens when you change the rhythm a little? Where there is an answer, it is the physical thing.
+
+Try it: Look for "energy", "field" or "frequency" in an advertisement, and ask the three questions.

@@ -83,3 +83,4 @@ Number > Numbers and their meanings > The number six.
 - [Squares of the planets](planetary-squares.md): The square of the Sun has six rows. Each adds up to 111, and all of it to 666.
 - [Patterns that make themselves](self-made-patterns.md): A jet stream with six sides runs around the north pole of Saturn.
 - [Resonance](resonance.md): A jet stream with six sides runs around the north pole of Saturn.
+- [Matter in tune](tuned-matter.md): In chemistry the word means something else. In benzene nothing swings to and fro. One state of rest lies between two drawings of it.
