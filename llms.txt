@@ -108,7 +108,7 @@ Currents that handed ideas like these on, and their texts.
   - [The Theosophical Society](ai/theosophy.md)
   - [Gospel of Thomas](ai/gospel-of-thomas.md)
 
- Also [paths](ai/paths.md), [patterns](ai/patterns.md), [shared laws of maths, physics, chemistry, life and music](ai/crossing.md), [symbols](ai/symbols.md), [monuments](ai/monuments.md), [seven gates for beginners](ai/begin.md), [frequencies](ai/frequencies.md), [timeline](ai/timeline.md) and [readings](ai/readings.md).
+ Also [paths](ai/paths.md), [patterns](ai/patterns.md), [shared laws of maths, physics, chemistry, life and music](ai/crossing.md), [symbols](ai/symbols.md), [monuments](ai/monuments.md), [seven gates for beginners](ai/begin.md), [frequencies](ai/frequencies.md), [timeline](ai/timeline.md), [readings](ai/readings.md) and [a map for reading, in order](ai/map.md).
 
 ## Status
 
