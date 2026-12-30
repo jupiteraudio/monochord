@@ -95,3 +95,7 @@ Read The Secret Doctrine and Isis Unveiled at the source. Steiner, Bailey and th
 
 ## Mathematics, physics and chemistry
 Rules still to test for Shared laws: normal distribution and pi, power laws, phase transitions, diffusion, networks, chaos and period doubling, Fibonacci and Lucas, primes and energy levels, chirality, Fourier. Empty places in the table: music and least effort, life and small whole numbers, old teachings and doubling.
+
+## After every round of reading
+
+Update `data/readings.json` (how far each book was read) and `data/map.json` (date, what changed, the order of the steps). The map must stay short: ten steps, one first book each.

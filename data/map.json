@@ -1,0 +1,278 @@
+{
+  "note": "An order for reading, from the ground up. The first book of each step is enough to go on. The others are for when a step holds you. The order is our choice, and it changes as more is read.",
+  "updated": "30 December 2026",
+  "changes": [
+    {
+      "when": "30 December 2026",
+      "text": "First map. Khunrath read whole, the text of Jung and of Goodrick-Clarke read, the Nag Hammadi books begun."
+    }
+  ],
+  "list": [
+    {
+      "n": 1,
+      "name": "Learn to weigh",
+      "lead": "Before the ideas, a way to hold them: who says this, when, and how would we know?",
+      "books": [
+        {
+          "title": "Western Esotericism: A Guide for the Perplexed",
+          "why": "A historian shows the whole field without preaching it or mocking it."
+        },
+        {
+          "title": "The Western Esoteric Traditions",
+          "why": "The same ground as a story, with names and dates."
+        }
+      ],
+      "do": "Take one claim that you love. Write down who first said it, and what would prove it wrong.",
+      "ready": "You can tell a source from a retelling.",
+      "ideas": [
+        "western-esotericism"
+      ]
+    },
+    {
+      "n": 2,
+      "name": "Number",
+      "lead": "Arithmetic, the first of the four old arts. What a number is, and what people have heard in it.",
+      "books": [
+        {
+          "title": "The Mystery of Numbers",
+          "why": "What the numbers have meant, one by one, in many cultures."
+        },
+        {
+          "title": "The Theology of Arithmetic",
+          "why": "How late Pythagoreans read one to ten."
+        },
+        {
+          "title": "Numbers: Their Occult Power and Mystic Virtues",
+          "why": "A Victorian collection, free to read. Check what it says."
+        }
+      ],
+      "do": "Lay out pebbles as triangles and squares up to ten.",
+      "ready": "You can say what is true of seven, and what is only told of it.",
+      "ideas": [
+        "numbers",
+        "tetractys",
+        "counting-systems"
+      ]
+    },
+    {
+      "n": 3,
+      "name": "Form",
+      "lead": "Geometry, number in space. Here you can prove things with your own hands.",
+      "books": [
+        {
+          "title": "Elements, Book I",
+          "why": "Start with the first proposition: two circles and a triangle."
+        },
+        {
+          "title": "Sacred Geometry: Philosophy and Practice",
+          "why": "A workbook: draw each figure, then read what it was taken to mean."
+        },
+        {
+          "title": "The Golden Ratio",
+          "why": "A physicist sorts what is true of the ratio from what is legend."
+        }
+      ],
+      "do": "Draw the vesica, the triangle and the hexagon with only a compass and a ruler.",
+      "ready": "You have drawn it, not only looked at it.",
+      "ideas": [
+        "vesica-piscis",
+        "golden-ratio",
+        "platonic-solids"
+      ]
+    },
+    {
+      "n": 4,
+      "name": "Sound",
+      "lead": "Music, number in time. The one place where a ratio can be heard.",
+      "books": [
+        {
+          "title": "Hearing the Harmony of the Spheres in Late Antiquity",
+          "why": "A short, free study: what did the ancients think they could hear?"
+        },
+        {
+          "title": "Harmonies of the World, book V, tr. C. G. Wallis (1939)",
+          "why": "Kepler looks for chords in the planets, and finds a law of motion on the way."
+        },
+        {
+          "title": "Music, Mysticism and Magic: A Sourcebook",
+          "why": "Old and new voices, each in its own words."
+        }
+      ],
+      "do": "Stretch a string. Stop it at a half, two thirds and three quarters, and listen.",
+      "ready": "You can hear 2:1, 3:2 and 4:3, and name them.",
+      "ideas": [
+        "resonance",
+        "music-of-the-spheres",
+        "law-of-octaves"
+      ]
+    },
+    {
+      "n": 5,
+      "name": "Sky and world",
+      "lead": "Astronomy, number in space and time. The world as one living order.",
+      "books": [
+        {
+          "title": "Timaeus",
+          "why": "The book behind half of this map. It is hard, and it is short."
+        },
+        {
+          "title": "On the Creation of the World (De opificio mundi)",
+          "why": "Philo reads Genesis with Plato and with the number seven."
+        },
+        {
+          "title": "Commentary on the Dream of Scipio",
+          "why": "How the Middle Ages learned about the spheres."
+        }
+      ],
+      "do": "Watch the Moon for one month and draw it each night.",
+      "ready": "You can explain as above, so below, in the words of someone who believed it.",
+      "ideas": [
+        "macrocosm-and-microcosm",
+        "orbits-in-step",
+        "seven"
+      ]
+    },
+    {
+      "n": 6,
+      "name": "Waking",
+      "lead": "Egypt under Rome: Hermes, gnosis, Plotinus. Knowledge as remembering who you are.",
+      "books": [
+        {
+          "title": "Corpus Hermeticum, books I-XVIII (Italian)",
+          "why": "Begin with the first book, the vision of Poimandres. The link leads to an English text."
+        },
+        {
+          "title": "The Gospel of Truth",
+          "why": "Short and beautiful: ignorance as a bad dream."
+        },
+        {
+          "title": "The Gospel of Philip",
+          "why": "Images of names, colours, seeds and mirrors."
+        },
+        {
+          "title": "Enneads",
+          "why": "The One, and the way back to it."
+        },
+        {
+          "title": "The Nag Hammadi Library in English, 3rd ed.",
+          "why": "All the books of the find, for when the short ones are not enough."
+        }
+      ],
+      "do": "Read one page aloud, slowly, twice. Write down only the images.",
+      "ready": "You can name two gnostic books that disagree.",
+      "ideas": [
+        "gospel-of-thomas",
+        "one",
+        "macrocosm-and-microcosm"
+      ]
+    },
+    {
+      "n": 7,
+      "name": "Letters and tree",
+      "lead": "Kabbalah: a world made of numbers, letters and sounds.",
+      "books": [
+        {
+          "title": "Sepher Yetzirah, or the Book of Creation",
+          "why": "A few pages. Ten numbers and twenty-two letters."
+        },
+        {
+          "title": "Major Trends in Jewish Mysticism",
+          "why": "The study that opened the field. Read it before the Zohar."
+        }
+      ],
+      "do": "Count the pairs of 22 letters, and find the 231 gates yourself.",
+      "ready": "You know which parts are Jewish, and which were added by Christians and by modern orders.",
+      "ideas": [
+        "gematria",
+        "world-tree",
+        "beyond-twelve"
+      ]
+    },
+    {
+      "n": 8,
+      "name": "Natural magic",
+      "lead": "The Renaissance joins all of it: Plato, Hermes, Kabbalah and the stars.",
+      "books": [
+        {
+          "title": "900 Theses; Oration on the Dignity of Man",
+          "why": "The human being has no fixed place, and may choose one."
+        },
+        {
+          "title": "Three Books of Occult Philosophy, book I: Natural Magic",
+          "why": "The handbook that everyone after him copied."
+        },
+        {
+          "title": "Giordano Bruno and the Hermetic Tradition",
+          "why": "The book that made scholars look again. Some of it is disputed now."
+        }
+      ],
+      "do": "Choose one plant. List what Agrippa would tie to it, then what a botanist would.",
+      "ready": "You see why a likeness was taken for a cause.",
+      "ideas": [
+        "planetary-squares",
+        "four",
+        "same-law"
+      ]
+    },
+    {
+      "n": 9,
+      "name": "The Work",
+      "lead": "Alchemy: matter that changes, and the one who changes with it.",
+      "books": [
+        {
+          "title": "The Secrets of Alchemy",
+          "why": "A chemist and historian who has tried the old recipes."
+        },
+        {
+          "title": "The Chymical Wedding of Christian Rosenkreutz",
+          "why": "A strange, funny dream in seven days."
+        },
+        {
+          "title": "Amphitheatrum sapientiae aeternae",
+          "why": "For its plates first: the oratory and the laboratory in one room."
+        },
+        {
+          "title": "Psychology and Alchemy (Collected Works 12)",
+          "why": "One modern reading, through dreams. It is a reading, not the history."
+        }
+      ],
+      "do": "Grow a crystal from salt or alum, and keep a diary of it.",
+      "ready": "You can tell the same recipe as chemistry and as a story of the soul.",
+      "ideas": [
+        "alchemy",
+        "crystals",
+        "transduction"
+      ]
+    },
+    {
+      "n": 10,
+      "name": "Our own time",
+      "lead": "From the lodges to today. The nearest part is the hardest to see clearly.",
+      "books": [
+        {
+          "title": "Fama Fraternitatis, in The Real History of the Rosicrucians (1887)",
+          "why": "A brotherhood that may never have existed, and still changed things."
+        },
+        {
+          "title": "The Secret Teachings of All Ages",
+          "why": "Huge and rich, and often wrong. By now you can tell where."
+        },
+        {
+          "title": "New Age Religion and Western Culture",
+          "why": "Where today's ideas come from."
+        },
+        {
+          "title": "The Inventions, Researches and Writings of Nikola Tesla",
+          "why": "What he measured, before the legends."
+        }
+      ],
+      "do": "Take the claim from step one. Trace it back as far as you can.",
+      "ready": "You can begin again at step one, and read it as a different person.",
+      "ideas": [
+        "theosophy",
+        "tesla",
+        "resonance"
+      ]
+    }
+  ]
+}

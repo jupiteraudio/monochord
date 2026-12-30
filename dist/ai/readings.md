@@ -5,7 +5,6 @@
 - The Secrets of Alchemy, Lawrence M. Principe, 2012. Still to read.
 - Rosarium philosophorum, anonymous, 1550. Still to read.
 - Theatrum chemicum, Lazarus Zetzner (publisher), 1602-61. Still to read.
-- Psychology and Alchemy, C. G. Jung, 1944. Still to read.
 - Collection des anciens alchimistes grecs, Marcellin Berthelot (ed.), 1887-88. Still to read. https://archive.org/details/collectiondesanc01bert
 - Alchemy vs. Chemistry (Early Science and Medicine 3), William Newman and Lawrence Principe, 1998. Still to read.
 - Ambix (journal), Society for the History of Alchemy and Chemistry, 1937-. Still to read.
@@ -36,7 +35,7 @@
 - A History of Magic and Experimental Science, 8 vols, Lynn Thorndike, 1923-58. Still to read.
 - Western Esotericism: A Concise History, Antoine Faivre, 2010. Still to read.
 - Dictionary of Gnosis and Western Esotericism, Hanegraaff, Faivre, van den Broek, Brach (eds), 2005. Still to read.
-- The Western Esoteric Traditions, Nicholas Goodrick-Clarke, 2008. Read in part. Chapter 11 read whole, on the Theosophical Society, and the start of chapter 12.
+- The Western Esoteric Traditions, Nicholas Goodrick-Clarke, 2008. Read in part. All twelve chapters are read, most of the notes are not. Clear on names and dates. The last chapter repeats claims about homeopathy without the tests that failed.
 - Aries: Journal for the Study of Western Esotericism, Brill, 2001-. Still to read.
 - Histoire critique du gnosticisme, Jacques Matter, 1828. Still to read.
 - Unparteyische Kirchen- und Ketzer-Historie, Gottfried Arnold, 1699-1700. Still to read.
@@ -150,11 +149,11 @@
 - The Geometry of Art and Life, Matila Ghyka, 1946. Read whole. Warns against mixing root 2, root 3 and golden proportions in one design. Says crystals can never show the pentagon: quasicrystals, found in 1982, do.
 - Order in Space, Keith Critchlow, 1969. Read whole. Builds all regular shapes from touching balls. Three families of proportion: root 2, root 3 and the golden ratio.
 - The Dimensions of Paradise, John Michell, 1988; new ed. 2008. Read whole. Reads Stonehenge, Glastonbury, Plato's cities and Revelation as one plan built on twelve. The figures are rounded to fit: 7,920 miles for the Earth is close, the exact ancient units are his own reconstruction, and word sums may be one off.
-- Implosion's Grand Attractor, Dan Winter, c. 2005. Read in part. Links golden ratio, waves and emotion. The author's own theory.
+- Implosion's Grand Attractor, Dan Winter, c. 2005. Read in part. Links golden ratio, waves and emotion. The author's own theory. Read to page 52: many claims, no tests so far.
 - Sacred Geometry: Philosophy and Practice, Robert Lawlor, 1982. Read whole. Geometry as an exercise in contemplation, with drawings to follow.
 - LOVE: The Real Da Vinci Code, Leonard G. Horowitz, 2007. Read whole. Joins letter numbers, Rodin's circuit and the Solfeggio tones.
 - Angelic Lightwork: Magic and Manifestation with the Angels, Alana Fairchild, 2020. Searched, every page. Practices with angels, many of them paired with a stone.
-- The Nag Hammadi Library in English, 3rd ed., James M. Robinson (ed.), 1988. Searched, every page. The Coptic books found in 1945, with introductions.
+- The Nag Hammadi Library in English, 3rd ed., James M. Robinson (ed.), 1988. Read in part. The Coptic books found in 1945, with introductions. Being read in order.
 - Corpus Hermeticum, books I-XVIII (Italian), attributed to Hermes Trismegistus, 2nd-3rd century. Read whole. Read XII 15 on the number in every body, VIII 5 on man as image of the cosmos, XVIII on God as musician. https://archive.sacred-texts.com/chr/herm/index.htm
 - Cryptex: Map of Consciousness, Austinaut, Static in the Attic, 2020s. Read whole. A ladder of art, writing and temples through the ages.
 - The Crystal Bible, Judy Hall, 2003. Read in part. A directory of stones and what crystal healers use them for.
@@ -263,7 +262,7 @@
 - Notebook from the Edison Machine Works, Nikola Tesla, Nikola Tesla Museum, Belgrade, 2003. Still to read. Published by the museum that keeps his papers. To buy or borrow.
 - The Science of Psychic Healing, Yogi Ramacharaka, 1906. Read whole. Three kinds of healing by breath, thought and spirit. Its core is suggestion: the mind orders the cells.
 - Alchemical Studies (Collected Works 13), C. G. Jung, 1929-1954. Read whole. Five essays: the Golden Flower, Zosimos, Paracelsus, Mercurius and the tree. Jung reads the images as pictures of the mind. The index was only looked through. The old texts he quotes are cited here from free sources.
-- Psychology and Alchemy (Collected Works 12), C. G. Jung, 1944. Searched, every page. Dreams and alchemical images side by side.
+- Psychology and Alchemy (Collected Works 12), C. G. Jung, 1944. Read in part. Dreams and alchemical images side by side. The whole text is read; the notes and the index are not.
 - The Herbal Healer, J. Dilhan, 21st century. Read whole. A popular guide without sources for its claims. Read as a sign of its time, not as medical advice.
 - Cryptex: Divergent Science of the Ancient World, Tyler Engle, 2025. Read whole. Temples, numbers and frequencies read as one lost science. The full book behind the shorter Map of Consciousness. It gives almost no sources, and some sums do not hold: it equates 12 x 12 with 144,000, and it takes 144,000 Hz doubled 21 times as visible light, which gives 0.3 THz and not 400.
 - The Hindu-Yogi Science of Breath, Yogi Ramacharaka, 1903. Read whole. Breathing in the rhythm of the heart, told to Western readers.
@@ -278,7 +277,8 @@
 - Key to the Hebrew-Egyptian Mystery in the Source of Measures, J. Ralston Skinner, 1875. Read whole. Reads the Great Pyramid, Solomon's temple and Genesis as one book of measures. It rests on a value for pi that is wrong from the sixth decimal on, so its fine matches prove little. The history of the numbers is the useful part. https://archive.org/details/keytohebrewegypt00skin
 - Three Books of Occult Philosophy, book II: Celestial Magic, Heinrich Cornelius Agrippa, 1533, English of 1651. Read in part. Chapters III-XIIII on the numbers and XXII on the squares, through a reading tool. Still to read: chapter XV on the numbers above twelve, and the rest word for word. https://www.esotericarchives.com/agrippa/op2.htm
 - Numbers: Their Occult Power and Mystic Virtues, W. Wynn Westcott, 1890, third edition 1911. Still to read. One chapter for each number to thirteen, then higher ones. Hall leans on it. https://archive.org/details/numberstheiroccu1911west
-- Amphitheatrum sapientiae aeternae, Heinrich Khunrath, 1595; 1609. Read in part. In Latin, with some German. 365 verses from the Bible, one for each day of a year, in seven steps, with large engraved plates. All plates seen; the commentary is being read. https://archive.org/details/amphitheatrvmsap00khun
+- Amphitheatrum sapientiae aeternae, Heinrich Khunrath, 1595; 1609. Read whole. In Latin, with some German. 365 verses from the Bible, one for each day of a year, in seven steps, with large engraved plates. Read from a poor scan: the Hebrew, the Greek and the black letter could not be read. https://archive.org/details/amphitheatrvmsap00khun
+- Timaeus, Plato, tr. Benjamin Jowett, c. 360 BCE. Still to read. The world made by number, ratio and five solids. Parts of it are cited here in other editions. https://www.gutenberg.org/ebooks/1572
 - Elements, Book I, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html
 - Elements, subject index (Books I-XIII), Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/subjindex.html
 - Elements, Book XIII, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookXIII/bookXIII.html

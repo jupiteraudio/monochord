@@ -156,3 +156,15 @@ export function loreProblems({ learn, patterns, monuments, symbols, begin, cross
 
 // How many rules each pair of fields shares. This is a count of our own table, not of nature.
 export function bridges(crossing) { const f = crossing.fields.map(x => x.id), out = []; for (let i = 0; i < f.length; i++) for (let j = i + 1; j < f.length; j++) out.push({ a: f[i], b: f[j], rules: crossing.rules.filter(r => [f[i], f[j]].every(q => r.cells.some(c => c.field === q))).map(r => r.id) }); return out.sort((x, y) => y.rules.length - x.rules.length); }
+// The reading map: steps in order, each book taken from the reading list so that its state is always the true one.
+export function mapProblems(M, books, concepts) {
+  const titles = new Set(books.map(x => x.title)), ids = new Set(concepts.map(c => c.id)), out = [];
+  M.list.forEach((s, i) => {
+    if (s.n !== i + 1) out.push(`map: step ${s.n} is out of order`);
+    if (!s.name || !s.lead || !s.do || !s.ready || !s.books.length) out.push(`map: step ${s.n} is not complete`);
+    for (const b of s.books) if (!titles.has(b.title)) out.push(`map: step ${s.n}: "${b.title}" is not in the reading list`);
+    for (const c of s.ideas) if (!ids.has(c)) out.push(`map: step ${s.n}: unknown concept ${c}`);
+  });
+  return out;
+}
+export const mapWalk = (M, books) => ({ ...M, list: M.list.map(s => ({ ...s, books: s.books.map(b => { const x = books.find(x => x.title === b.title); return { ...b, author: x.author, when: x.when, url: x.url, read: x.read }; }) })) });

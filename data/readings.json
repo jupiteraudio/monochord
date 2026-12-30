@@ -101,25 +101,6 @@
       "note": ""
     },
     {
-      "title": "Psychology and Alchemy",
-      "author": "C. G. Jung",
-      "when": "1944",
-      "theme": "Alchemy",
-      "kind": "Original text",
-      "eras": [
-        "modern"
-      ],
-      "regions": [
-        "Europe"
-      ],
-      "concepts": [
-        "alchemy"
-      ],
-      "url": "",
-      "read": "no",
-      "note": ""
-    },
-    {
       "title": "Collection des anciens alchimistes grecs",
       "author": "Marcellin Berthelot (ed.)",
       "when": "1887-88",
@@ -649,7 +630,7 @@
       ],
       "url": "",
       "read": "part",
-      "note": "Chapter 11 read whole, on the Theosophical Society, and the start of chapter 12."
+      "note": "All twelve chapters are read, most of the notes are not. Clear on names and dates. The last chapter repeats claims about homeopathy without the tests that failed."
     },
     {
       "title": "Aries: Journal for the Study of Western Esotericism",
@@ -3135,7 +3116,7 @@
       ],
       "url": "",
       "read": "part",
-      "note": "Links golden ratio, waves and emotion. The author's own theory.",
+      "note": "Links golden ratio, waves and emotion. The author's own theory. Read to page 52: many claims, no tests so far.",
       "pages": 208,
       "find": {
         "crystals": [
@@ -3530,8 +3511,8 @@
       ],
       "concepts": [],
       "url": "",
-      "read": "search",
-      "note": "The Coptic books found in 1945, with introductions.",
+      "read": "part",
+      "note": "The Coptic books found in 1945, with introductions. Being read in order.",
       "pages": 581,
       "find": {
         "crystals": [
@@ -6552,8 +6533,8 @@
         "alchemy"
       ],
       "url": "",
-      "read": "search",
-      "note": "Dreams and alchemical images side by side.",
+      "read": "part",
+      "note": "Dreams and alchemical images side by side. The whole text is read; the notes and the index are not.",
       "kind": "Scholarship",
       "title": "Psychology and Alchemy (Collected Works 12)",
       "author": "C. G. Jung",
@@ -6883,8 +6864,26 @@
         "macrocosm-and-microcosm"
       ],
       "url": "https://archive.org/details/amphitheatrvmsap00khun",
-      "read": "part",
-      "note": "In Latin, with some German. 365 verses from the Bible, one for each day of a year, in seven steps, with large engraved plates. All plates seen; the commentary is being read."
+      "read": "whole",
+      "note": "In Latin, with some German. 365 verses from the Bible, one for each day of a year, in seven steps, with large engraved plates. Read from a poor scan: the Hebrew, the Greek and the black letter could not be read."
+    },
+    {
+      "title": "Timaeus",
+      "author": "Plato, tr. Benjamin Jowett",
+      "when": "c. 360 BCE",
+      "theme": "Number and geometry",
+      "kind": "Original text",
+      "eras": [],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "platonic-solids",
+        "music-of-the-spheres"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/1572",
+      "read": "no",
+      "note": "The world made by number, ratio and five solids. Parts of it are cited here in other editions."
     }
   ]
 }
