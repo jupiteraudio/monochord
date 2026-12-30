@@ -41,5 +41,6 @@ export function numberProblems(d, concepts, sources) {
   const out = [], ids = new Set(concepts.map(c => c.id));
   for (const p of d.pages) if (!ids.has(p.id)) out.push(`numbers: unknown page ${p.id}`);
   for (const s of d.systems) { if (!sources[s.source]) out.push(`numbers, ${s.id}: unknown source ${s.source}`); if (!s.name || !s.about || !s.at) out.push(`numbers, ${s.id}: not complete`); for (const n of Object.keys(s.says)) if (!(+n >= 1 && +n <= 12)) out.push(`numbers, ${s.id}: ${n} is outside one to twelve`); }
+  const big = concepts.find(c => c.id === "beyond-twelve"); if (big && d.beyond) for (const k of big.claims) { const n = k.text.match(/^(\d+): /)?.[1]; if (!n || !d.beyond[n]?.name) out.push(`numbers beyond twelve: "${k.text.slice(0, 40)}" needs a number with a name`); }
   return out;
 }

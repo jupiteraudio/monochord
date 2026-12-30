@@ -45,6 +45,7 @@ Form > Square > Cube.
 
 ## Connected to
 
+- [Numbers beyond twelve](beyond-twelve.md): 42: the last number under a hundred to be written as a sum of three cubes. It took until 2019 and the spare time of 400,000 computers.
 - [Crystals](crystals.md): The regular solids of Plato and the shapes of crystals share a principle: order fixes the form.
 - [Square](square.md): Earth is made of cubes, because it is the least mobile element and has the most stable bases.
 - [Platonic solids](platonic-solids.md): Earth is made of cubes, because it is the least mobile element and has the most stable bases.
@@ -55,7 +56,6 @@ Form > Square > Cube.
 - [The number seven](seven.md): The Kaaba in Mecca is built close to a cube, though its sides are not quite equal.
 - [The number eight](eight.md): Eight is the first cube.
 - [The number eleven](eleven.md): Eleven curtains of goat hair covered the tent of Moses, a sign of penance.
-- [The number forty-two](forty-two.md): Forty-two was the last number under a hundred to be written as a sum of three cubes. It took until 2019 and the spare time of 400,000 computers.
 - [Measured temples](measured-temples.md): The ark of the covenant was two and a half cubits long, one and a half wide and one and a half high.
 - [The number six](six.md): Six directions hold the world: up, down, east, west, north and south.
 - [Solomon's temple](solomons-temple.md): The house was 60 cubits long, 20 wide and 30 high.

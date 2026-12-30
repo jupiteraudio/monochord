@@ -62,7 +62,6 @@ Number > Numbers and their meanings > The number ten.
 - [Ways of counting](counting-systems.md): The Babylonians counted in sixties. They had only two signs, one for a unit and one for ten.
 - [The number eleven](eleven.md): Eleven oversteps ten, the number of the commandments, and does not reach twelve, the number of grace. So it stands for sin and penance.
 - [The number five](five.md): Five holds the middle of ten and shares it in two equal halves. So it was called justice.
-- [The number forty-two](forty-two.md): Ten can be split into whole numbers in exactly forty-two ways.
 - [The number four](four.md): Four holds ten inside it, because one, two, three and four add up to ten.
 - [Measured temples](measured-temples.md): Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep.
 - [The number nine](nine.md): Nine is the horizon, because nothing lies beyond it but ten.

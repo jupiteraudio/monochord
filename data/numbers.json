@@ -52,10 +52,6 @@
     {
       "id": "beyond-twelve",
       "n": 0
-    },
-    {
-      "id": "forty-two",
-      "n": 42
     }
   ],
   "systems": [
@@ -200,5 +196,41 @@
         "9": "Stays itself"
       }
     }
-  ]
+  ],
+  "beyond": {
+    "13": {
+      "name": "The count of the Maya"
+    },
+    "22": {
+      "name": "Letters that make the world"
+    },
+    "32": {
+      "name": "Paths of wisdom"
+    },
+    "36": {
+      "name": "The oath of the Pythagoreans"
+    },
+    "40": {
+      "name": "Days on the mountain"
+    },
+    "42": {
+      "name": "Judges, a hidden name, a joke",
+      "about": "Forty-two has no obvious place in nature, yet it turns up among judges of the dead, stages of a journey, the letters of a hidden name and the angle of the rainbow. It is six times seven, so it can borrow from both. And since a famous comic novel made it the answer to everything, people look for it. That makes it a good number for learning about ourselves. Pick 41 or 43 and look for it for a week. You will find it too."
+    },
+    "60": {
+      "name": "The Babylonian count"
+    },
+    "72": {
+      "name": "Names, years and colours"
+    },
+    "108": {
+      "name": "Beads"
+    },
+    "360": {
+      "name": "The circle and the ideal year"
+    },
+    "365": {
+      "name": "The days of the year"
+    }
+  }
 }

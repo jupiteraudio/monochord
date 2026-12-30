@@ -49,10 +49,10 @@ Sound > Resonance. Holds: Cymatics, Transduction, The resonant room.
 ## Connected to
 
 - [Alchemy](alchemy.md): The human mind holds the signature of all things, like a well made instrument. It only needs the master who can play it.
+- [Numbers beyond twelve](beyond-twelve.md): 42: the degrees between a rainbow and the point opposite the Sun.
 - [Circle](circle.md): Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this.
 - [Cymatics](cymatics.md): Sand on a sounding plate moves to the lines that stay still.
 - [Flying saucers](flying-saucers.md): A closed cavity in resonance can push itself forward.
-- [The number forty-two](forty-two.md): The rainbow stands forty-two degrees away from the point opposite the Sun.
 - [Fractals](fractals.md): In music the rise and fall of loudness and pitch follows a pattern that is alike on short and long times.
 - [Gematria](gematria.md): God made the world with numbers, letters and sounds, and in him the three are one.
 - [Gospel of Thomas](gospel-of-thomas.md): The sign of the Father in you is movement and rest.

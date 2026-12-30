@@ -503,7 +503,8 @@
     "rights": "Abstract read, free",
     "url": "https://pubmed.ncbi.nlm.nih.gov/30209394/",
     "id": "blombos",
-    "witness": "blombos"
+    "witness": "blombos",
+    "short": "Nature"
   },
   {
     "author": "UNESCO World Heritage Centre",
@@ -1328,7 +1329,8 @@
     "rights": "Free to read online",
     "url": "https://www.cabinet.ox.ac.uk/node/3388",
     "id": "oxford-tria-prima",
-    "witness": "oxford-tria-prima"
+    "witness": "oxford-tria-prima",
+    "short": "University of Oxford"
   },
   {
     "author": "Indiana University",
@@ -1438,7 +1440,8 @@
     "rights": "No copyright, says the edition",
     "url": "",
     "id": "wedding-1616",
-    "witness": "wedding-1616"
+    "witness": "wedding-1616",
+    "short": "The Chymical Wedding"
   },
   {
     "author": "Nikola Tesla",
@@ -1944,7 +1947,8 @@
     "rights": "Free to read online",
     "url": "https://cts.perseids.org/read/greekLit/tlg0525/tlg001/perseus-eng2/9.5.5-9.5.8",
     "id": "pausanias-9",
-    "witness": "pausanias-9"
+    "witness": "pausanias-9",
+    "short": "Pausanias"
   },
   {
     "author": "Jason Colavito",
@@ -1966,7 +1970,8 @@
     "rights": "Free to read online",
     "url": "https://www.wisdomlib.org/hinduism/book/yoga-sutras-with-commentaries/d/doc1216748.html",
     "id": "yoga-sutra",
-    "witness": "yoga-sutra"
+    "witness": "yoga-sutra",
+    "short": "Patanjali"
   },
   {
     "author": "Psi Encyclopedia, Society for Psychical Research",
@@ -2329,7 +2334,8 @@
     "rights": "Public domain",
     "url": "http://www.archive.org/details/cu31924028928236",
     "id": "agrippa-1",
-    "witness": "agrippa"
+    "witness": "agrippa",
+    "short": "Heinrich Cornelius Agrippa"
   },
   {
     "author": "Manly P. Hall",
@@ -2338,7 +2344,7 @@
     "when": "1928",
     "kind": "secondary",
     "rights": "Public domain in the United States, by its web edition (1928, no renewal)",
-    "url": "",
+    "url": "https://www.sacred-texts.com/eso/sta/index.htm",
     "id": "hall-secret",
     "witness": "hall-secret"
   },
@@ -2725,7 +2731,8 @@
     "rights": "Free to read online",
     "url": "https://maya.nmai.si.edu/calendar/calendar-system",
     "id": "nmai-maya",
-    "witness": "nmai-maya"
+    "witness": "nmai-maya",
+    "short": "Smithsonian"
   },
   {
     "author": "J. J. O'Connor and E. F. Robertson, MacTutor",
@@ -2813,7 +2820,8 @@
     "rights": "Free to read online",
     "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/religious/bd125b.html",
     "id": "ucl-bd125",
-    "witness": "book-of-the-dead"
+    "witness": "book-of-the-dead",
+    "short": "University College London"
   },
   {
     "author": "Joshua J. Mark, World History Encyclopedia",
@@ -4398,7 +4406,8 @@
     "kind": "reference",
     "rights": "Free to read online",
     "url": "https://library.biblicalarchaeology.org/images/bsba050504923ljpg/",
-    "witness": "bas-menorah-coin"
+    "witness": "bas-menorah-coin",
+    "short": "Biblical Archaeology Society"
   },
   {
     "id": "livescience-magdala",
@@ -4453,7 +4462,8 @@
     "kind": "reference",
     "rights": "Free to read online",
     "url": "https://cursor.tue.nl/en/news/2017/oktober/superb-acoustics-greek-theaters-proven-mythical",
-    "witness": "tue-epidaurus"
+    "witness": "tue-epidaurus",
+    "short": "Eindhoven University of Technology"
   },
   {
     "id": "shaltout-belmonte",
@@ -4552,7 +4562,8 @@
     "kind": "reference",
     "rights": "Free to read online",
     "url": "https://animations.physics.unsw.edu.au/jw/light/Newtons-prisms.htm",
-    "witness": "unsw-newton"
+    "witness": "unsw-newton",
+    "short": "University of New South Wales"
   },
   {
     "id": "eugnostos-myszor",

@@ -74,10 +74,10 @@ Number > Numbers and their meanings > The number seven.
 ## Connected to
 
 - [Alchemy](alchemy.md): The metals did not always have the same planets. An older list gives tin to Venus, iron to Mercury and copper to Jupiter. The later one gives copper to Venus, iron to Mars and tin to Jupiter.
+- [Numbers beyond twelve](beyond-twelve.md): 42: a prayer hides that name in seven lines of six words. The first letters of the words spell it.
 - [Crystals](crystals.md): Each planet and each sign of the zodiac has its own stones, but the old lists do not agree. The emerald, for one, goes to Jupiter and also to Venus.
 - [Cube](cube.md): The Kaaba in Mecca is built close to a cube, though its sides are not quite equal.
 - [The number eight](eight.md): Above the seven planets lies an eighth nature. The soul lays down one fault at each sphere and enters it free, singing.
-- [The number forty-two](forty-two.md): A prayer hides that name: seven lines of six words. The first letters of the words spell it.
 - [Gematria](gematria.md): The Hebrew letters mirror the sky: twelve simple ones for the signs, seven double ones for the planets and three mothers for fire, water and earth.
 - [Law of octaves](law-of-octaves.md): Put the elements in order of weight, and every eighth one is like the first, as in a scale.
 - [As above, so below](macrocosm-and-microcosm.md): A human being is a small heaven that lives a short time, and carries starlike natures within.
@@ -92,7 +92,6 @@ Number > Numbers and their meanings > The number seven.
 - [The number three](three.md): Seven ages of life follow the planets: Moon, Mercury, Venus, Sun, Mars, Jupiter and, last, Saturn.
 - [The number six](six.md): Twenty-eight is a perfect number: its parts 14, 7, 4, 2 and 1 add up to 28 again. The one before it is 6, the next is 496.
 - [Golden ratio](golden-ratio.md): The tomb of Christian Rosenkreutz had seven sides, each five feet wide and eight feet high.
-- [Numbers beyond twelve](beyond-twelve.md): Four weeks of seven days make 28. Thirteen times 28 make 364, a year of 52 whole weeks.
 - [The number twelve](twelve.md): Samson is the Sun, and his seven locks are the seven warm months. When they are cut, his strength is gone until spring.
 - [The number four](four.md): The year has four parts of three months, and one extra day stands at the head of each part: 360 and 4 make 364.
 - [Numbers and their meanings](numbers.md): Seven letters are double: they can be said hard or soft. With them the planets, the days and the gates of the head were made.

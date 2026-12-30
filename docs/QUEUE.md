@@ -99,3 +99,7 @@ Rules still to test for Shared laws: normal distribution and pi, power laws, pha
 ## After every round of reading
 
 Update `data/readings.json` (how far each book was read) and `data/map.json` (date, what changed, the order of the steps). The map must stay short: ten steps, one first book each.
+
+## Keep it short on the page
+
+Under a claim: only the names of the sources, each a link, and a Details button for the rest. A new source with a long author name gets a `short` field. Numbers above twelve all live in `beyond-twelve`: the claim starts with the number and a colon, and the number has a name under `beyond` in `data/numbers.json`.

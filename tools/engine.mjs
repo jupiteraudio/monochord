@@ -168,3 +168,12 @@ export function mapProblems(M, books, concepts) {
   return out;
 }
 export const mapWalk = (M, books) => ({ ...M, list: M.list.map(s => ({ ...s, books: s.books.map(b => { const x = books.find(x => x.title === b.title); return { ...b, author: x.author, when: x.when, url: x.url, read: x.read }; }) })) });
+// The short name of a source, for the line under a claim. The full reference stays one step away.
+export function who(x) {
+  if (x.short) return x.short;
+  if (x.author === "Wikipedia") return `${x.title} (Wikipedia)`;
+  const a = x.author.split(/,? \(?(?:tr\.|translated|eds?\.|edited|after|in) /)[0].replace(/ \(eds?\)$/, "").trim();
+  if (/^anonymous/i.test(a)) return x.title.split(/[,(:;]/)[0].trim();
+  const p = a.split(", ");
+  return p.length > 2 || (p.length === 2 && / and /.test(p[1])) ? `${p[0]} and others` : p[0];
+}
