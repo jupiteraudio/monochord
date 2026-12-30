@@ -78,4 +78,5 @@ Number > Numbers and their meanings > The number five.
 - [Numbers and their meanings](numbers.md): Heaven gave a wise king a plan of rule in nine numbered parts.
 - [Phi, pi and four](phi-pi-four.md): Phi is twice the cosine of a fifth of pi. That is exact.
 - [Squares of the planets](planetary-squares.md): The square of three rows is the oldest. In China it is the Lo Shu, with five in the middle.
+- [Reiki](reiki.md): Five rules, for today only: no anger, no worry, be thankful, work hard, be kind.
 - [The number six](six.md): Six joins male and female, because it is two times three.

@@ -72,6 +72,7 @@ Teachings > Western esotericism > Alchemy.
 - [Gematria](gematria.md): A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55.
 - [The number one](one.md): In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements.
 - [Platonic solids](platonic-solids.md): In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe.
+- [Radiesthesia](radiesthesia.md): A forked hazel twig dips where metal lies below. Miners in Germany used it, and argued about it.
 - [Symmetry](symmetry.md): Energy is never lost because the laws of today are the laws of tomorrow.
 - [Nikola Tesla](tesla.md): Matter never dies, because all things must move and vibrate, and that is to live.
 - [The Theosophical Society](theosophy.md): All religions come from one ancient wisdom.

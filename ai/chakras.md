@@ -71,3 +71,4 @@ Cosmos > As above, so below > Chakras.
 - [Transduction](transduction.md): A Kirlian photograph does not show the subtle body. The glow changes with the moisture on the skin.
 - [Nikola Tesla](tesla.md): A Kirlian photograph does not show the subtle body. The glow changes with the moisture on the skin.
 - [The Theosophical Society](theosophy.md): Humanity climbs the same steps as one person: first survival, then feeling, then power. Now it is learning the heart.
+- [Reiki](reiki.md): A life force flows through the hands to whoever needs it. The healer only lets it pass.

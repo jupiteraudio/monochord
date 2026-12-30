@@ -56,7 +56,7 @@ The words qi (breath, vapour) and mai (vessel, channel) are still to be traced.
 
 ## Its place
 
-Cosmos > As above, so below > Chinese medicine.
+Cosmos > As above, so below > Chinese medicine. Holds: Reiki.
 
 ## Connected to
 
@@ -80,3 +80,4 @@ Cosmos > As above, so below > Chinese medicine.
 - [The number seven](seven.md): A girl changes in steps of seven years, a boy in steps of eight.
 - [The number eight](eight.md): A girl changes in steps of seven years, a boy in steps of eight.
 - [The number two](two.md): At its height yin becomes yang, and yang becomes yin.
+- [Reiki](reiki.md): A life force flows through the hands to whoever needs it. The healer only lets it pass.

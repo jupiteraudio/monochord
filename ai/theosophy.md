@@ -56,6 +56,7 @@ Teachings > Western esotericism > The Theosophical Society.
 ## Connected to
 
 - [Chakras](chakras.md): Humanity climbs the same steps as one person: first survival, then feeling, then power. Now it is learning the heart.
+- [Reiki](reiki.md): Reiki went from Tokyo to Hawaii, from there to America, and in 1984 back to Japan.
 - [Measured temples](measured-temples.md): The Society was born after a talk on the lost canon of proportion of the Egyptians.
 - [Quadrivium](quadrivium.md): The Society was born after a talk on the lost canon of proportion of the Egyptians.
 - [The number three](three.md): It has three aims: a brotherhood of all people without distinction, the study of religions, philosophies and sciences, and the study of laws of nature that are not yet explained.
