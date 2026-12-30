@@ -48,6 +48,7 @@ Number > Tetractys.
 - [Gematria](gematria.md): Aristotle links the Greek practice with the Pythagoreans.
 - [Law of octaves](law-of-octaves.md): The core of the atom has its own full numbers. They begin with 2, 8 and 20: twice 1, 4 and 10.
 - [Music of the spheres](music-of-the-spheres.md): The numbers of the tetractys give the main consonances: octave 2:1, fifth 3:2, fourth 4:3.
+- [Rows of numbers](number-series.md): One triangle holds many rows: the counting numbers, the tetractys, the pyramids of balls, the doublings and the Fibonacci numbers.
 - [Numbers and their meanings](numbers.md): The old meanings of the numbers were passed on by mouth only, and the key was lost with Pythagoras.
 - [The number one](one.md): One is the point, from which line, surface and body follow.
 - [Platonic solids](platonic-solids.md): The four elements stand in proportion: fire is twice as thin as air, three times as mobile and four times as bright, and so on down to earth.

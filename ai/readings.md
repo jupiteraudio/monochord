@@ -313,6 +313,22 @@
 - Sync: The Emerging Science of Spontaneous Order, Steven Strogatz, 2003. Still to read. Fireflies, hearts, moons and clocks that fall into step. The best way into this subject.
 - The High-Frequency Spectra of the Elements, Henry Moseley, 1913. Still to read. Two short papers that put the elements in their true order. The link leads to a page about them. https://en.wikipedia.org/wiki/Moseley%27s_law
 - Just Six Numbers, Martin Rees, 1999. Still to read. How a few numbers shape atoms, stars and the whole.
+- Sidelights on Relativity, Albert Einstein, 1922. Read whole. Two talks, short and clear. On the ether, and on whether geometry is true. https://www.gutenberg.org/ebooks/7333
+- Relativity: The Special and the General Theory, Albert Einstein, 1916. Still to read. Einstein explains it himself, for readers without mathematics. https://www.gutenberg.org/ebooks/5001
+- Space, Time, Matter, Hermann Weyl, 1918. Still to read. The deep and difficult account. Weyl later wrote the book on symmetry. https://www.gutenberg.org/ebooks/43006
+- The Theory of Heat Radiation, Max Planck, 1914. Still to read. Where the quantum came from. https://www.gutenberg.org/ebooks/40030
+- Science and Hypothesis, Henri Poincaré, 1902. Still to read. Is geometry true, or only convenient? Einstein answers this book in his talk. https://www.gutenberg.org/ebooks/37157
+- An Introduction to Mathematics, Alfred North Whitehead, 1911. Still to read. What numbers, waves and series are for. A small classic. https://www.gutenberg.org/ebooks/41568
+- Introduction to Mathematical Philosophy, Bertrand Russell, 1919. Still to read. What is a number? Written in prison. https://www.gutenberg.org/ebooks/41654
+- Mathematical Recreations and Essays, W. W. Rouse Ball, 1892. Still to read. Magic squares, games, and a chapter on astrology. https://www.gutenberg.org/ebooks/26839
+- Amusements in Mathematics, Henry Dudeney, 1917. Still to read. 430 puzzles. The best way to train the eye for rows and shapes. https://www.gutenberg.org/ebooks/16713
+- The Curious Lore of Precious Stones, George Frederick Kunz, 1913. Still to read. The great collection of beliefs about stones: planets, months, breastplate and cures. https://www.gutenberg.org/ebooks/57978
+- On Stones, Theophrastus, about 315 BCE. Still to read. The oldest book on minerals that we have. A free translation is still to be found.
+- Natural History, book 37: precious stones, Pliny the Elder, 77. Still to read. What Rome believed about gems, with sharp remarks on the magicians. https://www.gutenberg.org/ebooks/search/?query=pliny+natural+history
+- Crystals and Crystal Growing, Alan Holden and Phylis Morrison, 1960. Still to read. How to grow them at home, and why they have the shapes they have.
+- Symmetry, Hermann Weyl, 1952. Still to read. From ornaments to crystals to the laws of nature, in four talks.
+- QED: The Strange Theory of Light and Matter, Richard Feynman, 1985. Still to read. Quantum physics with little arrows and no formulas.
+- What Is Real?, Adam Becker, 2018. Still to read. The quarrel about what quantum physics means, told fairly.
 - Elements, Book I, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html
 - Elements, subject index (Books I-XIII), Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/subjindex.html
 - Elements, Book XIII, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookXIII/bookXIII.html
@@ -758,6 +774,23 @@
 - Some spherical codes in S2 and their algebraic numbers, Randall Rathbun, 2020. Cited in the almanac. https://arxiv.org/abs/2008.04880
 - XrayDB, X-ray reference data in SQLite, Matthew Newville and others, 2026. Cited in the almanac. https://github.com/xraypy/XrayDB
 - mendeleev, a database of the elements, Lukasz Mentel, 2026. Cited in the almanac. https://github.com/lmmentel/mendeleev
-- Atomic Spectra Database, lines of eight elements, National Institute of Standards and Technology, 2026. Cited in the almanac. https://www.nist.gov/pml/atomic-spectra-database
+- Handbook of Basic Atomic Spectroscopic Data, Jean Sansonetti and William Martin, NIST, 2005. Cited in the almanac. https://www.nist.gov/pml/handbook-basic-atomic-spectroscopic-data
 - Tables of Molecular Vibrational Frequencies, Consolidated Volume I, Takehiko Shimanouchi, 1972. Cited in the almanac. https://nvlpubs.nist.gov/nistpubs/Legacy/NSRDS/nbsnsrds39.pdf
 - What do the elements sound like?, W. Walker Smith, American Chemical Society, 2023. Cited in the almanac. https://www.eurekalert.org/news-releases/982698
+- Sidelights on Relativity: Ether and the Theory of Relativity (1920), Geometry and Experience (1921), Albert Einstein, 1920 and 1921. Cited in the almanac. https://www.gutenberg.org/ebooks/7333
+- Do healing crystals actually work?, Time magazine, 2017. Cited in the almanac. https://time.com/4969680/do-crystals-work/
+- A Quantitative Description of the Causes of Color in Corundum, Emily Dubinsky and others, GIA, 2020. Cited in the almanac. https://www.gia.edu/gems-gemology/spring-2020-corundum-chromophores
+- Color in minerals, lecture 7, University of California, Berkeley, about 2000. Cited in the almanac. https://nature.berkeley.edu/classes/eps2/wisc/Lect7.html
+- Heat Treating Ruby and Sapphire, Kurt Nassau, 1981. Cited in the almanac. https://www.gia.edu/doc/Heat-Treating-Ruby-and-Sapphire.pdf
+- Neuroscience: The Otolith Organs, Dale Purves and others, 2001. Cited in the almanac. https://www.ncbi.nlm.nih.gov/books/NBK10792/
+- First evidence that relativistic effects are responsible for mercury's low melting point, Chemistry World, 2013. Cited in the almanac. https://www.chemistryworld.com/news/relativity-behind-mercurys-liquidity/6297.article
+- Real-World Relativity: the GPS navigation system, Richard Pogge, Ohio State University, 2017. Cited in the almanac. https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps
+- Pair of Aluminum Atomic Clocks Reveal Einstein's Relativity at a Personal Scale, NIST, 2010. Cited in the almanac. https://www.nist.gov/news-events/news/2010/09/nist-pair-aluminum-atomic-clocks-reveal-einsteins-relativity-personal
+- The Nobel Prize in Physics 2022, popular information, Nobel Committee for Physics, 2022. Cited in the almanac. https://www.nobelprize.org/prizes/physics/2022/popular-information/
+- Human Time-Frequency Acuity Beats the Fourier Uncertainty Principle, Jacob Oppenheim and Marcelo Magnasco, 2013. Cited in the almanac. https://arxiv.org/abs/1208.4611
+- Comment on Human Time-Frequency Acuity, Guillaume Thekkadath and Michael Spanner, 2015. Cited in the almanac. https://arxiv.org/abs/1501.06890
+- A Statistical Derivation of the Significant-Digit Law, Theodore Hill, 1996. Cited in the almanac. https://ocw.mit.edu/courses/hst-508-quantitative-genomics-fall-2005/2336fc0608052c67fa90a24ddac62f6f_hill_stat_der_96.pdf
+- From Quantum Systems to L-Functions: Pair Correlation Statistics and Beyond, Owen Barrett and others, 2015. Cited in the almanac. https://arxiv.org/abs/1505.07481
+- Two-dimensional NMR spectroscopy in Earth's magnetic field, J. N. Robinson and others, 2006. Cited in the almanac. https://www.sfu.ca/~simonw/phys431/references/nmr/robinson_nmr_imaging_JMR2006.pdf
+- Timeline of the elements: spectroscopy, University of Waterloo, 2019. Cited in the almanac. https://uwaterloo.ca/chemistry/community-outreach/timeline-of-elements/spectroscopy-1855-1864
+- A charge-exchange method for measuring electron temperatures within HII regions, Authors named at the link, 2022. Cited in the almanac. https://arxiv.org/abs/2207.10364

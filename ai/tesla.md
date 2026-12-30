@@ -63,6 +63,7 @@ Matter > Nikola Tesla.
 - [Ley lines](ley-lines.md): The lines carry an energy of the Earth.
 - [Radiesthesia](radiesthesia.md): On glass or rubber soles the rod is dead. So the force must be electricity.
 - [Resonance](resonance.md): Every body has a rhythm of its own and answers most to that one.
+- [The sound of atoms](sound-of-atoms.md): In the field of the Earth the cores of atoms really do turn at tones we can hear.
 - [As above, so below](macrocosm-and-microcosm.md): Atoms and molecules spin and move in orbits, much as the heavenly bodies do. He said this in 1891, 22 years before Bohr's model.
 - [Crystals](crystals.md): A crystal shows a life-principle that gives form. It is a living being, though we do not understand its life.
 - [Cosmic octave](cosmic-octave.md): All movement in nature is periodic, from planets and tides to living things and generations.

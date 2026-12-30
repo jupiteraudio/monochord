@@ -46,6 +46,7 @@ Matter > The electric body > Radiesthesia.
 ## Connected to
 
 - [Bioresonance](bioresonance.md): The thought is older than the machines. From about 1912 Albert Abrams in San Francisco read illness from the "vibrations" of a drop of blood.
+- [Crystals](crystals.md): Eighty people held real quartz or glass while they meditated. They felt the same things.
 - [The electric body](electric-body.md): One tree in the garden of Franklin was magnetised. A boy with covered eyes was led to four others, and fainted at the wrong one.
 - [Iridology](iridology.md): Shown only photographs, iris readers found the sick about as often as a coin would.
 - [Resonance](resonance.md): Everything sends out rays, and a sensitive person feels them. The pendulum only makes the feeling visible.

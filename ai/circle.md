@@ -77,6 +77,7 @@ Form > Circle. Holds: Vesica piscis.
 - [Leaf spirals](leaf-spirals.md): New leaves often stand about 137.5 degrees from the last one: the circle cut in the golden ratio.
 - [Ley lines](ley-lines.md): Scatter enough points on a map, and straight lines through four, five or more appear by chance.
 - [Music of the spheres](music-of-the-spheres.md): On each of eight circles a Siren sings one note, and the eight make one harmony.
+- [Rows of numbers](number-series.md): 1, 2, 4, 8, 16: what comes next? On a circle it is 31.
 - [The number one](one.md): One is the point, from which line, surface and body follow.
 - [Quadrivium](quadrivium.md): Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion.
 - [The resonant room](resonant-room.md): People call rounded rooms beautiful more often than straight-lined ones.

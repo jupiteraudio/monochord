@@ -46,4 +46,5 @@ Form > Circle > Vesica piscis > Flower of life.
 - [Circle](circle.md): The pattern is built from circles whose radius equals the distance between their centres.
 - [Vesica piscis](vesica-piscis.md): The pattern is built from circles whose radius equals the distance between their centres.
 - [Microbes](microbes.md): The number of parts in such a shell is 60 times 1, 3, 4, 7, 9, 12 or 13. Two and five are left out.
+- [Relativity](relativity.md): The world can be finite and still have no edge, as the skin of a ball has none.
 - [The number six](six.md): Small balls lie closest in sixes, six around one. Snow and honeycomb follow.

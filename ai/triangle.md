@@ -43,7 +43,9 @@ Form > Equilateral triangle.
 - [As above, so below](macrocosm-and-microcosm.md): Three books teach the same thing: Scripture, nature and yourself. Each one explains the others.
 - [Microbes](microbes.md): The number of parts in such a shell is 60 times 1, 3, 4, 7, 9, 12 or 13. Two and five are left out.
 - [Shapes of molecules](molecule-shapes.md): Pairs of electrons around an atom push each other away. Two make a line, three a triangle, four a tetrahedron, six an octahedron.
+- [Rows of numbers](number-series.md): One triangle holds many rows: the counting numbers, the tetractys, the pyramids of balls, the doublings and the Fibonacci numbers.
 - [Phi, pi and four](phi-pi-four.md): The slope of the Great Pyramid comes close to pi and to phi at the same time.
+- [Relativity](relativity.md): Every musical interval has a speed, and every one of these speeds draws a triangle of Pythagoras.
 - [The number six](six.md): Six is marriage: two triangles set into each other, one male and one female.
 - [Tetractys](tetractys.md): One, two, three and four make ten, and ten is a perfect triangle.
 - [The number three](three.md): Three is the first true odd number, and one and two together make it. So the triangle is its sign.

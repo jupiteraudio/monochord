@@ -54,18 +54,21 @@ Sound > Resonance. Holds: Falling into step, Cymatics, Transduction, The resonan
 - [Chakras](chakras.md): Every lotus has a seed sound: lam, vam, ram, yam, ham. The opening changes from step to step, and the vowel stays the same.
 - [Chinese medicine](chinese-medicine.md): Each of the five organs has a tone: liver jue, heart zhi, spleen gong, lungs shang, kidneys yu.
 - [Circle](circle.md): Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this.
+- [Crystals](crystals.md): Each crystal has its own note and heals through it.
 - [Cymatics](cymatics.md): Sand on a sounding plate moves to the lines that stay still.
 - [The electric body](electric-body.md): Take a hand, and your heartbeat can be found on the other person's skin. At 45 centimetres a trace is left. At 1.2 metres it is gone.
 - [Flying saucers](flying-saucers.md): A closed cavity in resonance can push itself forward.
 - [Fractals](fractals.md): In music the rise and fall of loudness and pitch follows a pattern that is alike on short and long times.
 - [Gematria](gematria.md): God made the world with numbers, letters and sounds, and in him the three are one.
 - [Gospel of Thomas](gospel-of-thomas.md): The sign of the Father in you is movement and rest.
+- [Gravity and electricity](gravity-and-charge.md): Hydrogen and oxygen hold their last electron almost equally tightly. So they pass it back and forth.
 - [Homeopathy](homeopathy.md): Water keeps an imprint of what was in it.
 - [Falling into step](in-step.md): Two clocks on one beam fell into step by themselves.
 - [Floating bodies](levitation.md): Strong sound pushes. In a standing wave it holds small things at the quiet points.
 - [As above, so below](macrocosm-and-microcosm.md): The world is one long string from the First Cause to the lowest thing. Touch one end and the whole of it trembles, like strings in a well tuned lute.
 - [Microbes](microbes.md): When a bacterium stops swimming it glides on for less than the width of an atom.
 - [Music of the spheres](music-of-the-spheres.md): The universe is a monochord: one string, fixed above to spirit and below to matter.
+- [Rows of numbers](number-series.md): The secret heartbeat of the prime numbers and the tones of heavy atoms keep the same distance.
 - [Orbits in step](orbits-in-step.md): Six planets of TRAPPIST-1 have periods close to 8:5, 5:3, 3:2, 3:2 and 4:3. The last ones are fifths and a fourth.
 - [Quadrivium](quadrivium.md): In a shorter form: number alone, number in space, number in time, and number in space and time.
 - [Quantum](quantum.md): The whole numbers of the atom arise as they do on a vibrating string, from the number of still points.

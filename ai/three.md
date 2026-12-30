@@ -71,6 +71,7 @@ Number > Numbers and their meanings > The number three.
 - [The number nine](nine.md): The world tree carries nine worlds.
 - [Numbers and their meanings](numbers.md): Odd numbers are male and even ones female.
 - [The number one](one.md): The Way produced one, one produced two, two produced three, and three produced all things.
+- [Relativity](relativity.md): Speeds do not simply add, but intervals do. A fifth and a fourth make an octave, in the sky as on the string.
 - [The number seven](seven.md): Seven ages of life follow the planets: Moon, Mercury, Venus, Sun, Mars, Jupiter and, last, Saturn.
 - [The number six](six.md): Six joins male and female, because it is two times three.
 - [Solomon's temple](solomons-temple.md): The house was 60 cubits long, 20 wide and 30 high.

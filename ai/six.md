@@ -67,6 +67,7 @@ Number > Numbers and their meanings > The number six.
 
 - [Numbers beyond twelve](beyond-twelve.md): 42: the books of Hermes, with all the wisdom of the Egyptian priests: thirty-six of philosophy and six of medicine.
 - [Chakras](chakras.md): Six lotuses stand one above the other along the spine, and a seventh, with a thousand petals, crowns the head.
+- [Crystals](crystals.md): A crystal can turn onto itself by a half, a third, a quarter or a sixth, and by nothing else. A fifth is barred by the golden ratio.
 - [Gematria](gematria.md): 666 is the emperor Nero, written in Hebrew letters.
 - [Measured temples](measured-temples.md): Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep.
 - [Microbes](microbes.md): The number of parts in such a shell is 60 times 1, 3, 4, 7, 9, 12 or 13. Two and five are left out.
@@ -80,7 +81,6 @@ Number > Numbers and their meanings > The number six.
 - [As above, so below](macrocosm-and-microcosm.md): Six is the scale of the world. In six days it was finished, and on the sixth the human being was made.
 - [Cube](cube.md): Six directions hold the world: up, down, east, west, north and south.
 - [Close packing](close-packing.md): Small balls lie closest in sixes, six around one. Snow and honeycomb follow.
-- [Crystals](crystals.md): Small balls lie closest in sixes, six around one. Snow and honeycomb follow.
 - [Flower of life](flower-of-life.md): Small balls lie closest in sixes, six around one. Snow and honeycomb follow.
 - [Squares of the planets](planetary-squares.md): The square of the Sun has six rows. Each adds up to 111, and all of it to 666.
 - [Patterns that make themselves](self-made-patterns.md): A jet stream with six sides runs around the north pole of Saturn.

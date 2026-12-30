@@ -32,6 +32,17 @@ The Greeks took clear quartz for water frozen for good. Source: Wikipedia, Cryst
 - Crystals heal. [Disputed. Can be tested] For: Wikipedia, Crystal healing, what practitioners say. Against: Wikipedia, Crystal healing, in a test of 1999 real and false stones were felt alike.
 - In quasicrystals the distances between atoms are tied to the golden ratio, and the pattern never repeats. [Single witness. Can be tested] For: Royal Swedish Academy of Sciences, The Nobel Prize in Chemistry 2011, press release.
 - Each planet and each sign of the zodiac has its own stones, but the old lists do not agree. The emerald, for one, goes to Jupiter and also to Venus. Note: Hall put his list together from Paracelsus, Agrippa, Kircher, Lilly and others. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 304.
+- A crystal can turn onto itself by a half, a third, a quarter or a sixth, and by nothing else. A fifth is barred by the golden ratio. Note: For every turn that fits, a certain number must be whole. For 2, 3, 4 and 6 parts it is -2, -1, 0 and 1. For five it is 0.618, the golden ratio less one. So the most beautiful ratio is the one that does not fit. It comes back in quasicrystals, which never repeat. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 20.
+- There are 7 families of crystals, 14 grids, 32 kinds of symmetry and 230 patterns in all. Nobody chose these numbers. Note: They were counted out by 1892, and pure geometry allows no more. Seven planets, thirty-two paths of wisdom: tempting. But whether there are seven families or six depends on how you count, and 230 has no old meaning at all. [Single witness. Can be worked out] For: Wikipedia, Space group, elements.
+- A trace of one metal makes the ruby red and the emerald green. Note: It is chromium both times. In the ruby its neighbours press it harder than in the emerald, and so it swallows other colours. Both stones without the trace are clear as glass. The colour lies in the company and not in the atom alone. [Several witnesses. Can be tested] For: Emily Dubinsky and others, GIA, A Quantitative Description of the Causes of Color in Corundum, introduction; University of California, Berkeley, Color in minerals, lecture 7, impurities.
+- Heat an amethyst and it turns into citrine. Note: Both are quartz with a little iron. Healers give the two quite different powers: the violet one goes to the brow, the yellow one to the belly. The stone is the same, the colour is not. [Several witnesses. Can be tested] For: Kurt Nassau, Heat Treating Ruby and Sapphire, introduction; Judy Hall, The Crystal Bible, amethyst and citrine.
+- In a well known book of healing stones the colour chooses the chakra. Note: We took each sentence of The Crystal Bible that joins one chakra to a coloured stone. In 20 of 32 the colour is that of the chakra. By lot it would be about 8. So the system follows the eye. The rainbow of the chakras is itself a child of the 20th century. [Several witnesses. Can be worked out] For: Judy Hall, The Crystal Bible, the directory; Monochord, Our own sums, with the code to run them again, question 19.
+- Each crystal has its own note and heals through it. Note: The first half has a true core: cut to size and driven by a current, a quartz keeps its tone better than any bell. A stone that lies in the hand is at rest. Nothing drives it, so it has nothing to give. [Disputed. Taught or told] For: Judy Hall, The Crystal Bible, on formation and healing. Against: Time magazine, Do healing crystals actually work?, the study of Christopher French.
+- Eighty people held real quartz or glass while they meditated. They felt the same things. Note: Warmth, tingling, calm. Those who had been told what to expect felt more. The study was shown at congresses and never printed in a journal, and it seems to be the only one. The calm was real for both groups. [Single witness. Can be tested] For: Time magazine, Do healing crystals actually work?, the study of Christopher French.
+- The quartz in a watch swings 32,768 times a second: one, doubled fifteen times. Note: It is shaped like a tiny tuning fork. A chain of fifteen halvings brings it down to one beat a second. The most common clock on Earth is an octave machine. [Single witness. Can be tested] For: Wikipedia, Crystal oscillator, the frequency.
+- You carry crystals in your ears. They tell you which way is down. Note: Grains of the same stuff as chalk and marble lie on fine hairs. When you tilt your head, gravity shifts them. So the oldest sense of balance is a bed of crystals. If a few come loose, the room spins. [Single witness. Can be tested] For: Dale Purves and others, Neuroscience: The Otolith Organs, the otolith organs.
+- The list of birthstones was fixed by American jewellers in Kansas City in 1912. Note: Before it lie the twelve stones on the breast of the high priest and the twelve foundations of the city in Revelation. But the old lists do not agree with each other, nor with the new one. In 2002 a stone was added that was found in 1967. [Single witness. About the past] For: Wikipedia, Birthstone, history.
+- Diamond is the shape of marsh gas without end: every atom has four neighbours in a tetrahedron. Note: Pencil lead is the same carbon laid in sheets of six. One cuts glass, the other rubs off on paper. Only the geometry differs. [Several witnesses. Can be tested] For: Monochord, Our own sums, with the code to run them again, question 8; Wikipedia, Crystal, atomic structure.
 
 ## Number makes the body
 
@@ -85,6 +96,7 @@ Six fills the plane. Five does not, and that made it special.
 
 - 1611: Kepler asks why snowflakes always have six corners, and answers with packed spheres. (Philip Ball, Nature 480, On the Six-Cornered Snowflake)
 - 1880: Jacques and Pierre Curie find that pressing some crystals makes electricity. (Wikipedia, Crystal oscillator)
+- August 1912: Jewellers agree on one list of birthstones. (Wikipedia, Birthstone)
 - 1928: Warren Marrison builds the first quartz clock. (Wikipedia, Crystal oscillator)
 - 1982: Dan Shechtman sees a crystal with a symmetry that was thought impossible. (Wikipedia, Quasicrystal)
 
@@ -105,14 +117,24 @@ Matter > Crystals.
 - [Solfeggio tones](solfeggio-tones.md): Crystals heal.
 - [Golden ratio](golden-ratio.md): In quasicrystals the distances between atoms are tied to the golden ratio, and the pattern never repeats.
 - [The number seven](seven.md): Each planet and each sign of the zodiac has its own stones, but the old lists do not agree. The emerald, for one, goes to Jupiter and also to Venus.
+- [The number five](five.md): A crystal can turn onto itself by a half, a third, a quarter or a sixth, and by nothing else. A fifth is barred by the golden ratio.
+- [The number six](six.md): A crystal can turn onto itself by a half, a third, a quarter or a sixth, and by nothing else. A fifth is barred by the golden ratio.
+- [Symmetry](symmetry.md): There are 7 families of crystals, 14 grids, 32 kinds of symmetry and 230 patterns in all. Nobody chose these numbers.
+- [Numbers and their meanings](numbers.md): There are 7 families of crystals, 14 grids, 32 kinds of symmetry and 230 patterns in all. Nobody chose these numbers.
+- [Transduction](transduction.md): A trace of one metal makes the ruby red and the emerald green.
+- [The sound of atoms](sound-of-atoms.md): A trace of one metal makes the ruby red and the emerald green.
+- [Chakras](chakras.md): In a well known book of healing stones the colour chooses the chakra.
+- [Bioresonance](bioresonance.md): Each crystal has its own note and heals through it.
+- [Resonance](resonance.md): Each crystal has its own note and heals through it.
+- [Radiesthesia](radiesthesia.md): Eighty people held real quartz or glass while they meditated. They felt the same things.
+- [The number two](two.md): The quartz in a watch swings 32,768 times a second: one, doubled fifteen times.
+- [Gravity and electricity](gravity-and-charge.md): You carry crystals in your ears. They tell you which way is down.
+- [The number twelve](twelve.md): The list of birthstones was fixed by American jewellers in Kansas City in 1912.
+- [Shapes of molecules](molecule-shapes.md): Diamond is the shape of marsh gas without end: every atom has four neighbours in a tetrahedron.
 - [The electric body](electric-body.md): Bone gives a voltage when it bends.
 - [Fractals](fractals.md): Nature is fractal.
 - [Floating bodies](levitation.md): A magnet floats above a very cold superconductor, which pushes its field out.
 - [As above, so below](macrocosm-and-microcosm.md): Every compound body has a number, and without number nothing can be put together or dissolved.
 - [Microbes](microbes.md): Some bacteria carry a row of tiny magnets and turn like a compass, even when they are dead.
-- [Shapes of molecules](molecule-shapes.md): Marsh gas, one carbon with four hydrogens, has the angle at which the edges of soap foam meet: 109.5 degrees.
 - [Patterns that make themselves](self-made-patterns.md): The patterns appeared in a real mixture, almost forty years after the paper.
-- [The number six](six.md): Small balls lie closest in sixes, six around one. Snow and honeycomb follow.
 - [Nikola Tesla](tesla.md): A crystal shows a life-principle that gives form. It is a living being, though we do not understand its life.
-- [Transduction](transduction.md): Quartz turns pressure into voltage and voltage into pressure.
-- [The number twelve](twelve.md): Twelve jewels on the breast of the high priest stand for the twelve signs.

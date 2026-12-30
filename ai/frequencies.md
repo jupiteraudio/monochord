@@ -51,6 +51,8 @@
 - The light our genes take in, 1150000000000000 Hz: Ultraviolet, near 260 millionths of a millimetre. The same for all life. It harms. (Frederick Gates, A Study of the Bactericidal Action of Ultra Violet Light, III)
 - Fourth overtone of water, 404000000000000 Hz: A faint gap in deep red light. The fifth, sixth and seventh cut the light of the sea into colours. (Maayke Stomp, Jef Huisman and others, Colorful niches of phototrophic microorganisms shaped by vibrations of the water molecule)
 - The first line of hydrogen, 2466000000000000 Hz: Ultraviolet. The most common atom in its most common jump. The end of its series lies a fourth higher. (Monochord, Our own sums, with the code to run them again)
+- The quartz in a watch, 32768 Hz: One beat a second, doubled fifteen times. (Wikipedia, Crystal oscillator)
+- Phosphorus in the field of the Earth, 863 Hz: The cores of phosphorus, in bone and in genes, turn at this rate in a field of 50 microtesla. Far too faint to hear. (Monochord, Our own sums, with the code to run them again)
 
 ## As above, so below
 

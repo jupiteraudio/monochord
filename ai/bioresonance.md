@@ -51,4 +51,5 @@ Sound > Resonance > Bioresonance.
 - [Radiesthesia](radiesthesia.md): The thought is older than the machines. From about 1912 Albert Abrams in San Francisco read illness from the "vibrations" of a drop of blood.
 - [Cymatics](cymatics.md): Royal Rife broke germs in the 1930s by playing them their own tone.
 - [Quantum](quantum.md): There is a real medicine of resonance: the scanner. Hydrogen in the body is tuned by a strong magnet, struck with radio, and answers.
+- [Crystals](crystals.md): Each crystal has its own note and heals through it.
 - [Microbes](microbes.md): Every germ has a tone of its own, and the right tone breaks it.

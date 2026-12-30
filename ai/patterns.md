@@ -26,6 +26,68 @@ How to test it: Look for the tie: a beam, a pull, a nerve. Without it a simple r
 
 Try it: Put two metronomes on a board that lies on two empty cans. Set them nearly alike and wait.
 
+## Steps that multiply
+
+Some things grow by adding, like the rungs of a ladder. Others grow by multiplying, like octaves. Speeds near light, the lives of atoms and the first digits of the world belong to the second kind.
+
+- Speeds do not simply add, but intervals do. A fifth and a fourth make an octave, in the sky as on the string. Note: 5/13 and 7/25 of the speed of light, one on top of the other, make 3/5 exactly. Two octaves make 15/17 and not 6/5. So nothing gets past light, however many octaves you pile up. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 21.
+- In many lists of the world a third of the numbers begin with one. Note: We tried it on the lives of 2,775 kinds of atom, from less than a millionth of a second to thousands of millions of years. 29 of 100 begin with 1, 5 with 9. Change seconds into years and it stays so. What grows by multiplying spends most of its time at the low digits. The colours of light do not follow it, because they fill too small a range. Checkers use it to find made-up accounts. [Several witnesses. Can be tested] For: Theodore Hill, A Statistical Derivation of the Significant-Digit Law, the evidence; Monochord, Our own sums, with the code to run them again, question 23.
+- A tone doubled or halved stays the same note. So a day, doubled 24 times, is heard as a G at 194.18 Hz. [Repeated. Can be worked out] For: Hans Cousto, The Cosmic Octave Tuning Forks; Gongs Unlimited, The Cosmic Octave: Planets and their spiritual qualities.
+- The quartz in a watch swings 32,768 times a second: one, doubled fifteen times. Note: It is shaped like a tiny tuning fork. A chain of fifteen halvings brings it down to one beat a second. The most common clock on Earth is an octave machine. [Single witness. Can be tested] For: Wikipedia, Crystal oscillator, the frequency.
+- Many chemical reactions and all radioactive atoms fade by halves: the same time for each half. Note: No atom knows how old it is. If each one has the same chance of falling apart in the next second, halves follow by themselves. [Single witness. Can be tested] For: Bruce Averill and Patricia Eldredge, Half-lives and radioactive decay kinetics.
+- Each element has one deep inner tone, in X-rays. From step to step it rises with the square of its place in the table. Note: Henry Moseley found it in 1913, and since then the elements have been numbered and no longer weighed. Take one from the place and double what is left: the tone is two octaves higher. From aluminium to manganese this is right within a sixth of a semitone. [Several witnesses. Can be tested] For: Wikipedia, Moseley's law, the law; Matthew Newville and others, XrayDB, X-ray reference data in SQLite, K alpha lines; Monochord, Our own sums, with the code to run them again, question 9.
+
+Why it may be so:
+
+- Growth: Where the next step depends on what is there already, steps multiply.
+- The ear: We hear ratios and not differences. From 100 to 200 is as far as from 1,000 to 2,000.
+- No ruler: Where nature gives no fixed size, only ratios are left to count.
+
+How to test it: Take the logarithm. If the steps become equal, the thing grows by multiplying.
+
+Try it: Fold a sheet of paper as often as you can. After seven folds you hold 128 layers.
+
+## True, until it is not
+
+A row fits five times, and then breaks. A scale fits eight elements, and then stretches. A pattern of coins fits a table and fails on a globe. The break often tells more than the fit.
+
+- 1, 2, 4, 8, 16: what comes next? On a circle it is 31. Note: Put points on a circle, join them all, and count the pieces. One point gives 1, two give 2, then 4, 8, 16. Six points give 31. Five steps are no proof. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 25.
+- A row of doublings gave the places of the planets, foretold two finds, and then broke. Note: Titius and Bode: four, seven, ten, sixteen, and so on. Uranus fitted, and so did Ceres in the gap. Neptune should stand at 38.8 and stands at 30. It was never more than a good guess. [Single witness. About the past] For: Monochord, Our own sums, with the code to run them again, question 25.
+- Lay the row of elements over itself, eight steps on, and the light ones match. For the next rows it is 18. Note: We took the strength with which each atom holds its last electron. From lithium to neon the match at eight steps is almost perfect. From potassium to krypton it is at 18. Newlands heard rightly, but the scale changes on the way. [Several witnesses. Can be tested] For: Jean Sansonetti and William Martin, NIST, Handbook of Basic Atomic Spectroscopic Data, ionisation energies; Monochord, Our own sums, with the code to run them again, question 18.
+- The core of the atom has its own full numbers. They begin with 2, 8 and 20: twice 1, 4 and 10. Note: 1, 4 and 10 are the balls in a pyramid of one, two and three layers: the tetractys, piled up. The doubling comes from the two ways a particle can spin. After 20 another force steps in, and the row goes on with 28, 50, 82 and 126. [Several witnesses. Can be tested] For: Wikipedia, Magic number (physics), magic numbers; Monochord, Our own sums, with the code to run them again, question 13.
+- The world can be finite and still have no edge, as the skin of a ball has none. Note: He lets us lay coins on a globe. On a table six fit round one for ever. On a globe the pattern must break, and by the break you would know that your world is round. Measurements of today find space flat as far as we can see. [Single witness. Taught or told] For: Albert Einstein, Sidelights on Relativity: Ether and the Theory of Relativity (1920), Geometry and Experience (1921), Geometry and Experience.
+- A crystal can turn onto itself by a half, a third, a quarter or a sixth, and by nothing else. A fifth is barred by the golden ratio. Note: For every turn that fits, a certain number must be whole. For 2, 3, 4 and 6 parts it is -2, -1, 0 and 1. For five it is 0.618, the golden ratio less one. So the most beautiful ratio is the one that does not fit. It comes back in quasicrystals, which never repeat. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 20.
+
+Why it may be so:
+
+- Few steps: Many rules begin alike. Small numbers have to serve them all.
+- A new force: Something joins in that was too weak to notice before.
+- Our eye: We stop counting when it fits.
+
+How to test it: Say the next number aloud before you look it up. Then the one after.
+
+Try it: Draw six points on a circle, join them all, and count the pieces.
+
+## A pinch is enough
+
+One atom of chromium among a hundred colours a stone. A trace of gas warms a planet. A little noise helps a weak signal. The small part matters when it does what the many cannot.
+
+- A trace of one metal makes the ruby red and the emerald green. Note: It is chromium both times. In the ruby its neighbours press it harder than in the emerald, and so it swallows other colours. Both stones without the trace are clear as glass. The colour lies in the company and not in the atom alone. [Several witnesses. Can be tested] For: Emily Dubinsky and others, GIA, A Quantitative Description of the Causes of Color in Corundum, introduction; University of California, Berkeley, Color in minerals, lecture 7, impurities.
+- Two gases make up almost all of the air, and warmth passes through both. A trace of carbon dioxide has the right swing, and holds it back. Note: Nitrogen and oxygen swing too, but evenly on both sides, so light finds no handle on them. [Several witnesses. Can be tested] For: UCAR Center for Science Education, Molecules Vibrate, greenhouse gases; Robin Wordsworth and others, Fermi Resonance and the Quantum Mechanical Basis of Global Warming, introduction.
+- A little noise can help a weak signal. Hairs on the tail of a crayfish feel a faint movement better in slightly restless water. Note: It is called stochastic resonance, though nothing here is tuned. Too little noise, and the signal stays under the threshold. Too much, and it drowns. [Single witness. Can be tested] For: John Douglass, Frank Moss and others, Noise enhancement of information transfer in crayfish mechanoreceptors by stochastic resonance, Nature 365, abstract.
+- Four elements are named after the colour of their light: caesium sky blue, rubidium deep red, thallium a green twig, indium indigo. Note: Nobody had seen them before. They were only a coloured line in a flame, and a name was given to the line. We checked the lines of thallium and indium in the tables: 535 and 451, green and indigo blue. [Single witness. About the past] For: University of Waterloo, Timeline of the elements: spectroscopy, 1855 to 1864.
+- You carry about 38 trillion bacteria and 30 trillion cells of your own. Note: They weigh about 200 grams. The well known ten to one goes back to a quick estimate of 1972 that was copied for forty years. [Single witness. Can be tested] For: Ron Sender, Shai Fuchs and Ron Milo, Revised Estimates for the Number of Human and Bacteria Cells in the Body, abstract.
+
+Why it may be so:
+
+- Gaps: The many let something pass. The few stop just that.
+- Balance: Where opposites cancel, a small rest decides.
+- Counting: A pinch of salt still holds more grains than there are people on Earth, if you count in atoms.
+
+How to test it: Take the trace away. Does the effect go? Double it. Does the effect grow? If neither happens, it was not the trace.
+
+Try it: Put one drop of ink into a large glass of water. Then ask how many drops you need to see it in a bath.
+
 ## Numbers that make triangles
 
 Six, ten, twenty-eight, thirty-six, 666. Very different traditions singled them out. Lay each one out in pebbles, one in the first row, two in the next, and so on. All five make a perfect triangle.
@@ -275,6 +337,7 @@ Some of the best known "ancient" ideas are younger than the railway. The thing m
 - They are the notes of the old hymn to John the Baptist. [Disputed. About the past] For: Brendan Murphy, The Mysterious Solfeggio Tones, reports the claim and its critics; Meer, Solfeggio frequencies. Against: Ian Le Guillou, Science Feedback, Review of a claim about Solfeggio frequencies, apart from the name, the two are unrelated.
 - In the old text the elements are yellow, white, red, smoky and white. The rainbow, red below and violet above, came in the 1930s. Note: Judith uses the rainbow and says openly that the Tantric texts have other colours. The seven colours of the rainbow are themselves a choice made by Newton. [Several witnesses. About the past] For: Arthur Avalon (Sir John Woodroffe), The Serpent Power, with the Description of the Six Centres of Purnananda, pp. 141-142; Kurt Leland, The Rainbow Body: How the Western Chakra System Came to Be.
 - The one system called Traditional Chinese Medicine was put together in the 1950s. Note: The texts are two thousand years old. Before that time there were many schools side by side, and they often disagreed. The state chose, joined and taught one version. [Several witnesses. About the past] For: Xiaoping Fang, Communist Medicine: the emergence of TCM and barefoot doctors; East Asian Science, Technology and Society, Outline of the History of Chinese Medicine in the People's Republic of China.
+- The list of birthstones was fixed by American jewellers in Kansas City in 1912. Note: Before it lie the twelve stones on the breast of the high priest and the twelve foundations of the city in Revelation. But the old lists do not agree with each other, nor with the new one. In 2002 a stone was added that was found in 1967. [Single witness. About the past] For: Wikipedia, Birthstone, history.
 
 Why it may be so:
 
@@ -448,6 +511,7 @@ Qi, ki, prana, rays, the force of the magnet. Again and again a teaching says th
 - Power sleeps at the root like a snake, coiled three and a half times. When she wakes she climbs to the crown and meets stillness there. Note: Her name, Kundalini, comes from a word for coiled. The texts ask for a teacher and for years of practice. People who go through strong states like this alone should not stay alone with them. [Single witness. Taught or told] For: Arthur Avalon (Sir John Woodroffe), The Serpent Power, with the Description of the Six Centres of Purnananda, verses 10-13.
 - Energy moves through all space. One day machines will run on it at any point of the universe. Note: He names his own condition: this works only if that energy moves. If it stands still, the hope is in vain. [Single witness. Taught or told] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXVII, the London lecture of 1892.
 - Every organ and every illness has its own swing. A machine takes it up at the hands, turns it round, and sends it back until the bad swing is gone. Note: Franz Morell and Erich Rasche built the first machine in Germany in 1977 and named it MORA after themselves. Nobody has measured such swings of an illness. [Disputed. Taught or told] For: Wikipedia contributors, Bioresonance therapy, history and method; Memorial Sloan Kettering Cancer Center, BioResonance Therapy, overview. Against: Kenneth Foster and James Baish, Viscous Damping of Vibrations in Microtubules, abstract.
+- Space is not empty. It has qualities of its own, and in this sense there is an ether. Note: Einstein said so in Leiden in 1920. But he set limits: this ether has no parts that you could follow, and the word movement does not fit it. So it is not the fine stuff that flows through bodies in so many teachings. It is space itself, as matter bends it. [Single witness. Taught or told] For: Albert Einstein, Sidelights on Relativity: Ether and the Theory of Relativity (1920), Geometry and Experience (1921), the address in Leiden, last paragraph.
 
 Why it may be so:
 
@@ -511,6 +575,7 @@ An aura, a magnetism in the body, a force that heals wounds. Each of these was s
 - A Kirlian photograph does not show the subtle body. The glow changes with the moisture on the skin. Note: High voltage makes a small spark around anything damp, a finger or a leaf. We know of no instrument that has measured a chakra. What people feel there in meditation is real as a feeling, and it is no way to find or treat an illness. [Single witness. Can be tested] For: J. O. Pehek, H. J. Kyler and D. L. Faust, Image modulation in corona discharge photography, in Science 194.
 - An old recipe against fever led to one of the best drugs against malaria. Note: Ge Hong, the alchemist, had soaked sweet wormwood in cold water where others boiled it. Tu Youyou saw that heat might destroy what worked. Her team tried many hundreds of recipes, and most led nowhere. The book gave the hint, and the test gave the drug. [Several witnesses. Can be tested] For: Xin-zhuan Su and Louis H. Miller, The discovery of artemisinin and the Nobel Prize in Physiology or Medicine; The Nobel Prize, Tu Youyou, in Women who changed science.
 - The repeating pattern of the chemical elements confirms the harmonic order that Pythagoras taught. Note: Hall writes this in 1928, of Newlands and his law of octaves. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 242.
+- Each crystal has its own note and heals through it. Note: The first half has a true core: cut to size and driven by a current, a quartz keeps its tone better than any bell. A stone that lies in the hand is at rest. Nothing drives it, so it has nothing to give. [Disputed. Taught or told] For: Judy Hall, The Crystal Bible, on formation and healing. Against: Time magazine, Do healing crystals actually work?, the study of Christopher French.
 
 Why it may be so:
 

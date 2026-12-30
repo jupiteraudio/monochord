@@ -59,13 +59,13 @@ Number > Numbers and their meanings > The number twelve.
 - [Numbers beyond twelve](beyond-twelve.md): 108: twelve parts of the sky times nine planets. So the number stands for the universe.
 - [Chinese medicine](chinese-medicine.md): Twelve channels run through the body like twelve rivers through the land. Each has its own river and its own organ.
 - [Circle](circle.md): Arthur gave his knights a round table, so that no seat stood above another.
+- [Crystals](crystals.md): The list of birthstones was fixed by American jewellers in Kansas City in 1912.
 - [The number eleven](eleven.md): Eleven oversteps ten, the number of the commandments, and does not reach twelve, the number of grace. So it stands for sin and penance.
 - [The number seven](seven.md): Samson is the Sun, and his seven locks are the seven warm months. When they are cut, his strength is gone until spring.
 - [The number ten](ten.md): Ten powers come in the new birth and drive out twelve torments. The human being is then made divine.
 - [Orbits in step](orbits-in-step.md): Twelve is the measure of the sky: twelve signs, twelve months, and twelve years for one round of Jupiter.
 - [Music of the spheres](music-of-the-spheres.md): Twelve is the measure of the sky: twelve signs, twelve months, and twelve years for one round of Jupiter.
 - [Western esotericism](western-esotericism.md): Twelve tribes, twelve prophets, twelve apostles: one twelvefold God shows himself in twelve ways.
-- [Crystals](crystals.md): Twelve jewels on the breast of the high priest stand for the twelve signs.
 - [Gematria](gematria.md): Twelve simple letters made the signs, the months and the limbs of the body.
 - [As above, so below](macrocosm-and-microcosm.md): Twelve simple letters made the signs, the months and the limbs of the body.
 - [Close packing](close-packing.md): Twelve equal balls fit around one, each touching it.

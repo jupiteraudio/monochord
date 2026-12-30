@@ -56,6 +56,7 @@ Number > Numbers and their meanings. Holds: The number one, The number two, The 
 ## Connected to
 
 - [Numbers beyond twelve](beyond-twelve.md): 108: the beads of the mala, one for each delusion of the human mind.
+- [Crystals](crystals.md): There are 7 families of crystals, 14 grids, 32 kinds of symmetry and 230 patterns in all. Nobody chose these numbers.
 - [The number eleven](eleven.md): Eleven has no scale of its own.
 - [Fractals](fractals.md): A coast has no fixed length. The shorter your ruler, the longer the coast.
 - [Gematria](gematria.md): Three questions for every reading by numbers: who fixed what each one means, why count in this way, and has it ever found anything new?
