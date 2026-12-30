@@ -266,6 +266,10 @@
         {
           "concept": "one",
           "claim": "The One is a harmony"
+        },
+        {
+          "concept": "chinese-medicine",
+          "claim": "At its height yin"
         }
       ],
       "why": [
@@ -610,6 +614,10 @@
         {
           "concept": "chinese-medicine",
           "claim": "The body is a country"
+        },
+        {
+          "concept": "chinese-medicine",
+          "claim": "A day is a small year"
         }
       ],
       "why": [
@@ -742,6 +750,10 @@
         {
           "concept": "beyond-twelve",
           "claim": "365: the letters of Abraxas"
+        },
+        {
+          "concept": "chinese-medicine",
+          "claim": "The breath goes round"
         }
       ],
       "why": [
@@ -760,6 +772,50 @@
       ],
       "test": "Ask what was counted first. If the number stands in the calendar long before anyone looked at the body, the body has not confirmed it.",
       "try": "Count something in your own body: ribs, teeth, steps in a minute. Write the number down before you look for a meaning. How long does it take you to find one?"
+    },
+    {
+      "id": "thirds",
+      "name": "Two thirds, twice discovered",
+      "figure": "music-of-the-spheres",
+      "lead": "In Greece a string, in China a pipe. Both shorten it to two thirds, lengthen it by a third, and go on. Both arrive at the same tones, and both hang a universe on them.",
+      "see": [
+        {
+          "concept": "chinese-medicine",
+          "claim": "The five tones come from"
+        },
+        {
+          "concept": "music-of-the-spheres",
+          "claim": "The numbers of the tetractys"
+        },
+        {
+          "concept": "two",
+          "claim": "Half a string sounds"
+        },
+        {
+          "concept": "chinese-medicine",
+          "claim": "Each of the five organs"
+        },
+        {
+          "concept": "music-of-the-spheres",
+          "claim": "The four strings of the oud"
+        }
+      ],
+      "why": [
+        {
+          "by": "The ear",
+          "text": "A string and its two thirds share many overtones. They sound calm together anywhere on Earth. Whoever cuts strings or pipes and listens will find the fifth."
+        },
+        {
+          "by": "Contact",
+          "text": "Some have asked whether one people taught the other. We have not read enough to say. The ear is reason enough."
+        },
+        {
+          "by": "The meanings differ",
+          "text": "The oud gives its strings to four elements, China its tones to five organs, Greece its tones to the planets. The ratios are the same and the lists are not. So the ratio is found, and the list is made."
+        }
+      ],
+      "test": "Take any culture that tunes by fifths. The ratio should come back every time. If the list of meanings came back too, that would be the surprise.",
+      "try": "Fill a bottle, blow across it, and mark the air inside. Now make the air a third shorter. You have built the second tone of an old Chinese scale."
     }
   ]
 }

@@ -63,6 +63,7 @@ Number > Numbers and their meanings > The number eight.
 ## Connected to
 
 - [Chakras](chakras.md): Pair the wheels from the outside in: one with seven, two with six, three with five. Each pair makes eight, and the heart is its own partner.
+- [Chinese medicine](chinese-medicine.md): A girl changes in steps of seven years, a boy in steps of eight.
 - [Ways of counting](counting-systems.md): The Book of Changes is built by doubling: 1, 2, 4, 8, and on to 64.
 - [The number four](four.md): Eight is justice, because it can be halved again and again into equal parts down to one.
 - [Cube](cube.md): Eight is the first cube.

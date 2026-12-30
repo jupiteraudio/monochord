@@ -107,6 +107,7 @@ Under a claim: only the names of the sources, each a link, and a Details button 
 ## Chinese medicine
 
 - Read the Inner Classic whole, Suwen and Lingshu, 162 chapters, in an edition that may be read by machines. ctext.org asks not to be read that way, so we do not.
-- First: the five tones and the five organs (Suwen 5), then the six pitch pipes, the nine needles and the yellow bell (Lingshu 71 and 78). That ties this page to sound.
+- Done: the five tones, the pitch pipes, the nine needles. Next: the five tones in the Monitor, from one length of 81.
+- Text: the free collection TCM-Ancient-Books on GitHub, about 700 books. Compare two editions before quoting, it has typing errors.
 - Then: Classic of Difficulties, Treatise on Cold Damage, Divine Farmer's Materia Medica, Li Shizhen, moxibustion, pulse, qigong and taiji trials, the circulation of qi in fifty rounds.
 - Compare with Ayurveda, the four humours of Galen and Avicenna, and Tibetan medicine.

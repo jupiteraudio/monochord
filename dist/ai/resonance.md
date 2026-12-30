@@ -51,7 +51,7 @@ Sound > Resonance. Holds: Cymatics, Transduction, The resonant room.
 - [Alchemy](alchemy.md): The human mind holds the signature of all things, like a well made instrument. It only needs the master who can play it.
 - [Numbers beyond twelve](beyond-twelve.md): 42: the degrees between a rainbow and the point opposite the Sun.
 - [Chakras](chakras.md): Every lotus has a seed sound: lam, vam, ram, yam, ham. The opening changes from step to step, and the vowel stays the same.
-- [Chinese medicine](chinese-medicine.md): No one has shown that the points and channels carry electricity differently from the skin beside them.
+- [Chinese medicine](chinese-medicine.md): Each of the five organs has a tone: liver jue, heart zhi, spleen gong, lungs shang, kidneys yu.
 - [Circle](circle.md): Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this.
 - [Cymatics](cymatics.md): Sand on a sounding plate moves to the lines that stay still.
 - [Flying saucers](flying-saucers.md): A closed cavity in resonance can push itself forward.

@@ -44,6 +44,7 @@ Form > Fractals.
 
 ## Connected to
 
+- [Chinese medicine](chinese-medicine.md): A day is a small year. Morning is spring, noon is summer, sunset is autumn and midnight is winter.
 - [Numbers and their meanings](numbers.md): A coast has no fixed length. The shorter your ruler, the longer the coast.
 - [Equilateral triangle](triangle.md): A shape can have a dimension between one and two.
 - [As above, so below](macrocosm-and-microcosm.md): Every drop of a pond is a pond again, and every branch of a plant is a garden.

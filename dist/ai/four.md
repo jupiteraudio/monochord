@@ -68,6 +68,7 @@ Number > Numbers and their meanings > The number four.
 ## Connected to
 
 - [Alchemy](alchemy.md): The Work has four colours: black, white, yellow, red.
+- [Chinese medicine](chinese-medicine.md): A day is a small year. Morning is spring, noon is summer, sunset is autumn and midnight is winter.
 - [The number eight](eight.md): Eight is justice, because it can be halved again and again into equal parts down to one.
 - [The number five](five.md): Five is the number of living beings, because they differ from dead things by their five senses.
 - [Tetractys](tetractys.md): Four holds ten inside it, because one, two, three and four add up to ten.

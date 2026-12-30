@@ -63,6 +63,7 @@ Number > Numbers and their meanings > The number two.
 
 - [Alchemy](alchemy.md): The Work told as a wedding: king and queen die, are dissolved, become an egg, a bird and ash, and wake again.
 - [Chakras](chakras.md): Power sleeps at the root like a snake, coiled three and a half times. When she wakes she climbs to the crown and meets stillness there.
+- [Chinese medicine](chinese-medicine.md): At its height yin becomes yang, and yang becomes yin.
 - [Ways of counting](counting-systems.md): The Book of Changes is built by doubling: 1, 2, 4, 8, and on to 64.
 - [The number eight](eight.md): Four symbols produced eight trigrams, and from them come 64 hexagrams.
 - [The number five](five.md): Five is marriage, because it joins the first even number with the first odd one.

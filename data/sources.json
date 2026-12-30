@@ -4907,5 +4907,38 @@
     "rights": "Link only",
     "url": "https://onlineexhibits.library.yale.edu/s/medicalastrology/page/astrological-anatomy",
     "witness": "yale-zodiac"
+  },
+  {
+    "id": "suwen-full",
+    "author": "Anonymous",
+    "title": "The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing",
+    "year": -100,
+    "when": "c. 100 BCE, edited 762",
+    "kind": "primary",
+    "rights": "Public domain, in Chinese",
+    "url": "https://github.com/xiaopangxia/TCM-Ancient-Books",
+    "witness": "neijing"
+  },
+  {
+    "id": "lingshu-full",
+    "author": "Anonymous",
+    "title": "The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai",
+    "year": -100,
+    "when": "c. 100 BCE, printed 1896",
+    "kind": "primary",
+    "rights": "Public domain, in Chinese",
+    "url": "https://github.com/xiaopangxia/TCM-Ancient-Books",
+    "witness": "neijing"
+  },
+  {
+    "id": "leijing-tuyi",
+    "author": "Zhang Jiebin",
+    "title": "Illustrated Supplement to the Classic Arranged by Subject (Leijing tuyi)",
+    "year": 1624,
+    "when": "1624",
+    "kind": "primary",
+    "rights": "Public domain, in Chinese",
+    "url": "https://github.com/xiaopangxia/TCM-Ancient-Books",
+    "witness": "leijing-tuyi"
   }
 ]
