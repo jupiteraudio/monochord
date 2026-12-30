@@ -66,6 +66,7 @@ Number > Numbers and their meanings > The number three.
 - [Numbers beyond twelve](beyond-twelve.md): 40: Moses stayed forty days on the mountain, three times over: for the law, its soul and the soul of its soul.
 - [The number five](five.md): Five is marriage, because it joins the first even number with the first odd one.
 - [The number four](four.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
+- [Falling into step](in-step.md): The simpler the ratio, the wider the door. One to one catches most easily, then two to one, then three to two.
 - [As above, so below](macrocosm-and-microcosm.md): There are three worlds, elementary, celestial and intellectual, and each lower one is ruled by the one above.
 - [The number nine](nine.md): The world tree carries nine worlds.
 - [Numbers and their meanings](numbers.md): Odd numbers are male and even ones female.

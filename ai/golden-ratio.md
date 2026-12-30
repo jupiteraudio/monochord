@@ -54,6 +54,7 @@ Form > Golden ratio. Holds: Pentagram, Leaf spirals, Phi, pi and four.
 - [Pentagram](pentagram.md): The pentagon's diagonals cut each other in this ratio.
 - [Leaf spirals](leaf-spirals.md): The shell of the nautilus grows in a golden spiral.
 - [As above, so below](macrocosm-and-microcosm.md): The ideal human face and body are built on the golden ratio.
+- [Falling into step](in-step.md): The golden ratio is the hardest to catch. What must never repeat finds shelter there.
 - [Orbits in step](orbits-in-step.md): Venus and Earth are locked in the exact ratio 13 to 8.
 - [Phi, pi and four](phi-pi-four.md): Phi is twice the cosine of a fifth of pi. That is exact.
 - [Platonic solids](platonic-solids.md): The dodecahedron and the golden ratio belong together.

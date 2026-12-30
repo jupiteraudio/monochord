@@ -38,11 +38,11 @@ Cosmos > Music of the spheres > Sounding cosmos.
 
 ## Connected to
 
+- [Cosmic octave](cosmic-octave.md): Fold any number by octaves and it soon meets a note. With twelve notes, two of every five numbers land within a fifth of a semitone by chance.
 - [Cymatics](cymatics.md): Every sound makes an image at the same moment.
 - [The resonant room](resonant-room.md): Ancient stone chambers were tuned near 110 Hz, to carry a chanting voice.
 - [Resonance](resonance.md): The Sun rings like a bell, in millions of tones at once.
 - [Music of the spheres](music-of-the-spheres.md): The Sun rings like a bell, in millions of tones at once.
-- [Cosmic octave](cosmic-octave.md): A black hole in Perseus sounds a B flat, 57 octaves below the middle of the piano.
 - [Transduction](transduction.md): Two black holes that fell together gave a rising tone from 35 to 250 Hz, inside the range of hearing.
 - [Nikola Tesla](tesla.md): Tesla discovered the Earth's resonance that now bears Schumann's name.
 - [Matter in tune](tuned-matter.md): Without one resonance in its nucleus, carbon would be rare, and so would we.

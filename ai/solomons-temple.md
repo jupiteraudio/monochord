@@ -45,6 +45,7 @@ Form > Measured temples > Solomon's temple.
 
 - [Cube](cube.md): The house was 60 cubits long, 20 wide and 30 high.
 - [The number three](three.md): The house was 60 cubits long, 20 wide and 30 high.
+- [The resonant room](resonant-room.md): The house was 60 cubits long, 20 wide and 30 high.
 - [The number two](two.md): Two bronze pillars stood at the entrance and had names: Jachin and Boaz.
 - [Measured temples](measured-temples.md): A temple at Ain Dara in Syria shares more than thirty features with the description.
 - [Western esotericism](western-esotericism.md): Its remains have been found.

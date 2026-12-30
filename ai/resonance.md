@@ -44,7 +44,7 @@ Etymology still to be read.
 
 ## Its place
 
-Sound > Resonance. Holds: Cymatics, Transduction, The resonant room, Matter in tune, Bioresonance.
+Sound > Resonance. Holds: Falling into step, Cymatics, Transduction, The resonant room, Matter in tune, Bioresonance.
 
 ## Connected to
 
@@ -61,6 +61,7 @@ Sound > Resonance. Holds: Cymatics, Transduction, The resonant room, Matter in t
 - [Gematria](gematria.md): God made the world with numbers, letters and sounds, and in him the three are one.
 - [Gospel of Thomas](gospel-of-thomas.md): The sign of the Father in you is movement and rest.
 - [Homeopathy](homeopathy.md): Water keeps an imprint of what was in it.
+- [Falling into step](in-step.md): Two clocks on one beam fell into step by themselves.
 - [Floating bodies](levitation.md): Strong sound pushes. In a standing wave it holds small things at the quiet points.
 - [As above, so below](macrocosm-and-microcosm.md): The world is one long string from the First Cause to the lowest thing. Touch one end and the whole of it trembles, like strings in a well tuned lute.
 - [Microbes](microbes.md): When a bacterium stops swimming it glides on for less than the width of an atom.

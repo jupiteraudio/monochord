@@ -65,6 +65,7 @@ Number > Numbers and their meanings > The number one.
 - [Ways of counting](counting-systems.md): Ninety-nine lacks one, so it stands on the left. Find the one, and the whole passes to the right.
 - [The electric body](electric-body.md): The heart's field is five thousand times stronger than the brain's, and reaches metres into the room.
 - [The number four](four.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
+- [Falling into step](in-step.md): A galloping horse breathes once with each stride.
 - [As above, so below](macrocosm-and-microcosm.md): The world was made from the body of one giant being, Purusha: the Moon from his mind, the Sun from his eye. One quarter of him is all creatures, and three quarters are immortal in heaven.
 - [Microbes](microbes.md): You carry about 38 trillion bacteria and 30 trillion cells of your own.
 - [Numbers and their meanings](numbers.md): Numbers have powers of their own, hidden in things and at work in nature.

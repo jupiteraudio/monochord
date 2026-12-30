@@ -310,6 +310,7 @@
 - Life at Low Reynolds Number, Edward Purcell, 1977. Still to read. A short and funny talk on swimming in honey. https://www.physics.brocku.ca/Courses/1P92_Kaur/SolidsFluids/Life-at-low-R/
 - Cell Biology by the Numbers, Ron Milo and Rob Phillips, 2015. Still to read. How large, how many, how fast: life in sums that fit on a napkin.
 - On Growth and Form, D'Arcy Wentworth Thompson, 1917. Still to read. Why living things have the shapes and sizes they have. Free to read. https://archive.org/details/ongrowthform1917thom
+- Sync: The Emerging Science of Spontaneous Order, Steven Strogatz, 2003. Still to read. Fireflies, hearts, moons and clocks that fall into step. The best way into this subject.
 - Elements, Book I, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html
 - Elements, subject index (Books I-XIII), Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/subjindex.html
 - Elements, Book XIII, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookXIII/bookXIII.html
@@ -738,3 +739,13 @@
 - The Redfield ratio at 80, Nature Geoscience, 2014. Cited in the almanac. https://www.nature.com/ngeo/focus/redfield/index.html
 - Ocean plankton sponge up nearly twice the carbon currently assumed, University of California, Irvine, 2013. Cited in the almanac. https://news.uci.edu/?p=7190
 - Revised Estimates for the Number of Human and Bacteria Cells in the Body, Ron Sender, Shai Fuchs and Ron Milo, 2016. Cited in the almanac. https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1002533
+- Our own sums, with the code to run them again, Monochord, 2026. Cited in the almanac. https://github.com/jupiteraudio/monochord/blob/main/docs/OWN-QUERIES.md
+- Perception of musical consonance and dissonance: an outcome of neural synchronization, Inbal Shapira Lots and Lewi Stone, 2008. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC2607353
+- Pulse-coupled neuron models as investigative tools for musical consonance, Brian Heffernan and André Longtin, 2009. Cited in the almanac. https://mysite.science.uottawa.ca/alongtin/documents/jnm2009-printed.pdf
+- The Prevalence of Resonance Among Young, Close-in Planets, Fei Dai and others, 2024. Cited in the almanac. https://arxiv.org/abs/2406.06885
+- Commonality and variation in mental representations of music revealed by a cross-cultural comparison of rhythm priors in 15 countries, Nori Jacoby, Josh McDermott and others, 2024. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC11132990
+- Experimental evidence for phase synchronization transitions in human cardio-respiratory system, Ronny Bartsch and others, 2007. Cited in the almanac. https://arxiv.org/abs/physics/0701326
+- Impact Loading and Locomotor-Respiratory Coordination Significantly Influence Breathing Dynamics in Running Humans, Monica Daley, Dennis Bramble and David Carrier, 2013. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC3741319
+- Absent phasing of respiratory and locomotor rhythms in running mice, Coralie Hérent and others, 2020. Cited in the almanac. https://elifesciences.org/articles/61919
+- The sympathy of two pendulum clocks: beyond Huygens' observations, Jonatan Peña Ramirez and others, 2016. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC4810368
+- Rest heart rate and life expectancy, Herbert Levine, 1997. Cited in the almanac. https://pubmed.ncbi.nlm.nih.gov/9316546/

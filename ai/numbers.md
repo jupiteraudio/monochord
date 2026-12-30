@@ -41,6 +41,7 @@ Etymology still to be read.
 - Heaven gave a wise king a plan of rule in nine numbered parts. [Single witness. Taught or told] For: Book of Documents, tr. J. Legge (1879), The Great Plan, the nine divisions.
 - A number is the label on the package. It does not give you what is inside. Note: Saint-Martin used numbers all his life, and still said this. Kirchberger agrees: numbers are like the list of a treasure. A poor man can read the list and stay poor. [Single witness. Taught or told] For: Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863), letter 74, and 91 on the poor man.
 - All things are alike and none are equal. 22, 31 and 1,111 all come down to four, but each is four in its own way. Note: Adding digits hides where a number came from. Saint-Martin preferred to look at what it is made of by multiplying (letter 76). [Single witness. Taught or told] For: Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863), letters 17 and 18.
+- Holy numbers beyond twelve can be shared out better than their neighbours. The exceptions are counted things. Note: Twelve numbers from the page Beyond twelve, each beside the numbers around it. The row does better than chance would, about 2 times in 1,000. 36, 60, 72, 108 and 360 split in many ways, good for bread, land and hours. 13, 22 and 365 split badly: moons, letters and days were there first. The list is ours, so take it as a hint. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 4.
 
 ## History
 
@@ -72,6 +73,7 @@ Number > Numbers and their meanings. Holds: The number one, The number two, The 
 - [The number eight](eight.md): Each number has a planet, and all schools agree on which.
 - [The number five](five.md): Heaven gave a wise king a plan of rule in nine numbered parts.
 - [The number four](four.md): All things are alike and none are equal. 22, 31 and 1,111 all come down to four, but each is four in its own way.
+- [Ways of counting](counting-systems.md): Holy numbers beyond twelve can be shared out better than their neighbours. The exceptions are counted things.
 - [Squares of the planets](planetary-squares.md): The rows add up to 15, 34, 65, 111, 175, 260 and 369.
 - [One law, many bodies](same-law.md): Mathematics made for one purpose turns out to describe quite another.
 - [The number seven](seven.md): Seven letters are double: they can be said hard or soft. With them the planets, the days and the gates of the head were made.
