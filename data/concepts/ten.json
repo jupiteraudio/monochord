@@ -153,6 +153,38 @@
       "against": [],
       "note": "Monoimus, as his opponent reports him. In Greek numerals iota is 10.",
       "sort": "taught"
+    },
+    {
+      "text": "Ten fingers answer to the ten days of the old week, and the twelve channels of the legs to the twelve months.",
+      "sources": [
+        {
+          "id": "lingshu-full",
+          "at": "ch. 41"
+        }
+      ],
+      "links": [
+        "twelve",
+        "chinese-medicine"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Hands belong to the Sun and to fire, legs to the Moon and to water. Days were counted by tens in ancient China."
+    },
+    {
+      "text": "A life goes by tens. At ten a child likes to run, at twenty to hurry, at thirty to walk, at forty to sit, at sixty to lie down.",
+      "sources": [
+        {
+          "id": "lingshu-full",
+          "at": "ch. 54"
+        }
+      ],
+      "links": [
+        "seven",
+        "chinese-medicine"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "At eighty the words go astray, and at a hundred only the shape is left. Another chapter counts by sevens for women and eights for men."
     }
   ]
 }

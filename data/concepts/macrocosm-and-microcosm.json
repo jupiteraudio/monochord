@@ -505,6 +505,21 @@
       "against": [],
       "sort": "taught",
       "note": "The book calls this the perfect life. Part of the line is damaged, and the word for self was filled in by the editors."
+    },
+    {
+      "text": "If the blood and breath of all people were alike, the world would be one and nothing would be in disorder.",
+      "sources": [
+        {
+          "id": "lingshu-full",
+          "at": "ch. 40"
+        }
+      ],
+      "links": [
+        "chinese-medicine"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "But I asked about one person, says the emperor, not about the world. The answer: one person too has unruly breath, as the world has unruly people. It is the same thing at two sizes."
     }
   ]
 }

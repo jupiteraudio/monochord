@@ -449,6 +449,22 @@
       "against": [],
       "sort": "taught",
       "note": "She passes by naming what no longer holds her. Mary Magdalene tells the story. Peter doubts that a woman was told such a thing, and Levi defends her."
+    },
+    {
+      "text": "The years of care are 7, 16, 25, 34, 43, 52 and 61. Each time nine years are added.",
+      "sources": [
+        {
+          "id": "lingshu-full",
+          "at": "ch. 64"
+        }
+      ],
+      "links": [
+        "nine",
+        "numbers"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Add the digits of any of them and you get seven again: 1 and 6, 2 and 5, 3 and 4. That is no secret of life. Adding nine never changes the sum you reach in the end."
     }
   ]
 }

@@ -1,12 +1,12 @@
 # Reading queue
 
-Every text that is here and still to be read, in order. A night reads about 2,400 thousand characters. Update the list after each round.
+Every text that is here and still to be read, in order. A night reads about 1,000 thousand characters, as measured on 31 December. The first estimate of 2,400 was too high. Update the list after each round.
 
 ## Under way
 
 | Text | Size, thousand characters | Night it is done, about |
 |---|---|---|
-| The Inner Classic, Lingshu, from chapter 5 | 229 | 1 |
+| The Inner Classic, Lingshu, from chapter 75 | 182 | 1 |
 
 ## Healing, the new subject
 
@@ -15,7 +15,7 @@ Every text that is here and still to be read, in order. A night reads about 2,40
 | The Human Aura, Swami Panchadasi | 95 | 1 |
 | Thought-Forms, Besant and Leadbeater | 123 | 1 |
 | Classic of Difficulties (Nan Jing) | 148 | 1 |
-| The Divine Farmer's Materia Medica | 744 | 1 |
+| The Divine Farmer's Materia Medica | 744 | 2 |
 | Curious Myths of the Middle Ages, the other chapters | 242 | 2 |
 
 ## Books given by Tommy
@@ -23,53 +23,53 @@ Every text that is here and still to be read, in order. A night reads about 2,40
 | Text | Size, thousand characters | Night it is done, about |
 |---|---|---|
 | The Emerald Tablets of Thoth | 226 | 2 |
-| Angelic Lightwork | 310 | 2 |
-| Implosion's Grand Attractor, the rest | 410 | 2 |
-| Fourteen Lessons in Yogi Philosophy | 456 | 2 |
-| The Crystal Bible, the rest | 489 | 2 |
-| Introduction to the Book of Zohar, 2 | 510 | 3 |
-| Attaining the Worlds Beyond | 746 | 3 |
-| Introduction to the Book of Zohar, 1 | 1,284 | 3 |
-| Jung, the notes | 378 | 4 |
+| Angelic Lightwork | 310 | 3 |
+| Implosion's Grand Attractor, the rest | 410 | 3 |
+| Fourteen Lessons in Yogi Philosophy | 456 | 3 |
+| The Crystal Bible, the rest | 489 | 4 |
+| Introduction to the Book of Zohar, 2 | 510 | 4 |
+| Attaining the Worlds Beyond | 746 | 5 |
+| Introduction to the Book of Zohar, 1 | 1,284 | 6 |
+| Jung, the notes | 378 | 7 |
 
 ## The old foundations
 
 | Text | Size, thousand characters | Night it is done, about |
 |---|---|---|
-| Timaeus, Plato | 408 | 4 |
-| Life of Pythagoras, Iamblichus | 477 | 4 |
-| Tetrabiblos, Ptolemy | 513 | 4 |
-| On the Mysteries, Iamblichus | 542 | 4 |
-| Lives of Eminent Philosophers, Diogenes Laertius | 1,102 | 5 |
-| Plotinus, complete, four volumes | 2,587 | 6 |
+| Timaeus, Plato | 408 | 7 |
+| Life of Pythagoras, Iamblichus | 477 | 8 |
+| Tetrabiblos, Ptolemy | 513 | 8 |
+| On the Mysteries, Iamblichus | 542 | 9 |
+| Lives of Eminent Philosophers, Diogenes Laertius | 1,102 | 10 |
+| Plotinus, complete, four volumes | 2,587 | 12 |
 
 ## Gnosis and Kabbalah
 
 | Text | Size, thousand characters | Night it is done, about |
 |---|---|---|
-| The Gnosis of the Light (Bruce Codex) | 121 | 6 |
-| The Kabbalah, Christian Ginsburg | 332 | 6 |
+| The Gnosis of the Light (Bruce Codex) | 121 | 13 |
+| The Kabbalah, Christian Ginsburg | 332 | 13 |
 
 ## Theosophy at the source
 
 | Text | Size, thousand characters | Night it is done, about |
 |---|---|---|
-| Isis Unveiled, two volumes | 4,109 | 8 |
-| The Secret Doctrine, volumes 1 to 3 | 5,774 | 10 |
+| Isis Unveiled, two volumes | 4,109 | 17 |
+| The Secret Doctrine, volumes 1 to 3 | 5,774 | 23 |
 
 ## Mining and earth
 
 | Text | Size, thousand characters | Night it is done, about |
 |---|---|---|
-| De Re Metallica, the rest | 1,770 | 11 |
+| De Re Metallica, the rest | 1,770 | 25 |
 
 ## The Zohar
 
 | Text | Size, thousand characters | Night it is done, about |
 |---|---|---|
-| Pritzker edition, volumes 2, 3, 4, 6, 9 and 12 | 12,500 | 16 |
+| Pritzker edition, volumes 2, 3, 4, 6, 9 and 12 | 12,500 | 37 |
 
-Together 37,619 thousand characters, about 16 nights.
+Together 36,578 thousand characters, about 37 nights.
 
 ## Page by page, online
 
@@ -112,7 +112,7 @@ Here and complete, to be read whole at night, in this order, after the texts abo
 | Rouse Ball, Mathematical Recreations and Essays | 832 |
 | Dudeney, Amusements in Mathematics | 924 |
 
-Together about 4,275 thousand characters, one to two nights more.
+Together about 4,275 thousand characters, about four to five nights more.
 
 Free, but not here yet. A download is enough: Kunz, The Curious Lore of Precious Stones (gutenberg.org/ebooks/57978) and The Magic of Jewels and Charms; Pliny, Natural History, book 37; Theophrastus, On Stones; Eddington, Space, Time and Gravitation; Bohr, The Theory of Spectra; Newton, Opticks; Huygens, Treatise on Light; Boys, Soap Bubbles; Abbott, Flatland.
 
