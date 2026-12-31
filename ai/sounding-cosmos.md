@@ -38,6 +38,7 @@ Cosmos > Music of the spheres > Sounding cosmos.
 
 ## Connected to
 
+- [Aspects, midpoints and waves](aspects.md): John Addey saw signs, houses and aspects as waves of different length on one circle.
 - [Cosmic octave](cosmic-octave.md): Fold any number by octaves and it soon meets a note. With twelve notes, two of every five numbers land within a fifth of a semitone by chance.
 - [Cymatics](cymatics.md): Every sound makes an image at the same moment.
 - [The resonant room](resonant-room.md): Ancient stone chambers were tuned near 110 Hz, to carry a chanting voice.

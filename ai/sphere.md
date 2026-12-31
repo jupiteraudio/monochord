@@ -53,6 +53,7 @@ Form > Sphere. Holds: Platonic solids, Close packing.
 - [The number five](five.md): A stone tower in Japan stacks five shapes: a cube for earth, a sphere for water, a pyramid for fire, a half-moon for wind and a jewel for space.
 - [Gematria](gematria.md): Vowels are the shape of the soul, and consonants serve them.
 - [Gravity and electricity](gravity-and-charge.md): Gravity and electricity fade in the same way: twice as far, a quarter as strong.
+- [Houses and quarters](houses.md): Close to the poles several house systems break down.
 - [As above, so below](macrocosm-and-microcosm.md): The human being is the third living being, made in the image of the cosmos, which is made in the image of God.
 - [Music of the spheres](music-of-the-spheres.md): The heavens really sound as they turn.
 - [The number one](one.md): God is in every place by his power, and in no place by what he is.

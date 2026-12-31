@@ -65,6 +65,7 @@ Number > Numbers and their meanings > The number six.
 
 ## Connected to
 
+- [Aspects, midpoints and waves](aspects.md): The main aspects are the sides of a line, a triangle, a square and a hexagon in the circle.
 - [Numbers beyond twelve](beyond-twelve.md): 42: the books of Hermes, with all the wisdom of the Egyptian priests: thirty-six of philosophy and six of medicine.
 - [Chakras](chakras.md): Six lotuses stand one above the other along the spine, and a seventh, with a thousand petals, crowns the head.
 - [Chinese medicine](chinese-medicine.md): A fever from cold goes inward through six layers in six days, and leaves them in the same order in the next six.

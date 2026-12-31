@@ -84,11 +84,14 @@ Number > Numbers and their meanings > The number four.
 - [The number one](one.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
 - [The number three](three.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
 - [As above, so below](macrocosm-and-microcosm.md): The harvest needs earth, water, wind and light. In the same way the soul needs faith to root in, hope to drink, love to grow in and knowledge to ripen.
+- [Houses and quarters](houses.md): The horizon and the south line cut the sky in four quarters.
 - [Falling into step](in-step.md): In deep sleep the heart often beats exactly four times to one breath.
 - [Law of octaves](law-of-octaves.md): The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number.
+- [Astrology since 1900](modern-astrology.md): Modern books match the four elements with the four functions of Jung.
 - [Shapes of molecules](molecule-shapes.md): Pairs of electrons around an atom push each other away. Two make a line, three a triangle, four a tetrahedron, six an octahedron.
 - [Numbers and their meanings](numbers.md): All things are alike and none are equal. 22, 31 and 1,111 all come down to four, but each is four in its own way.
 - [Phi, pi and four](phi-pi-four.md): Four goes into pi in another way: 4 less 4/3, plus 4/5, less 4/7, and on without end.
 - [One law, many bodies](same-law.md): Light, sound, gravity and electric force from a point fade with the square of the distance.
 - [The number seven](seven.md): The year has four parts of three months, and one extra day stands at the head of each part: 360 and 4 make 364.
+- [The number twelve](twelve.md): Twelve places on a circle fall into four triangles and three squares.
 - [World tree](world-tree.md): Zoroaster sees a tree with four branches: gold, silver, steel and mixed iron. They are four ages still to come.

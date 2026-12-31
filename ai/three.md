@@ -68,6 +68,7 @@ Number > Numbers and their meanings > The number three.
 ## Connected to
 
 - [Alchemy](alchemy.md): The Work can be sung. Fifty pictures each carry a verse and a fugue for three voices.
+- [Aspects, midpoints and waves](aspects.md): Triangle and hexagon are called easy. Line and square are called hard.
 - [Astrology](astrology.md): Egypt counted thirty-six: every ten days another group of stars rose at dawn.
 - [Numbers beyond twelve](beyond-twelve.md): 40: Moses stayed forty days on the mountain, three times over: for the law, its soul and the soul of its soul.
 - [The first gods](first-gods.md): Three kings rule heaven in turn, and each one falls to his youngest son.
@@ -79,6 +80,7 @@ Number > Numbers and their meanings > The number three.
 - [The number nine](nine.md): The world tree carries nine worlds.
 - [Numbers and their meanings](numbers.md): Odd numbers are male and even ones female.
 - [The number one](one.md): The Way produced one, one produced two, two produced three, and three produced all things.
+- [Signs of the planets](planet-glyphs.md): Circle is spirit, crescent is soul, cross is matter.
 - [Relativity](relativity.md): Speeds do not simply add, but intervals do. A fifth and a fourth make an octave, in the sky as on the string.
 - [The number seven](seven.md): Seven ages of life follow the planets: Moon, Mercury, Venus, Sun, Mars, Jupiter and, last, Saturn.
 - [The number six](six.md): Six joins male and female, because it is two times three.
@@ -92,5 +94,6 @@ Number > Numbers and their meanings > The number three.
 - [The number two](two.md): In the beginning were three roots: light above, darkness below, and a gentle breath between them.
 - [Transduction](transduction.md): One thought comes into the world three times: first as a voice, then as speech, then as a word.
 - [Resonance](resonance.md): One thought comes into the world three times: first as a voice, then as speech, then as a word.
+- [The number twelve](twelve.md): Twelve places on a circle fall into four triangles and three squares.
 - [Vortex mathematics](vortex-mathematics.md): 3 and 6 turn into each other, and 9 stays 9. Rodin calls 9 the control, and spirit.
 - [World tree](world-tree.md): Three seeds of the tree of life are laid under the tongue of dead Adam. A cedar, a cypress and a pine grow from them, join into one trunk, and become the wood of the Cross.

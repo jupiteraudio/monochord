@@ -54,5 +54,6 @@ Matter > One law, many bodies > Gravity and electricity.
 - [Nikola Tesla](tesla.md): Light is electricity and magnetism taking turns. Two numbers measured on a table, with coils and plates, give its speed.
 - [Resonance](resonance.md): Hydrogen and oxygen hold their last electron almost equally tightly. So they pass it back and forth.
 - [Chinese medicine](chinese-medicine.md): The earth hangs in the middle of a great emptiness, and the great breath holds it up.
+- [Astrology since 1900](modern-astrology.md): All planets together raise a tide of at most one fifteen-thousandth of the tide of the Moon.
 - [Planets beyond Saturn](newer-planets.md): A ninth large planet has been looked for since 2016. Nobody has seen it.
 - [Relativity](relativity.md): Time runs faster upstairs. A clock raised by 33 centimetres gets ahead.

@@ -37,6 +37,8 @@ Form > Equilateral triangle.
 ## Connected to
 
 - [Alchemy](alchemy.md): All things consist of three principles: sulphur burns, mercury flows, salt remains.
+- [Aspects, midpoints and waves](aspects.md): The main aspects are the sides of a line, a triangle, a square and a hexagon in the circle.
+- [Astrology](astrology.md): China joins the twelve animals in four triangles, each with its element.
 - [Chakras](chakras.md): Each of the five lower lotuses holds an element, and each element has a shape: a square for earth, a crescent for water, a triangle for fire, a six-pointed star for air, a circle for space.
 - [Circle](circle.md): Two circles, each centred on the end of the other's radius, give the equilateral triangle.
 - [Fractals](fractals.md): A shape can have a dimension between one and two.
@@ -53,3 +55,4 @@ Form > Equilateral triangle.
 - [Vesica piscis](vesica-piscis.md): An equilateral triangle can be constructed on any given straight line.
 - [Platonic solids](platonic-solids.md): Two half-equilateral triangles joined give the equilateral triangle; the faces of the solids of fire, air and water are made from them.
 - [The number one](one.md): The triangle in your head and the triangle in mine are one triangle, although we are two.
+- [The number twelve](twelve.md): Twelve places on a circle fall into four triangles and three squares.

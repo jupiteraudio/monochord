@@ -92,6 +92,10 @@ Size in motion: the turning sky, and the human being as its image.
   - [Sounding cosmos](ai/sounding-cosmos.md)
 - [Astrology](ai/astrology.md)
   - [Planets beyond Saturn](ai/newer-planets.md)
+  - [Astrology since 1900](ai/modern-astrology.md)
+  - [Houses and quarters](ai/houses.md)
+  - [Aspects, midpoints and waves](ai/aspects.md)
+  - [Signs of the planets](ai/planet-glyphs.md)
 - [World tree](ai/world-tree.md)
 
 ### Matter (Physics and chemistry)
@@ -165,6 +169,20 @@ The art of changing matter, and with it the one who works on it.
 - In the middle of the alchemist's workroom, between the place of prayer and the furnace, stands a table with musical instruments. Note: The worn words on the tablecloth begin with "Musica sancta", sacred music, and speak of driving out sadness and bad spirits. A Princeton course page reads the instruments as the harmony of numbers behind nature. [Several witnesses. About the past] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), circular plate of the oratory and laboratory; Princeton University, course HIS 291, Alchemy: Khunrath's laboratory, on the engraving.
 - Whoever makes the stone may spend one tenth of its yield on the world. The other nine belong to God, through people in need. Note: Khunrath turns the usual tithe round: other people give a tenth to good causes and keep nine. [Single witness. Taught or told] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), introduction to the third figure, corollary 2, p. 207.
 
+## Aspects, midpoints and waves
+
+Two planets are said to speak when the angle between them is a simple part of the circle. This is the one place where astrology and music use the same sums.
+
+- The main aspects are the sides of a line, a triangle, a square and a hexagon in the circle. Note: That gives 180, 120, 90 and 60 degrees. Ptolemy put them beside the ratios of music. Later authors added the pentagon with 72 degrees. [Several witnesses. Taught or told] For: Astrodienst, Introduction to astrology: the aspects; Joseph Crane, Kepler College Library, Ptolemy's Harmonics.
+- Triangle and hexagon are called easy. Line and square are called hard. Note: So 120 and 60 degrees flow, 180 and 90 degrees push. The half and the one and a half of the square, 45 and 135, are hard too. Many authors today prefer tense and relaxed to bad and good. [Single witness. Taught or told] For: Astrodienst, Introduction to astrology: the aspects.
+- A wave with eight crests round the circle gives every easy and hard label. Note: Put the crests at 0, 45, 90, 135 and 180 degrees and call them hard. Then 60 and 120 both fall below the middle, and are easy. No wave with fewer crests can do it. It fits the labels. It does not show that the labels are true. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 34.
+- Two is the smoothest number in music and the tense one in astrology. Note: Two to one is the octave, where two notes sound like one. Half a circle is the opposition, where two planets pull apart. The number is the same. A ratio asks how often two things meet, an angle asks how far apart they stand. [Several witnesses. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 36; Astrodienst, Introduction to astrology: the aspects.
+- The midpoint of two planets is where the sum of their two arrows points. Note: Draw an arrow to each planet and add them. The sum points to the midpoint, and its length is twice the cosine of half the angle. So the midpoint and the aspect are the two halves of one sum: direction and strength. [Several witnesses. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 37; Astrodienst Astrowiki, Midpoint.
+- John Addey saw signs, houses and aspects as waves of different length on one circle. Note: In 1976 he proposed that all of astrology is number and cycle. In a harmonic chart every place is multiplied by a whole number, so planets a fifth of a circle apart land together in the fifth chart. Most astrologers did not follow him. The mathematics is the same as for overtones. [Several witnesses. Taught or told] For: Astrological Association, at Astrodienst, The Importance of Harmonics; Wikipedia, John Addey (astrologer).
+- With the usual margins, more than half of all planet pairs make an aspect. Note: The default margins of Astrodienst cover 58 percent of the circle. Ten planets make 45 pairs, and a chart drawn by dice has 26 aspects. With a margin of one degree it has five. So one aspect in a chart says little, and an exact one is rarer. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 38.
+- A random chart usually has one harmonic that looks strong. Note: We drew 20,000 charts by dice and looked at twelve harmonics. In two charts out of three at least one harmonic went above 0.5, where 1 is perfect. Only 5 in 100 went above 0.71. Whoever looks at twelve bars should ask for more than one tall bar. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 39.
+- Mercury never stands more than 28 degrees from the Sun, and Venus never more than 47. Note: Seen from Earth they circle close to the Sun. So Sun and Mercury can meet but never make one of the wide aspects, and Sun and Venus can never make a triangle, a square or an opposition. A book that counts how rare these are has to know this first. [Several witnesses. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 41; Don Cross, Astronomy Engine.
+
 ## Astrology
 
 Reading human life from the sky. Every culture that counted days built its own system.
@@ -186,6 +204,7 @@ Reading human life from the sky. Every culture that counted days built its own s
 - Sun and Moon have one sign each, and the five planets two each. That makes twelve. Note: Moon and Sun sit side by side in Cancer and Leo. From there the planets go out on both sides, in order of speed: Mercury, Venus, Mars, Jupiter, Saturn. The slowest sits opposite the lights. It is a neat fit with no seat left over. [Several witnesses. Can be worked out] For: Wikipedia, Domicile (astrology); Monochord, Our own sums, with the code to run them again, question 28.
 - Astrologers could not tell which person belonged to which birth chart. Note: They had helped to plan the test themselves, and neither side knew the answers. Their choices were no better than chance. One later author did the sums again. He found a small effect at the edge of chance, and says himself that it does not prove astrology. [Disputed. Can be tested] For: Shawn Carlson, A double-blind test of astrology. Against: Suitbert Ertel, Appraisal of Shawn Carlson's renowned astrology tests.
 - Champions were said to be born more often when Mars was rising or high in the sky. Note: Michel Gauquelin found it in his lists. He had first thrown out most of astrology because it failed his own tests. Others found it weak or missing, and blamed the way champions had been picked. The argument was about the lists, not about the sky. [Single witness. Can be tested] For: Wikipedia, Mars effect.
+- China joins the twelve animals in four triangles, each with its element. Note: Rat, Dragon and Monkey make the water group. Animals that stand opposite each other clash. Western astrology says nearly the same of its signs: triangles share an element, opposites pull. Both cut a circle of twelve, so both find the same shapes in it. [Single witness. Taught or told] For: CosmicChart, The 12 Earthly Branches.
 
 ## Numbers beyond twelve
 
@@ -631,6 +650,16 @@ Hahnemann's medicine: like heals like, and less is meant to act more.
 - It works better than placebo. [No source found. Can be tested] Against: HTAnalysts for NHMRC, Australia, Homeopathy for preventing and treating health conditions: evidence evaluation, little to no benefit for most outcomes; a possible effect in a few, with low certainty.
 - A sick person's trust in the physician sometimes helps more than the medicine. Note: An old remark on what is now called the placebo effect. It was made about all medicine, long before homeopathy. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. LXVI.
 
+## Houses and quarters
+
+The signs divide the year. The houses divide the day. How to cut them has been argued about for two thousand years.
+
+- Signs follow the path of the Sun in a year. Houses follow the turning of the Earth in a day. Note: So two people born on one day share nearly all signs, and can differ in every house. A new degree rises about every four minutes. [Several witnesses. Can be worked out] For: Astrodienst Astrowiki, House System; Don Cross, Astronomy Engine.
+- The horizon and the south line cut the sky in four quarters. Note: Old books read the rising side as beginning and the setting side as decline. Modern books read below as private and above as public, east as self and west as others. The two cuts themselves are real: anyone can see where the horizon is. [Single witness. Taught or told] For: Astrodienst Astrowiki, Quadrant.
+- Nobody has shown which way of cutting the twelve houses is right. Note: Whole signs are the oldest. Campanus, Regiomontanus, Placidus and Koch each cut something else: a circle overhead, the equator, or time. Placidus is used most today. [Single witness. About the past] For: Astrodienst Astrowiki, House System.
+- Ten house systems agree on the house of only one planet in nine. Note: That is for The Hague, 52 degrees north, over 3,000 random moments. At the equator they agree for 44 planets in 100, at 65 degrees north for 5. The further you go from the equator, the more the choice of system decides the reading. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 35.
+- Close to the poles several house systems break down. Note: Beyond the polar circle some degrees of the zodiac never rise or never set. Systems that divide the time from rising to the south then have nothing to divide. Try Tromsø on the Sky page. [Several witnesses. Can be worked out] For: Astrodienst Astrowiki, House System; Monochord, Our own sums, with the code to run them again, question 35.
+
 ## Falling into step
 
 Two rhythms that feel each other can catch one another in a simple ratio. This may be why small whole numbers turn up in so many places.
@@ -789,6 +818,18 @@ The smallest living things: their size, what they are made of, the light they ta
 - You carry about 38 trillion bacteria and 30 trillion cells of your own. Note: They weigh about 200 grams. The well known ten to one goes back to a quick estimate of 1972 that was copied for forty years. [Single witness. Can be tested] For: Ron Sender, Shai Fuchs and Ron Milo, Revised Estimates for the Number of Human and Bacteria Cells in the Body, abstract.
 - They were first seen in Delft, by a draper who ground his own lenses. Note: Antonie van Leeuwenhoek wrote of them to London in October 1676. He measured them against a grain of sand and a hair. [Single witness. About the past] For: Nick Lane, The unseen world: reflections on Leeuwenhoek (1677) Concerning little animals, introduction.
 
+## Astrology since 1900
+
+In little more than a century astrology moved from the study of the learned to the newspaper, to psychology, and to the phone.
+
+- Around 1900 the birth chart began to speak about who you are, and less about what will happen. Note: Alan Leo, a London theosophist, is often named as the start. In the 1930s Dane Rudhyar brought in the ideas of Jung. Robert Hand tells the century in waves: theosophy, then attempts at measuring, then the inner life, then a return to the old books. [Several witnesses. About the past] For: Wikipedia, Alan Leo; Robert Hand, Astrology by Hand, part 29.
+- The daily horoscope began with a princess in a newspaper. Note: In August 1930 the Sunday Express asked R. H. Naylor for a chart of the newborn Margaret. Readers wanted more. To write for millions he kept only the place of the Sun, so that everyone fits in one of twelve boxes. [Several witnesses. About the past] For: Wikipedia, R. H. Naylor; Columbia Journalism Review, Why are horoscopes and media a match?.
+- A school in Hamburg reads eight planets that nobody has ever seen. Note: Alfred Witte and Friedrich Sieggrün gave them orbits and names, from Cupido to Poseidon. The school itself calls them centres of energy without a body. The Sky page draws them with a dashed line. [Single witness. Taught or told] For: Astrodienst Astrowiki, Uranian Astrology.
+- Modern books match the four elements with the four functions of Jung. Note: Fire, earth, air and water stand for ways to meet the world: intuition, sensation, thinking and feeling. The four are old. The match with psychology is of the 20th century. [Single witness. Taught or told] For: Astrodienst, Introduction to astrology: the elements.
+- About one in four adults in the United States says they believe in astrology. Note: The survey asked 9,593 people in October 2024: 27 percent. In 2017 it was 29 percent, so the phone apps did not raise it. Most who look at horoscopes, cards or fortune tellers say they do it for fun. [Single witness. Can be tested] For: Pew Research Center, 30% of Americans Consult Astrology, Tarot Cards or Fortune Tellers.
+- Three zodiacs give the Sun the same sign on only one day in eleven. Note: We compared the signs by the seasons, the signs by the stars and the real constellations, all through 2026. All three agree 9 percent of the time. The seasons and the stars agree 19 percent of the time. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 33.
+- All planets together raise a tide of at most one fifteen-thousandth of the tide of the Moon. Note: We looked at 8,000 days between 1950 and 2150. Nearly all of it is Venus. A person of 70 kg half a metre away stretches you 400,000 times more than the Moon does. So if a birth chart works, it is not by gravity. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 40.
+
 ## Shapes of molecules
 
 Electrons keep away from each other. From this alone follow the line, the triangle, the tetrahedron and the octahedron.
@@ -937,6 +978,16 @@ Two famous numbers and the square: one tie that is exact, and one that only look
 - A square of the same size as a circle cannot be made with ruler and compass. Note: Phi can be drawn with them, since it needs only a square root. Pi cannot, since it solves no ordinary equation. This is why the tie through the root of phi can never be exact. [Several witnesses. Can be worked out] For: J. J. O'Connor and E. F. Robertson, MacTutor, Carl Louis Ferdinand von Lindemann; Hùng Việt Chu, Squaring the Circle Revisited.
 - Four goes into pi in another way: 4 less 4/3, plus 4/5, less 4/7, and on without end. Note: It comes nearer very slowly. All the odd numbers take part. [Several witnesses. Can be worked out] For: J. J. O'Connor and E. F. Robertson, MacTutor, Madhava of Sangamagrama; V. N. Krishnachandran, Sangamagrama Madhava: An Updated Biography.
 - A circle fills a little more than three quarters of the square around it: exactly pi divided by four. Note: Pi divided by four is 0.785. Drop rice on a circle drawn in a square and count: you will measure pi. [Single witness. Can be worked out] For: Gary B. Meisner, Is pi 3.1446? A simple solution, the quarter circle.
+
+## Signs of the planets
+
+Seven small drawings, made of a circle, a crescent and a cross. They grew over a thousand years, and the deep reading came last.
+
+- The signs of the planets go back to Greek handwriting of late antiquity. Note: Jupiter and Saturn seem to be letters of their Greek names. Early papyri draw Venus and Mercury without the little cross. The crosses came later. [Single witness. About the past] For: Wikipedia, Planetary symbols.
+- Circle is spirit, crescent is soul, cross is matter. Note: So Venus is spirit above matter, and Saturn is soul under matter. Alan Leo spread this reading in 1914. It is a fine key to remember the signs. It cannot be why they were drawn, because the crosses were added long after. Books also disagree on which part means soul. [Disputed. Taught or told] For: Majnouna, Heavenly Figures 2, on Alan Leo; Philip Graves, Astrolearn, Introduction to Planetary Influence: Planetary Glyphs. Against: Majnouna, Heavenly Figures 2.
+- Three parts can be put together in seven ways. The seven planets use only five of them. Note: Circle, crescent, cross, three pairs and all three make seven. But nobody uses the cross alone or circle with crescent alone, while Venus shares its parts with Mars, and Jupiter with Saturn. For this count the arrow of Mars is taken as a cross, as Leo does. A planned set would have used all seven. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 42.
+- One set of signs serves the planets, the metals and the sexes. Note: Alchemists wrote gold with the Sun and copper with Venus. In the 18th century Linnaeus borrowed Venus and Mars for female and male. A short sign travels easily, and takes a new meaning in each place. [Single witness. About the past] For: Wikipedia, Planetary symbols.
+- The sign of Pluto is made of its first two letters. Note: P and L also stand for Percival Lowell, who had looked for the planet. Another sign, with circle, cup and cross, was drawn to match the old ones. [Single witness. About the past] For: Wikipedia, Planetary symbols.
 
 ## Squares of the planets
 
@@ -1363,6 +1414,7 @@ The circle of the year: months, signs, tribes and hours.
 - Twelve torments of matter leave the soul when ten powers come. [Single witness. Taught or told] For: Corpus Hermeticum, Books I and XIII (Italian edition), XIII, 7-10.
 - Twelve equal balls fit around one, each touching it. [Single witness. Can be worked out] For: Wikipedia, Sphere packing.
 - Twelve signs of the sky rule the body from head to foot: the Ram has the head, the Fishes the feet. Note: Doctors in Europe looked at this figure before they let blood. China did the same with twelve channels. [Single witness. Taught or told] For: Yale University Library, Medical Astrology: Astrological Anatomy.
+- Twelve places on a circle fall into four triangles and three squares. Note: Each place is in exactly one triangle and one square, and no two places share both. That works because three and four have no common divisor. In signs the triangles are the elements and the squares the modes. In music the triangles are the four augmented chords, and the squares the three diminished ones. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 43.
 
 ## The number two
 

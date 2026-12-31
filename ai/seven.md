@@ -92,6 +92,7 @@ Number > Numbers and their meanings > The number seven.
 - [Measured temples](measured-temples.md): The Great Pyramid was planned 280 cubits high on a side of 440: seven parts up for eleven along each side.
 - [Microbes](microbes.md): Water swings, and its overtones cut gaps in the light under the sea. In the colours between the gaps live microbes, each with a pigment that fits.
 - [The number one](one.md): White light holds many colours. A prism spreads them, a lens gathers them, and the light is white again.
+- [Signs of the planets](planet-glyphs.md): The signs of the planets go back to Greek handwriting of late antiquity.
 - [Squares of the planets](planetary-squares.md): Each planet has its square: Saturn three rows, Jupiter four, Mars five, the Sun six, Venus seven, Mercury eight, the Moon nine.
 - [Western esotericism](western-esotericism.md): Seven is the birthday of the world: a feast for all the Earth, not for one city.
 - [Tetractys](tetractys.md): Within ten, seven neither makes another number nor is made by one. So it was called motherless, and likened to the ruler of all.
