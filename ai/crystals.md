@@ -43,6 +43,9 @@ The Greeks took clear quartz for water frozen for good. Source: Wikipedia, Cryst
 - You carry crystals in your ears. They tell you which way is down. Note: Grains of the same stuff as chalk and marble lie on fine hairs. When you tilt your head, gravity shifts them. So the oldest sense of balance is a bed of crystals. If a few come loose, the room spins. [Single witness. Can be tested] For: Dale Purves and others, Neuroscience: The Otolith Organs, the otolith organs.
 - The list of birthstones was fixed by American jewellers in Kansas City in 1912. Note: Before it lie the twelve stones on the breast of the high priest and the twelve foundations of the city in Revelation. But the old lists do not agree with each other, nor with the new one. In 2002 a stone was added that was found in 1967. [Single witness. About the past] For: Wikipedia, Birthstone, history.
 - Diamond is the shape of marsh gas without end: every atom has four neighbours in a tetrahedron. Note: Pencil lead is the same carbon laid in sheets of six. One cuts glass, the other rubs off on paper. Only the geometry differs. [Several witnesses. Can be tested] For: Monochord, Our own sums, with the code to run them again, question 8; Wikipedia, Crystal, atomic structure.
+- Yellow stones were given for jaundice, red ones to stop blood, green ones to rest the eyes. Note: Like is cured by like, by colour alone. It is the same way of thinking as in the chakra tables of today: the eye finds the match first, and the cure follows from it. [Single witness. Taught or told] For: George Frederick Kunz, The Curious Lore of Precious Stones, ch. II.
+- A stone can work through belief. Whoever is sure of it will feel it, as if something streamed out of the stone. Note: Kunz knew gems as few others did. He says he looked into every strange report brought to him and never found one that broke the laws of nature. The later test with real quartz and glass fits this. [Single witness. Can be worked out] For: George Frederick Kunz, The Curious Lore of Precious Stones, ch. I.
+- Gerolamo Cardano wore one stone after another and noted how his luck went with each. Note: It is one of the first attempts at a test. With agate he had many misfortunes, so he gave it up. But luck changes by itself, and he had nothing to compare it with. [Single witness. About the past] For: George Frederick Kunz, The Curious Lore of Precious Stones, ch. III, agate.
 
 ## Number makes the body
 
@@ -131,10 +134,11 @@ Matter > Crystals.
 - [Gravity and electricity](gravity-and-charge.md): You carry crystals in your ears. They tell you which way is down.
 - [The number twelve](twelve.md): The list of birthstones was fixed by American jewellers in Kansas City in 1912.
 - [Shapes of molecules](molecule-shapes.md): Diamond is the shape of marsh gas without end: every atom has four neighbours in a tetrahedron.
+- [As above, so below](macrocosm-and-microcosm.md): Yellow stones were given for jaundice, red ones to stop blood, green ones to rest the eyes.
+- [Falling into step](in-step.md): Gerolamo Cardano wore one stone after another and noted how his luck went with each.
 - [The electric body](electric-body.md): Bone gives a voltage when it bends.
 - [Fractals](fractals.md): Nature is fractal.
 - [Floating bodies](levitation.md): A magnet floats above a very cold superconductor, which pushes its field out.
-- [As above, so below](macrocosm-and-microcosm.md): Every compound body has a number, and without number nothing can be put together or dissolved.
 - [Microbes](microbes.md): Some bacteria carry a row of tiny magnets and turn like a compass, even when they are dead.
 - [Patterns that make themselves](self-made-patterns.md): The patterns appeared in a real mixture, almost forty years after the paper.
 - [Nikola Tesla](tesla.md): A crystal shows a life-principle that gives form. It is a living being, though we do not understand its life.
