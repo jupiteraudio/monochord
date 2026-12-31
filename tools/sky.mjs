@@ -118,3 +118,11 @@ export const meeting = (a, b) => { const both = INNER.includes(a) && INNER.inclu
 const PATHS = {};
 export const path = n => PATHS[n] = PATHS[n] || Array.from({ length: 121 }, (_, i) => { const el = SMALL[n] || (n === "Ceres" ? CERES.at(-20) : null) || (THOUGHT[n] && (([M, a, e, w, om, j]) => [a, e, j, om, w])(THOUGHT[n])); if (el) { const [a, e, j, om, w] = el, [x, y, z] = kepler(a, e, j, om, w, i * 3 - e / RAD * sn(i * 3))[0]; return { lon: at2(y, x), r: Math.hypot(x, y, z) } } return fromSun(n, 2451545 + ((n === "Earth" ? PERIODS.Sun : PERIODS[n]) * (i / 120 - .5))) });
 export const midpoint = (a, b) => mod(a + (mod(b - a + 180) - 180) / 2);
+
+// More for birth charts.
+export const speedOf = n => 360 / (n === "Mercury" || n === "Venus" ? PERIODS.Sun : PERIODS[n]);
+export const tiltAt = jd => A.e_tilt(tt(jd)).tobl, precessed = jd => precess(century(jd));
+export const declination = (n, jd) => { const p = place(n, jd), e = tiltAt(jd); return asn(sn(p.lat) * cs(e) + cs(p.lat) * sn(e) * sn(p.lon)) };
+export const vertex = g => { const ra = g.ra + 180, p = g.lat >= 0 ? 90 - g.lat : -90 - g.lat; const v = at2(cs(ra), -sn(ra) * cs(g.e) - tn(p) * sn(g.e)); return mod(v - g.mc) < 180 ? mod(v + 180) : v };
+export const lastSyzygy = jd => { let best = null; for (const q of [0, 180]) { let s = tt(jd - 31), last = null; for (; ;) { const t = A.SearchMoonPhase(q, s, 35); if (!t || t.ut + 2451545 >= jd) break; last = t.ut + 2451545; s = t.AddDays(1) } if (last && (!best || last > best.jd)) best = { jd: last, full: q === 180 } } return { ...best, lon: longitude("Moon", best.jd) } };
+export const sunReturn = (lon, from) => (A.SearchSunLongitude(lon, tt(from), 370) || A.SearchSunLongitude(lon, tt(from + 3), 370) || A.SearchSunLongitude(lon, tt(from + 200), 370)).ut + 2451545;

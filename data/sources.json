@@ -6964,5 +6964,149 @@
     "rights": "MIT licence, code used here",
     "url": "https://github.com/cosinekitty/astronomy",
     "witness": "astronomy-engine"
+  },
+  {
+    "id": "sepharial-astrology",
+    "author": "Sepharial",
+    "title": "Astrology: How to Make and Read Your Own Horoscope",
+    "year": 1920,
+    "when": "1920, after an earlier edition",
+    "kind": "modern",
+    "rights": "Public domain, read whole",
+    "url": "https://www.gutenberg.org/ebooks/46963",
+    "witness": "sepharial-astrology"
+  },
+  {
+    "id": "ptolemy-1",
+    "author": "Claudius Ptolemy",
+    "title": "Tetrabiblos, Book I, tr. J. M. Ashmand",
+    "year": 150,
+    "when": "about 150",
+    "kind": "primary",
+    "rights": "Public domain, passage read",
+    "url": "https://www.gutenberg.org/ebooks/70850",
+    "witness": "ptolemy-1"
+  },
+  {
+    "id": "lilly-table",
+    "author": "William Lilly, table after",
+    "short": "Lilly",
+    "title": "Table to examine the strength and debility of each planet",
+    "year": 1647,
+    "when": "1647",
+    "kind": "primary",
+    "rights": "Free to read, passage read",
+    "url": "https://astrogrammar.com/wp-content/uploads/2019/07/190723_Lillys_Scoring_System.pdf",
+    "witness": "lilly-table"
+  },
+  {
+    "id": "aspect-patterns",
+    "author": "Celesian",
+    "title": "Aspect patterns in astrology",
+    "year": 2026,
+    "when": "2026",
+    "kind": "modern",
+    "rights": "Free to read, passage read",
+    "url": "https://www.celesian.com/blog/aspect-patterns-grand-trine-t-square-yod",
+    "witness": "aspect-patterns"
+  },
+  {
+    "id": "viastaro-lunation",
+    "author": "Viastaro",
+    "title": "The lunation cycle, after Rudhyar",
+    "year": 2026,
+    "when": "2026",
+    "kind": "modern",
+    "rights": "Free to read, passage read",
+    "url": "https://viastaro.com/learning/concept-lunation-cycle",
+    "witness": "viastaro-lunation"
+  },
+  {
+    "id": "viastaro-encyclopedia",
+    "author": "Viastaro",
+    "title": "Encyclopedia of Astrology",
+    "year": 2026,
+    "when": "2026",
+    "kind": "modern",
+    "rights": "Free to read, passage read",
+    "url": "https://viastaro.com/learning/course/encyclopedia-astrology",
+    "witness": "viastaro-encyclopedia"
+  },
+  {
+    "id": "oob-astrology",
+    "author": "Celesian",
+    "title": "Out of bounds planets",
+    "year": 2026,
+    "when": "2026",
+    "kind": "modern",
+    "rights": "Free to read, passage read",
+    "url": "https://www.celesian.com/blog/out-of-bounds-planets-astrology-meaning",
+    "witness": "oob-astrology"
+  },
+  {
+    "id": "natal-retrograde",
+    "author": "MindBodyHow",
+    "title": "Decoding rare birth charts",
+    "year": 2025,
+    "when": "2025",
+    "kind": "modern",
+    "rights": "Free to read, passage read",
+    "url": "https://mindbodyhow.blog/decoding-rare-birth-charts-secrets-destiny-28185",
+    "witness": "natal-retrograde"
+  },
+  {
+    "id": "jones-patterns",
+    "author": "Kim Falconer",
+    "title": "Chart patterns, after Marc Edmund Jones",
+    "year": 2026,
+    "when": "date not checked",
+    "kind": "modern",
+    "rights": "Free to read, passage read",
+    "url": "https://www.kimfalconer.com/chart_patterns.html",
+    "witness": "jones-patterns"
+  },
+  {
+    "id": "natalwheel-glossary",
+    "author": "Natal Wheel",
+    "title": "Astrology glossary",
+    "year": 2026,
+    "when": "2026",
+    "kind": "modern",
+    "rights": "Free to read, passage read",
+    "url": "https://natalwheel.com/learn.html",
+    "witness": "natalwheel-glossary"
+  },
+  {
+    "id": "classical-guide",
+    "author": "Classical Astronomy Astrology",
+    "title": "Learn Hellenistic astrology",
+    "year": 2026,
+    "when": "2026",
+    "kind": "modern",
+    "rights": "Free to read, passage read",
+    "url": "https://get.classicalastronomyastrology.com/learn",
+    "witness": "classical-guide"
+  },
+  {
+    "id": "profections-slides",
+    "author": "The Astrology Podcast",
+    "title": "Annual profections",
+    "year": 2018,
+    "when": "2018",
+    "kind": "modern",
+    "rights": "Free to read, passage read",
+    "url": "https://theastrologypodcast.com/wp-content/uploads/2018/04/annual-profections-slides.pdf",
+    "witness": "profections-slides"
+  },
+  {
+    "id": "c2-forer",
+    "author": "C2Care",
+    "title": "The Barnum effect: definition, origin and examples",
+    "year": 2026,
+    "when": "2026",
+    "kind": "reference",
+    "rights": "Free to read, passage read",
+    "url": "https://www.c2.care/en/barnum-effect/",
+    "witness": "c2-forer"
   }
 ]

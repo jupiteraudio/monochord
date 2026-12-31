@@ -1367,12 +1367,13 @@
         "Africa"
       ],
       "concepts": [
+        "birth-chart",
         "macrocosm-and-microcosm",
         "astrology"
       ],
       "url": "",
-      "read": "no",
-      "note": ""
+      "read": "part",
+      "note": "The first book is read in part: planets, signs, houses, dignities. Books two to four are next."
     },
     {
       "title": "The Greek Magical Papyri in Translation",
@@ -8251,12 +8252,13 @@
         "Europe"
       ],
       "concepts": [
+        "birth-chart",
         "astrology",
         "newer-planets"
       ],
       "url": "https://www.gutenberg.org/ebooks/46963",
-      "read": "no",
-      "note": ""
+      "read": "whole",
+      "note": "A small handbook of 1920. Read whole on 31 December. The rules for reading a chart on the Sky page follow it."
     }
   ]
 }

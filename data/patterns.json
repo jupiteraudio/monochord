@@ -1964,6 +1964,38 @@
       ],
       "test": "For any sign, find the oldest drawing and the oldest explanation. How many years lie between them?",
       "try": "Take the sign on a button of your washing machine. Give it a spiritual meaning. Notice how quickly it fits."
+    },
+    {
+      "id": "newest-machine",
+      "name": "Each age explains the soul with its newest machine",
+      "figure": "birth-chart",
+      "lead": "When a new force or machine is found, people soon use it to explain the mind, the stars and the soul.",
+      "see": [
+        {
+          "concept": "birth-chart",
+          "claim": "Sepharial compared the brain"
+        },
+        {
+          "concept": "birth-chart",
+          "claim": "Ptolemy explains the good"
+        }
+      ],
+      "why": [
+        {
+          "by": "Mind",
+          "text": "We explain what is strange with what is new and strong in our eyes."
+        },
+        {
+          "by": "Standing",
+          "text": "A word from science lends its weight to an older belief."
+        },
+        {
+          "by": "Physics",
+          "text": "Sometimes the picture is right. The heart and the brain do work with electricity."
+        }
+      ],
+      "test": "List how writers explained the soul in each century, with the date of the machine they used. Does the picture always follow the machine within a lifetime?",
+      "try": "Finish this sentence: the mind is like a computer because. Then finish it again with: like a mill, like a clock, like a radio. What does each picture show, and what does it hide?"
     }
   ]
 }

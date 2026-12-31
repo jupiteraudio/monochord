@@ -45,6 +45,9 @@ Each question was written down before the sum was run. What failed stays here to
 41. **How far can Mercury and Venus stand from the Sun?** Every day for a hundred years: 27.8 and 47.2 degrees.
 42. **Do the signs of the seven planets use every way to join circle, crescent and cross?** No: five of the seven.
 43. **How does a circle of twelve split?** Into four triangles and three squares, and each place has its own pair, because 3 and 4 have no common divisor.
+44. **How many statements does one birth chart give?** 2,000 random charts for The Hague, with the rules of tools/chart.mjs: 86 on average, from 71 to 112.
+45. **Do the statements agree?** The seven old planets in the same charts: 70% have both an easy and a hard aspect.
+46. **How fast do signs rise?** At 52 degrees north from 51 minutes (Aries) to 172 (Virgo). At 60 degrees from 29 to 195.
 
 Two slips in the NIST handbook of 2005 came to light: the magnetic moment of fluorine-19 is printed as 2.6887 (measured: 2.6289), and the atomic number of lutetium as 17 (it is 71). The two lists of lines in the book, taken out separately by program, agree in 11,978 lines and differ in two.
 

@@ -834,3 +834,20 @@ Why it may be so:
 How to test it: For any sign, find the oldest drawing and the oldest explanation. How many years lie between them?
 
 Try it: Take the sign on a button of your washing machine. Give it a spiritual meaning. Notice how quickly it fits.
+
+## Each age explains the soul with its newest machine
+
+When a new force or machine is found, people soon use it to explain the mind, the stars and the soul.
+
+- Sepharial compared the brain with a radio that is tuned at birth. Note: He wrote that the electric state of the air at birth sets the waves to which a brain will answer. Radio was the great news of those years. No such waves from the planets have been measured, and he gives no measurement. [Single witness. Taught or told] For: Sepharial, Astrology: How to Make and Read Your Own Horoscope, section IV, chapter V.
+- Ptolemy explains the good and the bad planets by weather. Note: Warm and wet make things grow, so Jupiter and Venus are good. Cold and dry make things wither, so Saturn and Mars are hard. The same four qualities stand behind the four elements and the old medicine of Greece. [Single witness. Taught or told] For: Claudius Ptolemy, Tetrabiblos, Book I, tr. J. M. Ashmand, chapters 4 and 5.
+
+Why it may be so:
+
+- Mind: We explain what is strange with what is new and strong in our eyes.
+- Standing: A word from science lends its weight to an older belief.
+- Physics: Sometimes the picture is right. The heart and the brain do work with electricity.
+
+How to test it: List how writers explained the soul in each century, with the date of the machine they used. Does the picture always follow the machine within a lifetime?
+
+Try it: Finish this sentence: the mind is like a computer because. Then finish it again with: like a mill, like a clock, like a radio. What does each picture show, and what does it hide?

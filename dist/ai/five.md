@@ -63,6 +63,7 @@ Number > Numbers and their meanings > The number five.
 
 - [Astrology](astrology.md): Java runs a week of five days beside the week of seven. Your birthday returns after 35 days.
 - [Numbers beyond twelve](beyond-twelve.md): 72: the sacred names of God, one for every five degrees of the sky.
+- [Reading a birth chart](birth-chart.md): Lilly gave each planet points for the place where it stands.
 - [Chakras](chakras.md): Each of the five lower lotuses holds an element, and each element has a shape: a square for earth, a crescent for water, a triangle for fire, a six-pointed star for air, a circle for space.
 - [Chinese medicine](chinese-medicine.md): Each of the five organs has a tone: liver jue, heart zhi, spleen gong, lungs shang, kidneys yu.
 - [Ways of counting](counting-systems.md): The Maya counted in twenties, on fingers and toes. Five has a sign of its own.

@@ -510,6 +510,12 @@
       "why": "They are a short alphabet that has been in use for more than a thousand years.",
       "try": "Draw the seven signs from memory. Then draw one for the Earth.",
       "ask": "If you had to draw your own trade with a circle, a crescent and a cross, how would it look?"
+    },
+    "birth-chart": {
+      "what": "A birth chart is a map of the sky for one minute and one place. Astrologers read it with a list of rules: which planet, in which sign, in which house, and at which angle to the others.",
+      "why": "It is the heart of astrology since the time of Alexandria. To see how the rules work is the best way to judge them.",
+      "try": "Open the Sky page, set your moment of birth and choose Read as a birth chart. Then take the blind test before you believe it.",
+      "ask": "If five portraits lay in front of you without names, would you find your own?"
     }
   }
 }

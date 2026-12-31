@@ -59,6 +59,7 @@ Number > Numbers and their meanings > The number twelve.
 
 - [Astrology](astrology.md): The twelve signs are equal. The twelve constellations they are named after are not.
 - [Numbers beyond twelve](beyond-twelve.md): 108: twelve parts of the sky times nine planets. So the number stands for the universe.
+- [Reading a birth chart](birth-chart.md): A sign needs between 51 minutes and almost three hours to rise in The Hague.
 - [Chinese medicine](chinese-medicine.md): Twelve channels run through the body like twelve rivers through the land. Each has its own river and its own organ.
 - [Circle](circle.md): Arthur gave his knights a round table, so that no seat stood above another.
 - [Crystals](crystals.md): The list of birthstones was fixed by American jewellers in Kansas City in 1912.

@@ -55,6 +55,7 @@ Sound > Resonance. Holds: Falling into step, Cymatics, Transduction, The resonan
 - [Aspects, midpoints and waves](aspects.md): John Addey saw signs, houses and aspects as waves of different length on one circle.
 - [Numbers beyond twelve](beyond-twelve.md): 42: the degrees between a rainbow and the point opposite the Sun.
 - [Bioresonance](bioresonance.md): Every organ and every illness has its own swing. A machine takes it up at the hands, turns it round, and sends it back until the bad swing is gone.
+- [Reading a birth chart](birth-chart.md): Sepharial compared the brain with a radio that is tuned at birth.
 - [Chakras](chakras.md): Every lotus has a seed sound: lam, vam, ram, yam, ham. The opening changes from step to step, and the vowel stays the same.
 - [Chinese medicine](chinese-medicine.md): Each of the five organs has a tone: liver jue, heart zhi, spleen gong, lungs shang, kidneys yu.
 - [Circle](circle.md): Two swings at right angles, one a quarter turn behind the other, add up to a circle. Tesla's turning magnetic field rests on this.

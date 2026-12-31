@@ -70,6 +70,7 @@ Number > Numbers and their meanings > The number four.
 ## Connected to
 
 - [Alchemy](alchemy.md): The Work has four colours: black, white, yellow, red.
+- [Reading a birth chart](birth-chart.md): Ptolemy explains the good and the bad planets by weather.
 - [Chinese medicine](chinese-medicine.md): A day is a small year. Morning is spring, noon is summer, sunset is autumn and midnight is winter.
 - [The number eight](eight.md): Eight is justice, because it can be halved again and again into equal parts down to one.
 - [The first gods](first-gods.md): First came Chaos, says Hesiod. Then came Earth, the deep, and Love.

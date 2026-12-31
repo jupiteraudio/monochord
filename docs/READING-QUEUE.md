@@ -156,3 +156,5 @@ To buy or borrow, best first: Campion, A History of Western Astrology; Burkert, 
 - The twelve signs of the zodiac as symbols: oldest drawings, and who read what in them
 - Arabic and Tibetan astrology
 - Dane Rudhyar, the Huber school, and the rhythm method of Munich, from their own texts
+
+astro.com is not read for this project: its robots.txt closes the site to AI readers from Anthropic. In its place: Tetrabiblos books 2 to 4, Lilly's *Christian Astrology* (1647), the public domain books of Alan Leo.
