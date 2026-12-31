@@ -57,3 +57,4 @@ Cosmos > Astrology > Aspects, midpoints and waves.
 - [Numbers and their meanings](numbers.md): With the usual margins, more than half of all planet pairs make an aspect.
 - [Pentagram](pentagram.md): Mercury never stands more than 28 degrees from the Sun, and Venus never more than 47.
 - [Planets beyond Saturn](newer-planets.md): Mercury never stands more than 28 degrees from the Sun, and Venus never more than 47.
+- [Reading a birth chart](birth-chart.md): In two cases out of three the books say both yes and no about the same planet.

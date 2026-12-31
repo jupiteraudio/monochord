@@ -75,7 +75,7 @@
 - Sefaria, Sefaria, online. Still to read. https://www.sefaria.org
 - Magie: Rezeptions- und diskursgeschichtliche Analysen, Bernd-Christian Otto, 2011. Still to read.
 - Magic in the Middle Ages, Richard Kieckhefer, 1989. Still to read.
-- Tetrabiblos, Ptolemy, 2nd century. Still to read.
+- Tetrabiblos, Ptolemy, 2nd century. Read in part. The first book is read in part: planets, signs, houses, dignities. Books two to four are next.
 - The Greek Magical Papyri in Translation, Hans Dieter Betz (ed.), 1986. Still to read.
 - De radiis (On Rays), attributed to al-Kindi, 9th century. Still to read.
 - A History of Western Astrology, Jim Tester, 1987. Still to read.
@@ -346,7 +346,7 @@
 - The Bacchae, Euripides, 405 BC. Still to read. https://www.gutenberg.org/ebooks/8418
 - The Popol Vuh, Lewis Spence, 1908. Still to read. https://www.gutenberg.org/ebooks/56550
 - Babylonian-Assyrian Birth-Omens, Morris Jastrow, 1914. Still to read. https://www.gutenberg.org/ebooks/35791
-- Astrology: How to Make and Read Your Own Horoscope, Sepharial, 1920. Still to read. https://www.gutenberg.org/ebooks/46963
+- Astrology: How to Make and Read Your Own Horoscope, Sepharial, 1920. Read whole. A small handbook of 1920. Read whole on 31 December. The rules for reading a chart on the Sky page follow it. https://www.gutenberg.org/ebooks/46963
 - Elements, Book I, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html
 - Elements, subject index (Books I-XIII), Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/subjindex.html
 - Elements, Book XIII, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookXIII/bookXIII.html
@@ -857,3 +857,15 @@
 - Ptolemy's Harmonics, Joseph Crane, Kepler College Library, date not checked. Cited in the almanac. https://library.keplercollege.org/?p=294
 - The 12 Earthly Branches, CosmicChart, 2026. Cited in the almanac. https://cosmicchart.pages.dev/learn/earthly-branches
 - Astronomy Engine, Don Cross, 2023. Cited in the almanac. https://github.com/cosinekitty/astronomy
+- Tetrabiblos, Book I, tr. J. M. Ashmand, Claudius Ptolemy, about 150. Cited in the almanac. https://www.gutenberg.org/ebooks/70850
+- Table to examine the strength and debility of each planet, William Lilly, table after, 1647. Cited in the almanac. https://astrogrammar.com/wp-content/uploads/2019/07/190723_Lillys_Scoring_System.pdf
+- Aspect patterns in astrology, Celesian, 2026. Cited in the almanac. https://www.celesian.com/blog/aspect-patterns-grand-trine-t-square-yod
+- The lunation cycle, after Rudhyar, Viastaro, 2026. Cited in the almanac. https://viastaro.com/learning/concept-lunation-cycle
+- Encyclopedia of Astrology, Viastaro, 2026. Cited in the almanac. https://viastaro.com/learning/course/encyclopedia-astrology
+- Out of bounds planets, Celesian, 2026. Cited in the almanac. https://www.celesian.com/blog/out-of-bounds-planets-astrology-meaning
+- Decoding rare birth charts, MindBodyHow, 2025. Cited in the almanac. https://mindbodyhow.blog/decoding-rare-birth-charts-secrets-destiny-28185
+- Chart patterns, after Marc Edmund Jones, Kim Falconer, date not checked. Cited in the almanac. https://www.kimfalconer.com/chart_patterns.html
+- Astrology glossary, Natal Wheel, 2026. Cited in the almanac. https://natalwheel.com/learn.html
+- Learn Hellenistic astrology, Classical Astronomy Astrology, 2026. Cited in the almanac. https://get.classicalastronomyastrology.com/learn
+- Annual profections, The Astrology Podcast, 2018. Cited in the almanac. https://theastrologypodcast.com/wp-content/uploads/2018/04/annual-profections-slides.pdf
+- The Barnum effect: definition, origin and examples, C2Care, 2026. Cited in the almanac. https://www.c2.care/en/barnum-effect/

@@ -1,0 +1,59 @@
+# Reading a birth chart
+
+A birth chart is read by adding up many small rules. Here is where the rules come from, how many there are, and why one of them always fits.
+
+## In plain words
+
+A birth chart is a map of the sky for one minute and one place. Astrologers read it with a list of rules: which planet, in which sign, in which house, and at which angle to the others.
+
+It is the heart of astrology since the time of Alexandria. To see how the rules work is the best way to judge them.
+
+Try it: Open the Sky page, set your moment of birth and choose Read as a birth chart. Then take the blind test before you believe it.
+
+A question: If five portraits lay in front of you without names, would you find your own?
+
+Also called: natal chart, nativity, horoscope reading, dignities, sect. Numbers: 4, 7, 10, 12.
+
+## The word
+
+Nativity comes from the Latin for birth.
+
+## What the sources say
+
+- A chart is read like a sentence. The planet says who, the sign how, and the house where. Note: Saturn means holding back, and the eleventh house means friends. So Saturn there means few friends. Every line of an old reading is made this way. [Single witness. Taught or told] For: Sepharial, Astrology: How to Make and Read Your Own Horoscope, section III, chapter I.
+- Ptolemy explains the good and the bad planets by weather. Note: Warm and wet make things grow, so Jupiter and Venus are good. Cold and dry make things wither, so Saturn and Mars are hard. The same four qualities stand behind the four elements and the old medicine of Greece. [Single witness. Taught or told] For: Claudius Ptolemy, Tetrabiblos, Book I, tr. J. M. Ashmand, chapters 4 and 5.
+- A hard planet is softened by its opposite. That is why Saturn belongs to the day and Mars to the night. Note: The heat of the day tempers the cold of Saturn, and the damp of the night tempers the dryness of Mars. So the first question to a chart is not the sign but the hour: day or night? [Single witness. Taught or told] For: Claudius Ptolemy, Tetrabiblos, Book I, tr. J. M. Ashmand, chapter 7.
+- Lilly gave each planet points for the place where it stands. Note: Five for its own sign, then four, three, two and one, and minus points for the signs opposite. The places come from Ptolemy, and the points came 1,500 years later. [Several witnesses. Taught or told] For: William Lilly, table after, Table to examine the strength and debility of each planet; Claudius Ptolemy, Tetrabiblos, Book I, tr. J. M. Ashmand, chapters 20 to 23.
+- Sepharial compared the brain with a radio that is tuned at birth. Note: He wrote that the electric state of the air at birth sets the waves to which a brain will answer. Radio was the great news of those years. No such waves from the planets have been measured, and he gives no measurement. [Single witness. Taught or told] For: Sepharial, Astrology: How to Make and Read Your Own Horoscope, section IV, chapter V.
+- Sepharial wrote that seven new planets would not change one paragraph of his book. Note: Pluto was found in 1930, and the books of astrology were rewritten to make room for it. [Single witness. About the past] For: Sepharial, Astrology: How to Make and Read Your Own Horoscope, introduction.
+- A portrait that fits everyone feels as if it was made for you. Note: Forer took sentences from a book of astrology and gave all 39 students the same page as their own result. Of them, 34 gave it four or five points out of five. [Single witness. Can be tested] For: C2Care, The Barnum effect: definition, origin and examples.
+- A full reading of one chart holds about 86 statements. Note: We counted them in 2,000 random charts, with the rules used on the Sky page. With so many statements some will fit anybody. That is why the page shows how many births share each one. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 44.
+- In two cases out of three the books say both yes and no about the same planet. Note: We looked at the seven old planets in 2,000 random charts. In 70 percent of the cases a planet had an easy aspect and a hard one at once. The reader has to choose, and the choice is not in the sky. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 45.
+- A sign needs between 51 minutes and almost three hours to rise in The Hague. Note: Aries is the fastest and Virgo among the slowest. So an hour of birth that is wrong by half an hour can change the rising sign, and with it all houses. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 46.
+
+## History
+
+- about 150: Ptolemy explains the planets by heat, cold, wet and dry. (Claudius Ptolemy, Tetrabiblos, Book I, tr. J. M. Ashmand)
+- 1647: William Lilly turns the dignities into points. (William Lilly, table after, Table to examine the strength and debility of each planet)
+- 1920: Sepharial puts the whole art into one small handbook. (Sepharial, Astrology: How to Make and Read Your Own Horoscope)
+- 1948: Bertram Forer gives 39 students one and the same portrait. (C2Care, The Barnum effect: definition, origin and examples)
+
+## Its place
+
+Cosmos > Astrology > Reading a birth chart.
+
+## Connected to
+
+- [Houses and quarters](houses.md): A chart is read like a sentence. The planet says who, the sign how, and the house where.
+- [Signs of the planets](planet-glyphs.md): A chart is read like a sentence. The planet says who, the sign how, and the house where.
+- [The number four](four.md): Ptolemy explains the good and the bad planets by weather.
+- [The number two](two.md): A hard planet is softened by its opposite. That is why Saturn belongs to the day and Mars to the night.
+- [The number five](five.md): Lilly gave each planet points for the place where it stands.
+- [Resonance](resonance.md): Sepharial compared the brain with a radio that is tuned at birth.
+- [The electric body](electric-body.md): Sepharial compared the brain with a radio that is tuned at birth.
+- [Falling into step](in-step.md): Sepharial compared the brain with a radio that is tuned at birth.
+- [Planets beyond Saturn](newer-planets.md): Sepharial wrote that seven new planets would not change one paragraph of his book.
+- [Astrology since 1900](modern-astrology.md): A portrait that fits everyone feels as if it was made for you.
+- [Numbers and their meanings](numbers.md): A full reading of one chart holds about 86 statements.
+- [Aspects, midpoints and waves](aspects.md): In two cases out of three the books say both yes and no about the same planet.
+- [The number twelve](twelve.md): A sign needs between 51 minutes and almost three hours to rise in The Hague.

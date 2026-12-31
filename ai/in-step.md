@@ -49,6 +49,7 @@ Sound > Resonance > Falling into step.
 - [Aspects, midpoints and waves](aspects.md): Two is the smoothest number in music and the tense one in astrology.
 - [Astrology](astrology.md): Signs and stars have slipped apart by almost one whole sign.
 - [Numbers beyond twelve](beyond-twelve.md): 60: heaven counts by six and earth by five. They meet after thirty years, and all signs come round after sixty.
+- [Reading a birth chart](birth-chart.md): Sepharial compared the brain with a radio that is tuned at birth.
 - [Chinese medicine](chinese-medicine.md): What goes too far does harm. What comes after it holds it back, and only then can things grow.
 - [Crystals](crystals.md): Gerolamo Cardano wore one stone after another and noted how his luck went with each.
 - [Resonance](resonance.md): Two clocks on one beam fell into step by themselves.

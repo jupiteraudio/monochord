@@ -45,6 +45,7 @@ Cosmos > Astrology > Planets beyond Saturn.
 
 - [Aspects, midpoints and waves](aspects.md): Mercury never stands more than 28 degrees from the Sun, and Venus never more than 47.
 - [Astrology](astrology.md): Sun and Moon have one sign each, and the five planets two each. That makes twelve.
+- [Reading a birth chart](birth-chart.md): Sepharial wrote that seven new planets would not change one paragraph of his book.
 - [Astrology since 1900](modern-astrology.md): A school in Hamburg reads eight planets that nobody has ever seen.
 - [The number twelve](twelve.md): The old order of the signs had no seat left for a new planet.
 - [The number five](five.md): Five bodies are officially dwarf planets: Ceres, Pluto, Haumea, Makemake and Eris.

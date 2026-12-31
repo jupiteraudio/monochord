@@ -41,6 +41,7 @@ Cosmos > Astrology > Astrology since 1900.
 
 ## Connected to
 
+- [Reading a birth chart](birth-chart.md): A portrait that fits everyone feels as if it was made for you.
 - [Astrology](astrology.md): Around 1900 the birth chart began to speak about who you are, and less about what will happen.
 - [The Theosophical Society](theosophy.md): Around 1900 the birth chart began to speak about who you are, and less about what will happen.
 - [The number twelve](twelve.md): The daily horoscope began with a princess in a newspaper.

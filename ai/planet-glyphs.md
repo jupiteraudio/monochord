@@ -39,6 +39,7 @@ Cosmos > Astrology > Signs of the planets.
 
 ## Connected to
 
+- [Reading a birth chart](birth-chart.md): A chart is read like a sentence. The planet says who, the sign how, and the house where.
 - [The number seven](seven.md): The signs of the planets go back to Greek handwriting of late antiquity.
 - [Circle](circle.md): Circle is spirit, crescent is soul, cross is matter.
 - [The Theosophical Society](theosophy.md): Circle is spirit, crescent is soul, cross is matter.

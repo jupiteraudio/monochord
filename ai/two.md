@@ -66,6 +66,7 @@ Number > Numbers and their meanings > The number two.
 - [Alchemy](alchemy.md): The Work told as a wedding: king and queen die, are dissolved, become an egg, a bird and ash, and wake again.
 - [Aspects, midpoints and waves](aspects.md): Triangle and hexagon are called easy. Line and square are called hard.
 - [Bioresonance](bioresonance.md): A wave and its mirror cancel out. So a mirrored swing can silence an illness.
+- [Reading a birth chart](birth-chart.md): A hard planet is softened by its opposite. That is why Saturn belongs to the day and Mars to the night.
 - [Chakras](chakras.md): Power sleeps at the root like a snake, coiled three and a half times. When she wakes she climbs to the crown and meets stillness there.
 - [Chinese medicine](chinese-medicine.md): At its height yin becomes yang, and yang becomes yin.
 - [Ways of counting](counting-systems.md): The Book of Changes is built by doubling: 1, 2, 4, 8, and on to 64.

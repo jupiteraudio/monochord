@@ -91,6 +91,7 @@ Size in motion: the turning sky, and the human being as its image.
   - [Orbits in step](ai/orbits-in-step.md)
   - [Sounding cosmos](ai/sounding-cosmos.md)
 - [Astrology](ai/astrology.md)
+  - [Reading a birth chart](ai/birth-chart.md)
   - [Planets beyond Saturn](ai/newer-planets.md)
   - [Astrology since 1900](ai/modern-astrology.md)
   - [Houses and quarters](ai/houses.md)
@@ -259,6 +260,21 @@ Healing by the swings of the body itself, as its teachers say, and what happened
 - There is a real medicine of resonance: the scanner. Hydrogen in the body is tuned by a strong magnet, struck with radio, and answers. Note: Here the tone is known to many decimals, and it follows from the magnet. It draws a picture and heals nothing by itself. [Single witness. Can be tested] For: Richard Feynman, The Feynman Lectures on Physics, volume I, chapter 23: Resonance, magnetic resonance.
 - For cancer there is no sign that it helps. Note: The danger is the time lost. Please keep to your doctors, and tell them what else you do. [Single witness. Can be tested] For: Memorial Sloan Kettering Cancer Center, BioResonance Therapy, overview.
 - In 2020 the last of these devices left the register of medical devices in Australia. Note: Reported by one of the people who had asked for it. [Single witness. About the past] For: Loretta Marron, Australia cancels all bioresonance devices, guest post at edzardernst.com, the post.
+
+## Reading a birth chart
+
+A birth chart is read by adding up many small rules. Here is where the rules come from, how many there are, and why one of them always fits.
+
+- A chart is read like a sentence. The planet says who, the sign how, and the house where. Note: Saturn means holding back, and the eleventh house means friends. So Saturn there means few friends. Every line of an old reading is made this way. [Single witness. Taught or told] For: Sepharial, Astrology: How to Make and Read Your Own Horoscope, section III, chapter I.
+- Ptolemy explains the good and the bad planets by weather. Note: Warm and wet make things grow, so Jupiter and Venus are good. Cold and dry make things wither, so Saturn and Mars are hard. The same four qualities stand behind the four elements and the old medicine of Greece. [Single witness. Taught or told] For: Claudius Ptolemy, Tetrabiblos, Book I, tr. J. M. Ashmand, chapters 4 and 5.
+- A hard planet is softened by its opposite. That is why Saturn belongs to the day and Mars to the night. Note: The heat of the day tempers the cold of Saturn, and the damp of the night tempers the dryness of Mars. So the first question to a chart is not the sign but the hour: day or night? [Single witness. Taught or told] For: Claudius Ptolemy, Tetrabiblos, Book I, tr. J. M. Ashmand, chapter 7.
+- Lilly gave each planet points for the place where it stands. Note: Five for its own sign, then four, three, two and one, and minus points for the signs opposite. The places come from Ptolemy, and the points came 1,500 years later. [Several witnesses. Taught or told] For: William Lilly, table after, Table to examine the strength and debility of each planet; Claudius Ptolemy, Tetrabiblos, Book I, tr. J. M. Ashmand, chapters 20 to 23.
+- Sepharial compared the brain with a radio that is tuned at birth. Note: He wrote that the electric state of the air at birth sets the waves to which a brain will answer. Radio was the great news of those years. No such waves from the planets have been measured, and he gives no measurement. [Single witness. Taught or told] For: Sepharial, Astrology: How to Make and Read Your Own Horoscope, section IV, chapter V.
+- Sepharial wrote that seven new planets would not change one paragraph of his book. Note: Pluto was found in 1930, and the books of astrology were rewritten to make room for it. [Single witness. About the past] For: Sepharial, Astrology: How to Make and Read Your Own Horoscope, introduction.
+- A portrait that fits everyone feels as if it was made for you. Note: Forer took sentences from a book of astrology and gave all 39 students the same page as their own result. Of them, 34 gave it four or five points out of five. [Single witness. Can be tested] For: C2Care, The Barnum effect: definition, origin and examples.
+- A full reading of one chart holds about 86 statements. Note: We counted them in 2,000 random charts, with the rules used on the Sky page. With so many statements some will fit anybody. That is why the page shows how many births share each one. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 44.
+- In two cases out of three the books say both yes and no about the same planet. Note: We looked at the seven old planets in 2,000 random charts. In 70 percent of the cases a planet had an easy aspect and a hard one at once. The reader has to choose, and the choice is not in the sky. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 45.
+- A sign needs between 51 minutes and almost three hours to rise in The Hague. Note: Aries is the fastest and Virgo among the slowest. So an hour of birth that is wrong by half an hour can change the rising sign, and with it all houses. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 46.
 
 ## Chakras
 

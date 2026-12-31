@@ -48,7 +48,7 @@ Zodiac comes from the Greek for circle of animals. Horoscope is the watcher of t
 
 ## Its place
 
-Cosmos > Astrology. Holds: Planets beyond Saturn, Astrology since 1900, Houses and quarters, Aspects, midpoints and waves, Signs of the planets.
+Cosmos > Astrology. Holds: Reading a birth chart, Planets beyond Saturn, Astrology since 1900, Houses and quarters, Aspects, midpoints and waves, Signs of the planets.
 
 ## Connected to
 
