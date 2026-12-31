@@ -30,6 +30,8 @@ Etymology still to be read.
 - A galloping horse breathes once with each stride. Note: The body forces it. Human runners are freer: two, three or four steps to a breath, or two and a half, or no rule at all. [Single witness. Can be tested] For: Monica Daley, Dennis Bramble and David Carrier, Impact Loading and Locomotor-Respiratory Coordination Significantly Influence Breathing Dynamics in Running Humans, abstract.
 - Running mice do not do it. Note: A good reminder. Two rhythms in one body can also ignore each other. [Single witness. Can be tested] For: Coralie Hérent and others, Absent phasing of respiratory and locomotor rhythms in running mice, title and abstract.
 - The golden ratio is the hardest to catch. What must never repeat finds shelter there. Note: We drew twenty thousand numbers by chance, and none was harder to come near with small whole numbers. A leaf that shades no other leaf and an orbit that escapes a rhythmic pull have the same need. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 2.
+- A fever that comes back is two rounds that meet: the breath that guards the body, and the illness that hides in it. Note: The guard goes round once in a day and a night. Where it meets the illness, the attack begins. If the illness sits deeper, the two miss each other, and the fever comes only every second day or later. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, ch. 35 on malaria.
+- In malaria the fever does keep time: the parasites ripen in the blood cells for two or three days, then the cells burst. Note: The old book saw the rhythm rightly and guessed at two cycles that meet. The real clock is in the parasite. Not every patient shows the rhythm. [Single witness. Can be tested] For: Authors named at the link, Malaria, in Medical Microbiology, 4th ed., on the red cell stage.
 
 ## History
 
@@ -53,3 +55,5 @@ Sound > Resonance > Falling into step.
 - [The number one](one.md): A galloping horse breathes once with each stride.
 - [Golden ratio](golden-ratio.md): The golden ratio is the hardest to catch. What must never repeat finds shelter there.
 - [Leaf spirals](leaf-spirals.md): The golden ratio is the hardest to catch. What must never repeat finds shelter there.
+- [Chinese medicine](chinese-medicine.md): A fever that comes back is two rounds that meet: the breath that guards the body, and the illness that hides in it.
+- [Microbes](microbes.md): In malaria the fever does keep time: the parasites ripen in the blood cells for two or three days, then the cells burst.

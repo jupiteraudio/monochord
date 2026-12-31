@@ -46,6 +46,10 @@ The words qi (breath, vapour) and mai (vessel, channel) are still to be traced.
 - At its height yin becomes yang, and yang becomes yin. Note: The deepest cold brings heat, says the text, and the greatest heat brings cold. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, ch. 5.
 - The wise treat what is not yet ill. To wait for the illness is like digging a well when you are already thirsty. Note: The best doctor treats the skin, the next one the flesh, and the last one the organs, when half the sick die. Sleep, food and season come before needle and herb. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, ch. 2.
 - With someone who clings to ghosts and gods you cannot speak of the highest virtue. Note: A sober line from a book that is often sold as mystical. In its own time it was a step away from magic. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, ch. 11.
+- When the weather is mild the channels run calm, like rivers. In cold they thicken, in heat they boil over, in storm they rise in waves. Note: So the healer looks at the sky before taking the needle. What has just come in has no fixed place yet and moves with the wave. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, ch. 27.
+- A person ill in the stomach channel starts at the sound of wood, but not at bells and drums. Note: The stomach belongs to earth, and wood overcomes earth. So the sound of wood frightens it. It is the idea of a string that answers, turned into fear. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, ch. 30.
+- Every feeling moves the breath in its own way: anger lifts it, joy loosens it, grief melts it, fear sinks it, fright scatters it, brooding ties it in a knot. Note: Three more are not feelings: cold draws the breath in, heat lets it out, hard work wears it down. That makes nine. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, ch. 39.
+- A fever from cold goes inward through six layers in six days, and leaves them in the same order in the next six. Note: First come the three yang layers, then the three yin. What came in first gets well first. It is a teaching of the time and not a rule to treat a fever by. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, ch. 31.
 
 ## History
 
@@ -80,5 +84,7 @@ Cosmos > As above, so below > Chinese medicine. Holds: Reiki.
 - [The number seven](seven.md): A girl changes in steps of seven years, a boy in steps of eight.
 - [The number eight](eight.md): A girl changes in steps of seven years, a boy in steps of eight.
 - [The number two](two.md): At its height yin becomes yang, and yang becomes yin.
+- [The number six](six.md): A fever from cold goes inward through six layers in six days, and leaves them in the same order in the next six.
 - [The electric body](electric-body.md): The body gives off light, a thousand times too weak for the eye. It is brightest in the late afternoon, and on the face.
+- [Falling into step](in-step.md): A fever that comes back is two rounds that meet: the breath that guards the body, and the illness that hides in it.
 - [Reiki](reiki.md): A life force flows through the hands to whoever needs it. The healer only lets it pass.

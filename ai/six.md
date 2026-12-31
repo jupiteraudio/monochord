@@ -67,6 +67,7 @@ Number > Numbers and their meanings > The number six.
 
 - [Numbers beyond twelve](beyond-twelve.md): 42: the books of Hermes, with all the wisdom of the Egyptian priests: thirty-six of philosophy and six of medicine.
 - [Chakras](chakras.md): Six lotuses stand one above the other along the spine, and a seventh, with a thousand petals, crowns the head.
+- [Chinese medicine](chinese-medicine.md): A fever from cold goes inward through six layers in six days, and leaves them in the same order in the next six.
 - [Crystals](crystals.md): A crystal can turn onto itself by a half, a third, a quarter or a sixth, and by nothing else. A fifth is barred by the golden ratio.
 - [Gematria](gematria.md): 666 is the emperor Nero, written in Hebrew letters.
 - [Measured temples](measured-temples.md): Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep.

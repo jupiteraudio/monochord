@@ -15,6 +15,7 @@ Two moving things that share a space have two ways to last. They fall into step 
 - New leaves often stand about 137.5 degrees from the last one: the circle cut in the golden ratio. [Single witness. Can be tested] For: A. Košmrlj, Princeton University, MAE 545, lecture 12: phyllotaxis.
 - Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves. Note: The pull between the moons keeps the ratio in place. [Single witness. Can be tested] For: European Space Agency, The orbits of the Galilean moons.
 - In carbon dioxide one swing is almost exactly the octave of another: 1,337 to 667. The two mix, and the gas holds warmth on a wider band. Note: The numbers count waves in a centimetre. The authors call the octave accidental. About half of what this gas does to the warmth of the Earth rests on it. [Single witness. Can be tested] For: Robin Wordsworth and others, Fermi Resonance and the Quantum Mechanical Basis of Global Warming, the Fermi resonance.
+- A fever that comes back is two rounds that meet: the breath that guards the body, and the illness that hides in it. Note: The guard goes round once in a day and a night. Where it meets the illness, the attack begins. If the illness sits deeper, the two miss each other, and the fever comes only every second day or later. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, ch. 35 on malaria.
 
 Why it may be so:
 
