@@ -60,9 +60,11 @@ Number > Numbers and their meanings > The number ten.
 ## Connected to
 
 - [Alchemy](alchemy.md): Whoever makes the stone may spend one tenth of its yield on the world. The other nine belong to God, through people in need.
+- [Astrology](astrology.md): China turns a wheel of ten and a wheel of twelve together. They meet again after sixty.
 - [Numbers beyond twelve](beyond-twelve.md): 32: ten Sefirot and twenty-two letters are the thirty-two paths of wisdom.
 - [Ways of counting](counting-systems.md): The Babylonians counted in sixties. They had only two signs, one for a unit and one for ten.
 - [The number eleven](eleven.md): Eleven oversteps ten, the number of the commandments, and does not reach twelve, the number of grace. So it stands for sin and penance.
+- [The first gods](first-gods.md): As far as sky is above earth, so far is the deep below it.
 - [The number five](five.md): Five holds the middle of ten and shares it in two equal halves. So it was called justice.
 - [The number four](four.md): Four holds ten inside it, because one, two, three and four add up to ten.
 - [Measured temples](measured-temples.md): Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep.

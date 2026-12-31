@@ -63,6 +63,7 @@ Number > Numbers and their meanings > The number eight.
 
 ## Connected to
 
+- [Astrology](astrology.md): Burma has eight signs for a week of seven days.
 - [Numbers beyond twelve](beyond-twelve.md): 13: seals on the way up. The first three belong to matter, the last to the one who keeps silent.
 - [Chakras](chakras.md): Pair the wheels from the outside in: one with seven, two with six, three with five. Each pair makes eight, and the heart is its own partner.
 - [Chinese medicine](chinese-medicine.md): A girl changes in steps of seven years, a boy in steps of eight.

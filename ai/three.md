@@ -68,11 +68,14 @@ Number > Numbers and their meanings > The number three.
 ## Connected to
 
 - [Alchemy](alchemy.md): The Work can be sung. Fifty pictures each carry a verse and a fugue for three voices.
+- [Astrology](astrology.md): Egypt counted thirty-six: every ten days another group of stars rose at dawn.
 - [Numbers beyond twelve](beyond-twelve.md): 40: Moses stayed forty days on the mountain, three times over: for the law, its soul and the soul of its soul.
+- [The first gods](first-gods.md): Three kings rule heaven in turn, and each one falls to his youngest son.
 - [The number five](five.md): Five is marriage, because it joins the first even number with the first odd one.
 - [The number four](four.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
 - [Falling into step](in-step.md): The simpler the ratio, the wider the door. One to one catches most easily, then two to one, then three to two.
 - [As above, so below](macrocosm-and-microcosm.md): There are three worlds, elementary, celestial and intellectual, and each lower one is ruled by the one above.
+- [Planets beyond Saturn](newer-planets.md): Neptune goes round three times while Pluto goes round twice.
 - [The number nine](nine.md): The world tree carries nine worlds.
 - [Numbers and their meanings](numbers.md): Odd numbers are male and even ones female.
 - [The number one](one.md): The Way produced one, one produced two, two produced three, and three produced all things.

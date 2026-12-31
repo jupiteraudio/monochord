@@ -142,6 +142,7 @@ Many traditions pick one full number, and then judge its neighbours. Nine falls 
 - Eleven oversteps ten, the number of the commandments, and does not reach twelve, the number of grace. So it stands for sin and penance. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XIIII.
 - Above the seven planets lies an eighth nature. The soul lays down one fault at each sphere and enters it free, singing. [Single witness. Taught or told] For: Corpus Hermeticum, Books I and XIII (Italian edition), I, 25-26.
 - Eight is the day after the week: circumcision on the eighth day, David the eighth son. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. XI.
+- Nine days it falls, and on the tenth it lands. Hesiod uses this step again and again. Note: An anvil falls for nine days. Ocean has nine streams, and the tenth is the Styx. A god who swears falsely is shut out for nine years and comes back in the tenth. Nine nights with Memory give nine Muses. Nine is the journey, ten is the arrival. [Single witness. Can be worked out] For: Hesiod, Theogony, tr. H. G. Evelyn-White, lines 56, 720, 790, 803.
 
 Why it may be so:
 
@@ -352,6 +353,7 @@ Some of the best known "ancient" ideas are younger than the railway. The thing m
 - In the old text the elements are yellow, white, red, smoky and white. The rainbow, red below and violet above, came in the 1930s. Note: Judith uses the rainbow and says openly that the Tantric texts have other colours. The seven colours of the rainbow are themselves a choice made by Newton. [Several witnesses. About the past] For: Arthur Avalon (Sir John Woodroffe), The Serpent Power, with the Description of the Six Centres of Purnananda, pp. 141-142; Kurt Leland, The Rainbow Body: How the Western Chakra System Came to Be.
 - The one system called Traditional Chinese Medicine was put together in the 1950s. Note: The texts are two thousand years old. Before that time there were many schools side by side, and they often disagreed. The state chose, joined and taught one version. [Several witnesses. About the past] For: Xiaoping Fang, Communist Medicine: the emergence of TCM and barefoot doctors; East Asian Science, Technology and Society, Outline of the History of Chinese Medicine in the People's Republic of China.
 - The list of birthstones was fixed by American jewellers in Kansas City in 1912. Note: Before it lie the twelve stones on the breast of the high priest and the twelve foundations of the city in Revelation. But the old lists do not agree with each other, nor with the new one. In 2002 a stone was added that was found in 1967. [Single witness. About the past] For: Wikipedia, Birthstone, history.
+- The unlucky opal is a modern idea. Note: In the Middle Ages it was one of the luckiest stones. Kunz points to a novel by Walter Scott, read carelessly, and to stone cutters who had to pay when the brittle opal broke. [Single witness. About the past] For: George Frederick Kunz, The Curious Lore of Precious Stones, ch. V.
 
 Why it may be so:
 
@@ -598,6 +600,8 @@ An aura, a magnetism in the body, a force that heals wounds. Each of these was s
 - An old recipe against fever led to one of the best drugs against malaria. Note: Ge Hong, the alchemist, had soaked sweet wormwood in cold water where others boiled it. Tu Youyou saw that heat might destroy what worked. Her team tried many hundreds of recipes, and most led nowhere. The book gave the hint, and the test gave the drug. [Several witnesses. Can be tested] For: Xin-zhuan Su and Louis H. Miller, The discovery of artemisinin and the Nobel Prize in Physiology or Medicine; The Nobel Prize, Tu Youyou, in Women who changed science.
 - The repeating pattern of the chemical elements confirms the harmonic order that Pythagoras taught. Note: Hall writes this in 1928, of Newlands and his law of octaves. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 242.
 - Each crystal has its own note and heals through it. Note: The first half has a true core: cut to size and driven by a current, a quartz keeps its tone better than any bell. A stone that lies in the hand is at rest. Nothing drives it, so it has nothing to give. [Disputed. Taught or told] For: Judy Hall, The Crystal Bible, on formation and healing. Against: Time magazine, Do healing crystals actually work?, the study of Christopher French.
+- A cure can move from stone to stone when a name moves. Note: Egypt put a blue copper stone in eye-washes, and copper really does tighten the skin of the eye. Then costly lapis lazuli took its place, because it was blue too. Lapis was called sapphire. When that name passed to the gem we know, the cure went with it. [Single witness. About the past] For: George Frederick Kunz, The Curious Lore of Precious Stones, ch. XI, sapphire.
+- A new planet gets its name first. The meaning follows the name. Note: Eris was named after the goddess of strife because she had started a quarrel about Pluto. Now astrologers read strife from her place in a chart. Makemake comes from Easter Island and Haumea from Hawaii. Would they mean the same with other names? [Single witness. About the past] For: Walter Pullen, Astrolog, Dwarf planets in astrology.
 
 Why it may be so:
 
@@ -735,3 +739,60 @@ Why it may be so:
 How to test it: Ask what the likeness foretells that you do not know yet. Then look. A true one tells you something new.
 
 Try it: Take two things on this site that look alike. Write down what would prove you wrong, before you search.
+
+## Two wheels, one long count
+
+China, Java and the Maya never met over their calendars. Yet they did the same thing: let two short counts run side by side until they meet again.
+
+- China turns a wheel of ten and a wheel of twelve together. They meet again after sixty. Note: It counted days on oracle bones more than 3,000 years ago. Of the 120 possible pairs only half ever come up, because ten and twelve are both even. The twelve animals came later. [Several witnesses. Can be worked out] For: Wikipedia, Sexagenary cycle; Monochord, Our own sums, with the code to run them again, question 27.
+- The Maya read a day from 13 numbers and 20 names: 260 days, and none alike. Note: Together with the year of 365 days it makes a larger wheel, which closes after 52 years. In the highlands of Guatemala day-keepers still use it. [Several witnesses. Can be worked out] For: Wikipedia, Tzolkin; Thomas Chanier, The Mayan Long Count Calendar; Monochord, Our own sums, with the code to run them again, question 27.
+- Java runs a week of five days beside the week of seven. Your birthday returns after 35 days. Note: The pair of names is asked about before a wedding. A longer wheel of 30 weeks closes after 210 days. That is also five times six times seven. [Several witnesses. Can be worked out] For: Authors named at the link, The mathematics of the Javanese calendar; Monochord, Our own sums, with the code to run them again, question 27.
+- The days of the week follow the interval of the fourth. Start with Saturn, count four planets, and you are at the Sun; four more, and you are at the Moon. Note: Dio gives a second reason, with the same result: every hour has its planet, and the first hour names the day. Both work because 24 divided by 7 leaves 3. [Single witness. Can be worked out] For: Cassius Dio, Roman History, book 37, chapters 17 to 19, tr. Earnest Cary, ch. 18.
+
+Why it may be so:
+
+- Arithmetic: Two wheels meet after their smallest common multiple. With 13 and 20 every pair comes up. With 10 and 12 only half of them do.
+- Memory: Ten names and twelve names are easy to learn. Sixty are not.
+- Meaning: Each day has two names, so it can be read from two sides.
+
+How to test it: Look for a calendar that shares no history with these and still has two wheels. If the idea is that simple, there should be one.
+
+Try it: Clap in threes with one hand and in fours with the other. They fall together on every twelfth beat.
+
+## The youngest takes the throne
+
+In Greece, in Anatolia and in Babylon the ruler of heaven is not the oldest god. He is the last one born, and he comes with a storm.
+
+- Three kings rule heaven in turn, and each one falls to his youngest son. Note: Sky pushes his children back into the earth, Cronos swallows his. Both know what is coming, and by trying to stop it they bring it on. Zeus ends the chain in another way: he takes in Metis, whose name is Thought. [Single witness. Taught or told] For: Hesiod, Theogony, tr. H. G. Evelyn-White, lines 137, 453 to 506.
+- The same story was told in Anatolia about five hundred years before Hesiod. Note: There the kings are called Alalu, Anu and Kumarbi, and a storm god wins. Kumarbi harms the sky god as Cronos does. Most scholars see a link. How the story travelled is open, and some warn against drawing one straight line. [Several witnesses. About the past] For: Adrian Kelly, Sexing and Gendering the Succession Myth in Hesiod and the Ancient Near East; Duke University, Greek, Roman and Byzantine Studies, The Song of Going Forth and Hesiod's Theogony.
+- In Babylon the winner splits the sea-mother like a flat fish. One half becomes the sky. Note: Greece parts sky and earth, Babylon parts the waters above and below. In both a world begins when one thing becomes two. [Single witness. Taught or told] For: E. A. Wallis Budge, British Museum, The Babylonian Legends of the Creation, with the Seven Tablets, Fourth Tablet, lines 137 to 145.
+- The old order of the signs had no seat left for a new planet. Note: Two lights with one sign and five planets with two make twelve. Each newcomer had to take a sign from an old ruler: Uranus took Aquarius from Saturn, Neptune took Pisces from Jupiter, Pluto took Scorpio from Mars. Many astrologers keep both, and some keep only the old ones. [Several witnesses. Can be worked out] For: Wikipedia, Domicile (astrology); Monochord, Our own sums, with the code to run them again, question 28.
+
+Why it may be so:
+
+- Travel: These lands traded with each other. Singers and scribes carried stories along.
+- Politics: A new city wanted a new king of the gods. Babylon put its own Marduk in an older story.
+- Life: Children do outlive their parents, everywhere.
+
+How to test it: If the story travelled, small odd details should travel too, like the stone that is swallowed. If it is only human nature, just the outline should match.
+
+Try it: Think of a story you love about a father and a son. Who wins, and what does the winner do so that it does not happen again?
+
+## First it had to be parted
+
+Sky from earth, water from water, light from dark. Again and again a world begins when one thing becomes two.
+
+- Sky lay on Earth, and their children could not come into the light. A sickle parted them. Note: Earth made the sickle and Cronos used it. Only then was there room for a world. From the foam rose Aphrodite. [Single witness. Taught or told] For: Hesiod, Theogony, tr. H. G. Evelyn-White, lines 154 to 182.
+- In Babylon the winner splits the sea-mother like a flat fish. One half becomes the sky. Note: Greece parts sky and earth, Babylon parts the waters above and below. In both a world begins when one thing becomes two. [Single witness. Taught or told] For: E. A. Wallis Budge, British Museum, The Babylonian Legends of the Creation, with the Seven Tablets, Fourth Tablet, lines 137 to 145.
+- Before heaven and earth had names, there was only sweet and salt water in one. Note: So opens the poem of Babylon. No name, no thing: the translator says that for them an object and its name were the same. [Single witness. Taught or told] For: E. A. Wallis Budge, British Museum, The Babylonian Legends of the Creation, with the Seven Tablets, First Tablet, lines 1 to 9.
+- Two is the mother, as one is the father. Isis, Rhea and Ceres belong to it. Note: Hall gathers the Pythagorean names from late authors. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 210.
+
+Why it may be so:
+
+- The eye: The first line anyone sees is the horizon. It parts the world in two each morning.
+- Birth: A child begins when it is parted from its mother.
+- Thought: To name a thing is to part it from everything else.
+
+How to test it: Look for beginnings without a cut. Pherecydes comes close: his Earth gets her face at a wedding.
+
+Try it: Draw one line across an empty sheet. What do you see above it, and what below?

@@ -38,6 +38,9 @@ Number > Ways of counting > Rows of numbers.
 
 ## Connected to
 
+- [Astrology](astrology.md): Champions were said to be born more often when Mars was rising or high in the sky.
+- [Crystals](crystals.md): A ruby lost its shine, and the jeweller feared a death. It was a drop of water.
+- [The first gods](first-gods.md): A nymph lives 9,720 times as long as an old man.
 - [Tetractys](tetractys.md): One triangle holds many rows: the counting numbers, the tetractys, the pyramids of balls, the doublings and the Fibonacci numbers.
 - [Equilateral triangle](triangle.md): One triangle holds many rows: the counting numbers, the tetractys, the pyramids of balls, the doublings and the Fibonacci numbers.
 - [Golden ratio](golden-ratio.md): One triangle holds many rows: the counting numbers, the tetractys, the pyramids of balls, the doublings and the Fibonacci numbers.

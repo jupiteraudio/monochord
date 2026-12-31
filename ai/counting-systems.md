@@ -40,6 +40,7 @@ Number > Ways of counting. Holds: Rows of numbers, Vortex mathematics.
 
 ## Connected to
 
+- [Astrology](astrology.md): China turns a wheel of ten and a wheel of twelve together. They meet again after sixty.
 - [Numbers beyond twelve](beyond-twelve.md): 13: with twenty day names it makes the sacred count of the Maya, 260 days.
 - [The number ten](ten.md): The Babylonians counted in sixties. They had only two signs, one for a unit and one for ten.
 - [The number five](five.md): The Maya counted in twenties, on fingers and toes. Five has a sign of its own.

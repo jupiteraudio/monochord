@@ -37,11 +37,13 @@ Cosmos > Music of the spheres > Orbits in step.
 
 ## Connected to
 
+- [Astrology](astrology.md): Twelve years in China are one round of Jupiter, rounded up.
 - [Chinese medicine](chinese-medicine.md): The breath goes round the body fifty times in a day and a night, past 28 marks, as the sky passes its 28 houses.
 - [Gematria](gematria.md): The Hebrew word for year adds up to 355, the days of a long year of twelve moons.
 - [Gravity and electricity](gravity-and-charge.md): In the first picture of the atom, electrons obey the law of the planets: the square of the time grows with the cube of the distance.
 - [Falling into step](in-step.md): Most neighbouring planets around young stars move in a simple ratio. Around old stars few still do.
 - [Music of the spheres](music-of-the-spheres.md): Kepler gave each planet a chord: its fastest speed against its slowest. He measured well, but chance would have found chords as good.
+- [Planets beyond Saturn](newer-planets.md): Neptune goes round three times while Pluto goes round twice.
 - [Rows of numbers](number-series.md): A row of doublings gave the places of the planets, foretold two finds, and then broke.
 - [Cosmic octave](cosmic-octave.md): Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves.
 - [Resonance](resonance.md): Six planets of TRAPPIST-1 have periods close to 8:5, 5:3, 3:2, 3:2 and 4:3. The last ones are fifths and a fourth.

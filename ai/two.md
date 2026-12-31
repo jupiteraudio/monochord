@@ -71,6 +71,7 @@ Number > Numbers and their meanings > The number two.
 - [Crystals](crystals.md): The quartz in a watch swings 32,768 times a second: one, doubled fifteen times.
 - [The number eight](eight.md): Four symbols produced eight trigrams, and from them come 64 hexagrams.
 - [The electric body](electric-body.md): Every living cell is a small battery. Inside it is about seven hundredths of a volt lower than outside.
+- [The first gods](first-gods.md): Sky lay on Earth, and their children could not come into the light. A sickle parted them.
 - [The number five](five.md): Five is marriage, because it joins the first even number with the first odd one.
 - [The number four](four.md): Two forms produced four symbols: the whole and the broken line, each set over both.
 - [Gospel of Thomas](gospel-of-thomas.md): The soul is a king's child sent to a far country for a pearl. It falls asleep there, and a letter from home wakes it.
@@ -79,6 +80,7 @@ Number > Numbers and their meanings > The number two.
 - [Law of octaves](law-of-octaves.md): The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number.
 - [As above, so below](macrocosm-and-microcosm.md): Life swings like a pendulum. Thinking carries us out into the whole, feeling brings us back to ourselves.
 - [Music of the spheres](music-of-the-spheres.md): God is like the leader of a choir: he gives the sign, and the whole sky moves and sings as one.
+- [Planets beyond Saturn](newer-planets.md): Half a round of Uranus takes 42 years.
 - [Rows of numbers](number-series.md): One triangle holds many rows: the counting numbers, the tetractys, the pyramids of balls, the doublings and the Fibonacci numbers.
 - [Numbers and their meanings](numbers.md): Odd numbers are male and even ones female.
 - [The number one](one.md): One is both odd and even. Added to an even number it makes it odd, and added to an odd one it makes it even.
@@ -92,6 +94,7 @@ Number > Numbers and their meanings > The number two.
 - [Sphere](sphere.md): The first human beings were round, with four arms, four legs and two faces. They were cut in half, and each half still looks for the other.
 - [The Theosophical Society](theosophy.md): Of the seven parts of a human being, desire is the fourth and the middle one. Like a pair of scales, it can tip up or down.
 - [The number three](three.md): In the beginning were three roots: light above, darkness below, and a gentle breath between them.
+- [Gods that travel](travelling-gods.md): Serapis joined Osiris, the bull Apis and Zeus in one god for two peoples.
 - [Matter in tune](tuned-matter.md): In carbon dioxide one swing is almost exactly the octave of another: 1,337 to 667. The two mix, and the gas holds warmth on a wider band.
 - [Tetractys](tetractys.md): Two is the line, drawn out from the point.
 - [Cosmic octave](cosmic-octave.md): Half a string sounds the octave. Two to one is the first interval of all.

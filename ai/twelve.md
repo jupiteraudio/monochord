@@ -56,11 +56,14 @@ Number > Numbers and their meanings > The number twelve.
 
 ## Connected to
 
+- [Astrology](astrology.md): The twelve signs are equal. The twelve constellations they are named after are not.
 - [Numbers beyond twelve](beyond-twelve.md): 108: twelve parts of the sky times nine planets. So the number stands for the universe.
 - [Chinese medicine](chinese-medicine.md): Twelve channels run through the body like twelve rivers through the land. Each has its own river and its own organ.
 - [Circle](circle.md): Arthur gave his knights a round table, so that no seat stood above another.
 - [Crystals](crystals.md): The list of birthstones was fixed by American jewellers in Kansas City in 1912.
 - [The number eleven](eleven.md): Eleven oversteps ten, the number of the commandments, and does not reach twelve, the number of grace. So it stands for sin and penance.
+- [The first gods](first-gods.md): The Titans are twelve: six brothers and six sisters.
+- [Planets beyond Saturn](newer-planets.md): The old order of the signs had no seat left for a new planet.
 - [The number seven](seven.md): Samson is the Sun, and his seven locks are the seven warm months. When they are cut, his strength is gone until spring.
 - [The number ten](ten.md): Ten powers come in the new birth and drive out twelve torments. The human being is then made divine.
 - [Orbits in step](orbits-in-step.md): Twelve is the measure of the sky: twelve signs, twelve months, and twelve years for one round of Jupiter.

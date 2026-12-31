@@ -72,6 +72,7 @@ Teachings > Western esotericism. Holds: Alchemy, The Theosophical Society, Gospe
 - [Tetractys](tetractys.md): The Pythagoreans swore their oath by it.
 - [The Theosophical Society](theosophy.md): It has three aims: a brotherhood of all people without distinction, the study of religions, philosophies and sciences, and the study of laws of nature that are not yet explained.
 - [The number three](three.md): Apollo spoke from a tripod, and offerings are poured three times.
+- [Gods that travel](travelling-gods.md): Serapis joined Osiris, the bull Apis and Zeus in one god for two peoples.
 - [The number twelve](twelve.md): Twelve tribes, twelve prophets, twelve apostles: one twelvefold God shows himself in twelve ways.
 - [Vesica piscis](vesica-piscis.md): In Christian art, some haloes around the whole body have this shape.
 - [Gospel of Thomas](gospel-of-thomas.md): Esotericism is one hidden inner tradition behind all religions.

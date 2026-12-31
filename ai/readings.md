@@ -322,13 +322,31 @@
 - Introduction to Mathematical Philosophy, Bertrand Russell, 1919. Still to read. What is a number? Written in prison. https://www.gutenberg.org/ebooks/41654
 - Mathematical Recreations and Essays, W. W. Rouse Ball, 1892. Still to read. Magic squares, games, and a chapter on astrology. https://www.gutenberg.org/ebooks/26839
 - Amusements in Mathematics, Henry Dudeney, 1917. Still to read. 430 puzzles. The best way to train the eye for rows and shapes. https://www.gutenberg.org/ebooks/16713
-- The Curious Lore of Precious Stones, George Frederick Kunz, 1913. Read in part. The great collection of beliefs about stones: planets, months, breastplate and cures. Given by Tommy on 31 December. Chapters 1 and 2 are read, the rest is next. https://www.gutenberg.org/ebooks/57978
+- The Curious Lore of Precious Stones, George Frederick Kunz, 1913. Read whole. The great collection of beliefs about stones: planets, months, breastplate and cures. Given by Tommy and read whole on 31 December, notes and index too. https://www.gutenberg.org/ebooks/57978
 - On Stones, Theophrastus, about 315 BCE. Still to read. The oldest book on minerals that we have. A free translation is still to be found.
 - Natural History, book 37: precious stones, Pliny the Elder, 77. Still to read. What Rome believed about gems, with sharp remarks on the magicians. https://www.gutenberg.org/ebooks/search/?query=pliny+natural+history
 - Crystals and Crystal Growing, Alan Holden and Phylis Morrison, 1960. Still to read. How to grow them at home, and why they have the shapes they have.
 - Symmetry, Hermann Weyl, 1952. Still to read. From ornaments to crystals to the laws of nature, in four talks.
 - QED: The Strange Theory of Light and Matter, Richard Feynman, 1985. Still to read. Quantum physics with little arrows and no formulas.
 - What Is Real?, Adam Becker, 2018. Still to read. The quarrel about what quantum physics means, told fairly.
+- Theogony, Works and Days, the Homeric Hymns, Hesiod and others, tr. Evelyn-White, about 700 BC. Read in part. The Theogony is read whole. The rest of Works and Days, the Catalogues and the Hymns are next. https://www.gutenberg.org/ebooks/348
+- The Babylonian Legends of the Creation, E. A. Wallis Budge, British Museum, 1921. Read whole. The seven tablets of the creation, with a list of the signs. Read whole on 31 December. https://www.gutenberg.org/ebooks/9914
+- Five Stages of Greek Religion, Gilbert Murray, 1925. Still to read. https://www.gutenberg.org/ebooks/30250
+- Outline-History of Greek Religion, L. R. Farnell, 1920. Still to read. https://www.gutenberg.org/ebooks/71402
+- The Oriental Religions in Roman Paganism, Franz Cumont, 1911. Still to read. https://www.gutenberg.org/ebooks/22213
+- After Life in Roman Paganism, Franz Cumont, 1922. Still to read. https://www.gutenberg.org/ebooks/64297
+- The Eleusinian Mysteries and Rites, Dudley Wright, 1919. Still to read. https://www.gutenberg.org/ebooks/35087
+- The Sea-Kings of Crete, James Baikie, 1910. Still to read. https://www.gutenberg.org/ebooks/19328
+- The Argonautica, Apollonius of Rhodes, 3rd century BC. Still to read. https://www.gutenberg.org/ebooks/830
+- Description of Greece, Pausanias, 2nd century. Still to read. https://www.gutenberg.org/ebooks/68946
+- Metamorphoses, Ovid, 8 AD. Still to read. https://www.gutenberg.org/ebooks/21765
+- The Golden Ass, Apuleius, 2nd century. Still to read. https://www.gutenberg.org/ebooks/1666
+- Adonis, Attis, Osiris, J. G. Frazer, 1914. Still to read. https://www.gutenberg.org/ebooks/43605
+- Prometheus Bound and three other plays, Aeschylus, 5th century BC. Still to read. https://www.gutenberg.org/ebooks/8714
+- The Bacchae, Euripides, 405 BC. Still to read. https://www.gutenberg.org/ebooks/8418
+- The Popol Vuh, Lewis Spence, 1908. Still to read. https://www.gutenberg.org/ebooks/56550
+- Babylonian-Assyrian Birth-Omens, Morris Jastrow, 1914. Still to read. https://www.gutenberg.org/ebooks/35791
+- Astrology: How to Make and Read Your Own Horoscope, Sepharial, 1920. Still to read. https://www.gutenberg.org/ebooks/46963
 - Elements, Book I, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html
 - Elements, subject index (Books I-XIII), Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/subjindex.html
 - Elements, Book XIII, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookXIII/bookXIII.html
@@ -795,3 +813,31 @@
 - Timeline of the elements: spectroscopy, University of Waterloo, 2019. Cited in the almanac. https://uwaterloo.ca/chemistry/community-outreach/timeline-of-elements/spectroscopy-1855-1864
 - A charge-exchange method for measuring electron temperatures within HII regions, Authors named at the link, 2022. Cited in the almanac. https://arxiv.org/abs/2207.10364
 - Malaria, in Medical Microbiology, 4th ed., Authors named at the link, 1996. Cited in the almanac. https://www.ncbi.nlm.nih.gov/books/NBK8584/
+- Theogony, tr. H. G. Evelyn-White, Hesiod, about 700 BC. Cited in the almanac. https://www.gutenberg.org/ebooks/348
+- Works and Days, lines 1 to 247, tr. H. G. Evelyn-White, Hesiod, about 700 BC. Cited in the almanac. https://www.gutenberg.org/ebooks/348
+- The Precepts of Chiron, fragment 3, tr. H. G. Evelyn-White, Hesiod (attributed), date uncertain. Cited in the almanac. https://www.gutenberg.org/ebooks/348
+- The Babylonian Legends of the Creation, with the Seven Tablets, E. A. Wallis Budge, British Museum, 1921. Cited in the almanac. https://www.gutenberg.org/ebooks/9914
+- The Zodiac: An Inheritance of Mesopotamian Astrology, CSMC, University of Hamburg, 2026. Cited in the almanac. https://www.csmc.uni-hamburg.de/publications/mesopotamia/2026-01-17.html
+- Masterpieces of Ancient and Medieval Astrology, Center for Hellenic Studies, Harvard, 2020. Cited in the almanac. https://www-current.chs.harvard.edu/?p=241753
+- The horoscope casters, Alexander Jones, 2000. Cited in the almanac. https://archive.nyu.edu/bitstream/2451/59909/2/Jones%202000%20The%20horoscope%20casters%20Archaeology%20Odyssey.pdf
+- What are the ancient origins of your zodiac sign?, National Geographic, 2024. Cited in the almanac. https://nationalgeographic.com/history/article/history-of-horoscopes
+- Decoding the Star Charts of Ancient Egypt, Scientific American, 2015. Cited in the almanac. https://www.scientificamerican.com/article/decoding-the-star-charts-of-ancient-egypt/
+- Zodiac constellations, Go Astronomy, 2026. Cited in the almanac. https://go-astronomy.com/zodiac-constellations.htm
+- Buddhist astrology and astral magic in the Tang Dynasty, Jeffrey Kotyk, 2017. Cited in the almanac. https://scholarlypublications.universiteitleiden.nl/access/item%3A2942696/view
+- The Nakshatra system of the Atharvaveda-Parishishta, Michio Yano, 2017. Cited in the almanac. https://www.cc.kyoto-su.ac.jp/~yanom/pdf/yano_papers/Yano_2017_JIT.pdf
+- The Mayan Long Count Calendar, Thomas Chanier, 2013. Cited in the almanac. https://ar5iv.arxiv.org/html/1312.1456
+- The mathematics of the Javanese calendar, Authors named at the link, 2020. Cited in the almanac. https://www.arxiv.org/pdf/2012.10064
+- A double-blind test of astrology, Shawn Carlson, 1985. Cited in the almanac. https://escholarship.org/uc/item/0b40b045
+- Appraisal of Shawn Carlson's renowned astrology tests, Suitbert Ertel, 2009. Cited in the almanac. https://api.philpapers.org/rec/ERTAOS
+- Astrologers' evaluation of Uranus and the asteroids in 1834, Philip Graves, Astrolearn, 2014. Cited in the almanac. https://www.astrolearn.com/?p=11742
+- The first published assessments on the sign rulership of Pluto, 1897-1931, Philip Graves, Astrolearn, 2015. Cited in the almanac. https://astrolearn.com/?p=12909
+- Dwarf planets in astrology, Walter Pullen, Astrolog, 2026. Cited in the almanac. https://astrolog.org/astrolog/astdwarf.htm
+- Sign rulership, higher octaves and dwarf planets, The Circular Temple, 2026. Cited in the almanac. https://thecirculartemple360.substack.com/p/sign-rulership-higher-octaves-and
+- What is a dwarf planet?, Royal Museums Greenwich, 2026. Cited in the almanac. https://www.rmg.co.uk/stories/space-astronomy/dwarf-planets-pluto-ceres-haumea-makemake-eris
+- Solar System Planet and Dwarf Planet Estimates, Next Big Future, 2026. Cited in the almanac. https://www.nextbigfuture.com/2026/11/solar-system-planet-and-dwarf-planet-estimates.html
+- The hunt for mysterious Planet Nine offers up a surprise, Phys.org, 2025. Cited in the almanac. https://phys.org/news/2025-05-mysterious-planet.html
+- Sexing and Gendering the Succession Myth in Hesiod and the Ancient Near East, Adrian Kelly, 2021. Cited in the almanac. https://ora.ox.ac.uk/objects/uuid:ed5a6ad1-2a03-4827-9efe-83f5a085ac4f
+- The Song of Going Forth and Hesiod's Theogony, Duke University, Greek, Roman and Byzantine Studies, 2011. Cited in the almanac. https://grbs.library.duke.edu/index.php/grbs/article/download/12791/1881/0
+- Orphic Traditions and the Birth of the Gods, Oxford University Press, 2018. Cited in the almanac. https://academic.oup.com/book/11660
+- Ancilla to the Pre-Socratic Philosophers: Pherecydes of Syros, Kathleen Freeman, 6th century BC. Cited in the almanac. https://www.sacred-texts.com/cla/app/app09.htm
+- Serapis, World History Encyclopedia, 2016. Cited in the almanac. https://worldhistory.org/Serapis/

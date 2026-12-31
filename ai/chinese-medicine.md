@@ -77,6 +77,7 @@ Cosmos > As above, so below > Chinese medicine. Holds: Reiki.
 
 ## Connected to
 
+- [Astrology](astrology.md): China and India both have a ring of 28 stations for the Moon.
 - [Resonance](resonance.md): Each of the five organs has a tone: liver jue, heart zhi, spleen gong, lungs shang, kidneys yu.
 - [Music of the spheres](music-of-the-spheres.md): Each of the five organs has a tone: liver jue, heart zhi, spleen gong, lungs shang, kidneys yu.
 - [The number five](five.md): Each of the five organs has a tone: liver jue, heart zhi, spleen gong, lungs shang, kidneys yu.

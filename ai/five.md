@@ -61,11 +61,13 @@ Number > Numbers and their meanings > The number five.
 
 ## Connected to
 
+- [Astrology](astrology.md): Java runs a week of five days beside the week of seven. Your birthday returns after 35 days.
 - [Numbers beyond twelve](beyond-twelve.md): 72: the sacred names of God, one for every five degrees of the sky.
 - [Chakras](chakras.md): Each of the five lower lotuses holds an element, and each element has a shape: a square for earth, a crescent for water, a triangle for fire, a six-pointed star for air, a circle for space.
 - [Chinese medicine](chinese-medicine.md): Each of the five organs has a tone: liver jue, heart zhi, spleen gong, lungs shang, kidneys yu.
 - [Ways of counting](counting-systems.md): The Maya counted in twenties, on fingers and toes. Five has a sign of its own.
 - [Crystals](crystals.md): A crystal can turn onto itself by a half, a third, a quarter or a sixth, and by nothing else. A fifth is barred by the golden ratio.
+- [The first gods](first-gods.md): There were five ages of mankind: gold, silver, bronze, the heroes, and iron.
 - [The number two](two.md): Five is marriage, because it joins the first even number with the first odd one.
 - [The number three](three.md): Five is marriage, because it joins the first even number with the first odd one.
 - [The number four](four.md): Five is the number of living beings, because they differ from dead things by their five senses.
@@ -77,6 +79,7 @@ Number > Numbers and their meanings > The number five.
 - [Sphere](sphere.md): A stone tower in Japan stacks five shapes: a cube for earth, a sphere for water, a pyramid for fire, a half-moon for wind and a jewel for space.
 - [Platonic solids](platonic-solids.md): A stone tower in Japan stacks five shapes: a cube for earth, a sphere for water, a pyramid for fire, a half-moon for wind and a jewel for space.
 - [Numbers and their meanings](numbers.md): Each element has two numbers, five apart: water 1 and 6, fire 2 and 7, wood 3 and 8, metal 4 and 9. Earth has 5.
+- [Planets beyond Saturn](newer-planets.md): Five bodies are officially dwarf planets: Ceres, Pluto, Haumea, Makemake and Eris.
 - [The number nine](nine.md): One to nine in a square give fifteen in every row, column and diagonal. A turtle brought the figure out of the river Luo.
 - [Phi, pi and four](phi-pi-four.md): Phi is twice the cosine of a fifth of pi. That is exact.
 - [Squares of the planets](planetary-squares.md): The square of three rows is the oldest. In China it is the Lo Shu, with five in the middle.

@@ -64,6 +64,7 @@ Number > Gematria.
 - [Chakras](chakras.md): Count the petals: 4, 6, 10, 12, 16 and 2 make 50, one for each letter of Sanskrit. Say them twenty times and you have the thousand of the crown.
 - [Ways of counting](counting-systems.md): Hebrew and Greek had no separate digits. Letters were numbers, so every word had a sum.
 - [The number eleven](eleven.md): Ten and not eleven: the Sefer Yetzirah warns against one more Sefira.
+- [The first gods](first-gods.md): Before heaven and earth had names, there was only sweet and salt water in one.
 - [The number four](four.md): The holiest name of God has four letters.
 - [Measured temples](measured-temples.md): The first known use is an Assyrian inscription: a wall of 16,283 cubits, to match the king's name.
 - [Tetractys](tetractys.md): Aristotle links the Greek practice with the Pythagoreans.
@@ -79,6 +80,7 @@ Number > Gematria.
 - [Vortex mathematics](vortex-mathematics.md): Say an English word slowly and an older name sounds inside it: El, the old god, in jail, sale, veil and real.
 - [Numbers and their meanings](numbers.md): Three questions for every reading by numbers: who fixed what each one means, why count in this way, and has it ever found anything new?
 - [Sphere](sphere.md): Vowels are the shape of the soul, and consonants serve them.
+- [Planets beyond Saturn](newer-planets.md): A new planet gets its name first. The meaning follows the name.
 - [The number one](one.md): The first of the ten Sefirot is the Spirit of the living God.
 - [Pentagram](pentagram.md): The Pythagoreans wrote the letters of the Greek word for health in the inner angles of the star.
 - [Solfeggio tones](solfeggio-tones.md): Six of the tones come from the verse numbers of Numbers 7, reduced to one digit.

@@ -57,6 +57,7 @@ Etymology still to be read.
 - Put away the two, and through the four lead the three back to the one. Note: The words run round a circle that holds a square, and in the square a triangle with the human being in it. The same steps are told for the soul and for the stone. [Single witness. Taught or told] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), circular plate of the square and triangle; also p. 70.
 - The harvest needs earth, water, wind and light. In the same way the soul needs faith to root in, hope to drink, love to grow in and knowledge to ripen. Note: From the Gospel of Philip. The fourth element is light here, where most lists say fire. [Single witness. Taught or told] For: Gospel of Philip, translated by Mark M. Mattison, The Gospel of Philip, page 79.
 - Above there are four elements as well: earth and water that live, air made of light, and a fire that does not burn. Note: The traveller sees them twice, on two levels. The world above is not another kind of world here. It is this one without decay. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Zostrianos, VIII 48 and 55.
+- China and the Navajo both give each direction a colour. Only the north is black for both. Note: In China east is green, south red and west white. For the Navajo rain gods east is white, south blue and west yellow. That directions have colours is shared. Which colour is not. [Single witness. Can be worked out] For: George Frederick Kunz, The Curious Lore of Precious Stones, ch. VII.
 
 ## History
 
@@ -71,6 +72,7 @@ Number > Numbers and their meanings > The number four.
 - [Alchemy](alchemy.md): The Work has four colours: black, white, yellow, red.
 - [Chinese medicine](chinese-medicine.md): A day is a small year. Morning is spring, noon is summer, sunset is autumn and midnight is winter.
 - [The number eight](eight.md): Eight is justice, because it can be halved again and again into equal parts down to one.
+- [The first gods](first-gods.md): First came Chaos, says Hesiod. Then came Earth, the deep, and Love.
 - [The number five](five.md): Five is the number of living beings, because they differ from dead things by their five senses.
 - [Tetractys](tetractys.md): Four holds ten inside it, because one, two, three and four add up to ten.
 - [The number ten](ten.md): Four holds ten inside it, because one, two, three and four add up to ten.
