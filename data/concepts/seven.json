@@ -465,6 +465,21 @@
       "against": [],
       "sort": "taught",
       "note": "Add the digits of any of them and you get seven again: 1 and 6, 2 and 5, 3 and 4. That is no secret of life. Adding nine never changes the sum you reach in the end."
+    },
+    {
+      "text": "In the hymn, the first lyre is a tortoise shell with seven strings of sheep gut.",
+      "sources": [
+        {
+          "id": "hymn-hermes",
+          "at": "lines 24 to 51"
+        }
+      ],
+      "links": [
+        "music-of-the-spheres"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Hermes makes it on the day he is born, and by noon he plays. The seven strings help to date the poem: the Greeks gave that number to Terpander, about 676 BC."
     }
   ]
 }

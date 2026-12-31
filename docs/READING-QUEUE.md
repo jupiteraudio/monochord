@@ -6,11 +6,8 @@ Every text that is here and still to be read, in order. A night reads about 1,00
 
 | Text | Size, thousand characters | Night it is done, about |
 |---|---|---|
-| The Inner Classic, Lingshu, from chapter 75 | 182 | 1 |
-| Hesiod and the Homeric Hymns, all but the Theogony | 390 | 1 |
-| Tetrabiblos, Ptolemy | 513 | 2 |
+| Tetrabiblos, Ptolemy, books III and IV and the Centiloquy | 230 | 1 |
 | Babylonian-Assyrian Birth-Omens, Jastrow | 212 | 2 |
-| Astrology: How to Make and Read Your Own Horoscope, Sepharial | 256 | 2 |
 | The Oriental Religions in Roman Paganism, Cumont | 613 | 3 |
 | Five Stages of Greek Religion, Murray | 459 | 3 |
 | Outline-History of Greek Religion, Farnell | 289 | 3 |

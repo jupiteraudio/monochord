@@ -317,6 +317,46 @@
       "against": [],
       "sort": "taught",
       "note": "A small, thin lid opens fast and the voice comes easily. A large, thick one is slow, and the speaker stammers. The parts are well seen. The cause given for stammering is a guess."
+    },
+    {
+      "text": "Garlic was said to rob a magnet of its power. It took about 1,500 years until a printed test said no.",
+      "sources": [
+        {
+          "id": "ptolemy-1",
+          "at": "chapter 3"
+        },
+        {
+          "id": "sander-garlic",
+          "at": "abstract"
+        },
+        {
+          "id": "wiki-della-porta",
+          "at": ""
+        }
+      ],
+      "links": [
+        "crystals",
+        "homeopathy"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Plutarch and Ptolemy pass it on as a known fact. Della Porta tried it and printed the result in 1589. Anyone with a magnet and a clove could have looked. A good story travels faster than a test."
+    },
+    {
+      "text": "Ask the lyre with skill and it teaches you. Force it, and it only chatters.",
+      "sources": [
+        {
+          "id": "hymn-hermes",
+          "at": "lines 482 to 489"
+        }
+      ],
+      "links": [
+        "transduction",
+        "tuned-matter"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Hermes says this to Apollo when he gives the instrument away. Every player knows it, and so does everyone who measures: a system answers in the way it is asked."
     }
   ]
 }

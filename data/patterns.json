@@ -1996,6 +1996,50 @@
       ],
       "test": "List how writers explained the soul in each century, with the date of the machine they used. Does the picture always follow the machine within a lifetime?",
       "try": "Finish this sentence: the mind is like a computer because. Then finish it again with: like a mill, like a clock, like a radio. What does each picture show, and what does it hide?"
+    },
+    {
+      "id": "left-over",
+      "name": "A little is left over",
+      "figure": "orbits-in-step",
+      "lead": "The year does not divide into whole days, and the round of breath does not divide into a day. Something small remains, and over time it moves the whole calendar.",
+      "see": [
+        {
+          "concept": "astrology",
+          "claim": "Signs and stars have slipped"
+        },
+        {
+          "concept": "astrology",
+          "claim": "Twelve years in China are one"
+        },
+        {
+          "concept": "astrology",
+          "claim": "His star calendar now runs"
+        },
+        {
+          "concept": "orbits-in-step",
+          "claim": "The Egyptian year of 365 days"
+        },
+        {
+          "concept": "chinese-medicine",
+          "claim": "The guarding breath does not"
+        }
+      ],
+      "why": [
+        {
+          "by": "Mathematics",
+          "text": "Two rhythms picked at random almost never share a whole number of steps."
+        },
+        {
+          "by": "Physics",
+          "text": "Where bodies pull on each other for long enough, the rest can vanish, and they fall into step."
+        },
+        {
+          "by": "People",
+          "text": "We like whole numbers. So we round, and the rest comes back later as a leap day or as a story."
+        }
+      ],
+      "test": "Take ten old calendars. Write down what each one leaves over in a year, and how many years pass until somebody repairs it. Does a smaller rest live longer?",
+      "try": "Clap every fourth beat with one hand and every fifth with the other. Then change five into five and a bit. Where do the hands meet now?"
     }
   ]
 }

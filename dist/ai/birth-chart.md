@@ -51,6 +51,7 @@ Cosmos > Astrology > Reading a birth chart.
 
 ## Connected to
 
+- [Astrology](astrology.md): For Ptolemy most of what is foretold can still be turned aside.
 - [Houses and quarters](houses.md): A chart is read like a sentence. The planet says who, the sign how, and the house where.
 - [Signs of the planets](planet-glyphs.md): A chart is read like a sentence. The planet says who, the sign how, and the house where.
 - [The number four](four.md): Ptolemy explains the good and the bad planets by weather.

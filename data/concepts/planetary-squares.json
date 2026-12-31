@@ -109,6 +109,50 @@
       ],
       "against": [],
       "sort": "past"
+    },
+    {
+      "text": "In the Inner Classic the square of nine is also a calendar. The Great One moves through eight houses, and the ninth is the middle.",
+      "sources": [
+        {
+          "id": "lingshu-full",
+          "at": "ch. 77"
+        },
+        {
+          "id": "hetu-luoshu-ck",
+          "at": ""
+        },
+        {
+          "id": "wiki-shuanggudui",
+          "at": ""
+        }
+      ],
+      "links": [
+        "nine",
+        "chinese-medicine"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Each stay lasts 45 or 46 days, and together they make 366. Winter solstice is 1, spring equinox 3, summer solstice 9 and autumn equinox 7. A diviner's board with the same numbers lay in a grave closed in 165 BC."
+    },
+    {
+      "text": "Opposite houses always add up to ten. A wind from your own house feeds you, and one from the opposite house harms.",
+      "sources": [
+        {
+          "id": "lingshu-full",
+          "at": "ch. 77"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 50"
+        }
+      ],
+      "links": [
+        "ten",
+        "two"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The sum is worked out: 1 and 9, 8 and 2, 3 and 7, 4 and 6, with 5 between them. The rest is teaching. A cold wind in summer is a wind from the wrong side, and that much a farmer can check."
     }
   ]
 }

@@ -1373,7 +1373,7 @@
       ],
       "url": "",
       "read": "part",
-      "note": "Read in part: from the first book planets, signs, houses and dignities, from the third and fourth parents, length of life, illness, the mind, death and the ages. The rest is next."
+      "note": "Books I and II are read whole. From books III and IV: parents, length of life, illness, the mind, death and the ages. The rest is next."
     },
     {
       "title": "The Greek Magical Papyri in Translation",
@@ -7055,11 +7055,12 @@
         "in-step",
         "gravity-and-charge",
         "resonance",
-        "ten"
+        "ten",
+        "planetary-squares"
       ],
       "url": "https://github.com/xiaopangxia/TCM-Ancient-Books",
-      "read": "part",
-      "note": "The root of all Chinese medicine, in two halves of 81 chapters. The first half, the Suwen, is read whole in Chinese. The second, the Lingshu, is read up to chapter 74, and chapter 78."
+      "read": "whole",
+      "note": "The root of all Chinese medicine, in two halves of 81 chapters, the Suwen and the Lingshu. Both are read whole, in Chinese."
     },
     {
       "title": "The Divining Rod",
@@ -7919,11 +7920,14 @@
       ],
       "concepts": [
         "first-gods",
-        "nine"
+        "nine",
+        "astrology",
+        "three",
+        "resonance"
       ],
       "url": "https://www.gutenberg.org/ebooks/348",
-      "read": "part",
-      "note": "The Theogony is read whole. The rest of Works and Days, the Catalogues and the Hymns are next."
+      "read": "whole",
+      "note": "Read whole, with the Hymns, the Catalogues, the Epic Cycle and the notes. The star calendar was tested against the computed sky."
     },
     {
       "title": "The Babylonian Legends of the Creation",

@@ -75,7 +75,7 @@
 - Sefaria, Sefaria, online. Still to read. https://www.sefaria.org
 - Magie: Rezeptions- und diskursgeschichtliche Analysen, Bernd-Christian Otto, 2011. Still to read.
 - Magic in the Middle Ages, Richard Kieckhefer, 1989. Still to read.
-- Tetrabiblos, Ptolemy, 2nd century. Read in part. Read in part: from the first book planets, signs, houses and dignities, from the third and fourth parents, length of life, illness, the mind, death and the ages. The rest is next.
+- Tetrabiblos, Ptolemy, 2nd century. Read in part. Books I and II are read whole. From books III and IV: parents, length of life, illness, the mind, death and the ages. The rest is next.
 - The Greek Magical Papyri in Translation, Hans Dieter Betz (ed.), 1986. Still to read.
 - De radiis (On Rays), attributed to al-Kindi, 9th century. Still to read.
 - A History of Western Astrology, Jim Tester, 1987. Still to read.
@@ -285,7 +285,7 @@
 - The Ocean of Theosophy, William Q. Judge, 1893. Read whole. The shortest clear account of the teaching by one of the founders. It says of itself that it proves nothing here. Some pages rank peoples as young or dying races, as many books of that time did. We do not follow that. https://www.gutenberg.org/ebooks/54268
 - Wheels of Life, Anodea Judith, 1987, second edition 1999. Read whole. The best known western book on chakras. It is warm and practical, and honest about what is her own addition: light and thought as elements are hers. Do not use it to judge an illness. The parts on healing with colour and on photographs of the aura do not hold up. https://search.worldcat.org/search?q=Anodea+Judith+Wheels+of+Life
 - The Philosophy of Freedom, Rudolf Steiner, 1894, revised 1918. Read whole. Can a person be free, and how would we know? Steiner starts from thinking, the one thing we make ourselves and can still look at. Slow reading, and worth it. His later teaching on races goes against the chapter on the individual in this book. https://gutenberg.org/files/55761/55761-h/55761-h.htm
-- The Inner Classic of the Yellow Emperor (Huangdi neijing), Anonymous, c. 100 BCE. Read in part. The root of all Chinese medicine, in two halves of 81 chapters. The first half, the Suwen, is read whole in Chinese. The second, the Lingshu, is read up to chapter 74, and chapter 78. https://github.com/xiaopangxia/TCM-Ancient-Books
+- The Inner Classic of the Yellow Emperor (Huangdi neijing), Anonymous, c. 100 BCE. Read whole. The root of all Chinese medicine, in two halves of 81 chapters, the Suwen and the Lingshu. Both are read whole, in Chinese. https://github.com/xiaopangxia/TCM-Ancient-Books
 - The Divining Rod, Charles Latimer, 1876. Read whole. A railway engineer who believed in the rod, with a good collection of older reports. Read word by word. https://www.gutenberg.org/ebooks/45020
 - Curious Myths of the Middle Ages, Sabine Baring-Gould, 1866. Read in part. The chapter on the divining rod is read word by word. The others wait: the Sleepers of Ephesus, the Grail, the Man in the Moon. https://www.gutenberg.org/ebooks/36127
 - De Re Metallica, Georgius Agricola, tr. Herbert and Lou Hoover, 1556. Read in part. The first great book on mining. Read so far: how to find a vein, and the quarrel over the twig, at the end of book II. https://www.gutenberg.org/ebooks/38015
@@ -329,7 +329,7 @@
 - Symmetry, Hermann Weyl, 1952. Still to read. From ornaments to crystals to the laws of nature, in four talks.
 - QED: The Strange Theory of Light and Matter, Richard Feynman, 1985. Still to read. Quantum physics with little arrows and no formulas.
 - What Is Real?, Adam Becker, 2018. Still to read. The quarrel about what quantum physics means, told fairly.
-- Theogony, Works and Days, the Homeric Hymns, Hesiod and others, tr. Evelyn-White, about 700 BC. Read in part. The Theogony is read whole. The rest of Works and Days, the Catalogues and the Hymns are next. https://www.gutenberg.org/ebooks/348
+- Theogony, Works and Days, the Homeric Hymns, Hesiod and others, tr. Evelyn-White, about 700 BC. Read whole. Read whole, with the Hymns, the Catalogues, the Epic Cycle and the notes. The star calendar was tested against the computed sky. https://www.gutenberg.org/ebooks/348
 - The Babylonian Legends of the Creation, E. A. Wallis Budge, British Museum, 1921. Read whole. The seven tablets of the creation, with a list of the signs. Read whole on 31 December. https://www.gutenberg.org/ebooks/9914
 - Five Stages of Greek Religion, Gilbert Murray, 1925. Still to read. https://www.gutenberg.org/ebooks/30250
 - Outline-History of Greek Religion, L. R. Farnell, 1920. Still to read. https://www.gutenberg.org/ebooks/71402
@@ -814,7 +814,7 @@
 - A charge-exchange method for measuring electron temperatures within HII regions, Authors named at the link, 2022. Cited in the almanac. https://arxiv.org/abs/2207.10364
 - Malaria, in Medical Microbiology, 4th ed., Authors named at the link, 1996. Cited in the almanac. https://www.ncbi.nlm.nih.gov/books/NBK8584/
 - Theogony, tr. H. G. Evelyn-White, Hesiod, about 700 BC. Cited in the almanac. https://www.gutenberg.org/ebooks/348
-- Works and Days, lines 1 to 247, tr. H. G. Evelyn-White, Hesiod, about 700 BC. Cited in the almanac. https://www.gutenberg.org/ebooks/348
+- Works and Days, tr. H. G. Evelyn-White, Hesiod, about 700 BC. Cited in the almanac. https://www.gutenberg.org/ebooks/348
 - The Precepts of Chiron, fragment 3, tr. H. G. Evelyn-White, Hesiod (attributed), date uncertain. Cited in the almanac. https://www.gutenberg.org/ebooks/348
 - The Babylonian Legends of the Creation, with the Seven Tablets, E. A. Wallis Budge, British Museum, 1921. Cited in the almanac. https://www.gutenberg.org/ebooks/9914
 - The Zodiac: An Inheritance of Mesopotamian Astrology, CSMC, University of Hamburg, 2026. Cited in the almanac. https://www.csmc.uni-hamburg.de/publications/mesopotamia/2026-01-17.html
@@ -872,3 +872,11 @@
 - Tetrabiblos, Books III and IV, tr. J. M. Ashmand, Claudius Ptolemy, about 150. Cited in the almanac. https://www.gutenberg.org/ebooks/70850
 - A Statistical Test of Primary Directions in Predicting Violent Death: A Null Result, Aleksei Borealis, 2026. Cited in the almanac. https://correlationjournal.com/a-statistical-test-of-primary-directions-in-predicting-violent-death-a-null-result/
 - Open Gauquelin Database, Thierry Graff, after Michel Gauquelin and Arno Müller, 2026. Cited in the almanac. https://github.com/tig12/g5
+- To Hermes, tr. H. G. Evelyn-White, Homeric Hymns, about 550 BC. Cited in the almanac. https://www.gutenberg.org/ebooks/348
+- To Demeter, tr. H. G. Evelyn-White, Homeric Hymns, about 650 BC. Cited in the almanac. https://www.gutenberg.org/ebooks/348
+- To Ares, tr. H. G. Evelyn-White, Homeric Hymns, late, date not certain. Cited in the almanac. https://www.gutenberg.org/ebooks/348
+- Cypria, fragment 3, tr. H. G. Evelyn-White, Epic Cycle, about 600 BC. Cited in the almanac. https://www.gutenberg.org/ebooks/348
+- The Contest of Homer and Hesiod, tr. H. G. Evelyn-White, Anonymous, 2nd century, from older texts. Cited in the almanac. https://www.gutenberg.org/ebooks/348
+- Tetrabiblos, Book II, tr. J. M. Ashmand, Claudius Ptolemy, about 150. Cited in the almanac. https://www.gutenberg.org/ebooks/70850
+- Magnets and garlic: an enduring antipathy in early-modern science, Christoph Sander, 2019. Cited in the almanac. https://www.tandfonline.com/doi/full/10.1080/17496977.2019.1648924
+- Hetu luoshu, Ulrich Theobald, ChinaKnowledge, date not checked. Cited in the almanac. http://www.chinaknowledge.de/Literature/Daoists/hetuluoshu.html

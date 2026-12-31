@@ -116,6 +116,22 @@
       "against": [],
       "sort": "past",
       "note": "Christians of the Middle Ages found old cut stones and read them in their own way. One bishop was buried with a gnostic figure on his ring. A picture lives longer than its meaning."
+    },
+    {
+      "text": "A late hymn prays to Ares as a planet: a ball of fire among the seven that wander.",
+      "sources": [
+        {
+          "id": "hymn-ares",
+          "at": ""
+        }
+      ],
+      "links": [
+        "planet-glyphs",
+        "seven"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The translation places him above the third heaven. The poet asks the god of war for the courage to live in peace. God and planet have become one."
     }
   ]
 }

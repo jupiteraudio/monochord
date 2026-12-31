@@ -3,6 +3,10 @@
   "updated": "30 December 2026",
   "changes": [
     {
+      "when": "1 January 2027, night",
+      "text": "The Lingshu and the whole Hesiod volume are read to the end. Hesiod's star calendar was tested against the computed sky, and it agrees. New pattern: a little is left over."
+    },
+    {
       "when": "31 December 2026, evening",
       "text": "The Sky page now reads a birth chart with every rule of the old books, and says how common each line is. Sepharial is read whole."
     },

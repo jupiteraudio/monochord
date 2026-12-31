@@ -6276,7 +6276,7 @@
   {
     "id": "hesiod-works",
     "author": "Hesiod",
-    "title": "Works and Days, lines 1 to 247, tr. H. G. Evelyn-White",
+    "title": "Works and Days, tr. H. G. Evelyn-White",
     "year": -700,
     "when": "about 700 BC",
     "kind": "primary",
@@ -7143,5 +7143,116 @@
     "rights": "Free to use",
     "url": "https://github.com/tig12/g5",
     "witness": "open-gauquelin"
+  },
+  {
+    "id": "hymn-hermes",
+    "author": "Homeric Hymns",
+    "title": "To Hermes, tr. H. G. Evelyn-White",
+    "year": -550,
+    "when": "about 550 BC",
+    "kind": "primary",
+    "rights": "Public domain, passage read",
+    "url": "https://www.gutenberg.org/ebooks/348",
+    "witness": "hymn-hermes"
+  },
+  {
+    "id": "hymn-demeter",
+    "author": "Homeric Hymns",
+    "title": "To Demeter, tr. H. G. Evelyn-White",
+    "year": -650,
+    "when": "about 650 BC",
+    "kind": "primary",
+    "rights": "Public domain, passage read",
+    "url": "https://www.gutenberg.org/ebooks/348",
+    "witness": "hymn-demeter"
+  },
+  {
+    "id": "hymn-ares",
+    "author": "Homeric Hymns",
+    "title": "To Ares, tr. H. G. Evelyn-White",
+    "year": 300,
+    "when": "late, date not certain",
+    "kind": "primary",
+    "rights": "Public domain, passage read",
+    "url": "https://www.gutenberg.org/ebooks/348",
+    "witness": "hymn-ares"
+  },
+  {
+    "id": "cypria",
+    "author": "Epic Cycle",
+    "title": "Cypria, fragment 3, tr. H. G. Evelyn-White",
+    "year": -600,
+    "when": "about 600 BC",
+    "kind": "primary",
+    "rights": "Public domain, passage read",
+    "url": "https://www.gutenberg.org/ebooks/348",
+    "witness": "cypria"
+  },
+  {
+    "id": "homer-hesiod-contest",
+    "author": "Anonymous",
+    "title": "The Contest of Homer and Hesiod, tr. H. G. Evelyn-White",
+    "year": 140,
+    "when": "2nd century, from older texts",
+    "kind": "primary",
+    "rights": "Public domain, passage read",
+    "url": "https://www.gutenberg.org/ebooks/348",
+    "witness": "homer-hesiod-contest"
+  },
+  {
+    "id": "ptolemy-2",
+    "author": "Claudius Ptolemy",
+    "title": "Tetrabiblos, Book II, tr. J. M. Ashmand",
+    "year": 150,
+    "when": "about 150",
+    "kind": "primary",
+    "rights": "Public domain, passage read",
+    "url": "https://www.gutenberg.org/ebooks/70850",
+    "witness": "ptolemy-2"
+  },
+  {
+    "id": "sander-garlic",
+    "author": "Christoph Sander",
+    "title": "Magnets and garlic: an enduring antipathy in early-modern science",
+    "year": 2019,
+    "when": "2019",
+    "kind": "scholarship",
+    "rights": "Free to read, abstract and passages read",
+    "url": "https://www.tandfonline.com/doi/full/10.1080/17496977.2019.1648924",
+    "witness": "sander-garlic"
+  },
+  {
+    "id": "wiki-della-porta",
+    "author": "Wikipedia",
+    "title": "Giambattista della Porta",
+    "year": 2026,
+    "when": "2026",
+    "kind": "reference",
+    "rights": "CC BY-SA",
+    "url": "https://en.wikipedia.org/wiki/Giambattista_Della_Porta",
+    "witness": "wiki-della-porta"
+  },
+  {
+    "id": "hetu-luoshu-ck",
+    "author": "Ulrich Theobald, ChinaKnowledge",
+    "short": "Theobald",
+    "title": "Hetu luoshu",
+    "year": 2026,
+    "when": "date not checked",
+    "kind": "reference",
+    "rights": "Free to read, passage read",
+    "url": "http://www.chinaknowledge.de/Literature/Daoists/hetuluoshu.html",
+    "witness": "hetu-luoshu-ck"
+  },
+  {
+    "id": "wiki-shuanggudui",
+    "author": "Wikipedia",
+    "title": "Shuanggudui",
+    "year": 2026,
+    "when": "2026",
+    "kind": "reference",
+    "rights": "CC BY-SA",
+    "url": "https://en.wikipedia.org/wiki/Shuanggudui",
+    "witness": "wiki-shuanggudui"
   }
 ]

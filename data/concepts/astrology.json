@@ -392,6 +392,131 @@
       "against": [],
       "sort": "taught",
       "note": "Rat, Dragon and Monkey make the water group. Animals that stand opposite each other clash. Western astrology says nearly the same of its signs: triangles share an element, opposites pull. Both cut a circle of twelve, so both find the same shapes in it."
+    },
+    {
+      "text": "Hesiod's farmer reads the year from the stars. He harvests when the Pleiades rise at dawn, and ploughs when they set.",
+      "sources": [
+        {
+          "id": "hesiod-works",
+          "at": "lines 383 to 387"
+        }
+      ],
+      "links": [
+        "number-series"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "A star is a calendar that nobody can forbid or lose. The poem also uses a snail, a crane and the leaves of a fig tree. Here the stars say when to work, and not who you are."
+    },
+    {
+      "text": "The sky agrees with Hesiod. We computed it for his village.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 49"
+        },
+        {
+          "id": "hesiod-works",
+          "at": "lines 383, 564 and 609"
+        }
+      ],
+      "links": [
+        "in-step"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "He hides the Pleiades for 40 days: we get 39 or 40. He lets Arcturus rise in the evening 60 days after the winter solstice: we get 56 to 60 for 700 BC. When Arcturus rises at dawn, Orion and Sirius do stand high in the south, as he says."
+    },
+    {
+      "text": "His star calendar now runs more than five weeks late.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 49"
+        }
+      ],
+      "links": [
+        "orbits-in-step"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Arcturus rose in the evening 58 days after the solstice, and today it does so after 96. The axis of the Earth turns slowly, like a spinning top. A rule that was right for its own sky needs a date beside it."
+    },
+    {
+      "text": "Ptolemy lists what the sky alone cannot tell: the parents, the place, the upbringing and the customs.",
+      "sources": [
+        {
+          "id": "ptolemy-1",
+          "at": "chapter 2"
+        }
+      ],
+      "links": [
+        "modern-astrology"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "He also says that no two skies are ever quite the same. So old examples never fit exactly, and the reader has to guess the rest."
+    },
+    {
+      "text": "For Ptolemy most of what is foretold can still be turned aside.",
+      "sources": [
+        {
+          "id": "ptolemy-1",
+          "at": "chapter 3"
+        }
+      ],
+      "links": [
+        "birth-chart"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "He compares it to a wound. It will get worse if nobody treats it. Only great causes, such as floods, carry everybody along."
+    },
+    {
+      "text": "Every country received a sign: Britain the Ram, Italy the Lion, Spain the Archer.",
+      "sources": [
+        {
+          "id": "ptolemy-2",
+          "at": "chapter 3"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm",
+        "four"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Ptolemy divides the known world into four quarters, one for each group of three signs. He wrote in Egypt, and the people around him come out as the cleverest. A map like this also shows where its maker stood."
+    },
+    {
+      "text": "An eclipse of the Sun works for as many years as it lasted hours. For the Moon it is months.",
+      "sources": [
+        {
+          "id": "ptolemy-2",
+          "at": "chapter 7"
+        }
+      ],
+      "links": [
+        "numbers"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Its colour tells which planet speaks: dark for Saturn, white for Jupiter, red for Mars, yellow for Venus and many colours for Mercury. It is a rule of likeness, and he gives no counted cases."
+    },
+    {
+      "text": "A circle has no beginning. The zodiac starts in spring because people chose it.",
+      "sources": [
+        {
+          "id": "ptolemy-2",
+          "at": "chapter 11"
+        }
+      ],
+      "links": [
+        "circle"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Ptolemy says so himself. He gives his reasons: from then on the day is longer than the night, and the season is moist, like everything that begins to grow."
     }
   ]
 }

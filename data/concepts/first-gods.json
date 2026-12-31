@@ -348,6 +348,36 @@
       "against": [],
       "sort": "worked",
       "note": "The riddle goes: nine human ages make a crow, four crows a stag, three stags a raven, nine ravens a phoenix, ten phoenixes a nymph. Multiply, and you have it."
+    },
+    {
+      "text": "The earth was too full of people, says an old Greek poem. So Zeus planned a war to make her lighter.",
+      "sources": [
+        {
+          "id": "cypria",
+          "at": ""
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "It is given as the hidden reason for the war of Troy. The poet writes that Zeus felt pity, and he felt it for the earth."
+    },
+    {
+      "text": "Homer sang of battle and Hesiod of the harvest. The people cheered for Homer, and the king gave the prize to Hesiod.",
+      "sources": [
+        {
+          "id": "homer-hesiod-contest",
+          "at": ""
+        }
+      ],
+      "links": [
+        "theosophy"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The king said that the crown belongs to the one who calls people to peace and to the field. The meeting is a story. The choice in it is real, and every age makes it again."
     }
   ]
 }

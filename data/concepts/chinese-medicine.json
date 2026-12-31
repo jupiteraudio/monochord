@@ -241,6 +241,10 @@
         {
           "id": "suwen-full",
           "at": "ch. 26"
+        },
+        {
+          "id": "lingshu-full",
+          "at": "ch. 79"
         }
       ],
       "links": [
@@ -745,6 +749,40 @@
       "against": [],
       "sort": "worked",
       "note": "The feet are old and shorter than ours, but the ratio does not depend on them. Such figures need an opened body and a measuring cord. We have not yet compared them with modern ones."
+    },
+    {
+      "text": "The guarding breath does not come out even in one day. That is why people wake at different hours, says the classic.",
+      "sources": [
+        {
+          "id": "lingshu-full",
+          "at": "ch. 76"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 50"
+        }
+      ],
+      "links": [
+        "in-step"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "It goes round 1.8 times while the sky passes one of its 28 stations. That makes 50.4 rounds, and not 50. The small rest is used to explain what does not fit."
+    },
+    {
+      "text": "Nobody digs in frozen ground. Wait for the thaw, and warm a cold limb before you treat it.",
+      "sources": [
+        {
+          "id": "lingshu-full",
+          "at": "ch. 75"
+        }
+      ],
+      "links": [
+        "resonance"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Then the knots are loosened. The image comes from people who dug canals, and it fits a doctor well: first make it ready, then act."
     }
   ]
 }
