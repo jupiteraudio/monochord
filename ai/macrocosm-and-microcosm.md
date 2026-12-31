@@ -50,6 +50,7 @@ No etymology read yet.
 - You grow like the part of yourself that you turn towards. Note: Turn to the mind and you become clear, turn to the animal and you become an animal. Pico said nearly this in 1486, in his speech on the human being who has no fixed nature. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Teachings of Silvanus, VII 93 to 94.
 - This world is the reflection of a reflection. Note: Its maker saw only an image and copied that. Each level is modelled on the one above it and is a little less exact. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Zostrianos, VIII 10.
 - Know yourself by means of the whole. Note: The book calls this the perfect life. Part of the line is damaged, and the word for self was filled in by the editors. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Testimony of Truth, IX 36.
+- If the blood and breath of all people were alike, the world would be one and nothing would be in disorder. Note: But I asked about one person, says the emperor, not about the world. The answer: one person too has unruly breath, as the world has unruly people. It is the same thing at two sizes. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 40.
 
 ## History
 

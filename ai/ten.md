@@ -46,6 +46,8 @@ Etymology still to be read.
 - Counting in tens comes from the fingers. [Single witness. About the past] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 214.
 - Atlas belongs to ten, because he carries all numbers on his shoulders. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 214.
 - The first human is one, and his son is the letter iota, which means ten. All number lies in that one stroke. Note: Monoimus, as his opponent reports him. In Greek numerals iota is 10. [Single witness. Taught or told] For: Hippolytus of Rome, tr. J. H. Macmahon, The Refutation of All Heresies, book VIII: Monoimus the Arabian, book VIII, and again in the summary of book X.
+- Ten fingers answer to the ten days of the old week, and the twelve channels of the legs to the twelve months. Note: Hands belong to the Sun and to fire, legs to the Moon and to water. Days were counted by tens in ancient China. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 41.
+- A life goes by tens. At ten a child likes to run, at twenty to hurry, at thirty to walk, at forty to sit, at sixty to lie down. Note: At eighty the words go astray, and at a hundred only the shape is left. Another chapter counts by sevens for women and eights for men. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 54.
 
 ## History
 
@@ -71,4 +73,6 @@ Number > Numbers and their meanings > The number ten.
 - [Music of the spheres](music-of-the-spheres.md): Ten holds every ratio of harmony within itself.
 - [The number twelve](twelve.md): Ten powers come in the new birth and drive out twelve torments. The human being is then made divine.
 - [Western esotericism](western-esotericism.md): Ten powers come in the new birth and drive out twelve torments. The human being is then made divine.
+- [Chinese medicine](chinese-medicine.md): Ten fingers answer to the ten days of the old week, and the twelve channels of the legs to the twelve months.
+- [The number seven](seven.md): A life goes by tens. At ten a child likes to run, at twenty to hurry, at thirty to walk, at forty to sit, at sixty to lie down.
 - [World tree](world-tree.md): The ten Sefirot are drawn as a tree, which shows how the universe came into being.

@@ -74,6 +74,7 @@ Number > Numbers and their meanings > The number six.
 - [Microbes](microbes.md): The number of parts in such a shell is 60 times 1, 3, 4, 7, 9, 12 or 13. Two and five are left out.
 - [Shapes of molecules](molecule-shapes.md): Marsh gas, one carbon with four hydrogens, has the angle at which the edges of soap foam meet: 109.5 degrees.
 - [Numbers and their meanings](numbers.md): Number is like measure in all God made. For that reason the science of numbers should not be despised.
+- [The number one](one.md): Essence, breath, sweat, moisture, blood and vessel: six names for one breath.
 - [The number seven](seven.md): Twenty-eight is a perfect number: its parts 14, 7, 4, 2 and 1 add up to 28 again. The one before it is 6, the next is 496.
 - [The number two](two.md): Six joins male and female, because it is two times three.
 - [The number three](three.md): Six joins male and female, because it is two times three.

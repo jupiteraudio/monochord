@@ -76,4 +76,5 @@ Number > Numbers and their meanings > The number nine.
 - [The number five](five.md): One to nine in a square give fifteen in every row, column and diagonal. A turtle brought the figure out of the river Luo.
 - [Vortex mathematics](vortex-mathematics.md): Nine multiplied by any number leads back to nine.
 - [Numbers and their meanings](numbers.md): Add nine to a number, or take nine away, and its last digit sum stays the same. So nine stands for mere appearance.
+- [The number seven](seven.md): The years of care are 7, 16, 25, 34, 43, 52 and 61. Each time nine years are added.
 - [World tree](world-tree.md): A great tree with roots under the ground holds nine worlds.

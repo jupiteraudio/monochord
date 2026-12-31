@@ -66,6 +66,7 @@ Etymology still to be read.
 - The days of the week follow the interval of the fourth. Start with Saturn, count four planets, and you are at the Sun; four more, and you are at the Moon. Note: Dio gives a second reason, with the same result: every hour has its planet, and the first hour names the day. Both work because 24 divided by 7 leaves 3. [Single witness. Can be worked out] For: Cassius Dio, Roman History, book 37, chapters 17 to 19, tr. Earnest Cary, ch. 18.
 - A prayer of Hermes runs through the Greek vowels in rows that grow longer and longer. Note: There are seven vowels, one for each planet. They stand in the middle of the prayer, where a name of God would stand. On paper they make a slope, as in a triangle of numbers. How it was sung nobody knows. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Eighth and Ninth, VI 56 and 61.
 - Seven powers of anger stop the soul and ask where it comes from: darkness, desire, ignorance and four more. Note: She passes by naming what no longer holds her. Mary Magdalene tells the story. Peter doubts that a woman was told such a thing, and Levi defends her. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Gospel of Mary, page 16.
+- The years of care are 7, 16, 25, 34, 43, 52 and 61. Each time nine years are added. Note: Add the digits of any of them and you get seven again: 1 and 6, 2 and 5, 3 and 4. That is no secret of life. Adding nine never changes the sum you reach in the end. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 64.
 
 ## History
 
@@ -104,5 +105,7 @@ Number > Numbers and their meanings > The number seven.
 - [Numbers and their meanings](numbers.md): Seven letters are double: they can be said hard or soft. With them the planets, the days and the gates of the head were made.
 - [Resonance](resonance.md): A prayer of Hermes runs through the Greek vowels in rows that grow longer and longer.
 - [Equilateral triangle](triangle.md): A prayer of Hermes runs through the Greek vowels in rows that grow longer and longer.
+- [The number nine](nine.md): The years of care are 7, 16, 25, 34, 43, 52 and 61. Each time nine years are added.
 - [Solomon's temple](solomons-temple.md): Demons built Jerusalem for Solomon, and he then shut them in seven water jars.
+- [The number ten](ten.md): A life goes by tens. At ten a child likes to run, at twenty to hurry, at thirty to walk, at forty to sit, at sixty to lie down.
 - [The Theosophical Society](theosophy.md): A human being has seven parts, from the body up to pure spirit.

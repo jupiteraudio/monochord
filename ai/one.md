@@ -53,6 +53,7 @@ Etymology still to be read.
 - Learn how things that were joined come apart, and how things that were parted join again. Note: Whoever understands this has had the highest of three washings. Alchemists later put it as a rule for the work: dissolve and bind. That the one comes from the other is not shown. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Zostrianos, VIII 23.
 - All things exist in one another and with one another, and each will go back to its own root. Note: It is the answer to a question: will matter be destroyed or not? The first six pages of the book are lost, so the talk begins here. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Gospel of Mary, page 7.
 - The highest is not great and not small, not a number and not a thing. You know it by knowing that you do not. Note: The traveller prepares for a hundred years. Then he is told to stop seeking, because the seeking disturbs the stillness in him. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Allogenes, XI 59 to 63.
+- Essence, breath, sweat, moisture, blood and vessel: six names for one breath. Note: I thought it was a single breath, says the emperor, why do you give it six names? Because it does six different things. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 30.
 
 ## History
 
@@ -86,6 +87,8 @@ Number > Numbers and their meanings > The number one.
 - [The number ten](ten.md): The first of the ten Sefirot is the Spirit of the living God.
 - [The number seven](seven.md): White light holds many colours. A prism spreads them, a lens gathers them, and the light is white again.
 - [Sphere](sphere.md): God is in every place by his power, and in no place by what he is.
+- [The number six](six.md): Essence, breath, sweat, moisture, blood and vessel: six names for one breath.
+- [Chinese medicine](chinese-medicine.md): Essence, breath, sweat, moisture, blood and vessel: six names for one breath.
 - [The Theosophical Society](theosophy.md): In 1894 Rudolf Steiner wrote that you cannot understand a person through their people, family or sex. Each one is a riddle of their own.
 - [Equilateral triangle](triangle.md): The triangle in your head and the triangle in mine are one triangle, although we are two.
 - [World tree](world-tree.md): An eternal tree grows upside down, with its roots above and its branches below. All worlds rest in it.
