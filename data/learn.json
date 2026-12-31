@@ -486,6 +486,30 @@
       "why": "It let people live and pray together. It also carried ideas over long distances. The planets of today still bear the gods of Rome, who stand in the places of the gods of Greece and Babylon.",
       "try": "Say the days of the week in two languages you know. Look for the planet or the god behind each one, and see where one has replaced another.",
       "ask": "When a god gets a new name and a new face, what is left that stays the same?"
+    },
+    "modern-astrology": {
+      "what": "A birth chart used to be made for kings and for questions about events. In the 20th century it became a portrait of a person, and a line in the paper.",
+      "why": "It shows how an old practice changes its voice to fit its time.",
+      "try": "Read the horoscope of all twelve signs for today, without looking at the names. Which one fits you?",
+      "ask": "What would you need to see before you would say that it works?"
+    },
+    "houses": {
+      "what": "The Earth turns once a day, so the whole zodiac rises and sets. The houses divide that daily turn in twelve rooms.",
+      "why": "Every chart depends on this cut, and there are many ways to make it.",
+      "try": "Open the Sky page, choose Ten ways to cut houses, and change the place from The Hague to Tromsø.",
+      "ask": "If two systems give two answers for one birth, how would you find out which one is right?"
+    },
+    "aspects": {
+      "what": "Look at the angle between two planets. Is it a half, a third, a quarter of the circle? Then astrologers say the two work together or against each other.",
+      "why": "Angles, waves and musical ratios are close relatives. Here you can see where they are the same and where they part.",
+      "try": "Open the Sky page, choose All planets as waves, and move the harmonic from 1 to 12. Then press Hear it.",
+      "ask": "Is it the angle that matters, or the number behind it?"
+    },
+    "planet-glyphs": {
+      "what": "Each planet has a small sign. Nearly all are made of a circle, a crescent and a cross.",
+      "why": "They are a short alphabet that has been in use for more than a thousand years.",
+      "try": "Draw the seven signs from memory. Then draw one for the Earth.",
+      "ask": "If you had to draw your own trade with a circle, a crescent and a cross, how would it look?"
     }
   }
 }

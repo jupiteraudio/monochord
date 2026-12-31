@@ -1,0 +1,127 @@
+{
+  "id": "houses",
+  "name": "Houses and quarters",
+  "also": [
+    "house systems",
+    "quadrants",
+    "ascendant",
+    "midheaven",
+    "Placidus"
+  ],
+  "numbers": [
+    4,
+    12
+  ],
+  "summary": "The signs divide the year. The houses divide the day. How to cut them has been argued about for two thousand years.",
+  "roots": [],
+  "roots_note": "House is used in the sense of a place to live: each planet lives in one of twelve rooms.",
+  "timeline": [
+    {
+      "year": 1296,
+      "when": "before 1296",
+      "text": "Campanus of Novara cuts the circle through east, west and overhead.",
+      "source": "aw-house",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1476,
+      "when": "before 1476",
+      "text": "Regiomontanus cuts the equator.",
+      "source": "aw-house",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1668,
+      "when": "before 1668",
+      "text": "Placidus cuts time and not space.",
+      "source": "aw-house",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Signs follow the path of the Sun in a year. Houses follow the turning of the Earth in a day.",
+      "sources": [
+        {
+          "id": "aw-house",
+          "at": ""
+        },
+        {
+          "id": "astronomy-engine",
+          "at": ""
+        }
+      ],
+      "links": [
+        "twelve",
+        "astrology"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "So two people born on one day share nearly all signs, and can differ in every house. A new degree rises about every four minutes."
+    },
+    {
+      "text": "The horizon and the south line cut the sky in four quarters.",
+      "sources": [
+        {
+          "id": "aw-quadrant",
+          "at": ""
+        }
+      ],
+      "links": [
+        "four"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Old books read the rising side as beginning and the setting side as decline. Modern books read below as private and above as public, east as self and west as others. The two cuts themselves are real: anyone can see where the horizon is."
+    },
+    {
+      "text": "Nobody has shown which way of cutting the twelve houses is right.",
+      "sources": [
+        {
+          "id": "aw-house",
+          "at": ""
+        }
+      ],
+      "links": [
+        "twelve"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Whole signs are the oldest. Campanus, Regiomontanus, Placidus and Koch each cut something else: a circle overhead, the equator, or time. Placidus is used most today."
+    },
+    {
+      "text": "Ten house systems agree on the house of only one planet in nine.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 35"
+        }
+      ],
+      "links": [
+        "astrology"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "That is for The Hague, 52 degrees north, over 3,000 random moments. At the equator they agree for 44 planets in 100, at 65 degrees north for 5. The further you go from the equator, the more the choice of system decides the reading."
+    },
+    {
+      "text": "Close to the poles several house systems break down.",
+      "sources": [
+        {
+          "id": "aw-house",
+          "at": ""
+        },
+        {
+          "id": "own-queries",
+          "at": "question 35"
+        }
+      ],
+      "links": [
+        "sphere"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Beyond the polar circle some degrees of the zodiac never rise or never set. Systems that divide the time from rising to the south then have nothing to divide. Try Tromsø on the Sky page."
+    }
+  ]
+}

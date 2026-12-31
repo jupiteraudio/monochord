@@ -147,7 +147,11 @@
         [
           "astrology",
           [
-            "newer-planets"
+            "newer-planets",
+            "modern-astrology",
+            "houses",
+            "aspects",
+            "planet-glyphs"
           ]
         ],
         "world-tree"

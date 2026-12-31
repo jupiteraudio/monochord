@@ -149,6 +149,25 @@
       "against": [],
       "sort": "taught",
       "note": "Doctors in Europe looked at this figure before they let blood. China did the same with twelve channels."
+    },
+    {
+      "text": "Twelve places on a circle fall into four triangles and three squares.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 43"
+        }
+      ],
+      "links": [
+        "three",
+        "four",
+        "triangle",
+        "square",
+        "astrology"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Each place is in exactly one triangle and one square, and no two places share both. That works because three and four have no common divisor. In signs the triangles are the elements and the squares the modes. In music the triangles are the four augmented chords, and the squares the three diminished ones."
     }
   ]
 }

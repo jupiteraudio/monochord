@@ -1,0 +1,135 @@
+{
+  "id": "planet-glyphs",
+  "name": "Signs of the planets",
+  "also": [
+    "glyphs",
+    "astrological symbols",
+    "circle crescent cross"
+  ],
+  "numbers": [
+    3,
+    7
+  ],
+  "summary": "Seven small drawings, made of a circle, a crescent and a cross. They grew over a thousand years, and the deep reading came last.",
+  "roots": [],
+  "roots_note": "Glyph comes from the Greek for carving.",
+  "timeline": [
+    {
+      "year": 350,
+      "when": "4th century",
+      "text": "Greek papyri use early forms of the signs of the planets.",
+      "source": "wiki-planet-symbols",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1050,
+      "when": "11th century",
+      "text": "Byzantine books keep and extend them.",
+      "source": "wiki-planet-symbols",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1750,
+      "when": "about 1750",
+      "text": "Linnaeus uses the signs of Venus and Mars for female and male.",
+      "source": "wiki-planet-symbols",
+      "lane": "wider"
+    },
+    {
+      "year": 1914,
+      "when": "1914",
+      "text": "Alan Leo reads them as spirit, soul and matter.",
+      "source": "majnouna-signs",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "The signs of the planets go back to Greek handwriting of late antiquity.",
+      "sources": [
+        {
+          "id": "wiki-planet-symbols",
+          "at": ""
+        }
+      ],
+      "links": [
+        "seven"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Jupiter and Saturn seem to be letters of their Greek names. Early papyri draw Venus and Mercury without the little cross. The crosses came later."
+    },
+    {
+      "text": "Circle is spirit, crescent is soul, cross is matter.",
+      "sources": [
+        {
+          "id": "majnouna-signs",
+          "at": "on Alan Leo"
+        },
+        {
+          "id": "astrolearn-glyphs",
+          "at": ""
+        }
+      ],
+      "links": [
+        "circle",
+        "theosophy",
+        "three"
+      ],
+      "against": [
+        {
+          "id": "majnouna-signs",
+          "at": ""
+        }
+      ],
+      "sort": "taught",
+      "note": "So Venus is spirit above matter, and Saturn is soul under matter. Alan Leo spread this reading in 1914. It is a fine key to remember the signs. It cannot be why they were drawn, because the crosses were added long after. Books also disagree on which part means soul."
+    },
+    {
+      "text": "Three parts can be put together in seven ways. The seven planets use only five of them.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 42"
+        }
+      ],
+      "links": [
+        "seven",
+        "three"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Circle, crescent, cross, three pairs and all three make seven. But nobody uses the cross alone or circle with crescent alone, while Venus shares its parts with Mars, and Jupiter with Saturn. For this count the arrow of Mars is taken as a cross, as Leo does. A planned set would have used all seven."
+    },
+    {
+      "text": "One set of signs serves the planets, the metals and the sexes.",
+      "sources": [
+        {
+          "id": "wiki-planet-symbols",
+          "at": ""
+        }
+      ],
+      "links": [
+        "alchemy"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Alchemists wrote gold with the Sun and copper with Venus. In the 18th century Linnaeus borrowed Venus and Mars for female and male. A short sign travels easily, and takes a new meaning in each place."
+    },
+    {
+      "text": "The sign of Pluto is made of its first two letters.",
+      "sources": [
+        {
+          "id": "wiki-planet-symbols",
+          "at": ""
+        }
+      ],
+      "links": [
+        "newer-planets"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "P and L also stand for Percival Lowell, who had looked for the planet. Another sign, with circle, cup and cross, was drawn to match the old ones."
+    }
+  ]
+}

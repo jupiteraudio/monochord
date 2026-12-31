@@ -34,6 +34,17 @@ Each question was written down before the sum was run. What failed stays here to
 30. **Are the outer planets in tune?** Neptune to Uranus 1.961 (octave, 34 cents flat). Pluto to Uranus 2.951 (three, 28 cents flat). Pluto to Neptune 1.505, Orcus to Neptune 1.501: three to two, held by gravity.
 31. **From where does an anvil fall for nine days?** From rest, in the pull of the Earth alone: 580,000 km from the centre, 1.5 times the distance of the Moon.
 32. **Does Hesiod count right?** Daughters of Nereus: he says 50, this translation has 51 different names. Daughters of Ocean: 41 named of 3,000. The nymph: 9 x 4 x 3 x 9 x 10 = 9,720 human ages.
+33. **How often do three zodiacs agree on the sign of the Sun?** Every tenth of a day of 2026. Seasons and equal star signs 19%, seasons and real constellations 11%, all three 9%.
+34. **Can one wave give the labels easy (60, 120) and hard (45, 90, 135, 180)?** Every wave from 1 to 48 crests, both ways up. The first that fits has 8 crests with the crest as hard. Then 16, 32 and 40.
+35. **Do ten house systems put a planet in the same house?** 3,000 random moments, ten planets. All agree: 44% at the equator, 36% at 20, 21% at 40, 11% at 52, 7% at 60, 5% at 65 degrees.
+36. **Do easy and hard aspects follow the order of consonance in music?** No. The octave is first in music and the opposition is hard.
+37. **What joins midpoint and aspect?** cos a + cos b and sin a + sin b: the sum has length 2 cos((a-b)/2) and direction (a+b)/2.
+38. **How many aspects does a random chart have?** 20,000 charts by dice, ten planets, 45 pairs: 26.1 with the default margins of Astrodienst, 21.1 with the margins by planet, 5.0 with one degree. Real skies: 25.5, 20.7 and 5.0.
+39. **How strong is the strongest of twelve harmonics by chance?** 20,000 charts by dice: middle value 0.54, 65% above 0.5, 5% above 0.71.
+40. **How big are the tides of the planets?** 8,000 days, 1950 to 2150: together at most 0.000066 of the Moon, Venus alone 0.000061. A body of 70 kg at 0.5 m: 430,000 times the Moon.
+41. **How far can Mercury and Venus stand from the Sun?** Every day for a hundred years: 27.8 and 47.2 degrees.
+42. **Do the signs of the seven planets use every way to join circle, crescent and cross?** No: five of the seven.
+43. **How does a circle of twelve split?** Into four triangles and three squares, and each place has its own pair, because 3 and 4 have no common divisor.
 
 Two slips in the NIST handbook of 2005 came to light: the magnetic moment of fluorine-19 is printed as 2.6887 (measured: 2.6289), and the atomic number of lutetium as 17 (it is 71). The two lists of lines in the book, taken out separately by program, agree in 11,978 lines and differ in two.
 
@@ -46,3 +57,5 @@ Two slips in the NIST handbook of 2005 came to light: the magnetic moment of flu
 - Do the small odd details of the story of the three kings travel together, or only its outline?
 - Do the names given to new planets decide what astrologers read in them? Collect readings from the first ten years after each discovery.
 - Do the sizes of living things have gaps, as the light under water has?
+- Does the real sky make some aspects more common than others, once Mercury and Venus are left out?
+- Which of the ten house systems would a blind test prefer, if any?

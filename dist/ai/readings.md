@@ -841,3 +841,19 @@
 - Orphic Traditions and the Birth of the Gods, Oxford University Press, 2018. Cited in the almanac. https://academic.oup.com/book/11660
 - Ancilla to the Pre-Socratic Philosophers: Pherecydes of Syros, Kathleen Freeman, 6th century BC. Cited in the almanac. https://www.sacred-texts.com/cla/app/app09.htm
 - Serapis, World History Encyclopedia, 2016. Cited in the almanac. https://worldhistory.org/Serapis/
+- Introduction to astrology: the aspects, Astrodienst, 2026. Cited in the almanac. https://www.astro.com/astrology/in_aspect_e.htm
+- Introduction to astrology: the planets, Astrodienst, 2026. Cited in the almanac. https://www.astro.com/astrology/in_planets1_e.htm
+- Introduction to astrology: the elements, Astrodienst, 2026. Cited in the almanac. https://www.astro.com/astrology/in_elements_e.htm
+- Uranian Astrology, Astrodienst Astrowiki, 2026. Cited in the almanac. https://www.astro.com/astrowiki/en/Uranian_Astrology
+- House System, Astrodienst Astrowiki, 2026. Cited in the almanac. https://www.astro.com/astrowiki/en/House_System
+- Quadrant, Astrodienst Astrowiki, 2023. Cited in the almanac. https://www.astro.com/astrowiki/en/Quadrant
+- Midpoint, Astrodienst Astrowiki, 2025. Cited in the almanac. https://www.astro.com/astrowiki/en/Midpoint
+- The Importance of Harmonics, Astrological Association, at Astrodienst, 2007. Cited in the almanac. https://www.astro.com/cgi/xa.cgi/astrologia/aa_article220307_e.htm
+- Astrology by Hand, part 29, Robert Hand, date not checked. Cited in the almanac. https://www.astro.com/astrology/in_astrobyhand29_e.htm
+- Why are horoscopes and media a match?, Columbia Journalism Review, 2016. Cited in the almanac. https://www.cjr.org/analysis/horoscopes_astrology.php
+- 30% of Americans Consult Astrology, Tarot Cards or Fortune Tellers, Pew Research Center, 2025. Cited in the almanac. https://www.pewresearch.org/religion/2025/05/21/3-in-10-americans-consult-astrology-tarot-cards-or-fortune-tellers/
+- Heavenly Figures 2, Majnouna, date not checked. Cited in the almanac. https://majnouna.substack.com/p/heavenly-figures-2
+- Introduction to Planetary Influence: Planetary Glyphs, Philip Graves, Astrolearn, 2004. Cited in the almanac. https://www.astrolearn.com/?p=14745
+- Ptolemy's Harmonics, Joseph Crane, Kepler College Library, date not checked. Cited in the almanac. https://library.keplercollege.org/?p=294
+- The 12 Earthly Branches, CosmicChart, 2026. Cited in the almanac. https://cosmicchart.pages.dev/learn/earthly-branches
+- Astronomy Engine, Don Cross, 2023. Cited in the almanac. https://github.com/cosinekitty/astronomy

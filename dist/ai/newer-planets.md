@@ -43,7 +43,9 @@ Cosmos > Astrology > Planets beyond Saturn.
 
 ## Connected to
 
+- [Aspects, midpoints and waves](aspects.md): Mercury never stands more than 28 degrees from the Sun, and Venus never more than 47.
 - [Astrology](astrology.md): Sun and Moon have one sign each, and the five planets two each. That makes twelve.
+- [Astrology since 1900](modern-astrology.md): A school in Hamburg reads eight planets that nobody has ever seen.
 - [The number twelve](twelve.md): The old order of the signs had no seat left for a new planet.
 - [The number five](five.md): Five bodies are officially dwarf planets: Ceres, Pluto, Haumea, Makemake and Eris.
 - [Gematria](gematria.md): A new planet gets its name first. The meaning follows the name.
@@ -56,3 +58,4 @@ Cosmos > Astrology > Planets beyond Saturn.
 - [Cosmic octave](cosmic-octave.md): The rounds of Uranus, Neptune and Pluto are close to one, two and three.
 - [Tetractys](tetractys.md): The rounds of Uranus, Neptune and Pluto are close to one, two and three.
 - [Gravity and electricity](gravity-and-charge.md): A ninth large planet has been looked for since 2016. Nobody has seen it.
+- [Signs of the planets](planet-glyphs.md): The sign of Pluto is made of its first two letters.

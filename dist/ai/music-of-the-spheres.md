@@ -73,6 +73,7 @@ Cosmos > Music of the spheres. Holds: Orbits in step, Sounding cosmos.
 ## Connected to
 
 - [Alchemy](alchemy.md): The Work can be sung. Fifty pictures each carry a verse and a fugue for three voices.
+- [Aspects, midpoints and waves](aspects.md): Two is the smoothest number in music and the tense one in astrology.
 - [Numbers beyond twelve](beyond-twelve.md): 72: in as many years the spring point moves one degree through the zodiac.
 - [Chakras](chakras.md): The heart is called 'unstruck': a sound that no two things made by hitting each other.
 - [Chinese medicine](chinese-medicine.md): Each of the five organs has a tone: liver jue, heart zhi, spleen gong, lungs shang, kidneys yu.

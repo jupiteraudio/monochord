@@ -39,6 +39,7 @@ Form > Square. Holds: Cube.
 
 ## Connected to
 
+- [Aspects, midpoints and waves](aspects.md): The main aspects are the sides of a line, a triangle, a square and a hexagon in the circle.
 - [Chakras](chakras.md): Each of the five lower lotuses holds an element, and each element has a shape: a square for earth, a crescent for water, a triangle for fire, a six-pointed star for air, a circle for space.
 - [Chinese medicine](chinese-medicine.md): The head is round like heaven and the feet are square like the earth.
 - [Circle](circle.md): Take the height of the Great Pyramid as a radius: the circle has the same length as the four sides of the base.
@@ -51,3 +52,4 @@ Form > Square. Holds: Cube.
 - [The resonant room](resonant-room.md): The King's Chamber in the Great Pyramid is twice as long as it is wide: twenty cubits by ten.
 - [The number seven](seven.md): Keep doubling from one: the seventh number, 64, is a square and a cube at once. The same holds for tripling, with 729.
 - [The sound of atoms](sound-of-atoms.md): Each element has one deep inner tone, in X-rays. From step to step it rises with the square of its place in the table.
+- [The number twelve](twelve.md): Twelve places on a circle fall into four triangles and three squares.

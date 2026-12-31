@@ -40,6 +40,7 @@ Form > Golden ratio > Pentagram.
 
 ## Connected to
 
+- [Aspects, midpoints and waves](aspects.md): Mercury never stands more than 28 degrees from the Sun, and Venus never more than 47.
 - [Crystals](crystals.md): No crystal can have fivefold symmetry.
 - [The number five](five.md): Wood overcomes earth, earth water, water fire, fire metal, and metal wood.
 - [Golden ratio](golden-ratio.md): The pentagon's diagonals cut each other in this ratio.

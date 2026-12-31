@@ -56,6 +56,8 @@ Teachings > Western esotericism > The Theosophical Society.
 ## Connected to
 
 - [Chakras](chakras.md): Humanity climbs the same steps as one person: first survival, then feeling, then power. Now it is learning the heart.
+- [Astrology since 1900](modern-astrology.md): Around 1900 the birth chart began to speak about who you are, and less about what will happen.
+- [Signs of the planets](planet-glyphs.md): Circle is spirit, crescent is soul, cross is matter.
 - [Reiki](reiki.md): Reiki went from Tokyo to Hawaii, from there to America, and in 1984 back to Japan.
 - [Measured temples](measured-temples.md): The Society was born after a talk on the lost canon of proportion of the Egyptians.
 - [Quadrivium](quadrivium.md): The Society was born after a talk on the lost canon of proportion of the Egyptians.

@@ -375,6 +375,23 @@
       "against": [],
       "sort": "tested",
       "note": "Michel Gauquelin found it in his lists. He had first thrown out most of astrology because it failed his own tests. Others found it weak or missing, and blamed the way champions had been picked. The argument was about the lists, not about the sky."
+    },
+    {
+      "text": "China joins the twelve animals in four triangles, each with its element.",
+      "sources": [
+        {
+          "id": "branches-sanhe",
+          "at": ""
+        }
+      ],
+      "links": [
+        "twelve",
+        "triangle",
+        "chinese-medicine"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Rat, Dragon and Monkey make the water group. Animals that stand opposite each other clash. Western astrology says nearly the same of its signs: triangles share an element, opposites pull. Both cut a circle of twelve, so both find the same shapes in it."
     }
   ]
 }

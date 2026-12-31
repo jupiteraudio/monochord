@@ -100,3 +100,14 @@ test("an AI can open patterns, symbols, monuments and gates", async () => { cons
 
 import { bridges } from "./engine.mjs";
 test("bridges count the rules two fields share", () => { const b = bridges({ fields: [{ id: "a" }, { id: "b" }, { id: "c" }], rules: [{ id: "r", cells: [{ field: "a" }, { field: "b" }] }, { id: "s", cells: [{ field: "a" }, { field: "b" }, { field: "c" }] }] }); assert.deepEqual(b[0], { a: "a", b: "b", rules: ["r", "s"] }); assert.equal(b[2].rules.length, 1); });
+
+import * as SKY from "./sky.mjs";
+import { createRequire } from "node:module";
+SKY.engine(createRequire(import.meta.url)("../src/vendor/astronomy.cjs"));
+const off = (a, b) => Math.abs((a - b + 540) % 360 - 180);
+test("the planets stand where the Swiss Ephemeris puts them", () => { const jd = SKY.julian(2026, 12, 31, 9), want = { Sun: 279.683, Moon: 196.646, Mercury: 278.901, Venus: 232.867, Mars: 159.797, Jupiter: 146.48, Saturn: 8.309, Uranus: 62.321, Neptune: 1.711, Pluto: 304.333, "North node": 322.877 }; for (const n in want) assert.ok(off(SKY.longitude(n, jd), want[n]) < .006, n); });
+test("the houses match the Swiss Ephemeris, and break near the pole", () => { const g = SKY.angles(SKY.julian(2026, 12, 31, 9), 52.07, 4.3), c = SKY.HOUSES.placidus[2](g); [298.345, 358.456, 37.73, 61.237, 79.071, 96.201].forEach((v, i) => assert.ok(off(c[i], v) < .01)); for (const k in SKY.HOUSES) { const h = SKY.HOUSES[k][2](g); for (let i = 0; i < 6; i++) assert.ok(off(h[i], h[i + 6] + 180) < 1e-6, k) } assert.equal(SKY.HOUSES.placidus[2](SKY.angles(2461406, 75, 0)), null); });
+test("day counts meet their known days", () => { const a = SKY.counts(SKY.julian(2012, 12, 21, 12)), b = SKY.counts(SKY.julian(1945, 8, 17, 3), 7); assert.deepEqual([a.long, a.tzolkin, a.haab, a.day.n], ["13.0.0.0.0", "4 Ahau", "3 Kankin", 53]); assert.equal(b.java, "Friday Legi"); });
+test("the midpoint is where two arrows add up, and the Moon rules the tides", () => { const c = SKY.chord([10, 70]); assert.ok(Math.abs(c.at - 40) < 1e-9 && Math.abs(c.size - Math.cos(Math.PI / 6)) < 1e-9 && SKY.midpoint(350, 20) === 5); const m = SKY.body("Moon", 2461406, 0, 0), s = SKY.body("Sun", 2461406, 0, 0); assert.ok(m.tide > .8 && m.tide < 1.25 && s.tide > .43 && s.tide < .49); });
+test("a small world on its long orbit is moved by gravity and keeps its distance", () => { for (const n of SKY.DWARFS) { const a = SKY.fromSun(n, SKY.julian(1801, 1, 1)), b = SKY.fromSun(n, SKY.julian(2050, 6, 1)); assert.ok(a.r > 2 && b.r > 2 && a.r < 300 && b.r < 300, n) } });
+test("an AI can ask for the sky, and nonsense gets an answer", () => { const t = tools({ concepts: [], sources: {}, STATUS: {} }).find(x => x.name === "almanac_sky"); assert.match(t.run({ time: "2026-12-31T09:00Z" }).rising, /Aquarius|Capricorn/); for (const a of [{}, { time: "1500-01-01" }, { time: "2026-01-01", latitude: 95 }, { time: "2026-01-01", houses: "x" }]) assert.ok(t.run(a).error); });

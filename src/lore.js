@@ -1,5 +1,6 @@
 // Paths, patterns, symbols, monuments and the seven gates: the parts that explain and join what the claims say.
 const SG={
+...Object.fromEntries(["Sun","Moon","Mercury","Venus","Mars","Jupiter","Saturn"].map(n=>[n.toLowerCase(),()=>`<g transform="translate(11 11) scale(3.25)"><path d="${GL[n]}" fill="none" stroke="${n=="Sun"?R:n=="Moon"?B:K}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></g>`])),
 ouroboros:()=>ci(50,50,34,"none",st(B,11))+`<path d="M50 5L66 16L50 28Z" fill="${R}"/>`+ci(56,16,2,W),
 ankh:()=>`<ellipse cx="50" cy="26" rx="13" ry="19" fill="none" ${st(B,9)}/><path d="M50 45V95M22 54H78" fill="none" ${st(R,10)}/>`,
 swastika:()=>"",

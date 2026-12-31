@@ -1,0 +1,165 @@
+{
+  "id": "modern-astrology",
+  "name": "Astrology since 1900",
+  "also": [
+    "psychological astrology",
+    "Hamburg School",
+    "sun signs",
+    "horoscope column"
+  ],
+  "numbers": [
+    8,
+    90
+  ],
+  "summary": "In little more than a century astrology moved from the study of the learned to the newspaper, to psychology, and to the phone.",
+  "roots": [],
+  "roots_note": "Horoscope comes from Greek and means watcher of the hour: the degree that rises.",
+  "timeline": [
+    {
+      "year": 1911,
+      "when": "1911",
+      "text": "Alan Leo, theosophist, teaches astrology in Hamburg.",
+      "source": "wiki-alan-leo",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1923,
+      "when": "1923",
+      "text": "In Leipzig a new school of astrology from Hamburg gets its name.",
+      "source": "aw-uranian",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1930,
+      "when": "24 August 1930",
+      "text": "A London paper prints a horoscope for a newborn princess. A weekly column follows.",
+      "source": "wiki-naylor",
+      "lane": "wider"
+    },
+    {
+      "year": 1976,
+      "when": "1976",
+      "text": "John Addey describes astrology as waves.",
+      "source": "aa-harmonics",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Around 1900 the birth chart began to speak about who you are, and less about what will happen.",
+      "sources": [
+        {
+          "id": "wiki-alan-leo",
+          "at": ""
+        },
+        {
+          "id": "hand-29",
+          "at": ""
+        }
+      ],
+      "links": [
+        "astrology",
+        "theosophy"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Alan Leo, a London theosophist, is often named as the start. In the 1930s Dane Rudhyar brought in the ideas of Jung. Robert Hand tells the century in waves: theosophy, then attempts at measuring, then the inner life, then a return to the old books."
+    },
+    {
+      "text": "The daily horoscope began with a princess in a newspaper.",
+      "sources": [
+        {
+          "id": "wiki-naylor",
+          "at": ""
+        },
+        {
+          "id": "cjr-horoscopes",
+          "at": ""
+        }
+      ],
+      "links": [
+        "twelve"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "In August 1930 the Sunday Express asked R. H. Naylor for a chart of the newborn Margaret. Readers wanted more. To write for millions he kept only the place of the Sun, so that everyone fits in one of twelve boxes."
+    },
+    {
+      "text": "A school in Hamburg reads eight planets that nobody has ever seen.",
+      "sources": [
+        {
+          "id": "aw-uranian",
+          "at": ""
+        }
+      ],
+      "links": [
+        "newer-planets",
+        "eight"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Alfred Witte and Friedrich Sieggrün gave them orbits and names, from Cupido to Poseidon. The school itself calls them centres of energy without a body. The Sky page draws them with a dashed line."
+    },
+    {
+      "text": "Modern books match the four elements with the four functions of Jung.",
+      "sources": [
+        {
+          "id": "astro-elements",
+          "at": ""
+        }
+      ],
+      "links": [
+        "four"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Fire, earth, air and water stand for ways to meet the world: intuition, sensation, thinking and feeling. The four are old. The match with psychology is of the 20th century."
+    },
+    {
+      "text": "About one in four adults in the United States says they believe in astrology.",
+      "sources": [
+        {
+          "id": "pew-astrology",
+          "at": ""
+        }
+      ],
+      "links": [
+        "astrology"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "The survey asked 9,593 people in October 2024: 27 percent. In 2017 it was 29 percent, so the phone apps did not raise it. Most who look at horoscopes, cards or fortune tellers say they do it for fun."
+    },
+    {
+      "text": "Three zodiacs give the Sun the same sign on only one day in eleven.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 33"
+        }
+      ],
+      "links": [
+        "astrology",
+        "twelve"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "We compared the signs by the seasons, the signs by the stars and the real constellations, all through 2026. All three agree 9 percent of the time. The seasons and the stars agree 19 percent of the time."
+    },
+    {
+      "text": "All planets together raise a tide of at most one fifteen-thousandth of the tide of the Moon.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 40"
+        }
+      ],
+      "links": [
+        "gravity-and-charge"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "We looked at 8,000 days between 1950 and 2150. Nearly all of it is Venus. A person of 70 kg half a metre away stretches you 400,000 times more than the Moon does. So if a birth chart works, it is not by gravity."
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Symbols
 
-A symbol does not have one true meaning. Each reading here has a place, a time and a source. This is the first part of a long search: twenty-three signs, with many more to come.
+A symbol does not have one true meaning. Each reading here has a place, a time and a source. This is the first part of a long search: thirty signs, with many more to come.
 
 ## Snake that eats its tail
 
@@ -258,3 +258,87 @@ A stem with three arms on each side, and seven lamps.
 It is a lamp and a tree at once: stem, branches, buds and light.
 
 A question: Three, one and three. What stands in the middle of your seven?
+
+## Sun
+
+A circle with a point in the middle.
+
+- Greek papyri, 4th century: A disc with one ray. (Wikipedia, Planetary symbols)
+- Alan Leo, 1914: Spirit, the will. (Majnouna, Heavenly Figures 2)
+- Astrodienst, today: The core of a person, the self. (Astrodienst, Introduction to astrology: the planets)
+
+The disc is what the eye sees. The point in the middle came in Europe, long after the first horoscopes.
+
+A question: Is the point the source of the light, or the one who looks?
+
+## Moon
+
+A crescent.
+
+- Greek papyri: The Moon itself, as the eye sees it. (Wikipedia, Planetary symbols)
+- Alan Leo, 1914: Soul. (Majnouna, Heavenly Figures 2)
+- Astrodienst, today: Feelings, and the need for rhythm. (Astrodienst, Introduction to astrology: the planets)
+
+No other light in the sky changes its shape so clearly, and all peoples could draw it.
+
+A question: Why is it nearly always drawn as a crescent, and almost never full?
+
+## Mercury
+
+A crescent on a circle on a cross.
+
+- Late antiquity: A staff with snakes, drawn quickly. (Wikipedia, Planetary symbols)
+- Alan Leo, 1914: Spirit, soul and matter in one. (Majnouna, Heavenly Figures 2)
+- Astrodienst, today: Reason and the word. (Astrodienst, Introduction to astrology: the planets)
+
+It is the only one of the seven with all three parts. The cross was added late.
+
+A question: Did the messenger get all three parts by plan, or by the habits of scribes?
+
+## Venus
+
+A circle on a cross.
+
+- Greek papyri: A circle on a stem, still without the cross. (Wikipedia, Planetary symbols)
+- Alan Leo, 1914: Spirit above matter. (Majnouna, Heavenly Figures 2)
+- Linnaeus, about 1750: Female. (Wikipedia, Planetary symbols)
+
+Some see a mirror of polished copper, the metal of Venus. That is a guess.
+
+A question: Turn it round and it was once the sign of the Earth. What changes when the cross stands on top?
+
+## Mars
+
+A circle with an arrow.
+
+- Late antiquity: Shield and spear, as many read it. (Wikipedia, Planetary symbols)
+- Alan Leo, 1914: Matter above spirit. (Majnouna, Heavenly Figures 2)
+- Linnaeus, about 1750: Male. (Wikipedia, Planetary symbols)
+
+Leo reads the arrow as a cross that lies on the circle. Older drawings show a spear.
+
+A question: Who decides whether it is an arrow or a cross?
+
+## Jupiter
+
+A crescent that rises over a cross.
+
+- Late antiquity: A letter of the Greek name Zeus with a stroke through it. (Wikipedia, Planetary symbols)
+- Alan Leo, 1914: Soul that frees itself from matter. (Majnouna, Heavenly Figures 2)
+- Astrodienst, today: Meaning, trust and growth. (Astrodienst, Introduction to astrology: the planets)
+
+It looks like the figure 4. The likeness is a matter of handwriting.
+
+A question: What do you see first: a crescent and a cross, or a letter?
+
+## Saturn
+
+A cross over a crescent.
+
+- Late antiquity: The first letters of the Greek name Kronos. (Wikipedia, Planetary symbols)
+- Alan Leo, 1914: Soul bound by form. (Majnouna, Heavenly Figures 2)
+- Astrodienst, today: Limits, time and endurance. (Astrodienst, Introduction to astrology: the planets)
+
+Many see a sickle, the tool of Kronos. The letters are the older reading.
+
+A question: Jupiter and Saturn are made of the same two parts. Does it matter which one is on top?

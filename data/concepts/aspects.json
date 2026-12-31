@@ -1,0 +1,220 @@
+{
+  "id": "aspects",
+  "name": "Aspects, midpoints and waves",
+  "also": [
+    "trine",
+    "square",
+    "opposition",
+    "sextile",
+    "harmonics",
+    "midpoint",
+    "orb"
+  ],
+  "numbers": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    12
+  ],
+  "summary": "Two planets are said to speak when the angle between them is a simple part of the circle. This is the one place where astrology and music use the same sums.",
+  "roots": [],
+  "roots_note": "Aspect comes from the Latin for looking at: the planets see each other.",
+  "timeline": [
+    {
+      "year": 150,
+      "when": "about 150",
+      "text": "Ptolemy compares aspects with the ratios of music.",
+      "source": "crane-harmonics",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1619,
+      "when": "1619",
+      "text": "Kepler adds angles from other regular shapes, such as 72 degrees.",
+      "source": "kepler-harmony",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1923,
+      "when": "1923",
+      "text": "Alfred Witte writes about the half-sum of two planets.",
+      "source": "aw-midpoint",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1976,
+      "when": "1976",
+      "text": "John Addey: signs, houses and aspects are all waves.",
+      "source": "aa-harmonics",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "The main aspects are the sides of a line, a triangle, a square and a hexagon in the circle.",
+      "sources": [
+        {
+          "id": "astro-aspects",
+          "at": ""
+        },
+        {
+          "id": "crane-harmonics",
+          "at": ""
+        }
+      ],
+      "links": [
+        "triangle",
+        "square",
+        "six",
+        "circle"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "That gives 180, 120, 90 and 60 degrees. Ptolemy put them beside the ratios of music. Later authors added the pentagon with 72 degrees."
+    },
+    {
+      "text": "Triangle and hexagon are called easy. Line and square are called hard.",
+      "sources": [
+        {
+          "id": "astro-aspects",
+          "at": ""
+        }
+      ],
+      "links": [
+        "two",
+        "three"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "So 120 and 60 degrees flow, 180 and 90 degrees push. The half and the one and a half of the square, 45 and 135, are hard too. Many authors today prefer tense and relaxed to bad and good."
+    },
+    {
+      "text": "A wave with eight crests round the circle gives every easy and hard label.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 34"
+        }
+      ],
+      "links": [
+        "eight",
+        "two"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Put the crests at 0, 45, 90, 135 and 180 degrees and call them hard. Then 60 and 120 both fall below the middle, and are easy. No wave with fewer crests can do it. It fits the labels. It does not show that the labels are true."
+    },
+    {
+      "text": "Two is the smoothest number in music and the tense one in astrology.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 36"
+        },
+        {
+          "id": "astro-aspects",
+          "at": ""
+        }
+      ],
+      "links": [
+        "music-of-the-spheres",
+        "in-step"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Two to one is the octave, where two notes sound like one. Half a circle is the opposition, where two planets pull apart. The number is the same. A ratio asks how often two things meet, an angle asks how far apart they stand."
+    },
+    {
+      "text": "The midpoint of two planets is where the sum of their two arrows points.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 37"
+        },
+        {
+          "id": "aw-midpoint",
+          "at": ""
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Draw an arrow to each planet and add them. The sum points to the midpoint, and its length is twice the cosine of half the angle. So the midpoint and the aspect are the two halves of one sum: direction and strength."
+    },
+    {
+      "text": "John Addey saw signs, houses and aspects as waves of different length on one circle.",
+      "sources": [
+        {
+          "id": "aa-harmonics",
+          "at": ""
+        },
+        {
+          "id": "wiki-addey",
+          "at": ""
+        }
+      ],
+      "links": [
+        "resonance",
+        "sounding-cosmos"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "In 1976 he proposed that all of astrology is number and cycle. In a harmonic chart every place is multiplied by a whole number, so planets a fifth of a circle apart land together in the fifth chart. Most astrologers did not follow him. The mathematics is the same as for overtones."
+    },
+    {
+      "text": "With the usual margins, more than half of all planet pairs make an aspect.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 38"
+        }
+      ],
+      "links": [
+        "numbers"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "The default margins of Astrodienst cover 58 percent of the circle. Ten planets make 45 pairs, and a chart drawn by dice has 26 aspects. With a margin of one degree it has five. So one aspect in a chart says little, and an exact one is rarer."
+    },
+    {
+      "text": "A random chart usually has one harmonic that looks strong.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 39"
+        }
+      ],
+      "links": [
+        "resonance"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "We drew 20,000 charts by dice and looked at twelve harmonics. In two charts out of three at least one harmonic went above 0.5, where 1 is perfect. Only 5 in 100 went above 0.71. Whoever looks at twelve bars should ask for more than one tall bar."
+    },
+    {
+      "text": "Mercury never stands more than 28 degrees from the Sun, and Venus never more than 47.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 41"
+        },
+        {
+          "id": "astronomy-engine",
+          "at": ""
+        }
+      ],
+      "links": [
+        "pentagram",
+        "newer-planets"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Seen from Earth they circle close to the Sun. So Sun and Mercury can meet but never make one of the wide aspects, and Sun and Venus can never make a triangle, a square or an opposition. A book that counts how rare these are has to know this first."
+    }
+  ]
+}

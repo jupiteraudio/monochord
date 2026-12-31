@@ -37,6 +37,7 @@ Zodiac comes from the Greek for circle of animals. Horoscope is the watcher of t
 - Sun and Moon have one sign each, and the five planets two each. That makes twelve. Note: Moon and Sun sit side by side in Cancer and Leo. From there the planets go out on both sides, in order of speed: Mercury, Venus, Mars, Jupiter, Saturn. The slowest sits opposite the lights. It is a neat fit with no seat left over. [Several witnesses. Can be worked out] For: Wikipedia, Domicile (astrology); Monochord, Our own sums, with the code to run them again, question 28.
 - Astrologers could not tell which person belonged to which birth chart. Note: They had helped to plan the test themselves, and neither side knew the answers. Their choices were no better than chance. One later author did the sums again. He found a small effect at the edge of chance, and says himself that it does not prove astrology. [Disputed. Can be tested] For: Shawn Carlson, A double-blind test of astrology. Against: Suitbert Ertel, Appraisal of Shawn Carlson's renowned astrology tests.
 - Champions were said to be born more often when Mars was rising or high in the sky. Note: Michel Gauquelin found it in his lists. He had first thrown out most of astrology because it failed his own tests. Others found it weak or missing, and blamed the way champions had been picked. The argument was about the lists, not about the sky. [Single witness. Can be tested] For: Wikipedia, Mars effect.
+- China joins the twelve animals in four triangles, each with its element. Note: Rat, Dragon and Monkey make the water group. Animals that stand opposite each other clash. Western astrology says nearly the same of its signs: triangles share an element, opposites pull. Both cut a circle of twelve, so both find the same shapes in it. [Single witness. Taught or told] For: CosmicChart, The 12 Earthly Branches.
 
 ## History
 
@@ -47,7 +48,7 @@ Zodiac comes from the Greek for circle of animals. Horoscope is the watcher of t
 
 ## Its place
 
-Cosmos > Astrology. Holds: Planets beyond Saturn.
+Cosmos > Astrology. Holds: Planets beyond Saturn, Astrology since 1900, Houses and quarters, Aspects, midpoints and waves, Signs of the planets.
 
 ## Connected to
 
@@ -70,3 +71,6 @@ Cosmos > Astrology. Holds: Planets beyond Saturn.
 - [Planets beyond Saturn](newer-planets.md): Sun and Moon have one sign each, and the five planets two each. That makes twelve.
 - [Radiesthesia](radiesthesia.md): Astrologers could not tell which person belonged to which birth chart.
 - [Rows of numbers](number-series.md): Champions were said to be born more often when Mars was rising or high in the sky.
+- [Equilateral triangle](triangle.md): China joins the twelve animals in four triangles, each with its element.
+- [Houses and quarters](houses.md): Signs follow the path of the Sun in a year. Houses follow the turning of the Earth in a day.
+- [Astrology since 1900](modern-astrology.md): Around 1900 the birth chart began to speak about who you are, and less about what will happen.

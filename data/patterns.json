@@ -1884,6 +1884,86 @@
       ],
       "test": "Look for beginnings without a cut. Pherecydes comes close: his Earth gets her face at a wedding.",
       "try": "Draw one line across an empty sheet. What do you see above it, and what below?"
+    },
+    {
+      "id": "three-by-four",
+      "name": "Three times four",
+      "figure": "aspects",
+      "lead": "The West sorts twelve signs into four elements and three modes. China sorts twelve animals into four groups of three. Music sorts twelve notes into four chords of three, and three chords of four.",
+      "see": [
+        {
+          "concept": "twelve",
+          "claim": "Twelve places on a circle"
+        },
+        {
+          "concept": "astrology",
+          "claim": "China joins the twelve"
+        },
+        {
+          "concept": "modern-astrology",
+          "claim": "Modern books match"
+        },
+        {
+          "concept": "aspects",
+          "claim": "The main aspects are"
+        }
+      ],
+      "why": [
+        {
+          "by": "Arithmetic",
+          "text": "Three and four share no divisor, so a circle of twelve can be cut both ways at once, and every place gets its own pair."
+        },
+        {
+          "by": "Memory",
+          "text": "Three groups and four groups are easier to learn than twelve names."
+        },
+        {
+          "by": "Contact",
+          "text": "The zodiac travelled from Babylon to India and China. The triangles may have travelled with it."
+        }
+      ],
+      "test": "Look for a people with a circle of ten or fourteen. If arithmetic is the reason, they should sort it in pairs of two and five, or two and seven.",
+      "try": "Write the twelve notes in a circle. Join every fourth note, then every third. You have drawn the triangles and the squares of the zodiac."
+    },
+    {
+      "id": "meaning-last",
+      "name": "First the sign, then the meaning",
+      "figure": "planet-glyphs",
+      "lead": "A drawing or a name is made for a plain reason. Later somebody finds a deep reason for it, and soon it seems to have been there from the start.",
+      "see": [
+        {
+          "concept": "planet-glyphs",
+          "claim": "Circle is spirit"
+        },
+        {
+          "concept": "planet-glyphs",
+          "claim": "The signs of the planets"
+        },
+        {
+          "concept": "newer-planets",
+          "claim": "A new planet gets its name"
+        },
+        {
+          "concept": "modern-astrology",
+          "claim": "A school in Hamburg"
+        }
+      ],
+      "why": [
+        {
+          "by": "Mind",
+          "text": "We look for reasons, and a good reason is easy to remember."
+        },
+        {
+          "by": "Teaching",
+          "text": "A sign with a story is easier to pass on than a sign without one."
+        },
+        {
+          "by": "Tradition",
+          "text": "Some teachers answer that the meaning was always there and used the hand of the scribe."
+        }
+      ],
+      "test": "For any sign, find the oldest drawing and the oldest explanation. How many years lie between them?",
+      "try": "Take the sign on a button of your washing machine. Give it a spiritual meaning. Notice how quickly it fits."
     }
   ]
 }

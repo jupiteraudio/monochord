@@ -796,3 +796,41 @@ Why it may be so:
 How to test it: Look for beginnings without a cut. Pherecydes comes close: his Earth gets her face at a wedding.
 
 Try it: Draw one line across an empty sheet. What do you see above it, and what below?
+
+## Three times four
+
+The West sorts twelve signs into four elements and three modes. China sorts twelve animals into four groups of three. Music sorts twelve notes into four chords of three, and three chords of four.
+
+- Twelve places on a circle fall into four triangles and three squares. Note: Each place is in exactly one triangle and one square, and no two places share both. That works because three and four have no common divisor. In signs the triangles are the elements and the squares the modes. In music the triangles are the four augmented chords, and the squares the three diminished ones. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 43.
+- China joins the twelve animals in four triangles, each with its element. Note: Rat, Dragon and Monkey make the water group. Animals that stand opposite each other clash. Western astrology says nearly the same of its signs: triangles share an element, opposites pull. Both cut a circle of twelve, so both find the same shapes in it. [Single witness. Taught or told] For: CosmicChart, The 12 Earthly Branches.
+- Modern books match the four elements with the four functions of Jung. Note: Fire, earth, air and water stand for ways to meet the world: intuition, sensation, thinking and feeling. The four are old. The match with psychology is of the 20th century. [Single witness. Taught or told] For: Astrodienst, Introduction to astrology: the elements.
+- The main aspects are the sides of a line, a triangle, a square and a hexagon in the circle. Note: That gives 180, 120, 90 and 60 degrees. Ptolemy put them beside the ratios of music. Later authors added the pentagon with 72 degrees. [Several witnesses. Taught or told] For: Astrodienst, Introduction to astrology: the aspects; Joseph Crane, Kepler College Library, Ptolemy's Harmonics.
+
+Why it may be so:
+
+- Arithmetic: Three and four share no divisor, so a circle of twelve can be cut both ways at once, and every place gets its own pair.
+- Memory: Three groups and four groups are easier to learn than twelve names.
+- Contact: The zodiac travelled from Babylon to India and China. The triangles may have travelled with it.
+
+How to test it: Look for a people with a circle of ten or fourteen. If arithmetic is the reason, they should sort it in pairs of two and five, or two and seven.
+
+Try it: Write the twelve notes in a circle. Join every fourth note, then every third. You have drawn the triangles and the squares of the zodiac.
+
+## First the sign, then the meaning
+
+A drawing or a name is made for a plain reason. Later somebody finds a deep reason for it, and soon it seems to have been there from the start.
+
+- Circle is spirit, crescent is soul, cross is matter. Note: So Venus is spirit above matter, and Saturn is soul under matter. Alan Leo spread this reading in 1914. It is a fine key to remember the signs. It cannot be why they were drawn, because the crosses were added long after. Books also disagree on which part means soul. [Disputed. Taught or told] For: Majnouna, Heavenly Figures 2, on Alan Leo; Philip Graves, Astrolearn, Introduction to Planetary Influence: Planetary Glyphs. Against: Majnouna, Heavenly Figures 2.
+- The signs of the planets go back to Greek handwriting of late antiquity. Note: Jupiter and Saturn seem to be letters of their Greek names. Early papyri draw Venus and Mercury without the little cross. The crosses came later. [Single witness. About the past] For: Wikipedia, Planetary symbols.
+- A new planet gets its name first. The meaning follows the name. Note: Eris was named after the goddess of strife because she had started a quarrel about Pluto. Now astrologers read strife from her place in a chart. Makemake comes from Easter Island and Haumea from Hawaii. Would they mean the same with other names? [Single witness. About the past] For: Walter Pullen, Astrolog, Dwarf planets in astrology.
+- A school in Hamburg reads eight planets that nobody has ever seen. Note: Alfred Witte and Friedrich Sieggrün gave them orbits and names, from Cupido to Poseidon. The school itself calls them centres of energy without a body. The Sky page draws them with a dashed line. [Single witness. Taught or told] For: Astrodienst Astrowiki, Uranian Astrology.
+
+Why it may be so:
+
+- Mind: We look for reasons, and a good reason is easy to remember.
+- Teaching: A sign with a story is easier to pass on than a sign without one.
+- Tradition: Some teachers answer that the meaning was always there and used the hand of the scribe.
+
+How to test it: For any sign, find the oldest drawing and the oldest explanation. How many years lie between them?
+
+Try it: Take the sign on a button of your washing machine. Give it a spiritual meaning. Notice how quickly it fits.

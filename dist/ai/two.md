@@ -64,6 +64,7 @@ Number > Numbers and their meanings > The number two.
 ## Connected to
 
 - [Alchemy](alchemy.md): The Work told as a wedding: king and queen die, are dissolved, become an egg, a bird and ash, and wake again.
+- [Aspects, midpoints and waves](aspects.md): Triangle and hexagon are called easy. Line and square are called hard.
 - [Bioresonance](bioresonance.md): A wave and its mirror cancel out. So a mirrored swing can silence an illness.
 - [Chakras](chakras.md): Power sleeps at the root like a snake, coiled three and a half times. When she wakes she climbs to the crown and meets stillness there.
 - [Chinese medicine](chinese-medicine.md): At its height yin becomes yang, and yang becomes yin.

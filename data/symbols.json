@@ -1,5 +1,5 @@
 {
-  "note": "A symbol does not have one true meaning. Each reading here has a place, a time and a source. This is the first part of a long search: twenty-three signs, with many more to come.",
+  "note": "A symbol does not have one true meaning. Each reading here has a place, a time and a source. This is the first part of a long search: thirty signs, with many more to come.",
   "list": [
     {
       "id": "ouroboros",
@@ -480,6 +480,181 @@
       "why": "It is a lamp and a tree at once: stem, branches, buds and light.",
       "ask": "Three, one and three. What stands in the middle of your seven?",
       "concept": "seven"
+    },
+    {
+      "id": "sun",
+      "name": "Sun",
+      "see": "A circle with a point in the middle.",
+      "readings": [
+        {
+          "who": "Greek papyri, 4th century",
+          "text": "A disc with one ray.",
+          "source": "wiki-planet-symbols"
+        },
+        {
+          "who": "Alan Leo, 1914",
+          "text": "Spirit, the will.",
+          "source": "majnouna-signs"
+        },
+        {
+          "who": "Astrodienst, today",
+          "text": "The core of a person, the self.",
+          "source": "astro-planets"
+        }
+      ],
+      "why": "The disc is what the eye sees. The point in the middle came in Europe, long after the first horoscopes.",
+      "ask": "Is the point the source of the light, or the one who looks?",
+      "concept": "planet-glyphs"
+    },
+    {
+      "id": "moon",
+      "name": "Moon",
+      "see": "A crescent.",
+      "readings": [
+        {
+          "who": "Greek papyri",
+          "text": "The Moon itself, as the eye sees it.",
+          "source": "wiki-planet-symbols"
+        },
+        {
+          "who": "Alan Leo, 1914",
+          "text": "Soul.",
+          "source": "majnouna-signs"
+        },
+        {
+          "who": "Astrodienst, today",
+          "text": "Feelings, and the need for rhythm.",
+          "source": "astro-planets"
+        }
+      ],
+      "why": "No other light in the sky changes its shape so clearly, and all peoples could draw it.",
+      "ask": "Why is it nearly always drawn as a crescent, and almost never full?",
+      "concept": "planet-glyphs"
+    },
+    {
+      "id": "mercury",
+      "name": "Mercury",
+      "see": "A crescent on a circle on a cross.",
+      "readings": [
+        {
+          "who": "Late antiquity",
+          "text": "A staff with snakes, drawn quickly.",
+          "source": "wiki-planet-symbols"
+        },
+        {
+          "who": "Alan Leo, 1914",
+          "text": "Spirit, soul and matter in one.",
+          "source": "majnouna-signs"
+        },
+        {
+          "who": "Astrodienst, today",
+          "text": "Reason and the word.",
+          "source": "astro-planets"
+        }
+      ],
+      "why": "It is the only one of the seven with all three parts. The cross was added late.",
+      "ask": "Did the messenger get all three parts by plan, or by the habits of scribes?",
+      "concept": "planet-glyphs"
+    },
+    {
+      "id": "venus",
+      "name": "Venus",
+      "see": "A circle on a cross.",
+      "readings": [
+        {
+          "who": "Greek papyri",
+          "text": "A circle on a stem, still without the cross.",
+          "source": "wiki-planet-symbols"
+        },
+        {
+          "who": "Alan Leo, 1914",
+          "text": "Spirit above matter.",
+          "source": "majnouna-signs"
+        },
+        {
+          "who": "Linnaeus, about 1750",
+          "text": "Female.",
+          "source": "wiki-planet-symbols"
+        }
+      ],
+      "why": "Some see a mirror of polished copper, the metal of Venus. That is a guess.",
+      "ask": "Turn it round and it was once the sign of the Earth. What changes when the cross stands on top?",
+      "concept": "planet-glyphs"
+    },
+    {
+      "id": "mars",
+      "name": "Mars",
+      "see": "A circle with an arrow.",
+      "readings": [
+        {
+          "who": "Late antiquity",
+          "text": "Shield and spear, as many read it.",
+          "source": "wiki-planet-symbols"
+        },
+        {
+          "who": "Alan Leo, 1914",
+          "text": "Matter above spirit.",
+          "source": "majnouna-signs"
+        },
+        {
+          "who": "Linnaeus, about 1750",
+          "text": "Male.",
+          "source": "wiki-planet-symbols"
+        }
+      ],
+      "why": "Leo reads the arrow as a cross that lies on the circle. Older drawings show a spear.",
+      "ask": "Who decides whether it is an arrow or a cross?",
+      "concept": "planet-glyphs"
+    },
+    {
+      "id": "jupiter",
+      "name": "Jupiter",
+      "see": "A crescent that rises over a cross.",
+      "readings": [
+        {
+          "who": "Late antiquity",
+          "text": "A letter of the Greek name Zeus with a stroke through it.",
+          "source": "wiki-planet-symbols"
+        },
+        {
+          "who": "Alan Leo, 1914",
+          "text": "Soul that frees itself from matter.",
+          "source": "majnouna-signs"
+        },
+        {
+          "who": "Astrodienst, today",
+          "text": "Meaning, trust and growth.",
+          "source": "astro-planets"
+        }
+      ],
+      "why": "It looks like the figure 4. The likeness is a matter of handwriting.",
+      "ask": "What do you see first: a crescent and a cross, or a letter?",
+      "concept": "planet-glyphs"
+    },
+    {
+      "id": "saturn",
+      "name": "Saturn",
+      "see": "A cross over a crescent.",
+      "readings": [
+        {
+          "who": "Late antiquity",
+          "text": "The first letters of the Greek name Kronos.",
+          "source": "wiki-planet-symbols"
+        },
+        {
+          "who": "Alan Leo, 1914",
+          "text": "Soul bound by form.",
+          "source": "majnouna-signs"
+        },
+        {
+          "who": "Astrodienst, today",
+          "text": "Limits, time and endurance.",
+          "source": "astro-planets"
+        }
+      ],
+      "why": "Many see a sickle, the tool of Kronos. The letters are the older reading.",
+      "ask": "Jupiter and Saturn are made of the same two parts. Does it matter which one is on top?",
+      "concept": "planet-glyphs"
     }
   ]
 }

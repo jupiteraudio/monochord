@@ -45,6 +45,7 @@ Etymology still to be read.
 - Twelve torments of matter leave the soul when ten powers come. [Single witness. Taught or told] For: Corpus Hermeticum, Books I and XIII (Italian edition), XIII, 7-10.
 - Twelve equal balls fit around one, each touching it. [Single witness. Can be worked out] For: Wikipedia, Sphere packing.
 - Twelve signs of the sky rule the body from head to foot: the Ram has the head, the Fishes the feet. Note: Doctors in Europe looked at this figure before they let blood. China did the same with twelve channels. [Single witness. Taught or told] For: Yale University Library, Medical Astrology: Astrological Anatomy.
+- Twelve places on a circle fall into four triangles and three squares. Note: Each place is in exactly one triangle and one square, and no two places share both. That works because three and four have no common divisor. In signs the triangles are the elements and the squares the modes. In music the triangles are the four augmented chords, and the squares the three diminished ones. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 43.
 
 ## History
 
@@ -63,6 +64,8 @@ Number > Numbers and their meanings > The number twelve.
 - [Crystals](crystals.md): The list of birthstones was fixed by American jewellers in Kansas City in 1912.
 - [The number eleven](eleven.md): Eleven oversteps ten, the number of the commandments, and does not reach twelve, the number of grace. So it stands for sin and penance.
 - [The first gods](first-gods.md): The Titans are twelve: six brothers and six sisters.
+- [Houses and quarters](houses.md): Signs follow the path of the Sun in a year. Houses follow the turning of the Earth in a day.
+- [Astrology since 1900](modern-astrology.md): The daily horoscope began with a princess in a newspaper.
 - [Planets beyond Saturn](newer-planets.md): The old order of the signs had no seat left for a new planet.
 - [The number seven](seven.md): Samson is the Sun, and his seven locks are the seven warm months. When they are cut, his strength is gone until spring.
 - [The number ten](ten.md): Ten powers come in the new birth and drive out twelve torments. The human being is then made divine.
@@ -72,3 +75,7 @@ Number > Numbers and their meanings > The number twelve.
 - [Gematria](gematria.md): Twelve simple letters made the signs, the months and the limbs of the body.
 - [As above, so below](macrocosm-and-microcosm.md): Twelve simple letters made the signs, the months and the limbs of the body.
 - [Close packing](close-packing.md): Twelve equal balls fit around one, each touching it.
+- [The number three](three.md): Twelve places on a circle fall into four triangles and three squares.
+- [The number four](four.md): Twelve places on a circle fall into four triangles and three squares.
+- [Equilateral triangle](triangle.md): Twelve places on a circle fall into four triangles and three squares.
+- [Square](square.md): Twelve places on a circle fall into four triangles and three squares.

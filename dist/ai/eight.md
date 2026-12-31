@@ -63,6 +63,7 @@ Number > Numbers and their meanings > The number eight.
 
 ## Connected to
 
+- [Aspects, midpoints and waves](aspects.md): A wave with eight crests round the circle gives every easy and hard label.
 - [Astrology](astrology.md): Burma has eight signs for a week of seven days.
 - [Numbers beyond twelve](beyond-twelve.md): 13: seals on the way up. The first three belong to matter, the last to the one who keeps silent.
 - [Chakras](chakras.md): Pair the wheels from the outside in: one with seven, two with six, three with five. Each pair makes eight, and the heart is its own partner.
@@ -77,5 +78,6 @@ Number > Numbers and their meanings > The number eight.
 - [Law of octaves](law-of-octaves.md): As in a scale, the eighth is the first again. Newlands saw it in the elements.
 - [Cosmic octave](cosmic-octave.md): As in a scale, the eighth is the first again. Newlands saw it in the elements.
 - [The number nine](nine.md): The eighth sphere sings to the ninth, and it sings without a sound.
+- [Astrology since 1900](modern-astrology.md): A school in Hamburg reads eight planets that nobody has ever seen.
 - [Numbers and their meanings](numbers.md): Each number has a planet, and all schools agree on which.
 - [The number three](three.md): Three is justice, because it stands in the middle between doing wrong and suffering it.
