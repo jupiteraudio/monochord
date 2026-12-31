@@ -460,6 +460,36 @@
       "against": [],
       "sort": "taught",
       "note": "The praise turns into a lament. The gods will leave, the river will run with blood, and of all the holy things only stories will remain. It was written when the old temples were still open."
+    },
+    {
+      "text": "You grow like the part of yourself that you turn towards.",
+      "sources": [
+        {
+          "id": "robinson-nhl",
+          "at": "The Teachings of Silvanus, VII 93 to 94"
+        }
+      ],
+      "links": [
+        "three"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Turn to the mind and you become clear, turn to the animal and you become an animal. Pico said nearly this in 1486, in his speech on the human being who has no fixed nature."
+    },
+    {
+      "text": "This world is the reflection of a reflection.",
+      "sources": [
+        {
+          "id": "robinson-nhl",
+          "at": "Zostrianos, VIII 10"
+        }
+      ],
+      "links": [
+        "fractals"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Its maker saw only an image and copied that. Each level is modelled on the one above it and is a little less exact."
     }
   ]
 }

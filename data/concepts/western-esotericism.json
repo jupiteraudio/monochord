@@ -204,6 +204,21 @@
       "against": [],
       "sort": "taught",
       "note": "Kirchberger found one thought in Jacob Boehme and in Madame Guyon, who could not have read each other. There is a second way to explain it: both grew up with the same Bible and the same older mystics."
+    },
+    {
+      "text": "The oldest wisdom was cut twice, on stone to outlast a flood and on brick to outlast a fire.",
+      "sources": [
+        {
+          "id": "robinson-nhl",
+          "at": "Introduction to The Three Steles of Seth, page 396, after Josephus"
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The story is about the children of Seth, son of Adam. It is a legend, but the advice is sound: keep two copies, in two materials that fail in different ways."
     }
   ]
 }

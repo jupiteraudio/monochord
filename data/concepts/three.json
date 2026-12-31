@@ -174,6 +174,51 @@
       "against": [],
       "sort": "taught",
       "note": "Each ruled alone and was at peace. The trouble began when they mixed. So the world is a mixture that waits to be sorted, a thought close to that of the alchemists."
+    },
+    {
+      "text": "You are made of three things: a body from the earth, a soul from a thought of God, and a mind in his image.",
+      "sources": [
+        {
+          "id": "robinson-nhl",
+          "at": "The Teachings of Silvanus, VII 92"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The book is Christian and not gnostic, though it was bound with gnostic ones. Its advice follows from the count: live by the third, the mind."
+    },
+    {
+      "text": "Climb by three hymns, fall silent, then come down through the same three. The way up is the way down.",
+      "sources": [
+        {
+          "id": "robinson-nhl",
+          "at": "The Three Steles of Seth, VII 127"
+        }
+      ],
+      "links": [
+        "eight"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The hymns were probably sung by a group together. Heraclitus had said the same of the road up and the road down some seven hundred years before."
+    },
+    {
+      "text": "A traveller through the heavens is told of three waters: one of life, one of blessedness, one of being.",
+      "sources": [
+        {
+          "id": "robinson-nhl",
+          "at": "Zostrianos, VIII 15"
+        }
+      ],
+      "links": [
+        "four"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Each water belongs to one level of the world above. The pages are badly damaged, so much of the plan is lost."
     }
   ]
 }

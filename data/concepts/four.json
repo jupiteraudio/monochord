@@ -236,6 +236,21 @@
       "against": [],
       "note": "From the Gospel of Philip. The fourth element is light here, where most lists say fire.",
       "sort": "taught"
+    },
+    {
+      "text": "Above there are four elements as well: earth and water that live, air made of light, and a fire that does not burn.",
+      "sources": [
+        {
+          "id": "robinson-nhl",
+          "at": "Zostrianos, VIII 48 and 55"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The traveller sees them twice, on two levels. The world above is not another kind of world here. It is this one without decay."
     }
   ]
 }

@@ -53,9 +53,9 @@ Form > Sphere. Holds: Platonic solids, Close packing.
 - [Gravity and electricity](gravity-and-charge.md): Gravity and electricity fade in the same way: twice as far, a quarter as strong.
 - [As above, so below](macrocosm-and-microcosm.md): The human being is the third living being, made in the image of the cosmos, which is made in the image of God.
 - [Music of the spheres](music-of-the-spheres.md): The heavens really sound as they turn.
+- [The number one](one.md): God is in every place by his power, and in no place by what he is.
 - [Platonic solids](platonic-solids.md): There are constructions for all five: pyramid, octahedron, cube, icosahedron and dodecahedron.
 - [Relativity](relativity.md): The Sun turns four million tonnes of itself into light every second.
 - [One law, many bodies](same-law.md): Light, sound, gravity and electric force from a point fade with the square of the distance.
 - [The number two](two.md): The first human beings were round, with four arms, four legs and two faces. They were cut in half, and each half still looks for the other.
-- [The number one](one.md): The first human beings were round, with four arms, four legs and two faces. They were cut in half, and each half still looks for the other.
 - [Symmetry](symmetry.md): For each smooth symmetry in the laws of nature, something stays the same for ever.

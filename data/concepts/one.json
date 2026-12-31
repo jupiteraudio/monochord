@@ -192,6 +192,37 @@
       "against": [],
       "sort": "taught",
       "note": "Spinoza had said that a thrown stone, if it could think, would believe it flies by choice. Steiner answers: a stone does not know its reasons, and we can."
+    },
+    {
+      "text": "God is in every place by his power, and in no place by what he is.",
+      "sources": [
+        {
+          "id": "robinson-nhl",
+          "at": "The Teachings of Silvanus, VII 99 to 101"
+        }
+      ],
+      "links": [
+        "sphere",
+        "circle"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The reason given is simple: whatever holds a thing is greater than the thing it holds, so nothing can hold God. The mind is said to be alike. It sits in the body, yet it can think of any place."
+    },
+    {
+      "text": "Learn how things that were joined come apart, and how things that were parted join again.",
+      "sources": [
+        {
+          "id": "robinson-nhl",
+          "at": "Zostrianos, VIII 23"
+        }
+      ],
+      "links": [
+        "alchemy"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Whoever understands this has had the highest of three washings. Alchemists later put it as a rule for the work: dissolve and bind. That the one comes from the other is not shown."
     }
   ]
 }

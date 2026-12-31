@@ -374,6 +374,10 @@
         {
           "concept": "nine",
           "claim": "A city has nine gates"
+        },
+        {
+          "concept": "three",
+          "claim": "Climb by three hymns"
         }
       ],
       "why": [
@@ -530,6 +534,10 @@
         {
           "concept": "alchemy",
           "claim": "The Work told as"
+        },
+        {
+          "concept": "one",
+          "claim": "Learn how things that were joined"
         }
       ],
       "why": [
@@ -578,6 +586,10 @@
         {
           "concept": "macrocosm-and-microcosm",
           "claim": "Skin is like"
+        },
+        {
+          "concept": "solomons-temple",
+          "claim": "The temple is inside you"
         }
       ],
       "why": [
@@ -866,6 +878,10 @@
         {
           "concept": "macrocosm-and-microcosm",
           "claim": "Egypt is the image"
+        },
+        {
+          "concept": "macrocosm-and-microcosm",
+          "claim": "This world is the reflection"
         }
       ],
       "why": [
