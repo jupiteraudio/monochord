@@ -153,7 +153,7 @@
 - Sacred Geometry: Philosophy and Practice, Robert Lawlor, 1982. Read whole. Geometry as an exercise in contemplation, with drawings to follow.
 - LOVE: The Real Da Vinci Code, Leonard G. Horowitz, 2007. Read whole. Joins letter numbers, Rodin's circuit and the Solfeggio tones.
 - Angelic Lightwork: Magic and Manifestation with the Angels, Alana Fairchild, 2020. Searched, every page. Practices with angels, many of them paired with a stone.
-- The Nag Hammadi Library in English, 3rd ed., James M. Robinson (ed.), 1988. Read in part. The Coptic books found in 1945, with introductions. Read in order up to The Thought of Norea (page 467 of the scan). Best place to start: The Thunder, The Eighth and Ninth, and The Teachings of Silvanus.
+- The Nag Hammadi Library in English, 3rd ed., James M. Robinson (ed.), 1988. Read whole. The Coptic books found in 1945, with introductions. Read whole, first page to last. Many pages of the originals are torn. Best places to start: The Thunder, The Eighth and Ninth, The Teachings of Silvanus and The Gospel of Mary.
 - Corpus Hermeticum, books I-XVIII (Italian), attributed to Hermes Trismegistus, 2nd-3rd century. Read whole. Read XII 15 on the number in every body, VIII 5 on man as image of the cosmos, XVIII on God as musician. https://archive.sacred-texts.com/chr/herm/index.htm
 - Cryptex: Map of Consciousness, Austinaut, Static in the Attic, 2020s. Read whole. A ladder of art, writing and temples through the ages.
 - The Crystal Bible, Judy Hall, 2003. Read in part. A directory of stones and what crystal healers use them for.

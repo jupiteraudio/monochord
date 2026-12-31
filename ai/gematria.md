@@ -44,6 +44,7 @@ The path is debated: the same page also gives Greek grammatia and 'gamma tria', 
 - Socrates explains names by the words he hears inside them: the body, soma, is the tomb of the soul, sema. Note: He plays and means it, both at once. He also gives the warning himself: if letters may be put in and taken out at will, any name can be made to fit anything. [Single witness. Taught or told] For: Plato, Cratylus, translated by Benjamin Jowett, 400c, and 414d on adding and dropping letters.
 - Say an English word slowly and an older name sounds inside it: El, the old god, in jail, sale, veil and real. Note: A modern teaching. The dictionaries go another way: the book hears 'demon' in 'democratic', but the word comes from the Greek demos, the people. See the pattern 'Words inside words' for a test. [Disputed. Taught or told] For: James Evans Bomar III, The Code to the Matrix, first edition, pp. 76-83. Against: Merriam-Webster, Demos, in the online dictionary.
 - Three questions for every reading by numbers: who fixed what each one means, why count in this way, and has it ever found anything new? Note: Asked in 1796, by a friend of the art. They are still the right three. [Single witness. Taught or told] For: Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863), letter 89, Kirchberger.
+- Vowels are the shape of the soul, and consonants serve them. Note: The book sorts letters as a grammar does, into vowels, half vowels, breathed and silent ones, and then gives them ranks like angels. Rows such as ba, be, bi, bo, bu were perhaps chanted. A row of vowels stands for a sphere. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Marsanes, X 25 to 31.
 
 ## History
 
@@ -77,6 +78,7 @@ Number > Gematria.
 - [Orbits in step](orbits-in-step.md): The Hebrew word for year adds up to 355, the days of a long year of twelve moons.
 - [Vortex mathematics](vortex-mathematics.md): Say an English word slowly and an older name sounds inside it: El, the old god, in jail, sale, veil and real.
 - [Numbers and their meanings](numbers.md): Three questions for every reading by numbers: who fixed what each one means, why count in this way, and has it ever found anything new?
+- [Sphere](sphere.md): Vowels are the shape of the soul, and consonants serve them.
 - [The number one](one.md): The first of the ten Sefirot is the Spirit of the living God.
 - [Pentagram](pentagram.md): The Pythagoreans wrote the letters of the Greek word for health in the inner angles of the star.
 - [Solfeggio tones](solfeggio-tones.md): Six of the tones come from the verse numbers of Numbers 7, reduced to one digit.

@@ -55,6 +55,7 @@ Etymology still to be read.
 - You are made of three things: a body from the earth, a soul from a thought of God, and a mind in his image. Note: The book is Christian and not gnostic, though it was bound with gnostic ones. Its advice follows from the count: live by the third, the mind. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Teachings of Silvanus, VII 92.
 - Climb by three hymns, fall silent, then come down through the same three. The way up is the way down. Note: The hymns were probably sung by a group together. Heraclitus had said the same of the road up and the road down some seven hundred years before. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Three Steles of Seth, VII 127.
 - A traveller through the heavens is told of three waters: one of life, one of blessedness, one of being. Note: Each water belongs to one level of the world above. The pages are badly damaged, so much of the plan is lost. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Zostrianos, VIII 15.
+- One thought comes into the world three times: first as a voice, then as speech, then as a word. Note: She speaks for herself, as the first thought of God. Each time she is clearer: a sound, then language, then something that can be understood. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Trimorphic Protennoia, XIII 35 to 47.
 
 ## History
 
@@ -86,5 +87,7 @@ Number > Numbers and their meanings > The number three.
 - [Western esotericism](western-esotericism.md): Apollo spoke from a tripod, and offerings are poured three times.
 - [Gematria](gematria.md): Three letters are mothers of the rest: Aleph, Mem and Shin, for air, water and fire.
 - [The number two](two.md): In the beginning were three roots: light above, darkness below, and a gentle breath between them.
+- [Transduction](transduction.md): One thought comes into the world three times: first as a voice, then as speech, then as a word.
+- [Resonance](resonance.md): One thought comes into the world three times: first as a voice, then as speech, then as a word.
 - [Vortex mathematics](vortex-mathematics.md): 3 and 6 turn into each other, and 9 stays 9. Rodin calls 9 the control, and spirit.
 - [World tree](world-tree.md): Three seeds of the tree of life are laid under the tongue of dead Adam. A cedar, a cypress and a pine grow from them, join into one trunk, and become the wood of the Cross.

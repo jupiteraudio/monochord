@@ -65,6 +65,7 @@ Etymology still to be read.
 - An eighth planet does not break the seven. Seven are the powers at work, and they may use more bodies than seven. Note: Uranus had been found in 1781, and it troubled people who built on seven planets. Saint-Martin offers this only as an idea. Notice what it does: after this, no new planet could count against the seven. [Single witness. Taught or told] For: Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863), letters 76 and 80, on the planet of Herschel.
 - The days of the week follow the interval of the fourth. Start with Saturn, count four planets, and you are at the Sun; four more, and you are at the Moon. Note: Dio gives a second reason, with the same result: every hour has its planet, and the first hour names the day. Both work because 24 divided by 7 leaves 3. [Single witness. Can be worked out] For: Cassius Dio, Roman History, book 37, chapters 17 to 19, tr. Earnest Cary, ch. 18.
 - A prayer of Hermes runs through the Greek vowels in rows that grow longer and longer. Note: There are seven vowels, one for each planet. They stand in the middle of the prayer, where a name of God would stand. On paper they make a slope, as in a triangle of numbers. How it was sung nobody knows. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Eighth and Ninth, VI 56 and 61.
+- Seven powers of anger stop the soul and ask where it comes from: darkness, desire, ignorance and four more. Note: She passes by naming what no longer holds her. Mary Magdalene tells the story. Peter doubts that a woman was told such a thing, and Levi defends her. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Gospel of Mary, page 16.
 
 ## History
 
@@ -103,4 +104,5 @@ Number > Numbers and their meanings > The number seven.
 - [Numbers and their meanings](numbers.md): Seven letters are double: they can be said hard or soft. With them the planets, the days and the gates of the head were made.
 - [Resonance](resonance.md): A prayer of Hermes runs through the Greek vowels in rows that grow longer and longer.
 - [Equilateral triangle](triangle.md): A prayer of Hermes runs through the Greek vowels in rows that grow longer and longer.
+- [Solomon's temple](solomons-temple.md): Demons built Jerusalem for Solomon, and he then shut them in seven water jars.
 - [The Theosophical Society](theosophy.md): A human being has seven parts, from the body up to pure spirit.
