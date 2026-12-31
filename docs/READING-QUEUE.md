@@ -150,3 +150,9 @@ Read whole on 31 December: Kunz, The Curious Lore of Precious Stones; Hesiod, Th
 Free, but not here yet. A download is enough: Manilius, Astronomica; Varahamihira, Brihat Samhita and Brihat Jataka; Vettius Valens, Anthology (Riley); Cumont, Astrology and Religion among the Greeks and Romans; Plutarch, Isis and Osiris; Cicero, On the Nature of the Gods; the Orphic Hymns (Taylor); Harrison, Prolegomena to the Study of Greek Religion, and Themis; Allen, Star Names; Apollodorus, The Library.
 
 To buy or borrow, best first: Campion, A History of Western Astrology; Burkert, Greek Religion; Lopez-Ruiz, Gods, Heroes, and Monsters; West, The Orphic Poems, and The East Face of Helicon; Brennan, Hellenistic Astrology; Pingree, The Yavanajataka; Tedlock, Time and the Highland Maya.
+
+## Astrology and signs, still to study (added 31 December)
+
+- The twelve signs of the zodiac as symbols: oldest drawings, and who read what in them
+- Arabic and Tibetan astrology
+- Dane Rudhyar, the Huber school, and the rhythm method of Munich, from their own texts
