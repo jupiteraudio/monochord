@@ -25,6 +25,7 @@ Syncretism is the scholar's word for the blending of beliefs.
 - The planets carry translated gods. Note: In Babylon Mercury belonged to Nebo, god of writing. Jupiter was the star of Marduk, and Venus of Ishtar. The Greeks put Hermes, Zeus and Aphrodite in their places, and Rome did the same again. The jobs stayed when the names changed. [Several witnesses. About the past] For: George Frederick Kunz, The Curious Lore of Precious Stones, ch. IV; E. A. Wallis Budge, British Museum, The Babylonian Legends of the Creation, with the Seven Tablets, on Berosus and the Fifth Tablet.
 - A priest of Babylon wrote the story of the world for Greek readers. Note: Berosus did it about 250 BC. When clay tablets with the old poem came out of the ground in the 19th century, his version turned out to be close. [Single witness. About the past] For: E. A. Wallis Budge, British Museum, The Babylonian Legends of the Creation, with the Seven Tablets, the legend after Berosus.
 - Mercury on a gem was worshipped as Saint Michael, and Isis with her child as Mary. Note: Christians of the Middle Ages found old cut stones and read them in their own way. One bishop was buried with a gnostic figure on his ring. A picture lives longer than its meaning. [Single witness. About the past] For: George Frederick Kunz, The Curious Lore of Precious Stones, ch. IV and VII.
+- A late hymn prays to Ares as a planet: a ball of fire among the seven that wander. Note: The translation places him above the third heaven. The poet asks the god of war for the courage to live in peace. God and planet have become one. [Single witness. About the past] For: Homeric Hymns, To Ares, tr. H. G. Evelyn-White.
 
 ## History
 
@@ -45,3 +46,4 @@ Teachings > The first gods > Gods that travel.
 - [The number seven](seven.md): The planets carry translated gods.
 - [Music of the spheres](music-of-the-spheres.md): The planets carry translated gods.
 - [Crystals](crystals.md): Mercury on a gem was worshipped as Saint Michael, and Isis with her child as Mary.
+- [Signs of the planets](planet-glyphs.md): A late hymn prays to Ares as a planet: a ball of fire among the seven that wander.

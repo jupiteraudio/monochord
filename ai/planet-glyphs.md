@@ -46,3 +46,4 @@ Cosmos > Astrology > Signs of the planets.
 - [The number three](three.md): Circle is spirit, crescent is soul, cross is matter.
 - [Alchemy](alchemy.md): One set of signs serves the planets, the metals and the sexes.
 - [Planets beyond Saturn](newer-planets.md): The sign of Pluto is made of its first two letters.
+- [Gods that travel](travelling-gods.md): A late hymn prays to Ares as a planet: a ball of fire among the seven that wander.

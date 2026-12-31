@@ -70,6 +70,7 @@ Number > Numbers and their meanings > The number ten.
 - [Measured temples](measured-temples.md): Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep.
 - [The number nine](nine.md): Nine is the horizon, because nothing lies beyond it but ten.
 - [The number one](one.md): The first of the ten Sefirot is the Spirit of the living God.
+- [Squares of the planets](planetary-squares.md): Opposite houses always add up to ten. A wind from your own house feeds you, and one from the opposite house harms.
 - [Tetractys](tetractys.md): Ten is the limit around which the numbers turn like runners around a post.
 - [Gematria](gematria.md): Ten Sefirot out of nothing: ten and not nine, ten and not eleven.
 - [Music of the spheres](music-of-the-spheres.md): Ten holds every ratio of harmony within itself.

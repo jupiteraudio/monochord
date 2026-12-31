@@ -25,6 +25,8 @@ Etymology still to be read.
 - The square of three rows is the oldest. In China it is the Lo Shu, with five in the middle. [Several witnesses. About the past] For: Wikipedia, Luoshu Square; Mathematical Association of America, Page on the Lo Shu and magic squares.
 - Apart from turning and mirroring there is only one such square with three rows. [Single witness. Can be worked out] For: Wikipedia, Luoshu Square.
 - The halls of ancient Chinese temples followed its nine fields. [Single witness. About the past] For: Mathematical Association of America, Page on the Lo Shu and magic squares.
+- In the Inner Classic the square of nine is also a calendar. The Great One moves through eight houses, and the ninth is the middle. Note: Each stay lasts 45 or 46 days, and together they make 366. Winter solstice is 1, spring equinox 3, summer solstice 9 and autumn equinox 7. A diviner's board with the same numbers lay in a grave closed in 165 BC. [Several witnesses. About the past] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 77; Ulrich Theobald, ChinaKnowledge, Hetu luoshu; Wikipedia, Shuanggudui.
+- Opposite houses always add up to ten. A wind from your own house feeds you, and one from the opposite house harms. Note: The sum is worked out: 1 and 9, 8 and 2, 3 and 7, 4 and 6, with 5 between them. The rest is teaching. A cold wind in summer is a wind from the wrong side, and that much a farmer can check. [Several witnesses. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 77; Monochord, Our own sums, with the code to run them again, question 50.
 
 ## History
 
@@ -42,4 +44,7 @@ Number > Squares of the planets.
 - [Numbers and their meanings](numbers.md): The rows add up to 15, 34, 65, 111, 175, 260 and 369.
 - [The number five](five.md): The square of three rows is the oldest. In China it is the Lo Shu, with five in the middle.
 - [The resonant room](resonant-room.md): The halls of ancient Chinese temples followed its nine fields.
+- [Chinese medicine](chinese-medicine.md): In the Inner Classic the square of nine is also a calendar. The Great One moves through eight houses, and the ninth is the middle.
+- [The number ten](ten.md): Opposite houses always add up to ten. A wind from your own house feeds you, and one from the opposite house harms.
+- [The number two](two.md): Opposite houses always add up to ten. A wind from your own house feeds you, and one from the opposite house harms.
 - [The number six](six.md): The square of the Sun has six rows. Each adds up to 111, and all of it to 666.

@@ -86,6 +86,7 @@ Number > Numbers and their meanings > The number two.
 - [Rows of numbers](number-series.md): One triangle holds many rows: the counting numbers, the tetractys, the pyramids of balls, the doublings and the Fibonacci numbers.
 - [Numbers and their meanings](numbers.md): Odd numbers are male and even ones female.
 - [The number one](one.md): One is both odd and even. Added to an even number it makes it odd, and added to an odd one it makes it even.
+- [Squares of the planets](planetary-squares.md): Opposite houses always add up to ten. A wind from your own house feeds you, and one from the opposite house harms.
 - [Quantum](quantum.md): Two particles can share one state. Measure one, and the other fits, however far away.
 - [Relativity](relativity.md): Speeds do not simply add, but intervals do. A fifth and a fourth make an octave, in the sky as on the string.
 - [One law, many bodies](same-law.md): Many chemical reactions and all radioactive atoms fade by halves: the same time for each half.

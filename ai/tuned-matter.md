@@ -47,8 +47,8 @@ Sound > Resonance > Matter in tune.
 
 - [Microbes](microbes.md): Seven parts of ten are water. The rest is carbon, oxygen, nitrogen and hydrogen, with a little phosphorus and sulphur.
 - [Shapes of molecules](molecule-shapes.md): Water is bent. It is a tetrahedron too, but two of its four corners are empty.
+- [Resonance](resonance.md): Ask the lyre with skill and it teaches you. Force it, and it only chatters.
 - [The sound of atoms](sound-of-atoms.md): Elements that bind are in tune with each other.
-- [Resonance](resonance.md): One curve fits a circuit, a salt crystal, a magnet and the nucleus of an atom: little answer, then a peak, then little again.
 - [One law, many bodies](same-law.md): One curve fits a circuit, a salt crystal, a magnet and the nucleus of an atom: little answer, then a peak, then little again.
 - [Quantum](quantum.md): Every molecule has its own set of swings. Nitrogen has one. Carbon dioxide has three.
 - [Transduction](transduction.md): Two gases make up almost all of the air, and warmth passes through both. A trace of carbon dioxide has the right swing, and holds it back.

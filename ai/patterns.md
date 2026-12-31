@@ -851,3 +851,23 @@ Why it may be so:
 How to test it: List how writers explained the soul in each century, with the date of the machine they used. Does the picture always follow the machine within a lifetime?
 
 Try it: Finish this sentence: the mind is like a computer because. Then finish it again with: like a mill, like a clock, like a radio. What does each picture show, and what does it hide?
+
+## A little is left over
+
+The year does not divide into whole days, and the round of breath does not divide into a day. Something small remains, and over time it moves the whole calendar.
+
+- Signs and stars have slipped apart by almost one whole sign. Note: The spring point moves one degree in 72 years. In 2,000 years that makes nearly 28 degrees out of 30. Western astrology goes by the seasons, Indian astrology mostly by the stars. So one and the same person can have two different signs. [Several witnesses. Can be worked out] For: Go Astronomy, Zodiac constellations; Monochord, Our own sums, with the code to run them again, question 26.
+- Twelve years in China are one round of Jupiter, rounded up. Note: Jupiter really needs 11.86 years. After seven rounds the wheel and the planet are a whole year apart. The wheel went on turning without the planet. [Single witness. Can be worked out] For: Wikipedia, Chinese astrology.
+- His star calendar now runs more than five weeks late. Note: Arcturus rose in the evening 58 days after the solstice, and today it does so after 96. The axis of the Earth turns slowly, like a spinning top. A rule that was right for its own sky needs a date beside it. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 49.
+- The Egyptian year of 365 days slips against the star Sirius by one day in four years. In the 1,461st year the two meet again, and that return is the phoenix. [Single witness. Taught or told] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 93.
+- The guarding breath does not come out even in one day. That is why people wake at different hours, says the classic. Note: It goes round 1.8 times while the sky passes one of its 28 stations. That makes 50.4 rounds, and not 50. The small rest is used to explain what does not fit. [Several witnesses. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 76; Monochord, Our own sums, with the code to run them again, question 50.
+
+Why it may be so:
+
+- Mathematics: Two rhythms picked at random almost never share a whole number of steps.
+- Physics: Where bodies pull on each other for long enough, the rest can vanish, and they fall into step.
+- People: We like whole numbers. So we round, and the rest comes back later as a leap day or as a story.
+
+How to test it: Take ten old calendars. Write down what each one leaves over in a year, and how many years pass until somebody repairs it. Does a smaller rest live longer?
+
+Try it: Clap every fourth beat with one hand and every fifth with the other. Then change five into five and a bit. Where do the hands meet now?

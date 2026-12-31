@@ -39,6 +39,8 @@ Etymology still to be read.
 - The power that speaks and the power that understands are one and the same. Note: It is said to people who envy a good speaker. What he says is yours too, because the same thing in you can hear it. One string wakes another in the same way. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Interpretation of Knowledge, XI 16.
 - Inside and outside answer each other like drum and sound, or a shape and its shadow. So you can read one from the other. Note: Whoever stands far off reads the inside from the outside. Whoever stands near reads the outside from the inside. The book calls this the furthest reach of yin and yang. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 45.
 - The voice has a door, a fan, a spring and a gate: the lid of the windpipe, the lips, the tongue and the small flap at the back. Note: A small, thin lid opens fast and the voice comes easily. A large, thick one is slow, and the speaker stammers. The parts are well seen. The cause given for stammering is a guess. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 69.
+- Garlic was said to rob a magnet of its power. It took about 1,500 years until a printed test said no. Note: Plutarch and Ptolemy pass it on as a known fact. Della Porta tried it and printed the result in 1589. Anyone with a magnet and a clove could have looked. A good story travels faster than a test. [Several witnesses. Can be tested] For: Claudius Ptolemy, Tetrabiblos, Book I, tr. J. M. Ashmand, chapter 3; Christoph Sander, Magnets and garlic: an enduring antipathy in early-modern science, abstract; Wikipedia, Giambattista della Porta.
+- Ask the lyre with skill and it teaches you. Force it, and it only chatters. Note: Hermes says this to Apollo when he gives the instrument away. Every player knows it, and so does everyone who measures: a system answers in the way it is asked. [Single witness. Taught or told] For: Homeric Hymns, To Hermes, tr. H. G. Evelyn-White, lines 482 to 489.
 
 ## History
 
@@ -81,6 +83,7 @@ Sound > Resonance. Holds: Falling into step, Cymatics, Transduction, The resonan
 - [Nikola Tesla](tesla.md): Every body has a rhythm of its own and answers most to that one.
 - [Transduction](transduction.md): A glass can be burst by singing its note.
 - [The resonant room](resonant-room.md): At Dodona brass vases stood in a row. Strike one, and the sound passed on to all the others.
+- [Matter in tune](tuned-matter.md): Ask the lyre with skill and it teaches you. Force it, and it only chatters.
 - [One law, many bodies](same-law.md): A weight on a spring and a current in a circuit obey the same equation.
 - [The number seven](seven.md): A prayer of Hermes runs through the Greek vowels in rows that grow longer and longer.
 - [The number six](six.md): A jet stream with six sides runs around the north pole of Saturn.
@@ -88,4 +91,3 @@ Sound > Resonance. Holds: Falling into step, Cymatics, Transduction, The resonan
 - [The sound of atoms](sound-of-atoms.md): Each element has one deep inner tone, in X-rays. From step to step it rises with the square of its place in the table.
 - [Sounding cosmos](sounding-cosmos.md): The Sun rings like a bell, in millions of tones at once.
 - [The number three](three.md): One thought comes into the world three times: first as a voice, then as speech, then as a word.
-- [Matter in tune](tuned-matter.md): One curve fits a circuit, a salt crystal, a magnet and the nucleus of an atom: little answer, then a peak, then little again.

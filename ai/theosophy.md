@@ -57,6 +57,7 @@ Teachings > Western esotericism > The Theosophical Society.
 
 - [Reading a birth chart](birth-chart.md): Sepharial told his pupils to be silent about death.
 - [Chakras](chakras.md): Humanity climbs the same steps as one person: first survival, then feeling, then power. Now it is learning the heart.
+- [The first gods](first-gods.md): Homer sang of battle and Hesiod of the harvest. The people cheered for Homer, and the king gave the prize to Hesiod.
 - [Astrology since 1900](modern-astrology.md): Around 1900 the birth chart began to speak about who you are, and less about what will happen.
 - [Signs of the planets](planet-glyphs.md): Circle is spirit, crescent is soul, cross is matter.
 - [Reiki](reiki.md): Reiki went from Tokyo to Hawaii, from there to America, and in 1984 back to Japan.

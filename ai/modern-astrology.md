@@ -41,8 +41,8 @@ Cosmos > Astrology > Astrology since 1900.
 
 ## Connected to
 
+- [Astrology](astrology.md): Ptolemy lists what the sky alone cannot tell: the parents, the place, the upbringing and the customs.
 - [Reading a birth chart](birth-chart.md): A portrait that fits everyone feels as if it was made for you.
-- [Astrology](astrology.md): Around 1900 the birth chart began to speak about who you are, and less about what will happen.
 - [The Theosophical Society](theosophy.md): Around 1900 the birth chart began to speak about who you are, and less about what will happen.
 - [The number twelve](twelve.md): The daily horoscope began with a princess in a newspaper.
 - [Planets beyond Saturn](newer-planets.md): A school in Hamburg reads eight planets that nobody has ever seen.
