@@ -217,6 +217,22 @@
       "against": [],
       "sort": "tested",
       "note": "It is called stochastic resonance, though nothing here is tuned. Too little noise, and the signal stays under the threshold. Too much, and it drowns."
+    },
+    {
+      "text": "In China jade was an instrument. The thickness of the stone made the note.",
+      "sources": [
+        {
+          "id": "kunz-lore",
+          "at": "ch. III, jade"
+        }
+      ],
+      "links": [
+        "crystals",
+        "resonance"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Sixteen slabs of the same length and width hung in a row, thin ones and thick ones. It is said that Confucius played the ringing stones for comfort when nobody would listen to him."
     }
   ]
 }

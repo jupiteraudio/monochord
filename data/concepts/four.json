@@ -251,6 +251,21 @@
       "against": [],
       "sort": "taught",
       "note": "The traveller sees them twice, on two levels. The world above is not another kind of world here. It is this one without decay."
+    },
+    {
+      "text": "China and the Navajo both give each direction a colour. Only the north is black for both.",
+      "sources": [
+        {
+          "id": "kunz-lore",
+          "at": "ch. VII"
+        }
+      ],
+      "links": [
+        "chinese-medicine"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "In China east is green, south red and west white. For the Navajo rain gods east is white, south blue and west yellow. That directions have colours is shared. Which colour is not."
     }
   ]
 }

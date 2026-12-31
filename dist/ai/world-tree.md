@@ -39,6 +39,7 @@ Cosmos > World tree.
 ## Connected to
 
 - [Chakras](chakras.md): Six lotuses stand one above the other along the spine, and a seventh, with a thousand petals, crowns the head.
+- [The first gods](first-gods.md): Sky lay on Earth, and their children could not come into the light. A sickle parted them.
 - [Fractals](fractals.md): The airways of the lung branch about 23 times. That is how a surface almost as large as a tennis court fits into your chest.
 - [Ley lines](ley-lines.md): Around Cusco 41 or 42 lines ran out from the Temple of the Sun, with 328 shrines along them.
 - [Solomon's temple](solomons-temple.md): There was not one temple. After the first came a second, which Herod made far larger.

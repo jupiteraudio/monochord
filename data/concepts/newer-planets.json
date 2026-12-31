@@ -1,0 +1,211 @@
+{
+  "id": "newer-planets",
+  "name": "Planets beyond Saturn",
+  "also": [
+    "Uranus",
+    "Neptune",
+    "Pluto",
+    "Eris",
+    "dwarf planets",
+    "Planet Nine"
+  ],
+  "numbers": [
+    5,
+    8,
+    42
+  ],
+  "summary": "For thousands of years there were seven moving lights. The telescope broke the number, and astrology had to make room.",
+  "roots": [],
+  "roots_note": "Planet comes from the Greek for wanderer.",
+  "timeline": [
+    {
+      "year": 1828,
+      "when": "1828",
+      "text": "John Varley gives Uranus the sign Aquarius.",
+      "source": "astrolearn-uranus",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1930,
+      "when": "1930",
+      "text": "Pluto is found while looking for Planet X.",
+      "source": "phys-of201",
+      "lane": "wider"
+    },
+    {
+      "year": 2006,
+      "when": "2006",
+      "text": "Pluto becomes a dwarf planet. Eight planets are left.",
+      "source": "rmg-dwarf",
+      "lane": "wider"
+    },
+    {
+      "year": 2025,
+      "when": "2025",
+      "text": "2017 OF201, about 700 km across, is announced far beyond Neptune.",
+      "source": "phys-of201",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "The old order of the signs had no seat left for a new planet.",
+      "sources": [
+        {
+          "id": "wiki-domicile",
+          "at": ""
+        },
+        {
+          "id": "own-queries",
+          "at": "question 28"
+        }
+      ],
+      "links": [
+        "astrology",
+        "twelve"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Two lights with one sign and five planets with two make twelve. Each newcomer had to take a sign from an old ruler: Uranus took Aquarius from Saturn, Neptune took Pisces from Jupiter, Pluto took Scorpio from Mars. Many astrologers keep both, and some keep only the old ones."
+    },
+    {
+      "text": "Astrologers did not find the sign of a new planet. They argued about it for decades.",
+      "sources": [
+        {
+          "id": "astrolearn-uranus",
+          "at": ""
+        },
+        {
+          "id": "astrolearn-pluto",
+          "at": ""
+        }
+      ],
+      "links": [
+        "astrology"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "For Uranus one book said Aquarius in 1828, and in 1834 others still disagreed. One French author had a place for Pluto in 1897, 33 years before anyone saw it. When it came, some wanted Aries for it and others Scorpio."
+    },
+    {
+      "text": "Five bodies are officially dwarf planets: Ceres, Pluto, Haumea, Makemake and Eris.",
+      "sources": [
+        {
+          "id": "rmg-dwarf",
+          "at": ""
+        }
+      ],
+      "links": [
+        "five"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Sedna, Quaoar, Gonggong and Orcus are waiting in line. A new telescope in Chile finds hundreds of smaller ones each month, so the list will grow."
+    },
+    {
+      "text": "For the newest planets every astrologer has another table.",
+      "sources": [
+        {
+          "id": "circular-octaves",
+          "at": ""
+        },
+        {
+          "id": "astrolog-dwarf",
+          "at": ""
+        }
+      ],
+      "links": [
+        "astrology"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "One gives Makemake to Leo and the Sun. Another makes it a higher Mercury. Ceres once ruled Virgo, then lost the sign when she was called an asteroid. A shared tradition needs time, and these planets have had twenty years."
+    },
+    {
+      "text": "A new planet gets its name first. The meaning follows the name.",
+      "sources": [
+        {
+          "id": "astrolog-dwarf",
+          "at": ""
+        }
+      ],
+      "links": [
+        "gematria",
+        "travelling-gods"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Eris was named after the goddess of strife because she had started a quarrel about Pluto. Now astrologers read strife from her place in a chart. Makemake comes from Easter Island and Haumea from Hawaii. Would they mean the same with other names?"
+    },
+    {
+      "text": "Half a round of Uranus takes 42 years.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 29"
+        }
+      ],
+      "links": [
+        "two",
+        "beyond-twelve"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "A full round takes 84. So at 42 the planet stands opposite its place at your birth. Neptune has then gone a quarter of its way, at 41. Saturn has been round once, at 29 and a half. The sums are right. That a life turns at these ages is a claim nobody has shown here."
+    },
+    {
+      "text": "Neptune goes round three times while Pluto goes round twice.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 30"
+        }
+      ],
+      "links": [
+        "music-of-the-spheres",
+        "orbits-in-step",
+        "three",
+        "two"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Three to two is the fifth in music. It keeps the two from ever meeting, although their paths cross on the map. Orcus, a smaller body, keeps the same beat."
+    },
+    {
+      "text": "The rounds of Uranus, Neptune and Pluto are close to one, two and three.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 30"
+        }
+      ],
+      "links": [
+        "orbits-in-step",
+        "cosmic-octave",
+        "tetractys"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "84, 165 and 248 years. As notes that is an octave and a fifth, each flat by about a third of a semitone. Only Neptune and Pluto are truly in step. Uranus just happens to be near."
+    },
+    {
+      "text": "A ninth large planet has been looked for since 2016. Nobody has seen it.",
+      "sources": [
+        {
+          "id": "nbf-planets",
+          "at": ""
+        },
+        {
+          "id": "phys-of201",
+          "at": ""
+        }
+      ],
+      "links": [
+        "gravity-and-charge"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The idea came from small far worlds whose paths seemed to lean the same way. Two newer finds do not lean with them. A great survey may settle it in the next few years."
+    }
+  ]
+}

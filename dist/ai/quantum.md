@@ -43,6 +43,7 @@ Matter > Quantum. Holds: Law of octaves, The sound of atoms, Shapes of molecules
 ## Connected to
 
 - [Bioresonance](bioresonance.md): There is a real medicine of resonance: the scanner. Hydrogen in the body is tuned by a strong magnet, struck with radio, and answers.
+- [Crystals](crystals.md): Some diamonds shine in the dark after they have been in the sun.
 - [Cymatics](cymatics.md): Chladni found a formula that foretells the figures of round plates.
 - [The electric body](electric-body.md): Water sings in the Earth's field. Its hydrogen turns about 2,000 times a second, a high tone that a coil can make audible.
 - [Gravity and electricity](gravity-and-charge.md): Between a proton and an electron, electricity is stronger than gravity by a two with 39 zeros.

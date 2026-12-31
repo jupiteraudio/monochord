@@ -40,6 +40,7 @@ Cosmos > As above, so below > Iridology.
 
 ## Connected to
 
+- [Crystals](crystals.md): The pictures are not in the crystal ball. A mist comes between, and the soul sees.
 - [As above, so below](macrocosm-and-microcosm.md): Every organ has its place in the ring of the iris, as every hour has its place on a clock.
 - [Circle](circle.md): Every organ has its place in the ring of the iris, as every hour has its place on a clock.
 - [Radiesthesia](radiesthesia.md): Shown only photographs, iris readers found the sick about as often as a coin would.

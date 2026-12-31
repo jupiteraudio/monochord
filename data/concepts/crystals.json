@@ -586,6 +586,128 @@
       "against": [],
       "sort": "past",
       "note": "It is one of the first attempts at a test. With agate he had many misfortunes, so he gave it up. But luck changes by itself, and he had nothing to compare it with."
+    },
+    {
+      "text": "A cure can move from stone to stone when a name moves.",
+      "sources": [
+        {
+          "id": "kunz-lore",
+          "at": "ch. XI, sapphire"
+        }
+      ],
+      "links": [
+        "resonance"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Egypt put a blue copper stone in eye-washes, and copper really does tighten the skin of the eye. Then costly lapis lazuli took its place, because it was blue too. Lapis was called sapphire. When that name passed to the gem we know, the cure went with it."
+    },
+    {
+      "text": "The unlucky opal is a modern idea.",
+      "sources": [
+        {
+          "id": "kunz-lore",
+          "at": "ch. V"
+        }
+      ],
+      "links": [
+        "numbers"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "In the Middle Ages it was one of the luckiest stones. Kunz points to a novel by Walter Scott, read carelessly, and to stone cutters who had to pay when the brittle opal broke."
+    },
+    {
+      "text": "Some diamonds shine in the dark after they have been in the sun.",
+      "sources": [
+        {
+          "id": "kunz-lore",
+          "at": "ch. V"
+        }
+      ],
+      "links": [
+        "transduction",
+        "quantum"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "So the old tales of glowing stones have something behind them. Kunz tested 13,000 pieces after his wife saw her ring glow in a closet. A Greek recipe shows the other way: temple workers painted gems with the glowing parts of sea animals."
+    },
+    {
+      "text": "The pictures are not in the crystal ball. A mist comes between, and the soul sees.",
+      "sources": [
+        {
+          "id": "kunz-lore",
+          "at": "ch. VI, after Ibn Khaldun"
+        }
+      ],
+      "links": [
+        "radiesthesia",
+        "iridology"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "So wrote the historian Ibn Khaldun in the 14th century. Kunz tells of a woman who had thrown away a letter and forgot the address. She looked into her crystal and read it there. She had seen it before, and the ball gave it back."
+    },
+    {
+      "text": "Nobody knows for sure which twelve stones the high priest wore.",
+      "sources": [
+        {
+          "id": "kunz-lore",
+          "at": "ch. VIII"
+        }
+      ],
+      "links": [
+        "twelve"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The old and the new lists do not agree. Kunz thinks there were two breastplates, eight centuries apart, with different stones. Josephus was the first to link the twelve to the months and the signs."
+    },
+    {
+      "text": "Three months have one stone in every list: amethyst in February, beryl in October, topaz in November.",
+      "sources": [
+        {
+          "id": "kunz-lore",
+          "at": "ch. IX"
+        }
+      ],
+      "links": [
+        "twelve"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Kunz compares eight lists, from the old Jewish and Roman ones to his own time. May, June and July go in all directions. Wearing the stone of your own month began only in the 18th century, perhaps in Poland."
+    },
+    {
+      "text": "A ruby lost its shine, and the jeweller feared a death. It was a drop of water.",
+      "sources": [
+        {
+          "id": "kunz-lore",
+          "at": "ch. V, after Spener"
+        }
+      ],
+      "links": [
+        "number-series"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "The first time his son did die, two weeks later. The second time nothing happened, so he looked behind the stone. Water had crept in when he washed his hands. He only found out because he looked again."
+    },
+    {
+      "text": "Galen wore green jasper without the carved picture. It helped him just as well.",
+      "sources": [
+        {
+          "id": "kunz-lore",
+          "at": "ch. XI, jasper"
+        }
+      ],
+      "links": [
+        "homeopathy"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "A king had ordered a dragon with rays on it. Leave one thing out and see what changes: that is the start of a real test. He did not go one step further and leave out the stone."
     }
   ]
 }

@@ -334,6 +334,10 @@
         {
           "concept": "eight",
           "claim": "Eight is the day after"
+        },
+        {
+          "concept": "nine",
+          "claim": "Nine days it falls"
         }
       ],
       "why": [
@@ -850,6 +854,10 @@
         {
           "concept": "crystals",
           "claim": "The list of birthstones"
+        },
+        {
+          "concept": "crystals",
+          "claim": "The unlucky opal"
         }
       ],
       "why": [
@@ -1438,6 +1446,14 @@
         {
           "concept": "crystals",
           "claim": "Each crystal has its own note"
+        },
+        {
+          "concept": "crystals",
+          "claim": "A cure can move"
+        },
+        {
+          "concept": "newer-planets",
+          "claim": "A new planet gets"
         }
       ],
       "why": [
@@ -1748,6 +1764,126 @@
       ],
       "test": "Ask what the likeness foretells that you do not know yet. Then look. A true one tells you something new.",
       "try": "Take two things on this site that look alike. Write down what would prove you wrong, before you search."
+    },
+    {
+      "id": "two-wheels",
+      "name": "Two wheels, one long count",
+      "figure": "astrology",
+      "lead": "China, Java and the Maya never met over their calendars. Yet they did the same thing: let two short counts run side by side until they meet again.",
+      "see": [
+        {
+          "concept": "astrology",
+          "claim": "China turns a wheel"
+        },
+        {
+          "concept": "astrology",
+          "claim": "The Maya read a day"
+        },
+        {
+          "concept": "astrology",
+          "claim": "Java runs a week"
+        },
+        {
+          "concept": "seven",
+          "claim": "The days of the week"
+        }
+      ],
+      "why": [
+        {
+          "by": "Arithmetic",
+          "text": "Two wheels meet after their smallest common multiple. With 13 and 20 every pair comes up. With 10 and 12 only half of them do."
+        },
+        {
+          "by": "Memory",
+          "text": "Ten names and twelve names are easy to learn. Sixty are not."
+        },
+        {
+          "by": "Meaning",
+          "text": "Each day has two names, so it can be read from two sides."
+        }
+      ],
+      "test": "Look for a calendar that shares no history with these and still has two wheels. If the idea is that simple, there should be one.",
+      "try": "Clap in threes with one hand and in fours with the other. They fall together on every twelfth beat."
+    },
+    {
+      "id": "youngest-king",
+      "name": "The youngest takes the throne",
+      "figure": "first-gods",
+      "lead": "In Greece, in Anatolia and in Babylon the ruler of heaven is not the oldest god. He is the last one born, and he comes with a storm.",
+      "see": [
+        {
+          "concept": "first-gods",
+          "claim": "Three kings rule"
+        },
+        {
+          "concept": "first-gods",
+          "claim": "The same story was told"
+        },
+        {
+          "concept": "first-gods",
+          "claim": "In Babylon the winner"
+        },
+        {
+          "concept": "newer-planets",
+          "claim": "The old order"
+        }
+      ],
+      "why": [
+        {
+          "by": "Travel",
+          "text": "These lands traded with each other. Singers and scribes carried stories along."
+        },
+        {
+          "by": "Politics",
+          "text": "A new city wanted a new king of the gods. Babylon put its own Marduk in an older story."
+        },
+        {
+          "by": "Life",
+          "text": "Children do outlive their parents, everywhere."
+        }
+      ],
+      "test": "If the story travelled, small odd details should travel too, like the stone that is swallowed. If it is only human nature, just the outline should match.",
+      "try": "Think of a story you love about a father and a son. Who wins, and what does the winner do so that it does not happen again?"
+    },
+    {
+      "id": "parted",
+      "name": "First it had to be parted",
+      "figure": "first-gods",
+      "lead": "Sky from earth, water from water, light from dark. Again and again a world begins when one thing becomes two.",
+      "see": [
+        {
+          "concept": "first-gods",
+          "claim": "Sky lay on Earth"
+        },
+        {
+          "concept": "first-gods",
+          "claim": "In Babylon the winner"
+        },
+        {
+          "concept": "first-gods",
+          "claim": "Before heaven and earth"
+        },
+        {
+          "concept": "two",
+          "claim": "Two is the mother"
+        }
+      ],
+      "why": [
+        {
+          "by": "The eye",
+          "text": "The first line anyone sees is the horizon. It parts the world in two each morning."
+        },
+        {
+          "by": "Birth",
+          "text": "A child begins when it is parted from its mother."
+        },
+        {
+          "by": "Thought",
+          "text": "To name a thing is to part it from everything else."
+        }
+      ],
+      "test": "Look for beginnings without a cut. Pherecydes comes close: his Earth gets her face at a wedding.",
+      "try": "Draw one line across an empty sheet. What do you see above it, and what below?"
     }
   ]
 }

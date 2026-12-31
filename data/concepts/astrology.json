@@ -1,0 +1,380 @@
+{
+  "id": "astrology",
+  "name": "Astrology",
+  "also": [
+    "zodiac",
+    "horoscope",
+    "lunar mansions",
+    "decans",
+    "jyotish",
+    "tzolkin"
+  ],
+  "numbers": [
+    7,
+    12,
+    27,
+    28,
+    36,
+    60,
+    260
+  ],
+  "summary": "Reading human life from the sky. Every culture that counted days built its own system.",
+  "roots": [],
+  "roots_note": "Zodiac comes from the Greek for circle of animals. Horoscope is the watcher of the hour.",
+  "timeline": [
+    {
+      "year": -2100,
+      "when": "about 2100 BC",
+      "text": "In Egypt, tables of thirty-six star groups are drawn inside coffin lids.",
+      "source": "sciam-decans",
+      "lane": "esoteric"
+    },
+    {
+      "year": -419,
+      "when": "419 BC",
+      "text": "A Babylonian text names the twelve signs for the first time.",
+      "source": "csmc-zodiac",
+      "lane": "esoteric"
+    },
+    {
+      "year": -410,
+      "when": "410 BC",
+      "text": "The oldest birth chart we know is made in Babylon.",
+      "source": "chs-astrology",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1985,
+      "when": "1985",
+      "text": "Astrologers and a physicist test birth charts together, both sides blind.",
+      "source": "carlson-1985",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "The sky first spoke to the king. Only later did it speak to everyone who is born.",
+      "sources": [
+        {
+          "id": "natgeo-horoscopes",
+          "at": ""
+        },
+        {
+          "id": "jones-2000",
+          "at": ""
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Seventy Babylonian tablets hold about 7,000 signs in the sky, and what each meant for the land and its ruler. The personal chart came more than a thousand years after the first sky omens."
+    },
+    {
+      "text": "The twelve signs are equal. The twelve constellations they are named after are not.",
+      "sources": [
+        {
+          "id": "csmc-zodiac",
+          "at": ""
+        },
+        {
+          "id": "go-zodiac",
+          "at": ""
+        }
+      ],
+      "links": [
+        "twelve",
+        "circle"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "The Sun needs about 44 days for Virgo and 7 for Scorpius. In between it also crosses a thirteenth, Ophiuchus. The Babylonians cut the circle into twelve even parts of thirty degrees, to match twelve months. A sign is a measure, not a group of stars."
+    },
+    {
+      "text": "Signs and stars have slipped apart by almost one whole sign.",
+      "sources": [
+        {
+          "id": "go-zodiac",
+          "at": ""
+        },
+        {
+          "id": "own-queries",
+          "at": "question 26"
+        }
+      ],
+      "links": [
+        "beyond-twelve",
+        "in-step"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "The spring point moves one degree in 72 years. In 2,000 years that makes nearly 28 degrees out of 30. Western astrology goes by the seasons, Indian astrology mostly by the stars. So one and the same person can have two different signs."
+    },
+    {
+      "text": "Egypt counted thirty-six: every ten days another group of stars rose at dawn.",
+      "sources": [
+        {
+          "id": "sciam-decans",
+          "at": ""
+        },
+        {
+          "id": "wiki-decan",
+          "at": ""
+        }
+      ],
+      "links": [
+        "three",
+        "twelve",
+        "beyond-twelve"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "They told the hours of the night, for the living and for the dead. Later the thirty-six became the decans, three for each sign."
+    },
+    {
+      "text": "In the Babylonian creation, Marduk gives each of the twelve months three stars.",
+      "sources": [
+        {
+          "id": "budge-creation",
+          "at": "Fifth Tablet, line 4"
+        }
+      ],
+      "links": [
+        "three",
+        "twelve",
+        "first-gods"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Three times twelve is thirty-six again, as in Egypt. The old translator took it for the same idea. Two peoples with a year of twelve months and a week of ten days can also reach it by themselves."
+    },
+    {
+      "text": "The chart with an hour of birth and twelve houses grew up in Greek Egypt.",
+      "sources": [
+        {
+          "id": "wiki-hell-astrology",
+          "at": ""
+        }
+      ],
+      "links": [
+        "twelve",
+        "travelling-gods"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Babylon brought the signs, Egypt the thirty-six and the rising hour, the Greeks their geometry. Almost everything called Western astrology comes from this mixture."
+    },
+    {
+      "text": "India follows the Moon through 27 houses, one for each night of its round.",
+      "sources": [
+        {
+          "id": "kotyk-tang",
+          "at": ""
+        },
+        {
+          "id": "yano-2017",
+          "at": ""
+        }
+      ],
+      "links": [
+        "nine",
+        "beyond-twelve"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The Moon needs a little over 27 days to come back to the same star. An older list has 28. The twelve signs came later, with the Greeks. Even hora, a Sanskrit word for this art, is the Greek word for hour."
+    },
+    {
+      "text": "China and India both have a ring of 28 stations for the Moon.",
+      "sources": [
+        {
+          "id": "yano-2017",
+          "at": ""
+        }
+      ],
+      "links": [
+        "seven",
+        "beyond-twelve",
+        "chinese-medicine"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Did one learn it from the other? Scholars have argued about it since the 19th century. The stations are of uneven size, and they do not match. The same Moon over two countries may be enough to explain the same number."
+    },
+    {
+      "text": "China turns a wheel of ten and a wheel of twelve together. They meet again after sixty.",
+      "sources": [
+        {
+          "id": "wiki-sexagenary",
+          "at": ""
+        },
+        {
+          "id": "own-queries",
+          "at": "question 27"
+        }
+      ],
+      "links": [
+        "ten",
+        "twelve",
+        "counting-systems",
+        "chinese-medicine"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "It counted days on oracle bones more than 3,000 years ago. Of the 120 possible pairs only half ever come up, because ten and twelve are both even. The twelve animals came later."
+    },
+    {
+      "text": "Twelve years in China are one round of Jupiter, rounded up.",
+      "sources": [
+        {
+          "id": "wiki-cn-astrology",
+          "at": ""
+        }
+      ],
+      "links": [
+        "twelve",
+        "orbits-in-step"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Jupiter really needs 11.86 years. After seven rounds the wheel and the planet are a whole year apart. The wheel went on turning without the planet."
+    },
+    {
+      "text": "The Maya read a day from 13 numbers and 20 names: 260 days, and none alike.",
+      "sources": [
+        {
+          "id": "wiki-tzolkin",
+          "at": ""
+        },
+        {
+          "id": "chanier-maya",
+          "at": ""
+        },
+        {
+          "id": "own-queries",
+          "at": "question 27"
+        }
+      ],
+      "links": [
+        "beyond-twelve",
+        "counting-systems"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Together with the year of 365 days it makes a larger wheel, which closes after 52 years. In the highlands of Guatemala day-keepers still use it."
+    },
+    {
+      "text": "Java runs a week of five days beside the week of seven. Your birthday returns after 35 days.",
+      "sources": [
+        {
+          "id": "java-calendar",
+          "at": ""
+        },
+        {
+          "id": "own-queries",
+          "at": "question 27"
+        }
+      ],
+      "links": [
+        "five",
+        "seven"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "The pair of names is asked about before a wedding. A longer wheel of 30 weeks closes after 210 days. That is also five times six times seven."
+    },
+    {
+      "text": "Burma has eight signs for a week of seven days.",
+      "sources": [
+        {
+          "id": "wiki-burmese",
+          "at": ""
+        }
+      ],
+      "links": [
+        "eight",
+        "seven"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Each day has a planet, an animal and a direction. There are eight directions, so Wednesday is cut into morning and evening. Here the compass was stronger than the week."
+    },
+    {
+      "text": "In India nine planets share out a life of 120 years.",
+      "sources": [
+        {
+          "id": "wiki-dasha",
+          "at": ""
+        },
+        {
+          "id": "own-queries",
+          "at": "question 27"
+        }
+      ],
+      "links": [
+        "nine",
+        "beyond-twelve"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Their shares are 7, 20, 6, 10, 7, 18, 16, 19 and 17 years. Why just these numbers, nobody knows. The nine are the seven lights and the two points where eclipses happen."
+    },
+    {
+      "text": "Sun and Moon have one sign each, and the five planets two each. That makes twelve.",
+      "sources": [
+        {
+          "id": "wiki-domicile",
+          "at": ""
+        },
+        {
+          "id": "own-queries",
+          "at": "question 28"
+        }
+      ],
+      "links": [
+        "twelve",
+        "seven",
+        "newer-planets"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Moon and Sun sit side by side in Cancer and Leo. From there the planets go out on both sides, in order of speed: Mercury, Venus, Mars, Jupiter, Saturn. The slowest sits opposite the lights. It is a neat fit with no seat left over."
+    },
+    {
+      "text": "Astrologers could not tell which person belonged to which birth chart.",
+      "sources": [
+        {
+          "id": "carlson-1985",
+          "at": ""
+        }
+      ],
+      "links": [
+        "radiesthesia"
+      ],
+      "against": [
+        {
+          "id": "ertel-2009",
+          "at": ""
+        }
+      ],
+      "sort": "tested",
+      "note": "They had helped to plan the test themselves, and neither side knew the answers. Their choices were no better than chance. One later author did the sums again. He found a small effect at the edge of chance, and says himself that it does not prove astrology."
+    },
+    {
+      "text": "Champions were said to be born more often when Mars was rising or high in the sky.",
+      "sources": [
+        {
+          "id": "wiki-mars-effect",
+          "at": ""
+        }
+      ],
+      "links": [
+        "number-series"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Michel Gauquelin found it in his lists. He had first thrown out most of astrology because it failed his own tests. Others found it weak or missing, and blamed the way champions had been picked. The argument was about the lists, not about the sky."
+    }
+  ]
+}

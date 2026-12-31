@@ -45,6 +45,7 @@ Sound > Cosmic octave. Holds: Solfeggio tones.
 - [Gravity and electricity](gravity-and-charge.md): The strength of the two forces alone gives the size of the largest planet, and nearly that of the Sun.
 - [Law of octaves](law-of-octaves.md): The octave holds for all elements.
 - [Microbes](microbes.md): The largest known bacterium is up to two centimetres long. The smallest are about a fifth of a thousandth of a millimetre.
+- [Planets beyond Saturn](newer-planets.md): The rounds of Uranus, Neptune and Pluto are close to one, two and three.
 - [Rows of numbers](number-series.md): In many lists of the world a third of the numbers begin with one.
 - [Orbits in step](orbits-in-step.md): Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves.
 - [The resonant room](resonant-room.md): Light in a room steers sleep and waking: bright by day, dim before bed, dark at night.

@@ -1,0 +1,121 @@
+{
+  "id": "travelling-gods",
+  "name": "Gods that travel",
+  "also": [
+    "Serapis",
+    "Isis",
+    "syncretism",
+    "Hellenistic religion",
+    "interpretatio graeca"
+  ],
+  "numbers": [
+    7
+  ],
+  "summary": "After Alexander, Greeks, Egyptians and Babylonians lived in the same cities. Their gods met, changed names and moved on.",
+  "roots": [],
+  "roots_note": "Syncretism is the scholar's word for the blending of beliefs.",
+  "timeline": [
+    {
+      "year": -300,
+      "when": "about 300 BC",
+      "text": "Ptolemy I spreads the worship of Serapis in Egypt.",
+      "source": "wiki-serapis",
+      "lane": "esoteric"
+    },
+    {
+      "year": -250,
+      "when": "about 250 BC",
+      "text": "Berosus, a priest of Babylon, tells his people's creation story in Greek.",
+      "source": "budge-creation",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Serapis joined Osiris, the bull Apis and Zeus in one god for two peoples.",
+      "sources": [
+        {
+          "id": "whe-serapis",
+          "at": ""
+        },
+        {
+          "id": "wiki-serapis",
+          "at": ""
+        }
+      ],
+      "links": [
+        "two",
+        "western-esotericism"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "A Greek king in Egypt wanted a god that Greeks and Egyptians could share. It worked, and Serapis reached Rome. He was perhaps not invented: an older Osiris-Apis was known in Memphis, and the king gave him a Greek face and a great temple."
+    },
+    {
+      "text": "Isis became the best known of the new gods of the Greek world.",
+      "sources": [
+        {
+          "id": "wiki-hell-religion",
+          "at": ""
+        }
+      ],
+      "links": [
+        "western-esotericism"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Still, only a few Greeks joined such cults. The old gods of the city went on. Older books called it an age of decline, and newer ones do not."
+    },
+    {
+      "text": "The planets carry translated gods.",
+      "sources": [
+        {
+          "id": "kunz-lore",
+          "at": "ch. IV"
+        },
+        {
+          "id": "budge-creation",
+          "at": "on Berosus and the Fifth Tablet"
+        }
+      ],
+      "links": [
+        "seven",
+        "astrology",
+        "music-of-the-spheres"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "In Babylon Mercury belonged to Nebo, god of writing. Jupiter was the star of Marduk, and Venus of Ishtar. The Greeks put Hermes, Zeus and Aphrodite in their places, and Rome did the same again. The jobs stayed when the names changed."
+    },
+    {
+      "text": "A priest of Babylon wrote the story of the world for Greek readers.",
+      "sources": [
+        {
+          "id": "budge-creation",
+          "at": "the legend after Berosus"
+        }
+      ],
+      "links": [
+        "first-gods"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Berosus did it about 250 BC. When clay tablets with the old poem came out of the ground in the 19th century, his version turned out to be close."
+    },
+    {
+      "text": "Mercury on a gem was worshipped as Saint Michael, and Isis with her child as Mary.",
+      "sources": [
+        {
+          "id": "kunz-lore",
+          "at": "ch. IV and VII"
+        }
+      ],
+      "links": [
+        "crystals"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Christians of the Middle Ages found old cut stones and read them in their own way. One bishop was buried with a gnostic figure on his ring. A picture lives longer than its meaning."
+    }
+  ]
+}

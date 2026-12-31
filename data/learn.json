@@ -462,6 +462,30 @@
       "why": "We are made to see rows go on. This finds laws, and it also leads us astray. Here you can practise both.",
       "try": "Write 1. Under it 1 1. Under it 1 2 1. Always add the two above. Colour the odd ones and go on for sixteen rows.",
       "ask": "How many steps would convince you that a row goes on?"
+    },
+    "astrology": {
+      "what": "Astrology takes the places of Sun, Moon and planets at a moment, most often a birth, and reads a meaning from them. Babylon, Egypt, Greece, India, China, Java and the Maya each built a system of their own.",
+      "why": "People needed a calendar, and the sky is one. Whoever could count the sky could say when to sow and when a feast was due. From there it is a small step to ask what a day means. When charts were tested blind, they did not fit people better than chance.",
+      "try": "Find your sign in the Western system. Then subtract about 24 degrees, as Indian astrology does. Most people move back one sign. Read both descriptions, and ask a friend which one is you.",
+      "ask": "If two systems give the same person two different signs, how would you find out which one is right?"
+    },
+    "newer-planets": {
+      "what": "Uranus, Neptune and Pluto cannot be seen as wanderers with the naked eye. Since 2005 even smaller worlds have been added, such as Eris, Haumea and Makemake.",
+      "why": "They show how a tradition takes in something new. The old table was full, so somebody had to move. The new planets got their meaning from the names that astronomers chose.",
+      "try": "Divide your age by 84. That is how much of its round Uranus has made since you were born. Do the same with 165 for Neptune and 29.5 for Saturn.",
+      "ask": "If Pluto had been called Minerva, as some people wished, what would it mean today?"
+    },
+    "first-gods": {
+      "what": "A theogony is a family tree of the gods. It tells how something came from nothing, how sky and earth were parted, and how the ruler of today came to power.",
+      "why": "Every people asks what was before the beginning. The answers use what everybody knows: birth, quarrels between fathers and sons, a wedding, an egg. Some of these stories travelled from land to land.",
+      "try": "Tell the beginning of the world in five sentences, without using the word god. See which picture you need first: a gap, an egg, water, or a word.",
+      "ask": "In most of these stories the world begins with a separation. Could it also begin with a joining?"
+    },
+    "travelling-gods": {
+      "what": "When peoples mix, they ask who the god of the other one really is. Often the answer is: ours, under another name.",
+      "why": "It let people live and pray together. It also carried ideas over long distances. The planets of today still bear the gods of Rome, who stand in the places of the gods of Greece and Babylon.",
+      "try": "Say the days of the week in two languages you know. Look for the planet or the god behind each one, and see where one has replaced another.",
+      "ask": "When a god gets a new name and a new face, what is left that stays the same?"
     }
   }
 }

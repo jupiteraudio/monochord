@@ -31,6 +31,7 @@ Etymology still to be read.
 - A microwave oven works because it hits the resonance of water. Note: A common belief. The waves push the water to turn, and the pushing warms it. The oven swings at 2.45 thousand million a second, well below where water takes in most, so that the waves reach the inside of the food. [No source found. Taught or told] Against: Christopher Baird, Why are the microwaves in a microwave oven tuned to water?, first answer.
 - In water very small things can hardly ring. The water takes the swing away before it has begun. Note: Foster and Baish worked it out for the fine tubes in a cell. The brake is many times too strong. Think of a bell in honey. The swings inside a single molecule are much faster, and they do exist. [Several witnesses. Can be worked out] For: Kenneth Foster and James Baish, Viscous Damping of Vibrations in Microtubules, abstract; Robert Adair, Vibrational resonances in biological systems at microwave frequencies, abstract.
 - A little noise can help a weak signal. Hairs on the tail of a crayfish feel a faint movement better in slightly restless water. Note: It is called stochastic resonance, though nothing here is tuned. Too little noise, and the signal stays under the threshold. Too much, and it drowns. [Single witness. Can be tested] For: John Douglass, Frank Moss and others, Noise enhancement of information transfer in crayfish mechanoreceptors by stochastic resonance, Nature 365, abstract.
+- In China jade was an instrument. The thickness of the stone made the note. Note: Sixteen slabs of the same length and width hung in a row, thin ones and thick ones. It is said that Confucius played the ringing stones for comfort when nobody would listen to him. [Single witness. Can be worked out] For: George Frederick Kunz, The Curious Lore of Precious Stones, ch. III, jade.
 
 ## History
 
@@ -55,3 +56,4 @@ Sound > Resonance > Matter in tune.
 - [Cosmic octave](cosmic-octave.md): In carbon dioxide one swing is almost exactly the octave of another: 1,337 to 667. The two mix, and the gas holds warmth on a wider band.
 - [The number six](six.md): In chemistry the word means something else. In benzene nothing swings to and fro. One state of rest lies between two drawings of it.
 - [Sounding cosmos](sounding-cosmos.md): Without one resonance in its nucleus, carbon would be rare, and so would we.
+- [Crystals](crystals.md): In China jade was an instrument. The thickness of the stone made the note.

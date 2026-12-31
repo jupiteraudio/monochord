@@ -95,6 +95,7 @@ Cosmos > Music of the spheres. Holds: Orbits in step, Sounding cosmos.
 - [The number two](two.md): God is like the leader of a choir: he gives the sign, and the whole sky moves and sings as one.
 - [Orbits in step](orbits-in-step.md): Kepler gave each planet a chord: its fastest speed against its slowest. He measured well, but chance would have found chords as good.
 - [The number one](one.md): The seeker is the instrument, and Mind is the plectrum that plucks him.
+- [Planets beyond Saturn](newer-planets.md): Neptune goes round three times while Pluto goes round twice.
 - [The number nine](nine.md): Nine Muses answer to the nine spheres.
 - [Rows of numbers](number-series.md): A row of doublings gave the places of the planets, foretold two finds, and then broke.
 - [Numbers and their meanings](numbers.md): Numbers act on the soul, figures on the body, and harmony on the whole living being.
@@ -110,4 +111,5 @@ Cosmos > Music of the spheres. Holds: Orbits in step, Sounding cosmos.
 - [Sounding cosmos](sounding-cosmos.md): The Sun rings like a bell, in millions of tones at once.
 - [The number ten](ten.md): Ten holds every ratio of harmony within itself.
 - [The Theosophical Society](theosophy.md): The universe appears, grows, fades and rests, again and again.
+- [Gods that travel](travelling-gods.md): The planets carry translated gods.
 - [The number twelve](twelve.md): Twelve is the measure of the sky: twelve signs, twelve months, and twelve years for one round of Jupiter.

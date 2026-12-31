@@ -39,6 +39,7 @@ Number > Quadrivium.
 ## Connected to
 
 - [Chinese medicine](chinese-medicine.md): The five tones come from one length of 81. Take away a third and add a third in turn: 81, 54, 72, 48, 64.
+- [The first gods](first-gods.md): Three have always been, says Pherecydes: Zas, Time and Earth.
 - [Falling into step](in-step.md): Put the ratios in the order in which they catch, and you get the order of the consonances.
 - [Numbers and their meanings](numbers.md): Numbers act on the soul, figures on the body, and harmony on the whole living being.
 - [Tetractys](tetractys.md): Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion.

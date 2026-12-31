@@ -1,0 +1,353 @@
+{
+  "id": "first-gods",
+  "name": "The first gods",
+  "also": [
+    "theogony",
+    "Titans",
+    "Chaos",
+    "Cronos",
+    "Orphism",
+    "Enuma Elish",
+    "pre-Olympian myth"
+  ],
+  "numbers": [
+    2,
+    3,
+    5,
+    9,
+    12
+  ],
+  "summary": "How the world and the gods began, as told in Greece before and beside the gods of Olympus, and by their neighbours.",
+  "roots": [],
+  "roots_note": "Chaos in Greek is a gap, a yawning space. Theogony is the birth of the gods.",
+  "timeline": [
+    {
+      "year": -1250,
+      "when": "about 1250 BC",
+      "text": "The Hittites write down how three kings of heaven fell one after another.",
+      "source": "kelly-succession",
+      "lane": "esoteric"
+    },
+    {
+      "year": -1200,
+      "when": "before 1200 BC",
+      "text": "Clay tablets in Greece already name Zeus, Hera and Poseidon.",
+      "source": "wiki-mycenaean",
+      "lane": "wider"
+    },
+    {
+      "year": -700,
+      "when": "about 700 BC",
+      "text": "Hesiod sings the birth of the gods.",
+      "source": "hesiod-theogony",
+      "lane": "esoteric"
+    },
+    {
+      "year": -550,
+      "when": "6th century BC",
+      "text": "Pherecydes lets the world begin with Zas, Time and Earth.",
+      "source": "freeman-pherecydes",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1962,
+      "when": "1962",
+      "text": "A half-burnt scroll about a poem of Orpheus is found near Thessaloniki.",
+      "source": "wiki-derveni",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "First came Chaos, says Hesiod. Then came Earth, the deep, and Love.",
+      "sources": [
+        {
+          "id": "hesiod-theogony",
+          "at": "lines 116 to 122"
+        }
+      ],
+      "links": [
+        "four",
+        "one"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Chaos is not a mess but a gap. Love stands among the very first, before any god has a father and a mother. Without it nothing would join."
+    },
+    {
+      "text": "Sky lay on Earth, and their children could not come into the light. A sickle parted them.",
+      "sources": [
+        {
+          "id": "hesiod-theogony",
+          "at": "lines 154 to 182"
+        }
+      ],
+      "links": [
+        "two",
+        "world-tree"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Earth made the sickle and Cronos used it. Only then was there room for a world. From the foam rose Aphrodite."
+    },
+    {
+      "text": "In Babylon the winner splits the sea-mother like a flat fish. One half becomes the sky.",
+      "sources": [
+        {
+          "id": "budge-creation",
+          "at": "Fourth Tablet, lines 137 to 145"
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Greece parts sky and earth, Babylon parts the waters above and below. In both a world begins when one thing becomes two."
+    },
+    {
+      "text": "Before heaven and earth had names, there was only sweet and salt water in one.",
+      "sources": [
+        {
+          "id": "budge-creation",
+          "at": "First Tablet, lines 1 to 9"
+        }
+      ],
+      "links": [
+        "gematria",
+        "one"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "So opens the poem of Babylon. No name, no thing: the translator says that for them an object and its name were the same."
+    },
+    {
+      "text": "Three kings rule heaven in turn, and each one falls to his youngest son.",
+      "sources": [
+        {
+          "id": "hesiod-theogony",
+          "at": "lines 137, 453 to 506"
+        }
+      ],
+      "links": [
+        "three"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Sky pushes his children back into the earth, Cronos swallows his. Both know what is coming, and by trying to stop it they bring it on. Zeus ends the chain in another way: he takes in Metis, whose name is Thought."
+    },
+    {
+      "text": "The same story was told in Anatolia about five hundred years before Hesiod.",
+      "sources": [
+        {
+          "id": "kelly-succession",
+          "at": ""
+        },
+        {
+          "id": "dongen-2011",
+          "at": ""
+        }
+      ],
+      "links": [
+        "three",
+        "travelling-gods"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "There the kings are called Alalu, Anu and Kumarbi, and a storm god wins. Kumarbi harms the sky god as Cronos does. Most scholars see a link. How the story travelled is open, and some warn against drawing one straight line."
+    },
+    {
+      "text": "The Titans are twelve: six brothers and six sisters.",
+      "sources": [
+        {
+          "id": "hesiod-theogony",
+          "at": "lines 132 to 138"
+        }
+      ],
+      "links": [
+        "twelve",
+        "six"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Among them are Memory, Right Order and the outermost Ocean. Later there were twelve gods on Olympus. The number stayed when the rulers changed."
+    },
+    {
+      "text": "As far as sky is above earth, so far is the deep below it.",
+      "sources": [
+        {
+          "id": "hesiod-theogony",
+          "at": "lines 720 to 725"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 31"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm",
+        "nine",
+        "ten"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Hesiod measures with a falling anvil: nine days and nights, and it lands on the tenth. We did the sum. A real body that falls to earth for nine days starts about 580,000 km away. That is one and a half times as far as the Moon."
+    },
+    {
+      "text": "Hesiod says the daughters of Nereus are fifty. The translation names fifty-one.",
+      "sources": [
+        {
+          "id": "hesiod-theogony",
+          "at": "lines 240 to 264"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 32"
+        }
+      ],
+      "links": [
+        "numbers"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "We counted. Of the 3,000 daughters of Ocean he names 41, and leaves the rest to those who live by their waters. The round number came first, the names had to fill it."
+    },
+    {
+      "text": "Zeus is not a late king. Clay tablets name him five centuries before Hesiod.",
+      "sources": [
+        {
+          "id": "wiki-mycenaean",
+          "at": ""
+        }
+      ],
+      "links": [
+        "twelve"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Zeus, Hera, Poseidon, Athena, Artemis, Ares, Hermes and Dionysus are all there in some form. Aphrodite is not. So the time before the Olympians is a time inside the story. Digging has not found it yet."
+    },
+    {
+      "text": "Older names stand beside the Olympians: the Lady, the Divine Mother, a goddess of birth.",
+      "sources": [
+        {
+          "id": "wiki-mycenaean",
+          "at": ""
+        }
+      ],
+      "links": [
+        "two",
+        "three"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Some may come from Crete, whose own writing nobody can read. Zeus and Poseidon also each have a female partner with a matching name. Both were later nearly forgotten."
+    },
+    {
+      "text": "For the followers of Orpheus the world hatches from an egg, and the first-born is light.",
+      "sources": [
+        {
+          "id": "wiki-phanes",
+          "at": ""
+        },
+        {
+          "id": "orphic-traditions",
+          "at": ""
+        }
+      ],
+      "links": [
+        "sphere",
+        "one"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Time makes the egg. Out of it comes Phanes, the one who shows, with golden wings. At least four different poems were sung under the name of Orpheus, and they do not agree."
+    },
+    {
+      "text": "In a poem on a burnt scroll, Night bears the Sky, and later tells Zeus how to rule.",
+      "sources": [
+        {
+          "id": "wiki-derveni",
+          "at": ""
+        }
+      ],
+      "links": [
+        "one"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "It was found by a tomb in northern Greece in 1962. The writer explains the poem as hidden natural science. People were already looking for a second meaning in myths 2,400 years ago."
+    },
+    {
+      "text": "Three have always been, says Pherecydes: Zas, Time and Earth.",
+      "sources": [
+        {
+          "id": "freeman-pherecydes",
+          "at": ""
+        },
+        {
+          "id": "wiki-pherecydes",
+          "at": ""
+        }
+      ],
+      "links": [
+        "three",
+        "quadrivium"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Zas marries her and gives her a robe on which he has embroidered land and ocean. Now she looks like the Earth we know: a wedding present. There is a fight in his story too, against the serpent Ophion. Pherecydes is said to have taught Pythagoras."
+    },
+    {
+      "text": "There were five ages of mankind: gold, silver, bronze, the heroes, and iron.",
+      "sources": [
+        {
+          "id": "hesiod-works",
+          "at": "lines 109 to 201"
+        }
+      ],
+      "links": [
+        "five",
+        "alchemy"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Four metals, each one baser than the last, with the heroes set in between. Hesiod says he would rather have died before the fifth, or been born after it. Alchemy later climbs the same ladder the other way."
+    },
+    {
+      "text": "There are two kinds of strife, says Hesiod. One makes war, the other makes you work better.",
+      "sources": [
+        {
+          "id": "hesiod-works",
+          "at": "lines 11 to 26"
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Potter envies potter, and both make better pots. He warns his brother to know the one from the other."
+    },
+    {
+      "text": "A nymph lives 9,720 times as long as an old man.",
+      "sources": [
+        {
+          "id": "hesiod-chiron",
+          "at": ""
+        },
+        {
+          "id": "own-queries",
+          "at": "question 32"
+        }
+      ],
+      "links": [
+        "nine",
+        "number-series"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "The riddle goes: nine human ages make a crow, four crows a stag, three stags a raven, nine ravens a phoenix, ten phoenixes a nymph. Multiply, and you have it."
+    }
+  ]
+}

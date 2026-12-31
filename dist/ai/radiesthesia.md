@@ -31,6 +31,7 @@ Etymology still to be read.
 - Linnaeus hid a purse to prove the rod wrong, and then lost the spot himself. The man with the rod found it. Note: Another trial like this, he said, would convert him. It is one try, and one try can be luck. [Single witness. About the past] For: Charles Latimer, The Divining Rod, from the Gentleman's Magazine, 1752.
 - In a barn near Munich 43 dowsers walked above a hidden pipe 843 times. The best of them did better than chance. Note: Both sides look at the same numbers. Betz finds a small and rare gift. Enright plots all 843 points and sees no line, only a cloud. [Disputed. Can be tested] For: Hans-Dieter Betz and J. T. Enright, Dowsing Successful, and a reply, Skeptical Inquirer, the letter by Betz. Against: Hans-Dieter Betz and J. T. Enright, Dowsing Successful, and a reply, Skeptical Inquirer, the reply by Enright.
 - In many places water lies under almost every field. Dig deep enough and the dowser is right. Note: A fair test must therefore ask where there is no water. [Single witness. Can be tested] For: United States Geological Survey, Water Dowsing, overview.
+- A stone on a thread strikes the hour against a glass. The mind moves the hand, said a doctor in 1609. Note: Anselmus de Boot tried it with a turquoise, and it worked. He saw why: whoever expects five strokes gives five strokes without knowing it. That is the answer science gave again two and a half centuries later. [Single witness. Can be tested] For: George Frederick Kunz, The Curious Lore of Precious Stones, ch. III, turquoise.
 
 ## History
 
@@ -45,6 +46,7 @@ Matter > The electric body > Radiesthesia.
 
 ## Connected to
 
+- [Astrology](astrology.md): Astrologers could not tell which person belonged to which birth chart.
 - [Bioresonance](bioresonance.md): The thought is older than the machines. From about 1912 Albert Abrams in San Francisco read illness from the "vibrations" of a drop of blood.
 - [Crystals](crystals.md): Eighty people held real quartz or glass while they meditated. They felt the same things.
 - [The electric body](electric-body.md): One tree in the garden of Franklin was magnetised. A boy with covered eyes was led to four others, and fainted at the wrong one.
@@ -52,4 +54,5 @@ Matter > The electric body > Radiesthesia.
 - [Resonance](resonance.md): Everything sends out rays, and a sensitive person feels them. The pendulum only makes the feeling visible.
 - [Alchemy](alchemy.md): A forked hazel twig dips where metal lies below. Miners in Germany used it, and argued about it.
 - [Nikola Tesla](tesla.md): On glass or rubber soles the rod is dead. So the force must be electricity.
+- [Transduction](transduction.md): A stone on a thread strikes the hour against a glass. The mind moves the hand, said a doctor in 1609.
 - [Reiki](reiki.md): Behind a screen, healers could not feel over which of their hands another hand was held. They were right 123 times out of 280.

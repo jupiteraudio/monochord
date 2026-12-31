@@ -79,6 +79,7 @@ Number > Numbers and their meanings > The number seven.
 ## Connected to
 
 - [Alchemy](alchemy.md): The metals did not always have the same planets. An older list gives tin to Venus, iron to Mercury and copper to Jupiter. The later one gives copper to Venus, iron to Mars and tin to Jupiter.
+- [Astrology](astrology.md): China and India both have a ring of 28 stations for the Moon.
 - [Numbers beyond twelve](beyond-twelve.md): 42: a prayer hides that name in seven lines of six words. The first letters of the words spell it.
 - [Chakras](chakras.md): Six lotuses stand one above the other along the spine, and a seventh, with a thousand petals, crowns the head.
 - [Chinese medicine](chinese-medicine.md): A girl changes in steps of seven years, a boy in steps of eight.
@@ -109,3 +110,4 @@ Number > Numbers and their meanings > The number seven.
 - [Solomon's temple](solomons-temple.md): Demons built Jerusalem for Solomon, and he then shut them in seven water jars.
 - [The number ten](ten.md): A life goes by tens. At ten a child likes to run, at twenty to hurry, at thirty to walk, at forty to sit, at sixty to lie down.
 - [The Theosophical Society](theosophy.md): A human being has seven parts, from the body up to pure spirit.
+- [Gods that travel](travelling-gods.md): The planets carry translated gods.

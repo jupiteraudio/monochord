@@ -1367,7 +1367,8 @@
         "Africa"
       ],
       "concepts": [
-        "macrocosm-and-microcosm"
+        "macrocosm-and-microcosm",
+        "astrology"
       ],
       "url": "",
       "read": "no",
@@ -7776,11 +7777,16 @@
       "concepts": [
         "crystals",
         "twelve",
-        "numbers"
+        "numbers",
+        "radiesthesia",
+        "nine",
+        "four",
+        "tuned-matter",
+        "travelling-gods"
       ],
       "url": "https://www.gutenberg.org/ebooks/57978",
-      "read": "part",
-      "note": "The great collection of beliefs about stones: planets, months, breastplate and cures. Given by Tommy on 31 December. Chapters 1 and 2 are read, the rest is next."
+      "read": "whole",
+      "note": "The great collection of beliefs about stones: planets, months, breastplate and cures. Given by Tommy and read whole on 31 December, notes and index too."
     },
     {
       "title": "On Stones",
@@ -7897,6 +7903,360 @@
       "url": "",
       "read": "no",
       "note": "The quarrel about what quantum physics means, told fairly."
+    },
+    {
+      "title": "Theogony, Works and Days, the Homeric Hymns",
+      "author": "Hesiod and others, tr. Evelyn-White",
+      "when": "about 700 BC",
+      "theme": "Myth and old gods",
+      "kind": "Original text",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "first-gods",
+        "nine"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/348",
+      "read": "part",
+      "note": "The Theogony is read whole. The rest of Works and Days, the Catalogues and the Hymns are next."
+    },
+    {
+      "title": "The Babylonian Legends of the Creation",
+      "author": "E. A. Wallis Budge, British Museum",
+      "when": "1921",
+      "theme": "Myth and old gods",
+      "kind": "Original text",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "West Asia"
+      ],
+      "concepts": [
+        "first-gods",
+        "astrology",
+        "travelling-gods"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/9914",
+      "read": "whole",
+      "note": "The seven tablets of the creation, with a list of the signs. Read whole on 31 December."
+    },
+    {
+      "title": "Five Stages of Greek Religion",
+      "author": "Gilbert Murray",
+      "when": "1925",
+      "theme": "Myth and old gods",
+      "kind": "Scholarship",
+      "eras": [
+        "paganism"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "first-gods",
+        "travelling-gods"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/30250",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Outline-History of Greek Religion",
+      "author": "L. R. Farnell",
+      "when": "1920",
+      "theme": "Myth and old gods",
+      "kind": "Scholarship",
+      "eras": [
+        "paganism"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "first-gods"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/71402",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Oriental Religions in Roman Paganism",
+      "author": "Franz Cumont",
+      "when": "1911",
+      "theme": "Myth and old gods",
+      "kind": "Scholarship",
+      "eras": [
+        "paganism"
+      ],
+      "regions": [
+        "Europe",
+        "West Asia"
+      ],
+      "concepts": [
+        "travelling-gods",
+        "astrology"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/22213",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "After Life in Roman Paganism",
+      "author": "Franz Cumont",
+      "when": "1922",
+      "theme": "Myth and old gods",
+      "kind": "Scholarship",
+      "eras": [
+        "paganism"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "travelling-gods",
+        "first-gods"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/64297",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Eleusinian Mysteries and Rites",
+      "author": "Dudley Wright",
+      "when": "1919",
+      "theme": "Myth and old gods",
+      "kind": "Scholarship",
+      "eras": [
+        "paganism"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "first-gods"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/35087",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Sea-Kings of Crete",
+      "author": "James Baikie",
+      "when": "1910",
+      "theme": "Myth and old gods",
+      "kind": "Scholarship",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "first-gods"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/19328",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Argonautica",
+      "author": "Apollonius of Rhodes",
+      "when": "3rd century BC",
+      "theme": "Myth and old gods",
+      "kind": "Original text",
+      "eras": [
+        "paganism"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "first-gods"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/830",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Description of Greece",
+      "author": "Pausanias",
+      "when": "2nd century",
+      "theme": "Myth and old gods",
+      "kind": "Original text",
+      "eras": [
+        "paganism"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "first-gods"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/68946",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Metamorphoses",
+      "author": "Ovid",
+      "when": "8 AD",
+      "theme": "Myth and old gods",
+      "kind": "Original text",
+      "eras": [
+        "paganism"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "first-gods"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/21765",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Golden Ass",
+      "author": "Apuleius",
+      "when": "2nd century",
+      "theme": "Myth and old gods",
+      "kind": "Original text",
+      "eras": [
+        "paganism"
+      ],
+      "regions": [
+        "Europe",
+        "Africa"
+      ],
+      "concepts": [
+        "travelling-gods"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/1666",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Adonis, Attis, Osiris",
+      "author": "J. G. Frazer",
+      "when": "1914",
+      "theme": "Myth and old gods",
+      "kind": "Scholarship",
+      "eras": [
+        "paganism"
+      ],
+      "regions": [
+        "Europe",
+        "West Asia",
+        "Africa"
+      ],
+      "concepts": [
+        "travelling-gods"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/43605",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Prometheus Bound and three other plays",
+      "author": "Aeschylus",
+      "when": "5th century BC",
+      "theme": "Myth and old gods",
+      "kind": "Original text",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "first-gods"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/8714",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Bacchae",
+      "author": "Euripides",
+      "when": "405 BC",
+      "theme": "Myth and old gods",
+      "kind": "Original text",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "first-gods"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/8418",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "The Popol Vuh",
+      "author": "Lewis Spence",
+      "when": "1908",
+      "theme": "Myth and old gods",
+      "kind": "Scholarship",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "Americas"
+      ],
+      "concepts": [
+        "first-gods",
+        "astrology"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/56550",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Babylonian-Assyrian Birth-Omens",
+      "author": "Morris Jastrow",
+      "when": "1914",
+      "theme": "Magic and astrology",
+      "kind": "Scholarship",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "West Asia"
+      ],
+      "concepts": [
+        "astrology"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/35791",
+      "read": "no",
+      "note": ""
+    },
+    {
+      "title": "Astrology: How to Make and Read Your Own Horoscope",
+      "author": "Sepharial",
+      "when": "1920",
+      "theme": "Magic and astrology",
+      "kind": "Modern teaching",
+      "eras": [
+        "now"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "astrology",
+        "newer-planets"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/46963",
+      "read": "no",
+      "note": ""
     }
   ]
 }

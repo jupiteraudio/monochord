@@ -54,6 +54,7 @@ Form > Circle. Holds: Vesica piscis.
 
 ## Connected to
 
+- [Astrology](astrology.md): The twelve signs are equal. The twelve constellations they are named after are not.
 - [Numbers beyond twelve](beyond-twelve.md): 360: the degrees of the circle come from Babylonian astronomy.
 - [Chakras](chakras.md): Each of the five lower lotuses holds an element, and each element has a shape: a square for earth, a crescent for water, a triangle for fire, a six-pointed star for air, a circle for space.
 - [Chinese medicine](chinese-medicine.md): The head is round like heaven and the feet are square like the earth.

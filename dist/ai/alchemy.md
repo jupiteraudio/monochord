@@ -69,6 +69,7 @@ Teachings > Western esotericism > Alchemy.
 - [The number ten](ten.md): Whoever makes the stone may spend one tenth of its yield on the world. The other nine belong to God, through people in need.
 - [Chinese medicine](chinese-medicine.md): They also looked inside. A living person can be measured from outside, says the classic, and a dead one can be opened and seen.
 - [Circle](circle.md): Make a circle out of man and woman, then a square, then a triangle, then a circle again. That is the stone of the wise.
+- [The first gods](first-gods.md): There were five ages of mankind: gold, silver, bronze, the heroes, and iron.
 - [Gematria](gematria.md): A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55.
 - [The number one](one.md): In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements.
 - [Platonic solids](platonic-solids.md): In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe.

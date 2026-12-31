@@ -67,6 +67,7 @@ Cosmos > As above, so below. Holds: Chakras, Chinese medicine, Iridology, Microb
 ## Connected to
 
 - [Alchemy](alchemy.md): The same three make up the human being. Salt is the body.
+- [Astrology](astrology.md): The sky first spoke to the king. Only later did it speak to everyone who is born.
 - [Numbers beyond twelve](beyond-twelve.md): 360: twelve powers give rise to seventy-two, and each of these to five. The year is their picture, with its twelve months and 360 days.
 - [Chakras](chakras.md): Two currents meet in every wheel. The one going up sets free, the one going down makes real: an idea becomes a picture, a word, a plan, a house.
 - [Chinese medicine](chinese-medicine.md): Twelve channels run through the body like twelve rivers through the land. Each has its own river and its own organ.
@@ -74,6 +75,7 @@ Cosmos > As above, so below. Holds: Chakras, Chinese medicine, Iridology, Microb
 - [Cosmic octave](cosmic-octave.md): The year, doubled 32 times, is a C sharp at 136.10 Hz.
 - [Crystals](crystals.md): Yellow stones were given for jaundice, red ones to stop blood, green ones to rest the eyes.
 - [Cube](cube.md): The holiest room in the tent of Moses was a cube, ten cubits each way.
+- [The first gods](first-gods.md): As far as sky is above earth, so far is the deep below it.
 - [The number five](five.md): Two arms, two legs and a head: five is the sign of the human being.
 - [The number four](four.md): The harvest needs earth, water, wind and light. In the same way the soul needs faith to root in, hope to drink, love to grow in and knowledge to ripen.
 - [Fractals](fractals.md): Every drop of a pond is a pond again, and every branch of a plant is a garden.

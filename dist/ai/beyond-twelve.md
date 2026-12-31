@@ -67,6 +67,7 @@ Number > Numbers and their meanings > Numbers beyond twelve.
 
 ## Connected to
 
+- [Astrology](astrology.md): Signs and stars have slipped apart by almost one whole sign.
 - [Ways of counting](counting-systems.md): 13: with twenty day names it makes the sacred count of the Maya, 260 days.
 - [Gematria](gematria.md): 22: the letters of the Hebrew alphabet, from which everything made and still to be made was formed.
 - [The number ten](ten.md): 32: ten Sefirot and twenty-two letters are the thirty-two paths of wisdom.
@@ -91,4 +92,5 @@ Number > Numbers and their meanings > Numbers beyond twelve.
 - [Falling into step](in-step.md): 60: heaven counts by six and earth by five. They meet after thirty years, and all signs come round after sixty.
 - [Chinese medicine](chinese-medicine.md): A person has 365 joints, as the year has 365 days.
 - [The number eleven](eleven.md): Eleven and twenty-two are master numbers and are not added up to one digit.
+- [Planets beyond Saturn](newer-planets.md): Half a round of Uranus takes 42 years.
 - [Orbits in step](orbits-in-step.md): After 600 years the Sun and the Moon stand together again at the same place.

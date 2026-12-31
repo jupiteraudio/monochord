@@ -111,6 +111,7 @@ Sound > Resonance > Transduction.
 - [Microbes](microbes.md): A common gut bacterium is about two thousandths of a millimetre long. That is only a few waves of visible light.
 - [Music of the spheres](music-of-the-spheres.md): We do not hear the sound because it is too great for our ears.
 - [Quantum](quantum.md): A very short tone has no clear pitch. The same sum forbids knowing at once where a particle is and how fast it goes.
+- [Radiesthesia](radiesthesia.md): A stone on a thread strikes the hour against a glass. The mind moves the hand, said a doctor in 1609.
 - [Relativity](relativity.md): The clocks in the satellites that guide your phone gain 38 millionths of a second a day.
 - [Resonance](resonance.md): A glass can be burst by singing its note.
 - [The resonant room](resonant-room.md): Near 110 Hz, brain activity at the front of the head shifted from the left side to the right.

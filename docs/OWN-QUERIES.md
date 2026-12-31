@@ -27,6 +27,13 @@ Each question was written down before the sum was run. What failed stays here to
 23. **Which digit leads?** Half-lives of 2,775 kinds of atom: mean gap to the rule 0.6 points in seconds, 0.5 in years. Wavelengths in the handbook: 6.5, no fit.
 24. **Do the zeros of Riemann push each other away?** First 400: spread 0.138 (chance 1, random matrices 0.178). The gaps of the primes themselves do not: 0.68.
 25. **Rows that break.** Titius and Bode: within 5 percent up to Uranus, then 29 percent off at Neptune. Pieces of a circle: 1, 2, 4, 8, 16, 31.
+26. **How far have signs and stars slipped?** One degree in 72 years. In 2,000 years 27.8 degrees, a little less than one sign of 30.
+27. **When do two wheels meet?** At the smallest common multiple. 10 and 12: 60 (half of the 120 pairs). 13 and 20: 260 (all pairs). 260 and 365: 18,980 days, 52 years. 5 and 7: 35. 5, 6 and 7: 210. The nine planet periods of India: 7 + 20 + 6 + 10 + 7 + 18 + 16 + 19 + 17 = 120.
+28. **Is there room for a new planet in the old table of signs?** Two lights with one sign, five planets with two: 2 + 10 = 12. No.
+29. **Which rounds fall in the early forties?** Uranus 84.0 years, half 42.0. Neptune 164.8, quarter 41.2. Saturn 29.5, once and a half 44.2. Jupiter 11.86, three and a half 41.5.
+30. **Are the outer planets in tune?** Neptune to Uranus 1.961 (octave, 34 cents flat). Pluto to Uranus 2.951 (three, 28 cents flat). Pluto to Neptune 1.505, Orcus to Neptune 1.501: three to two, held by gravity.
+31. **From where does an anvil fall for nine days?** From rest, in the pull of the Earth alone: 580,000 km from the centre, 1.5 times the distance of the Moon.
+32. **Does Hesiod count right?** Daughters of Nereus: he says 50, this translation has 51 different names. Daughters of Ocean: 41 named of 3,000. The nymph: 9 x 4 x 3 x 9 x 10 = 9,720 human ages.
 
 Two slips in the NIST handbook of 2005 came to light: the magnetic moment of fluorine-19 is printed as 2.6887 (measured: 2.6289), and the atomic number of lutetium as 17 (it is 71). The two lists of lines in the book, taken out separately by program, agree in 11,978 lines and differ in two.
 
@@ -36,4 +43,6 @@ Two slips in the NIST handbook of 2005 came to light: the magnetic moment of flu
 - Do temples use simple ratios more than ordinary houses of the same time and place?
 - Do traditions without contact share more numbers than chance allows? The test needs a list that somebody else made.
 - Does a rosary, a mantra or a hymn breathe at ten seconds more often than other texts of the same length?
+- Do the small odd details of the story of the three kings travel together, or only its outline?
+- Do the names given to new planets decide what astrologers read in them? Collect readings from the first ten years after each discovery.
 - Do the sizes of living things have gaps, as the light under water has?

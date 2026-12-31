@@ -182,6 +182,38 @@
       "against": [],
       "sort": "taught",
       "note": "A stranger offers a pearl for nothing to anyone who comes to his city. The road is easy only for those who carry nothing: dogs come for the bread, robbers for the coat, lions for the meat. Whoever fears for something is caught by it."
+    },
+    {
+      "text": "India sets nine stones in one jewel, one for each planet, each in its own direction.",
+      "sources": [
+        {
+          "id": "kunz-lore",
+          "at": "ch. VII"
+        }
+      ],
+      "links": [
+        "crystals",
+        "astrology"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The ruby of the Sun is in the middle. Around it are diamond for Venus, pearl for the Moon, coral for Mars, sapphire for Saturn, topaz for Jupiter, emerald for Mercury, and two for the eclipse points. In Europe the diamond was often the Sun's, and the emerald went to Venus."
+    },
+    {
+      "text": "Nine days it falls, and on the tenth it lands. Hesiod uses this step again and again.",
+      "sources": [
+        {
+          "id": "hesiod-theogony",
+          "at": "lines 56, 720, 790, 803"
+        }
+      ],
+      "links": [
+        "ten",
+        "first-gods"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "An anvil falls for nine days. Ocean has nine streams, and the tenth is the Styx. A god who swears falsely is shut out for nine years and comes back in the tenth. Nine nights with Memory give nine Muses. Nine is the journey, ten is the arrival."
     }
   ]
 }

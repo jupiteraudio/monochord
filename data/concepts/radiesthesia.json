@@ -220,6 +220,22 @@
       "against": [],
       "sort": "tested",
       "note": "A fair test must therefore ask where there is no water."
+    },
+    {
+      "text": "A stone on a thread strikes the hour against a glass. The mind moves the hand, said a doctor in 1609.",
+      "sources": [
+        {
+          "id": "kunz-lore",
+          "at": "ch. III, turquoise"
+        }
+      ],
+      "links": [
+        "transduction",
+        "electric-body"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Anselmus de Boot tried it with a turquoise, and it worked. He saw why: whoever expects five strokes gives five strokes without knowing it. That is the answer science gave again two and a half centuries later."
     }
   ]
 }

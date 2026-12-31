@@ -46,6 +46,7 @@ Sound > Resonance > Falling into step.
 
 ## Connected to
 
+- [Astrology](astrology.md): Signs and stars have slipped apart by almost one whole sign.
 - [Numbers beyond twelve](beyond-twelve.md): 60: heaven counts by six and earth by five. They meet after thirty years, and all signs come round after sixty.
 - [Chinese medicine](chinese-medicine.md): What goes too far does harm. What comes after it holds it back, and only then can things grow.
 - [Crystals](crystals.md): Gerolamo Cardano wore one stone after another and noted how his luck went with each.
