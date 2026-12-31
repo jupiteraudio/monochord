@@ -486,6 +486,68 @@
       "against": [],
       "sort": "taught",
       "note": "A sober line from a book that is often sold as mystical. In its own time it was a step away from magic."
+    },
+    {
+      "text": "When the weather is mild the channels run calm, like rivers. In cold they thicken, in heat they boil over, in storm they rise in waves.",
+      "sources": [
+        {
+          "id": "suwen-full",
+          "at": "ch. 27"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "So the healer looks at the sky before taking the needle. What has just come in has no fixed place yet and moves with the wave."
+    },
+    {
+      "text": "A person ill in the stomach channel starts at the sound of wood, but not at bells and drums.",
+      "sources": [
+        {
+          "id": "suwen-full",
+          "at": "ch. 30"
+        }
+      ],
+      "links": [
+        "resonance",
+        "five"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The stomach belongs to earth, and wood overcomes earth. So the sound of wood frightens it. It is the idea of a string that answers, turned into fear."
+    },
+    {
+      "text": "Every feeling moves the breath in its own way: anger lifts it, joy loosens it, grief melts it, fear sinks it, fright scatters it, brooding ties it in a knot.",
+      "sources": [
+        {
+          "id": "suwen-full",
+          "at": "ch. 39"
+        }
+      ],
+      "links": [
+        "five"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Three more are not feelings: cold draws the breath in, heat lets it out, hard work wears it down. That makes nine."
+    },
+    {
+      "text": "A fever from cold goes inward through six layers in six days, and leaves them in the same order in the next six.",
+      "sources": [
+        {
+          "id": "suwen-full",
+          "at": "ch. 31"
+        }
+      ],
+      "links": [
+        "six",
+        "twelve"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "First come the three yang layers, then the three yin. What came in first gets well first. It is a teaching of the time and not a rule to treat a fever by."
     }
   ]
 }

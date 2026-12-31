@@ -51,6 +51,7 @@ Cosmos > As above, so below > Microbes.
 
 ## Connected to
 
+- [Falling into step](in-step.md): In malaria the fever does keep time: the parasites ripen in the blood cells for two or three days, then the cells burst.
 - [Transduction](transduction.md): A common gut bacterium is about two thousandths of a millimetre long. That is only a few waves of visible light.
 - [Cosmic octave](cosmic-octave.md): The largest known bacterium is up to two centimetres long. The smallest are about a fifth of a thousandth of a millimetre.
 - [Square](square.md): Most stay small because food must drift in through the skin. Twice as wide is four times the skin, and eight times the inside.

@@ -182,6 +182,36 @@
       "against": [],
       "sort": "worked",
       "note": "We drew twenty thousand numbers by chance, and none was harder to come near with small whole numbers. A leaf that shades no other leaf and an orbit that escapes a rhythmic pull have the same need."
+    },
+    {
+      "text": "A fever that comes back is two rounds that meet: the breath that guards the body, and the illness that hides in it.",
+      "sources": [
+        {
+          "id": "suwen-full",
+          "at": "ch. 35 on malaria"
+        }
+      ],
+      "links": [
+        "chinese-medicine"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The guard goes round once in a day and a night. Where it meets the illness, the attack begins. If the illness sits deeper, the two miss each other, and the fever comes only every second day or later."
+    },
+    {
+      "text": "In malaria the fever does keep time: the parasites ripen in the blood cells for two or three days, then the cells burst.",
+      "sources": [
+        {
+          "id": "nbk-malaria",
+          "at": "on the red cell stage"
+        }
+      ],
+      "links": [
+        "microbes"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "The old book saw the rhythm rightly and guessed at two cycles that meet. The real clock is in the parasite. Not every patient shows the rhythm."
     }
   ],
   "timeline": [

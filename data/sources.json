@@ -6238,5 +6238,16 @@
     "rights": "In copyright, own copy, read whole",
     "url": "",
     "witness": "robinson-nhl"
+  },
+  {
+    "id": "nbk-malaria",
+    "author": "Authors named at the link",
+    "title": "Malaria, in Medical Microbiology, 4th ed.",
+    "year": 1996,
+    "when": "1996",
+    "kind": "scholarship",
+    "rights": "Free to read, passage read",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK8584/",
+    "witness": "nbk-malaria"
   }
 ]
