@@ -870,3 +870,5 @@
 - Annual profections, The Astrology Podcast, 2018. Cited in the almanac. https://theastrologypodcast.com/wp-content/uploads/2018/04/annual-profections-slides.pdf
 - The Barnum effect: definition, origin and examples, C2Care, 2026. Cited in the almanac. https://www.c2.care/en/barnum-effect/
 - Tetrabiblos, Books III and IV, tr. J. M. Ashmand, Claudius Ptolemy, about 150. Cited in the almanac. https://www.gutenberg.org/ebooks/70850
+- A Statistical Test of Primary Directions in Predicting Violent Death: A Null Result, Aleksei Borealis, 2026. Cited in the almanac. https://correlationjournal.com/a-statistical-test-of-primary-directions-in-predicting-violent-death-a-null-result/
+- Open Gauquelin Database, Thierry Graff, after Michel Gauquelin and Arno Müller, 2026. Cited in the almanac. https://github.com/tig12/g5
