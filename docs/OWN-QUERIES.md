@@ -48,6 +48,7 @@ Each question was written down before the sum was run. What failed stays here to
 44. **How many statements does one birth chart give?** 2,000 random charts for The Hague, with the rules of tools/chart.mjs: 86 on average, from 71 to 112.
 45. **Do the statements agree?** The seven old planets in the same charts: 70% have both an easy and a hard aspect.
 46. **How fast do signs rise?** At 52 degrees north from 51 minutes (Aries) to 172 (Virgo). At 60 degrees from 29 to 195.
+47. **How many births carry a dark line of the old books?** 3,000 random charts for The Hague: 98% have at least one rule about illness, loss or a hard death. Violent death after Ptolemy 13%, illness of the mind after Ptolemy 13%, a hard planet in the house of death 29%.
 
 Two slips in the NIST handbook of 2005 came to light: the magnetic moment of fluorine-19 is printed as 2.6887 (measured: 2.6289), and the atomic number of lutetium as 17 (it is 71). The two lists of lines in the book, taken out separately by program, agree in 11,978 lines and differ in two.
 

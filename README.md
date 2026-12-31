@@ -6,7 +6,7 @@ A free, open-source map of esoteric ideas: where a concept comes from, how its n
 
 It starts slowly for newcomers: **seven gates** with something to do at each one, seven **paths** through the sources, and every idea explained in plain words with a question to take away. **Shared laws** follow eleven rules through mathematics, physics, chemistry, life, music and old teachings. **Patterns** show what returns, why it might, and how to test it. **Symbols** and **monuments** keep what is known apart from what is said.
 
-Then there are the tools and lists. The **decoder** reads a word, a name or a number the way different traditions do. The **frequencies** follow one key, Hertz, from galaxies through the human body to light. The **monitor** plays a tone, draws its figure in sand and shows the same rhythm in other bodies. **Harmonise** takes measures of any kind, or a 3D model, and tunes them with the least change. It also works out a room: how sound runs through its plan, how long it rings and what its walls need. The **concepts** say where an idea comes from, in six themes built on the quadrivium. The **timeline** says when. The **readings** list what to read, by period, concept, place, kind and reading state. This is a first prototype: 86 concepts, 914 claims, 641 sources. The thinking behind it is in `docs/FOUNDATION.md`.
+Then there are the tools and lists. The **decoder** reads a word, a name or a number the way different traditions do. The **frequencies** follow one key, Hertz, from galaxies through the human body to light. The **monitor** plays a tone, draws its figure in sand and shows the same rhythm in other bodies. **Harmonise** takes measures of any kind, or a 3D model, and tunes them with the least change. It also works out a room: how sound runs through its plan, how long it rings and what its walls need. The **concepts** say where an idea comes from, in six themes built on the quadrivium. The **timeline** says when. The **readings** list what to read, by period, concept, place, kind and reading state. This is a first prototype: 86 concepts, 920 claims, 642 sources. The thinking behind it is in `docs/FOUNDATION.md`.
 
 ## The name
 
@@ -89,7 +89,7 @@ GitHub Pages serves the branch `gh-pages`. `sh tools/publish.sh` builds, tests a
 
 `tools/sky.mjs` holds the sums, `src/sky.js` the page. Positions come from [Astronomy Engine](https://github.com/cosinekitty/astronomy) by Don Cross (MIT, `src/vendor/`). Chiron and the far dwarf planets start from JPL orbits and are moved by gravity; the orbit of Ceres was worked out with the Swiss Ephemeris (Astrodienst, AGPL). Checked against the Swiss Ephemeris on 400 moments from 1800 to 2050: Sun, Moon and planets within 0.006 degree, ten house systems within 0.001. What the systems say about a chart is a teaching and is kept apart from the astronomy.
 
-`tools/chart.mjs` reads a birth chart: every line names its rule and its source, and the page says how many births share it. Lines about illness and death are left out. A blind test puts the real portrait among four random ones.
+`tools/chart.mjs` reads a birth chart: every line names its rule and its source, and the page says how many births share it. What the old books say about illness, loss and death stands apart, with its system and a way to see it; no year of death is worked out. A blind test puts the real portrait among four random ones.
 
 ## Monitor
 

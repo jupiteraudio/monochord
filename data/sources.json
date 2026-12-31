@@ -7108,5 +7108,16 @@
     "rights": "Free to read, passage read",
     "url": "https://www.c2.care/en/barnum-effect/",
     "witness": "c2-forer"
+  },
+  {
+    "id": "ptolemy-3",
+    "author": "Claudius Ptolemy",
+    "title": "Tetrabiblos, Books III and IV, tr. J. M. Ashmand",
+    "year": 150,
+    "when": "about 150",
+    "kind": "primary",
+    "rights": "Public domain, passage read",
+    "url": "https://www.gutenberg.org/ebooks/70850",
+    "witness": "ptolemy-3"
   }
 ]

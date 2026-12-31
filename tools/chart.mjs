@@ -1,5 +1,6 @@
 // The birth chart: every parameter the old and the new books use, worked out and put into words.
-// It repeats what the books teach. Lines about illness, loss and the length of life are left out on purpose.
+// It repeats what the books teach. What they say about illness, loss and death stands apart in heavy(), each line with its system and a way to see it.
+// Two things are not worked out: the year of a death, and anything about suicide.
 import * as SKY from "./sky.mjs";
 const md = (a, n = 360) => ((a % n) + n) % n, sgn = l => Math.floor(md(l) / 30), S12 = SKY.SIGNS, TEN = [...SKY.LIGHTS, ...SKY.NEWER], SEVEN = SKY.LIGHTS, near = (a, b) => SKY.apart(a, b), nth = n => n + (n % 10 === 1 && n !== 11 ? "st" : n % 10 === 2 && n !== 12 ? "nd" : n % 10 === 3 && n !== 13 ? "rd" : "th");
 export const PART = { Sun: "will", Moon: "heart", Mercury: "mind", Venus: "way of loving", Mars: "drive", Jupiter: "trust in life", Saturn: "sense of duty", Uranus: "wish to break free", Neptune: "dreaming side", Pluto: "hunger for depth" };
@@ -11,6 +12,7 @@ const HOME = { Sun: [4], Moon: [3], Mercury: [2, 5], Venus: [1, 6], Mars: [0, 7]
 const TRIP = [["Sun", "Jupiter"], ["Venus", "Moon"], ["Saturn", "Mercury"], ["Venus", "Moon", "Mars"]], FACES = ["Mars", "Sun", "Venus", "Mercury", "Moon", "Saturn", "Jupiter"];
 const TERMS = "Ju6 Ve12 Me20 Ma25 Sa30|Ve8 Me14 Ju22 Sa27 Ma30|Me6 Ju12 Ve17 Ma24 Sa30|Ma7 Ve13 Me19 Ju26 Sa30|Ju6 Ve11 Sa18 Me24 Ma30|Me7 Ve17 Ju21 Ma28 Sa30|Sa6 Me14 Ju21 Ve28 Ma30|Ma7 Ve11 Me19 Ju24 Sa30|Ju12 Ve17 Me21 Sa26 Ma30|Me7 Ju14 Ve22 Sa26 Ma30|Me7 Ve13 Ju20 Ma25 Sa30|Ve12 Ju16 Me19 Ma28 Sa30".split("|").map(r => r.split(" ").map(x => [{ Ju: "Jupiter", Ve: "Venus", Me: "Mercury", Ma: "Mars", Sa: "Saturn" }[x.slice(0, 2)], +x.slice(2)]));
 export const FIXED = { Algol: [56.17, "Jupiter and Saturn"], "the Pleiades": [59.99, "the Moon and Mars"], Aldebaran: [69.79, "Mars"], Sirius: [104.08, "Jupiter and Mars"], Castor: [110.24, "Mercury"], Pollux: [113.22, "Mars"], Procyon: [115.79, "Mercury and Mars"], Regulus: [149.83, "Mars and Jupiter"], Spica: [203.84, "Venus and Mars"], Arcturus: [204.23, "Mars and Jupiter"], Antares: [249.76, "Mars and Jupiter"], Vega: [285.32, "Venus and Mercury"], Fomalhaut: [333.86, "Venus and Mercury"] };
+export const SYSTEM = { "ptolemy-1": "Greek, 2nd century", "ptolemy-3": "Greek, 2nd century", "sepharial-astrology": "English, 1920", "lilly-table": "English, 1647", "aspect-patterns": "Modern Western", "viastaro-lunation": "Modern Western, after Rudhyar", "viastaro-encyclopedia": "Modern Western", "oob-astrology": "Modern Western", "natal-retrograde": "Modern Western", "jones-patterns": "Modern Western, after Jones", "natalwheel-glossary": "Modern Western", "classical-guide": "Hellenistic", "profections-slides": "Hellenistic", "wiki-hell-astrology": "Hellenistic", "aw-midpoint": "Hamburg School", "aw-uranian": "Hamburg School", "aa-harmonics": "Harmonics, 1976", "yano-2017": "Indian", "wiki-dasha": "Indian", "wiki-sexagenary": "Chinese", "wiki-tzolkin": "Maya", "java-calendar": "Javanese", "wiki-burmese": "Burmese", "astronomy-engine": "Astronomy", "own-queries": "Arithmetic" };
 const RULER = i => SKY.RULERS[i];
 export function dignity(n, l, day) {
   const s = sgn(l), d = md(l, 30), out = []; if (!HOME[n]) return { list: out, score: 0 };
@@ -33,7 +35,8 @@ const SAY = { hard: "pull against each other", easy: "help each other", join: "w
 const THE = n => n === "Sun" || n === "Moon" ? "the " + n : n;
 const and = l => l.length < 2 ? l.join("") : l.slice(0, -1).join(", ") + " and " + l.at(-1), cap = s => s[0].toUpperCase() + s.slice(1);
 // Everything at once. known: is the hour of birth known? now: the moment for the part about time, or null.
-export function read({ jd, lat, lon, zone = 0, house = "placidus", orb = "greene", known = true, now = null }) {
+export function read(q) { const r = readAll(q); for (const f of [...r.facts, ...r.time, ...r.heavy]) f.system = SYSTEM[f.src[0]]; return r }
+function readAll({ jd, lat, lon, zone = 0, house = "placidus", orb = "greene", known = true, now = null }) {
   const at = Object.fromEntries(TEN.map(n => [n, SKY.longitude(n, jd)])), v = Object.fromEntries(TEN.map(n => [n, SKY.speed(n, jd)])), g = SKY.angles(jd, lat, lon), cusp = known ? SKY.HOUSES[house][2](g) || SKY.HOUSES.whole[2](g) : null, H = l => cusp ? SKY.houseOf(l, cusp) : null, F = [], sunAlt = SKY.horizonOf(at.Sun, 0, jd, lat, lon).alt, day = known ? sunAlt > 0 : true, asc = sgn(g.asc), lord = RULER(asc);
   const add = (group, text, what, src, weight = 1, key = what) => F.push({ group, text, what, src: src.split(" "), weight, key });
   const PT = "ptolemy-1", SP = "sepharial-astrology", MO = "modern", IN = (n, l) => `${n} in ${S12[sgn(l)]}`;
@@ -93,7 +96,7 @@ export function read({ jd, lat, lon, zone = 0, house = "placidus", orb = "greene
   // time
   const time = now && now > jd ? timing({ jd, at, g, known, now, moon: at.Moon }) : [];
   const order = Object.entries(loud).sort((a, b) => b[1] - a[1]);
-  return { facts: F, time, at, speeds: v, asc: g.asc, mc: g.mc, cusps: cusp, day, loud: order, element: el.map(x => x / sum), mode: mo.map(x => x / sum), known };
+  return { facts: F, time, heavy: heavy({ jd, at, g, day, known, H }), at, speeds: v, asc: g.asc, mc: g.mc, cusps: cusp, day, loud: order, element: el.map(x => x / sum), mode: mo.map(x => x / sum), known };
 }
 function timing({ jd, at, g, known, now }) {
   const out = [], Y = 365.24219, age = (now - jd) / Y, full = Math.floor(age + 1e-6), add = (text, what, src) => out.push({ group: "Time", text, what, src: src.split(" "), weight: 1 });
@@ -102,8 +105,57 @@ function timing({ jd, at, g, known, now }) {
   const pj = jd + age, ps = SKY.longitude("Sun", pj), pm = SKY.longitude("Moon", pj); add(`Count one day after birth for each year. Then your Sun has moved on to ${S12[sgn(ps)]} and your Moon to ${S12[sgn(pm)]}.`, `Progressed Sun ${md(ps, 30).toFixed(1)}°, Moon ${md(pm, 30).toFixed(1)}°`, "sepharial-astrology");
   for (const n of ["Jupiter", "Saturn", "Uranus", "Neptune", "Pluto"]) { const l = SKY.longitude(n, now), hit = []; for (const [k, x] of [...Object.entries(at), ...(known ? [["rising degree", g.asc], ["south point", g.mc]] : [])]) for (const a of SKY.ASPECTS.filter(a => [0, 90, 120, 180].includes(a.deg))) if (Math.abs(near(l, x) - a.deg) < 1.5) hit.push([k, a]); for (const [k, a] of hit) add(`${n} now makes ${a.name === "opposition" ? "an" : "a"} ${a.name} to ${k === n ? "its own place" : PART[k] ? `your ${k}` : `your ${k}`} at birth. The books see ${kindOf(a) === "easy" ? `help from ${BEST[n][0]}` : `a time that tests your ${PART[k] || "path"} through ${BEST[n][1]}, and may teach ${BEST[n][0]}`}.`, `${n} at ${md(l, 30).toFixed(1)}° ${S12[sgn(l)]}`, "sepharial-astrology") }
   const sr = SKY.sunReturn(at.Sun, now); add(`The Sun comes back to its exact place on your next solar birthday. Many astrologers draw a new chart for that minute.`, `JD ${sr.toFixed(4)}`, "sepharial-astrology"); out.at(-1).jd = sr;
+  const AGE = [[4, "Moon", "growth"], [14, "Mercury", "learning"], [22, "Venus", "first love"], [41, "Sun", "making a name"], [56, "Mars", "work and worry"], [68, "Jupiter", "rest and good judgement"], [999, "Saturn", "slowness and cooling"]], ag = AGE.find(a => age < a[0]); add(`Ptolemy gives each age of life to a planet, in the order of the spheres. Yours now is the age of ${THE(ag[1])}: ${ag[2]}.`, ag[0] === 999 ? "From 68 on" : `Up to the age of ${ag[0]}`, "ptolemy-3");
   const sat = 29.457, k = Math.max(1, Math.ceil(age / sat)); add(`Saturn comes home every 29.5 years. Your ${["first", "second", "third", "fourth"][k - 1] || nth(k)} return is around the age of ${Math.round(k * sat)}.`, "Cycle of Saturn", "own-queries");
   return out;
 }
 // A short portrait without any technical word, for the blind test.
 export function portrait(r) { const L = r.facts.filter(f => ["You at first sight", "Planets in signs and houses", "Planets together"].includes(f.group) && !f.note).sort((a, b) => b.weight - a.weight), a = L.filter(f => f.group !== "Planets together" && !/leads this chart/.test(f.text)).slice(0, 5), b = L.filter(f => f.group === "Planets together").slice(0, 3); return [...a, ...b].map(f => f.text.replace(/ (It shows most in [^.]*)\./, " $1.")) }
+
+// What the old books say about illness, loss and death. In the words of the system, about "such a chart", never about you.
+const LIMB = { Saturn: "the right ear, the spleen, the bladder and the bones", Mars: "the left ear, the kidneys and the veins" }, SEAT = ["head, stomach, skin and kidneys", "throat, heart and blood", "lungs, bowels and nerves"], ROUGH = ["Mars", "Saturn", "Uranus", "Neptune"], KIND = ["Venus", "Jupiter"];
+const VIEW = {
+  life: "The rule needs one starting point, and later authors never agreed which. So one chart gives several ends. We name the starting point and do not work out a year.",
+  parent: "In those days many parents died while their children were small, so people asked. The chart is of the child, not of the parent.",
+  body: "This is the medicine of four fluids: cold and dry harm, warm and wet help. It says how they thought about the body, not what yours will do.",
+  signs: "The signs are laid over the body, from the Ram at the head to the Fishes at the feet. It is a map from a teaching, not a diagnosis.",
+  mind: "Ptolemy counts seizures as an illness of the mind and looks for the cause in the sky. Medicine has since found it in the brain.",
+  nerves: "In his system the Moon stands for habit and Mercury for reason. Seven charts in ten carry a mark of this kind, so it says very little.",
+  end: "It follows from one picture: the eighth house is where the Sun begins to sink. The rest is the usual nature of the planet.",
+  loss: "The planet means holding back or strife, and the house names the subject. The sentence is built by the rule and not from cases that were counted.",
+  violent: "Ptolemy wrote for a world with wars, wild beasts in the arena and executions. Look at how many births share this pattern, and how few people die that way."
+};
+function giver({ jd, at, g, day }) { // the giver of life after Ptolemy, book 3, chapters 12 and 13
+  const place = l => [0, 6, 8, 9, 10].includes(Math.floor(md(l - g.asc + 5) / 30)), a = day ? ["Sun", "Moon"] : ["Moon", "Sun"]; for (const n of a) if (place(at[n])) return THE(n);
+  const z = SKY.lastSyzygy(jd), di = md(at.Moon - at.Sun), fo = md(g.asc + di), pts = day ? [at.Sun, z.lon, g.asc] : [at.Moon, z.lon, fo];
+  const c = SEVEN.filter(n => HOME[n] && n !== "Sun" && n !== "Moon" && place(at[n])).map(n => [n, Math.max(...pts.map(l => dignity(n, l, day).list.filter(q => q[1] > 0).length))]).filter(q => q[1] >= 3).sort((p, q) => q[1] - p[1])[0];
+  return c ? c[0] : day || !z.full ? "the rising degree" : "the Lot of Fortune";
+}
+function heavy({ jd, at, g, day, known, H }) {
+  const out = [], add = (topic, text, what, src, view, key = what) => out.push({ group: "Illness, loss and death", topic, text, what, src: [src], view: VIEW[view], key, weight: 1 }), P3 = "ptolemy-3", SP = "sepharial-astrology", asp = (a, b, o = 8) => [0, 60, 90, 120, 180].find(d => Math.abs(near(at[a], at[b]) - d) <= o), hard = (a, b) => [0, 90, 180].includes(asp(a, b)), push = (a, b) => [90, 180].includes(asp(a, b)), soft = (a, b) => [60, 120].includes(asp(a, b)), any = (a, b) => asp(a, b) !== undefined;
+  // life
+  if (known) { const v = giver({ jd, at, g, day }); add("Length of life", `Ptolemy first looks for the giver of life. In such a chart it is ${v}. From there he counts degrees to the next hard place of Mars or Saturn, one degree for one year.`, `Giver of life: ${v}`, P3, "life") }
+  // parents
+  const fGood = ["Jupiter", "Venus"].some(k => any(k, "Sun") || any(k, "Saturn")) || [0, 60, 120].includes(asp("Saturn", "Sun")), fBad = push("Saturn", "Sun") || push("Mars", "Sun") || push("Mars", "Saturn");
+  add("Father", fGood ? `Ptolemy reads a long life for the father, because a kind planet looks at the Sun or at Saturn.${fBad ? " A hard angle of Mars or Saturn speaks against it." : ""}` : fBad ? "Ptolemy reads illness or a short life for the father, because Mars or Saturn stands at a hard angle and no kind planet helps." : "Ptolemy gives no clear answer about the father here.", "Sun and Saturn for the father", P3, "parent", `father ${fGood}${fBad}`);
+  const mGood = any("Sun", "Moon") || any("Sun", "Venus") || [0, 60, 120].includes(asp("Venus", "Moon")), mBad = push("Mars", "Moon") || push("Mars", "Venus") || push("Saturn", "Moon");
+  add("Mother", mGood ? `Ptolemy reads a long life for the mother, because the Sun looks at the Moon or Venus, or these two agree.${mBad ? " A hard angle of Mars or Saturn speaks against it." : ""}` : mBad ? "Ptolemy reads illness or a short life for the mother, because Mars or Saturn stands at a hard angle and nothing helps." : "Ptolemy gives no clear answer about the mother here.", "Moon and Venus for the mother", P3, "parent", `mother ${mGood}${mBad}`);
+  // body
+  if (known) { let n = 0; for (const k of ["Saturn", "Mars"]) { const d = [0, 90, 180].find(a => Math.abs(near(at[k], g.asc) - a) <= 6); if (d !== undefined) { n++; add("Body", `${k} strikes the line of the horizon. Ptolemy expects a wound or a weak place, and gives ${k} ${LIMB[k]}.`, `${k} ${d}° from the rising degree`, P3, "body", `${k} strikes horizon`) } } if (!n) add("Body", "Neither Saturn nor Mars strikes the line of the horizon. For Ptolemy that is a sign of a sound body.", "Horizon free of Mars and Saturn", P3, "body") }
+  for (const [l, t, w] of [["Sun", "Constitution", "what you are born with"], ["Moon", "Health", "what comes and goes"]]) { const bad = ROUGH.filter(k => push(k, l) || asp(k, l) === 0), good = [...KIND.filter(k => any(k, l)), ...["Sun", "Moon"].filter(k => k !== l && soft(k, l))]; add(t, bad.length ? `Sepharial reads ${w} from ${THE(l)}. Here ${and(bad)} press${bad.length > 1 ? "" : "es"} on it${good.length ? `, and ${and(good.map(THE))} help${good.length > 1 ? "" : "s"}. He expects trouble that heals` : ", and nothing helps. He expects a weak point"}, in ${SEAT[sgn(at[bad[0]]) % 3]}.` : `Sepharial reads ${w} from ${THE(l)}. No hard planet presses on it, and he calls this sound.`, `${l}: ${bad.length ? and(bad) : "free"}`, SP, "signs", `${l} ${bad.length > 0}${good.length > 0}`) }
+  // mind
+  if (known) { const tie = l => [0, 60, 90, 120, 180].some(d => Math.abs(near(l, g.asc) - d) <= 8), free = !any("Moon", "Mercury") && !tie(at.Moon) && !tie(at.Mercury), up = ["Saturn", "Mars"].filter(k => [1, 4, 7, 10].includes(H(at[k]))); if (free && up.length) add("Mind", `Moon and Mercury are tied neither to each other nor to the horizon, and ${and(up)} stand${up.length > 1 ? "" : "s"} strong. For such a chart Ptolemy speaks of illness of the mind.${KIND.some(k => [1, 4, 7, 10].includes(H(at[k]))) ? " A kind planet in a strong place makes it curable, he says." : ""}`, "Moon and Mercury loose", P3, "mind") }
+  const mb = ["Moon", "Mercury"].filter(l => ROUGH.some(k => push(k, l) || asp(k, l) === 0)), mh = mb.filter(l => ![...KIND, "Sun"].some(k => [0, 60, 120].includes(asp(k, l)) && k !== l)); if (mb.length) add("Mind", mh.length ? `Sepharial finds ${and(mh.map(THE))} pressed by a hard planet without help, and expects strained nerves.` : `Sepharial finds ${and(mb.map(THE))} pressed by a hard planet, but a kind one helps.`, `${and(mb)} pressed`, SP, "nerves", `mind ${mh.length > 0}`);
+  // losses
+  if (known) {
+    const inn = h => TEN.filter(n => H(at[n]) === h), rough = h => inn(h).filter(n => ROUGH.includes(n));
+    const L = (h, t, w) => { const q = rough(h); if (q.length) add(t, `${and(q)} stand${q.length > 1 ? "" : "s"} in house ${h}. ${w}`, `House ${h}: ${and(q)}`, SP, "loss", `rough in ${h}`) };
+    L(5, "Children", "Sepharial expects worry over children, and in his time that often meant losing one."); L(7, "Partner", "Sepharial expects quarrels, a parting, or outliving the partner."); L(2, "Money", "Sepharial expects times of need."); L(12, "Enemies and confinement", "Sepharial expects hidden enemies, or a time shut in: illness, prison or exile."); L(4, "Last years", "Sepharial expects a lonely or troubled old age, and advises to live away from the place of birth.");
+    if (near(at.Saturn, g.mc) < 10) add("Fall from a high place", "Saturn stood high in the south. Sepharial expects a rise and then a fall.", "Saturn at the south point", SP, "loss");
+    // death
+    const eight = inn(8), W8 = { Saturn: "by cold, want or something that blocks", Mars: "by fever or loss of blood", Uranus: "suddenly", Neptune: "in a state like sleep, and he warns to make sure" }, r8 = eight.filter(n => W8[n]);
+    add("Death", eight.length ? r8.length ? `${and(eight.map(THE))} stand${eight.length > 1 ? "" : "s"} in the house of death. Sepharial reads an end ${W8[r8[0]]}, with its seat in ${SEAT[sgn(at[r8[0]]) % 3]}.` : `${cap(and(eight.map(THE)))} stand${eight.length > 1 ? "" : "s"} in the house of death. Sepharial reads a peaceful and natural end, in good company.` : "The house of death is empty. Sepharial has little to say then, and calls the end natural.", eight.length ? `House 8: ${and(eight)}` : "House 8 empty", SP, "end", r8.length ? "death rough" : eight.length ? "death mild" : "death empty");
+  }
+  const hit = ["Mars", "Saturn"].map(k => ["Sun", "Moon"].filter(l => hard(k, l)).length); if ((hard("Mars", "Saturn") && hit[0] + hit[1] > 0) || hit.some(n => n === 2)) add("Death", "Mars and Saturn meet at a hard angle and strike the Sun or the Moon, or one of them strikes both. For this pattern Ptolemy speaks of a violent or remarkable death.", "Mars, Saturn and the lights", P3, "violent");
+  return out.map(f => ({ ...f, text: cap(f.text) }));
+}

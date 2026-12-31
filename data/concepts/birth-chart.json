@@ -207,6 +207,100 @@
       "against": [],
       "sort": "worked",
       "note": "Aries is the fastest and Virgo among the slowest. So an hour of birth that is wrong by half an hour can change the rising sign, and with it all houses."
+    },
+    {
+      "text": "Ptolemy counts a life in degrees of the turning sky, one degree for one year.",
+      "sources": [
+        {
+          "id": "ptolemy-3",
+          "at": "book III, chapters 11 to 14"
+        }
+      ],
+      "links": [
+        "numbers",
+        "houses"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "First he looks for the giver of life: the Sun, the Moon, a planet, the rising degree or the Lot of Fortune. Then he counts to the next hard place of Mars or Saturn. Later authors argued about nearly every step. We found no test in which the rule foretold a death."
+    },
+    {
+      "text": "Each age of life belongs to a planet, from the Moon for a baby to Saturn for the old.",
+      "sources": [
+        {
+          "id": "ptolemy-3",
+          "at": "book IV, chapter 10"
+        }
+      ],
+      "links": [
+        "seven",
+        "music-of-the-spheres"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Moon to 4, Mercury to 14, Venus to 22, Sun to 41, Mars to 56, Jupiter to 68, and Saturn after that. It is the order of the spheres as the Greeks saw it, from the nearest to the farthest."
+    },
+    {
+      "text": "Ptolemy asks first whether a newborn child will live at all.",
+      "sources": [
+        {
+          "id": "ptolemy-3",
+          "at": "book III, chapter 10"
+        }
+      ],
+      "links": [
+        "modern-astrology"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "It has a chapter of its own, before the length of life. That shows what parents feared most in his time. The modern birth chart begins with character instead."
+    },
+    {
+      "text": "Each planet rules parts of the body: Saturn the bones, the Sun the heart, Mercury the tongue.",
+      "sources": [
+        {
+          "id": "ptolemy-3",
+          "at": "book III, chapter 17"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm",
+        "chinese-medicine",
+        "planet-glyphs"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "China gave organs to five phases, and the Greeks gave them to seven planets. In both the body is a small copy of the sky. The two lists do not match."
+    },
+    {
+      "text": "Sepharial told his pupils to be silent about death.",
+      "sources": [
+        {
+          "id": "sepharial-astrology",
+          "at": "section III, chapter XII"
+        }
+      ],
+      "links": [
+        "theosophy"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "He gives the rules for it, and then advises not to frighten people with a dark judgement, but to let them find their own way."
+    },
+    {
+      "text": "Nearly every birth chart carries a dark line of the old books.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 47"
+        }
+      ],
+      "links": [
+        "numbers"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "We read 3,000 random charts. In 98 of 100 at least one rule spoke of illness, loss or a hard death. The mark of a violent death alone stood in 13 of 100. A sign that nearly everybody has cannot tell people apart."
     }
   ]
 }

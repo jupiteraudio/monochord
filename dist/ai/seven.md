@@ -81,6 +81,7 @@ Number > Numbers and their meanings > The number seven.
 - [Alchemy](alchemy.md): The metals did not always have the same planets. An older list gives tin to Venus, iron to Mercury and copper to Jupiter. The later one gives copper to Venus, iron to Mars and tin to Jupiter.
 - [Astrology](astrology.md): China and India both have a ring of 28 stations for the Moon.
 - [Numbers beyond twelve](beyond-twelve.md): 42: a prayer hides that name in seven lines of six words. The first letters of the words spell it.
+- [Reading a birth chart](birth-chart.md): Each age of life belongs to a planet, from the Moon for a baby to Saturn for the old.
 - [Chakras](chakras.md): Six lotuses stand one above the other along the spine, and a seventh, with a thousand petals, crowns the head.
 - [Chinese medicine](chinese-medicine.md): A girl changes in steps of seven years, a boy in steps of eight.
 - [Crystals](crystals.md): Each planet and each sign of the zodiac has its own stones, but the old lists do not agree. The emerald, for one, goes to Jupiter and also to Venus.

@@ -75,7 +75,7 @@
 - Sefaria, Sefaria, online. Still to read. https://www.sefaria.org
 - Magie: Rezeptions- und diskursgeschichtliche Analysen, Bernd-Christian Otto, 2011. Still to read.
 - Magic in the Middle Ages, Richard Kieckhefer, 1989. Still to read.
-- Tetrabiblos, Ptolemy, 2nd century. Read in part. The first book is read in part: planets, signs, houses, dignities. Books two to four are next.
+- Tetrabiblos, Ptolemy, 2nd century. Read in part. Read in part: from the first book planets, signs, houses and dignities, from the third and fourth parents, length of life, illness, the mind, death and the ages. The rest is next.
 - The Greek Magical Papyri in Translation, Hans Dieter Betz (ed.), 1986. Still to read.
 - De radiis (On Rays), attributed to al-Kindi, 9th century. Still to read.
 - A History of Western Astrology, Jim Tester, 1987. Still to read.
@@ -869,3 +869,4 @@
 - Learn Hellenistic astrology, Classical Astronomy Astrology, 2026. Cited in the almanac. https://get.classicalastronomyastrology.com/learn
 - Annual profections, The Astrology Podcast, 2018. Cited in the almanac. https://theastrologypodcast.com/wp-content/uploads/2018/04/annual-profections-slides.pdf
 - The Barnum effect: definition, origin and examples, C2Care, 2026. Cited in the almanac. https://www.c2.care/en/barnum-effect/
+- Tetrabiblos, Books III and IV, tr. J. M. Ashmand, Claudius Ptolemy, about 150. Cited in the almanac. https://www.gutenberg.org/ebooks/70850
