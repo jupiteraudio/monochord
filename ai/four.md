@@ -56,6 +56,7 @@ Etymology still to be read.
 - One becomes two, two becomes three, and out of the third comes the one as the fourth. Note: Said to come from Maria, an early alchemist. Her own books are lost, and later writers quote the saying in more than one form. [Single witness. Taught or told] For: Wikipedia, Axiom of Maria, overview.
 - Put away the two, and through the four lead the three back to the one. Note: The words run round a circle that holds a square, and in the square a triangle with the human being in it. The same steps are told for the soul and for the stone. [Single witness. Taught or told] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), circular plate of the square and triangle; also p. 70.
 - The harvest needs earth, water, wind and light. In the same way the soul needs faith to root in, hope to drink, love to grow in and knowledge to ripen. Note: From the Gospel of Philip. The fourth element is light here, where most lists say fire. [Single witness. Taught or told] For: Gospel of Philip, translated by Mark M. Mattison, The Gospel of Philip, page 79.
+- Above there are four elements as well: earth and water that live, air made of light, and a fire that does not burn. Note: The traveller sees them twice, on two levels. The world above is not another kind of world here. It is this one without decay. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Zostrianos, VIII 48 and 55.
 
 ## History
 

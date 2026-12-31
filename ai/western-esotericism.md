@@ -33,6 +33,7 @@ The order follows the first recorded uses. It does not show that each form was b
 - Esotericism is one hidden inner tradition behind all religions. [Disputed. Taught or told] For: Wikipedia, Western esotericism, Definitions, as the view of esotericists such as A. E. Waite. Against: Wouter J. Hanegraaff, Here, There & Everywhere, p. 304: no essence behind the label.
 - Agrippa says that he reports many things rather than affirms them, and that he later took back much of the book. [Single witness. About the past] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, To the Reader.
 - All who walk the same road say the same things, although they never met. Note: Kirchberger found one thought in Jacob Boehme and in Madame Guyon, who could not have read each other. There is a second way to explain it: both grew up with the same Bible and the same older mystics. [Single witness. Taught or told] For: Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863), letters 5 and 8.
+- The oldest wisdom was cut twice, on stone to outlast a flood and on brick to outlast a fire. Note: The story is about the children of Seth, son of Adam. It is a legend, but the advice is sound: keep two copies, in two materials that fail in different ways. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Introduction to The Three Steles of Seth, page 396, after Josephus.
 
 ## History
 
@@ -73,3 +74,4 @@ Teachings > Western esotericism. Holds: Alchemy, The Theosophical Society, Gospe
 - [Vesica piscis](vesica-piscis.md): In Christian art, some haloes around the whole body have this shape.
 - [Gospel of Thomas](gospel-of-thomas.md): Esotericism is one hidden inner tradition behind all religions.
 - [Numbers and their meanings](numbers.md): Agrippa says that he reports many things rather than affirms them, and that he later took back much of the book.
+- [The number two](two.md): The oldest wisdom was cut twice, on stone to outlast a flood and on brick to outlast a fire.

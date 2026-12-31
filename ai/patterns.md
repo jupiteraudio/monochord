@@ -161,6 +161,7 @@ A soul, a goddess or a seeker goes through seven gates, and gives something up o
 - The metals form a rising scale of purity that ends in gold. [Single witness. Taught or told] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 242-243.
 - Six lotuses stand one above the other along the spine, and a seventh, with a thousand petals, crowns the head. Note: The old text calls itself a description of six. Woodroffe adds that the crown is not called a wheel at all. So seven is a way of counting, and other schools count four, five or more. [Several witnesses. Taught or told] For: Arthur Avalon (Sir John Woodroffe), The Serpent Power, with the Description of the Six Centres of Purnananda, verses 1-49; Encyclopedia of Religion, Cakras.
 - A city has nine gates, and the tenth is the head. Note: A stranger offers a pearl for nothing to anyone who comes to his city. The road is easy only for those who carry nothing: dogs come for the bread, robbers for the coat, lions for the meat. Whoever fears for something is caught by it. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Acts of Peter and the Twelve Apostles, VI 5 to 6.
+- Climb by three hymns, fall silent, then come down through the same three. The way up is the way down. Note: The hymns were probably sung by a group together. Heraclitus had said the same of the road up and the road down some seven hundred years before. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Three Steles of Seth, VII 127.
 
 Why it may be so:
 
@@ -227,6 +228,7 @@ The dreamer is cut in pieces, the king dies in the flask, a giant becomes the wo
 - An alchemist dreams of an altar shaped like a bowl of boiling water. A priest tells him that he was cut apart by the rule of harmony, burned, and became spirit. Note: Zosimos of Panopolis, about 300. On waking he takes the dream to be about the mixing of the waters in his craft. C. G. Jung read it in 1937 as a picture of inner change; other scholars read it through Egyptian temple rites. [Single witness. Taught or told] For: Wikipedia, Zosimos of Panopolis, on the Visions.
 - The elements must first die and turn black. Without that the Work cannot be done. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 491.
 - The Work told as a wedding: king and queen die, are dissolved, become an egg, a bird and ash, and wake again. [Single witness. Taught or told] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, days 4 to 6.
+- Learn how things that were joined come apart, and how things that were parted join again. Note: Whoever understands this has had the highest of three washings. Alchemists later put it as a rule for the work: dissolve and bind. That the one comes from the other is not shown. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Zostrianos, VIII 23.
 
 Why it may be so:
 
@@ -248,6 +250,7 @@ Ten fingers, two arms, one head. Long before there were rulers people measured w
 - A temple needs exact proportion between its parts, as a well made body has: the face is a tenth of the height, the head an eighth, the foot a sixth, the forearm a quarter. Note: These are the figures of one ideal man. Real bodies differ. [Repeated. Taught or told] For: Vitruvius, tr. J. Gwilt, On Architecture, book III: symmetry in temples and in the human body, III.1; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 580-581, quoting Vitruvius.
 - Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep. Note: The ark is 300 cubits long, 50 wide and 30 high. Checked: 300 is 6 x 50 and 10 x 30. [Single witness. Taught or told] For: Augustine of Hippo, tr. M. Dods, The City of God, book XV, ch. 26.
 - Skin is like the sky, flesh like the earth, bones like mountains, veins like rivers, blood like the sea and hair like plants. Note: A Zoroastrian book in Middle Persian, written down about the 9th century from older matter. [Single witness. Taught or told] For: Encyclopaedia Iranica, Microcosm and macrocosm, quoting the Bundahishn, ch. 28.
+- The temple is inside you. Knock on yourself as on a door. Note: You were a temple, the teacher says, and have made yourself a tomb. Light the lamp again, drive out the traders and serve there as your own priest. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Teachings of Silvanus, VII 106 to 109 and 117.
 
 Why it may be so:
 
@@ -365,6 +368,7 @@ A garden in every drop. A tower made of towers. The sky in a human being. Again 
 - The body is a country. The heart is its ruler, the lungs the minister, the liver the general who makes the plans. Note: The stomach keeps the granary and the gall bladder decides. When the ruler is clear, says the chapter, those below are at peace. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), chapters 8 and 9, ch. 8.
 - A day is a small year. Morning is spring, noon is summer, sunset is autumn and midnight is winter. Note: So the sick feel best in the morning and worst at night. That many of them do was seen well. The reason given is the calendar. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 44.
 - Egypt is the image of heaven, and its temples are the temple of the whole world. Note: The praise turns into a lament. The gods will leave, the river will run with blood, and of all the holy things only stories will remain. It was written when the old temples were still open. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Asclepius, VI 70.
+- This world is the reflection of a reflection. Note: Its maker saw only an image and copied that. Each level is modelled on the one above it and is a little less exact. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Zostrianos, VIII 10.
 
 Why it may be so:
 
