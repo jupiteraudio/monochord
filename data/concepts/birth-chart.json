@@ -222,7 +222,7 @@
       ],
       "against": [],
       "sort": "taught",
-      "note": "First he looks for the giver of life: the Sun, the Moon, a planet, the rising degree or the Lot of Fortune. Then he counts to the next hard place of Mars or Saturn. Later authors argued about nearly every step. We found no test in which the rule foretold a death."
+      "note": "First he looks for the giver of life: the Sun, the Moon, a planet, the rising degree or the Lot of Fortune. Then he counts to the next hard place of Mars or Saturn. Later authors argued about nearly every step. We put the rule to the test, and it did no better than chance."
     },
     {
       "text": "Each age of life belongs to a planet, from the Moon for a baby to Saturn for the old.",
@@ -301,6 +301,29 @@
       "against": [],
       "sort": "worked",
       "note": "We read 3,000 random charts. In 98 of 100 at least one rule spoke of illness, loss or a hard death. The mark of a violent death alone stood in 13 of 100. A sign that nearly everybody has cannot tell people apart."
+    },
+    {
+      "text": "The old rule for the year of death does no better than chance.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 48"
+        },
+        {
+          "id": "borealis-2026",
+          "at": ""
+        },
+        {
+          "id": "open-gauquelin",
+          "at": ""
+        }
+      ],
+      "links": [
+        "numbers"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "We tried it on 911 members of ruling families and 561 known French people, all with a recorded hour of birth. The foretold age came within two years of the true one for 3.5 and 2.1 in 100. Chance gives 3.2 and 2.0. A study in an astrological journal looked at 400 violent deaths with another method and found nothing either."
     }
   ]
 }

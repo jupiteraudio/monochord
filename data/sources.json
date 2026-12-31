@@ -7119,5 +7119,29 @@
     "rights": "Public domain, passage read",
     "url": "https://www.gutenberg.org/ebooks/70850",
     "witness": "ptolemy-3"
+  },
+  {
+    "id": "borealis-2026",
+    "author": "Aleksei Borealis",
+    "short": "Borealis",
+    "title": "A Statistical Test of Primary Directions in Predicting Violent Death: A Null Result",
+    "year": 2026,
+    "when": "2026",
+    "kind": "scholarship",
+    "rights": "Summary read",
+    "url": "https://correlationjournal.com/a-statistical-test-of-primary-directions-in-predicting-violent-death-a-null-result/",
+    "witness": "borealis-2026"
+  },
+  {
+    "id": "open-gauquelin",
+    "author": "Thierry Graff, after Michel Gauquelin and Arno Müller",
+    "short": "Graff",
+    "title": "Open Gauquelin Database",
+    "year": 2026,
+    "when": "2026",
+    "kind": "reference",
+    "rights": "Free to use",
+    "url": "https://github.com/tig12/g5",
+    "witness": "open-gauquelin"
   }
 ]

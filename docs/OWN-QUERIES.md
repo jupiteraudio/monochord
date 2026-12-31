@@ -49,6 +49,7 @@ Each question was written down before the sum was run. What failed stays here to
 45. **Do the statements agree?** The seven old planets in the same charts: 70% have both an easy and a hard aspect.
 46. **How fast do signs rise?** At 52 degrees north from 51 minutes (Aries) to 172 (Virgo). At 60 degrees from 29 to 195.
 47. **How many births carry a dark line of the old books?** 3,000 random charts for The Hague: 98% have at least one rule about illness, loss or a hard death. Violent death after Ptolemy 13%, illness of the mind after Ptolemy 13%, a hard planet in the house of death 29%.
+48. **Can a birth chart give the year of a death?** Six tests written down first, 1,133 and 561 people with a recorded hour of birth. None beats chance. The foretold age misses by 36 years on average, and a guess of the middle age by 22. Numbers and scripts: docs/tests/year-of-death.
 
 Two slips in the NIST handbook of 2005 came to light: the magnetic moment of fluorine-19 is printed as 2.6887 (measured: 2.6289), and the atomic number of lutetium as 17 (it is 71). The two lists of lines in the book, taken out separately by program, agree in 11,978 lines and differ in two.
 
