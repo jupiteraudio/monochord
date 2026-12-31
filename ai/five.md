@@ -49,6 +49,7 @@ Etymology still to be read.
 - The five-pointed star was the sign of health for the Pythagoreans. [Several witnesses. About the past] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212 and 303; Lucian of Samosata, A Slip of the Tongue in Greeting, tr. Fowler & Fowler (1905), 5.
 - Two arms, two legs and a head: five is the sign of the human being. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 221.
 - A stone tower in Japan stacks five shapes: a cube for earth, a sphere for water, a pyramid for fire, a half-moon for wind and a jewel for space. Note: It stands on graves and in gardens. The order is the same as in the lotuses of India, and the idea came with Buddhism. [Single witness. Taught or told] For: JAANUS, Japanese Architecture and Art Net Users System, Gorinto, the five-ring tower.
+- Each element has two numbers, five apart: water 1 and 6, fire 2 and 7, wood 3 and 8, metal 4 and 9. Earth has 5. Note: The first number gives birth to the thing, the second completes it. A year with too much of an element takes the full number, a year with too little takes the first. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, ch. 71.
 
 ## History
 
@@ -75,8 +76,8 @@ Number > Numbers and their meanings > The number five.
 - [Cube](cube.md): A stone tower in Japan stacks five shapes: a cube for earth, a sphere for water, a pyramid for fire, a half-moon for wind and a jewel for space.
 - [Sphere](sphere.md): A stone tower in Japan stacks five shapes: a cube for earth, a sphere for water, a pyramid for fire, a half-moon for wind and a jewel for space.
 - [Platonic solids](platonic-solids.md): A stone tower in Japan stacks five shapes: a cube for earth, a sphere for water, a pyramid for fire, a half-moon for wind and a jewel for space.
+- [Numbers and their meanings](numbers.md): Each element has two numbers, five apart: water 1 and 6, fire 2 and 7, wood 3 and 8, metal 4 and 9. Earth has 5.
 - [The number nine](nine.md): One to nine in a square give fifteen in every row, column and diagonal. A turtle brought the figure out of the river Luo.
-- [Numbers and their meanings](numbers.md): Heaven gave a wise king a plan of rule in nine numbered parts.
 - [Phi, pi and four](phi-pi-four.md): Phi is twice the cosine of a fifth of pi. That is exact.
 - [Squares of the planets](planetary-squares.md): The square of three rows is the oldest. In China it is the Lo Shu, with five in the middle.
 - [Reiki](reiki.md): Five rules, for today only: no anger, no worry, be thankful, work hard, be kind.

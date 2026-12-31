@@ -59,6 +59,7 @@ Number > Numbers and their meanings. Holds: The number one, The number two, The 
 - [Ways of counting](counting-systems.md): The powers of this world were given 1,460 years.
 - [Crystals](crystals.md): There are 7 families of crystals, 14 grids, 32 kinds of symmetry and 230 patterns in all. Nobody chose these numbers.
 - [The number eleven](eleven.md): Eleven has no scale of its own.
+- [The number five](five.md): Each element has two numbers, five apart: water 1 and 6, fire 2 and 7, wood 3 and 8, metal 4 and 9. Earth has 5.
 - [Fractals](fractals.md): A coast has no fixed length. The shorter your ruler, the longer the coast.
 - [Gematria](gematria.md): Three questions for every reading by numbers: who fixed what each one means, why count in this way, and has it ever found anything new?
 - [Law of octaves](law-of-octaves.md): Elements with an even number are more common than their odd neighbours.
@@ -74,7 +75,6 @@ Number > Numbers and their meanings. Holds: The number one, The number two, The 
 - [Tetractys](tetractys.md): The old meanings of the numbers were passed on by mouth only, and the key was lost with Pythagoras.
 - [The number six](six.md): Number is like measure in all God made. For that reason the science of numbers should not be despised.
 - [The number eight](eight.md): Each number has a planet, and all schools agree on which.
-- [The number five](five.md): Heaven gave a wise king a plan of rule in nine numbered parts.
 - [The number four](four.md): All things are alike and none are equal. 22, 31 and 1,111 all come down to four, but each is four in its own way.
 - [Squares of the planets](planetary-squares.md): The rows add up to 15, 34, 65, 111, 175, 260 and 369.
 - [One law, many bodies](same-law.md): Mathematics made for one purpose turns out to describe quite another.

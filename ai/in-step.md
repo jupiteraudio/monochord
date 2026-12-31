@@ -32,6 +32,7 @@ Etymology still to be read.
 - The golden ratio is the hardest to catch. What must never repeat finds shelter there. Note: We drew twenty thousand numbers by chance, and none was harder to come near with small whole numbers. A leaf that shades no other leaf and an orbit that escapes a rhythmic pull have the same need. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 2.
 - A fever that comes back is two rounds that meet: the breath that guards the body, and the illness that hides in it. Note: The guard goes round once in a day and a night. Where it meets the illness, the attack begins. If the illness sits deeper, the two miss each other, and the fever comes only every second day or later. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, ch. 35 on malaria.
 - In malaria the fever does keep time: the parasites ripen in the blood cells for two or three days, then the cells burst. Note: The old book saw the rhythm rightly and guessed at two cycles that meet. The real clock is in the parasite. Not every patient shows the rhythm. [Single witness. Can be tested] For: Authors named at the link, Malaria, in Medical Microbiology, 4th ed., on the red cell stage.
+- Cold and heat come later than their cause, by about thirty degrees of the year. Note: The breath starts to turn at one point, but is strongest only later. We know the same delay: the hottest weeks come after the longest day, because land and sea warm slowly. Everything that is driven and has weight lags behind. That is our reading of a short passage. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, ch. 71 and 74.
 
 ## History
 
@@ -44,6 +45,8 @@ Sound > Resonance > Falling into step.
 
 ## Connected to
 
+- [Numbers beyond twelve](beyond-twelve.md): 60: heaven counts by six and earth by five. They meet after thirty years, and all signs come round after sixty.
+- [Chinese medicine](chinese-medicine.md): What goes too far does harm. What comes after it holds it back, and only then can things grow.
 - [Resonance](resonance.md): Two clocks on one beam fell into step by themselves.
 - [The number two](two.md): Two clocks on one beam fell into step by themselves.
 - [The number three](three.md): The simpler the ratio, the wider the door. One to one catches most easily, then two to one, then three to two.
@@ -55,5 +58,4 @@ Sound > Resonance > Falling into step.
 - [The number one](one.md): A galloping horse breathes once with each stride.
 - [Golden ratio](golden-ratio.md): The golden ratio is the hardest to catch. What must never repeat finds shelter there.
 - [Leaf spirals](leaf-spirals.md): The golden ratio is the hardest to catch. What must never repeat finds shelter there.
-- [Chinese medicine](chinese-medicine.md): A fever that comes back is two rounds that meet: the breath that guards the body, and the illness that hides in it.
 - [Microbes](microbes.md): In malaria the fever does keep time: the parasites ripen in the blood cells for two or three days, then the cells burst.
