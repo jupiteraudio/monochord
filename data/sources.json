@@ -6249,5 +6249,17 @@
     "rights": "Free to read, passage read",
     "url": "https://www.ncbi.nlm.nih.gov/books/NBK8584/",
     "witness": "nbk-malaria"
+  },
+  {
+    "id": "kunz-lore",
+    "author": "George Frederick Kunz",
+    "short": "Kunz",
+    "title": "The Curious Lore of Precious Stones",
+    "year": 1913,
+    "when": "1913",
+    "kind": "scholarship",
+    "rights": "Public domain, being read",
+    "url": "https://www.gutenberg.org/ebooks/57978",
+    "witness": "kunz-lore"
   }
 ]

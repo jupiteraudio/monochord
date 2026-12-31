@@ -322,7 +322,7 @@
 - Introduction to Mathematical Philosophy, Bertrand Russell, 1919. Still to read. What is a number? Written in prison. https://www.gutenberg.org/ebooks/41654
 - Mathematical Recreations and Essays, W. W. Rouse Ball, 1892. Still to read. Magic squares, games, and a chapter on astrology. https://www.gutenberg.org/ebooks/26839
 - Amusements in Mathematics, Henry Dudeney, 1917. Still to read. 430 puzzles. The best way to train the eye for rows and shapes. https://www.gutenberg.org/ebooks/16713
-- The Curious Lore of Precious Stones, George Frederick Kunz, 1913. Still to read. The great collection of beliefs about stones: planets, months, breastplate and cures. https://www.gutenberg.org/ebooks/57978
+- The Curious Lore of Precious Stones, George Frederick Kunz, 1913. Read in part. The great collection of beliefs about stones: planets, months, breastplate and cures. Given by Tommy on 31 December. Chapters 1 and 2 are read, the rest is next. https://www.gutenberg.org/ebooks/57978
 - On Stones, Theophrastus, about 315 BCE. Still to read. The oldest book on minerals that we have. A free translation is still to be found.
 - Natural History, book 37: precious stones, Pliny the Elder, 77. Still to read. What Rome believed about gems, with sharp remarks on the magicians. https://www.gutenberg.org/ebooks/search/?query=pliny+natural+history
 - Crystals and Crystal Growing, Alan Holden and Phylis Morrison, 1960. Still to read. How to grow them at home, and why they have the shapes they have.

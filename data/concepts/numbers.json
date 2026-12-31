@@ -222,6 +222,23 @@
       "against": [],
       "sort": "worked",
       "note": "Twelve numbers from the page Beyond twelve, each beside the numbers around it. The row does better than chance would, about 2 times in 1,000. 36, 60, 72, 108 and 360 split in many ways, good for bread, land and hours. 13, 22 and 365 split badly: moons, letters and days were there first. The list is ours, so take it as a hint."
+    },
+    {
+      "text": "The planet numbers of modern numerology were in print in Naples in 1730: 3 for Jupiter, 8 for Saturn, 9 for Mars.",
+      "sources": [
+        {
+          "id": "kunz-lore",
+          "at": "ch. II, after Gimma, 1730"
+        }
+      ],
+      "links": [
+        "three",
+        "eight",
+        "nine"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Giacinto Gimma, a writer on gems, gives them with a colour, a day and a stone each. Venus has 6, Mercury 5 and the Moon 7. Sepharial gives the same 3, 8 and 9 much later. Agrippa, two centuries earlier, has other numbers. So there were at least two systems."
     }
   ]
 }

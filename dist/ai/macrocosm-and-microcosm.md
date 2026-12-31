@@ -72,6 +72,7 @@ Cosmos > As above, so below. Holds: Chakras, Chinese medicine, Iridology, Microb
 - [Chinese medicine](chinese-medicine.md): Twelve channels run through the body like twelve rivers through the land. Each has its own river and its own organ.
 - [Circle](circle.md): The stone temples of the Druids are round because the circle stands for the universe.
 - [Cosmic octave](cosmic-octave.md): The year, doubled 32 times, is a C sharp at 136.10 Hz.
+- [Crystals](crystals.md): Yellow stones were given for jaundice, red ones to stop blood, green ones to rest the eyes.
 - [Cube](cube.md): The holiest room in the tent of Moses was a cube, ten cubits each way.
 - [The number five](five.md): Two arms, two legs and a head: five is the sign of the human being.
 - [The number four](four.md): The harvest needs earth, water, wind and light. In the same way the soul needs faith to root in, hope to drink, love to grow in and knowledge to ripen.
@@ -84,7 +85,6 @@ Cosmos > As above, so below. Holds: Chakras, Chinese medicine, Iridology, Microb
 - [Iridology](iridology.md): Every organ has its place in the ring of the iris, as every hour has its place on a clock.
 - [Floating bodies](levitation.md): Whoever holds the mind on the bond of body and space, or on the lightness of cotton, passes through space.
 - [Sphere](sphere.md): The human being is the third living being, made in the image of the cosmos, which is made in the image of God.
-- [Crystals](crystals.md): Every compound body has a number, and without number nothing can be put together or dissolved.
 - [Music of the spheres](music-of-the-spheres.md): Each of the seven planets has its organ in the body: the Sun, for one, is the heart.
 - [The number seven](seven.md): A human being is a small heaven that lives a short time, and carries starlike natures within.
 - [Platonic solids](platonic-solids.md): The world was first a plan in the mind of God, as a city is first a plan in its architect.

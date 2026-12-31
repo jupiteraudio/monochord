@@ -540,6 +540,52 @@
       "against": [],
       "sort": "tested",
       "note": "Pencil lead is the same carbon laid in sheets of six. One cuts glass, the other rubs off on paper. Only the geometry differs."
+    },
+    {
+      "text": "Yellow stones were given for jaundice, red ones to stop blood, green ones to rest the eyes.",
+      "sources": [
+        {
+          "id": "kunz-lore",
+          "at": "ch. II"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm",
+        "resonance"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Like is cured by like, by colour alone. It is the same way of thinking as in the chakra tables of today: the eye finds the match first, and the cure follows from it."
+    },
+    {
+      "text": "A stone can work through belief. Whoever is sure of it will feel it, as if something streamed out of the stone.",
+      "sources": [
+        {
+          "id": "kunz-lore",
+          "at": "ch. I"
+        }
+      ],
+      "links": [
+        "resonance"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Kunz knew gems as few others did. He says he looked into every strange report brought to him and never found one that broke the laws of nature. The later test with real quartz and glass fits this."
+    },
+    {
+      "text": "Gerolamo Cardano wore one stone after another and noted how his luck went with each.",
+      "sources": [
+        {
+          "id": "kunz-lore",
+          "at": "ch. III, agate"
+        }
+      ],
+      "links": [
+        "in-step"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "It is one of the first attempts at a test. With agate he had many misfortunes, so he gave it up. But luck changes by itself, and he had nothing to compare it with."
     }
   ]
 }

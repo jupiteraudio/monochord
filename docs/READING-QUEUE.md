@@ -6,6 +6,7 @@ Every text that is here and still to be read, in order. A night reads about 1,00
 
 | Text | Size, thousand characters | Night it is done, about |
 |---|---|---|
+| Kunz, The Curious Lore of Precious Stones, from chapter 3 | 553 | 1 |
 | The Inner Classic, Lingshu, from chapter 75 | 182 | 1 |
 
 ## Healing, the new subject
@@ -14,34 +15,34 @@ Every text that is here and still to be read, in order. A night reads about 1,00
 |---|---|---|
 | The Human Aura, Swami Panchadasi | 95 | 1 |
 | Thought-Forms, Besant and Leadbeater | 123 | 1 |
-| Classic of Difficulties (Nan Jing) | 148 | 1 |
+| Classic of Difficulties (Nan Jing) | 148 | 2 |
 | The Divine Farmer's Materia Medica | 744 | 2 |
-| Curious Myths of the Middle Ages, the other chapters | 242 | 2 |
+| Curious Myths of the Middle Ages, the other chapters | 242 | 3 |
 
 ## Books given by Tommy
 
 | Text | Size, thousand characters | Night it is done, about |
 |---|---|---|
-| The Emerald Tablets of Thoth | 226 | 2 |
+| The Emerald Tablets of Thoth | 226 | 3 |
 | Angelic Lightwork | 310 | 3 |
-| Implosion's Grand Attractor, the rest | 410 | 3 |
-| Fourteen Lessons in Yogi Philosophy | 456 | 3 |
+| Implosion's Grand Attractor, the rest | 410 | 4 |
+| Fourteen Lessons in Yogi Philosophy | 456 | 4 |
 | The Crystal Bible, the rest | 489 | 4 |
-| Introduction to the Book of Zohar, 2 | 510 | 4 |
-| Attaining the Worlds Beyond | 746 | 5 |
-| Introduction to the Book of Zohar, 1 | 1,284 | 6 |
+| Introduction to the Book of Zohar, 2 | 510 | 5 |
+| Attaining the Worlds Beyond | 746 | 6 |
+| Introduction to the Book of Zohar, 1 | 1,284 | 7 |
 | Jung, the notes | 378 | 7 |
 
 ## The old foundations
 
 | Text | Size, thousand characters | Night it is done, about |
 |---|---|---|
-| Timaeus, Plato | 408 | 7 |
+| Timaeus, Plato | 408 | 8 |
 | Life of Pythagoras, Iamblichus | 477 | 8 |
-| Tetrabiblos, Ptolemy | 513 | 8 |
+| Tetrabiblos, Ptolemy | 513 | 9 |
 | On the Mysteries, Iamblichus | 542 | 9 |
 | Lives of Eminent Philosophers, Diogenes Laertius | 1,102 | 10 |
-| Plotinus, complete, four volumes | 2,587 | 12 |
+| Plotinus, complete, four volumes | 2,587 | 13 |
 
 ## Gnosis and Kabbalah
 
@@ -54,7 +55,7 @@ Every text that is here and still to be read, in order. A night reads about 1,00
 
 | Text | Size, thousand characters | Night it is done, about |
 |---|---|---|
-| Isis Unveiled, two volumes | 4,109 | 17 |
+| Isis Unveiled, two volumes | 4,109 | 18 |
 | The Secret Doctrine, volumes 1 to 3 | 5,774 | 23 |
 
 ## Mining and earth
@@ -67,9 +68,9 @@ Every text that is here and still to be read, in order. A night reads about 1,00
 
 | Text | Size, thousand characters | Night it is done, about |
 |---|---|---|
-| Pritzker edition, volumes 2, 3, 4, 6, 9 and 12 | 12,500 | 37 |
+| Pritzker edition, volumes 2, 3, 4, 6, 9 and 12 | 12,500 | 38 |
 
-Together 36,578 thousand characters, about 37 nights.
+Together 37,131 thousand characters, about 38 nights.
 
 ## Page by page, online
 
@@ -114,6 +115,6 @@ Here and complete, to be read whole at night, in this order, after the texts abo
 
 Together about 4,275 thousand characters, about four to five nights more.
 
-Free, but not here yet. A download is enough: Kunz, The Curious Lore of Precious Stones (gutenberg.org/ebooks/57978) and The Magic of Jewels and Charms; Pliny, Natural History, book 37; Theophrastus, On Stones; Eddington, Space, Time and Gravitation; Bohr, The Theory of Spectra; Newton, Opticks; Huygens, Treatise on Light; Boys, Soap Bubbles; Abbott, Flatland.
+Free, but not here yet. A download is enough: Kunz, The Magic of Jewels and Charms; Pliny, Natural History, book 37; Theophrastus, On Stones; Eddington, Space, Time and Gravitation; Bohr, The Theory of Spectra; Newton, Opticks; Huygens, Treatise on Light; Boys, Soap Bubbles; Abbott, Flatland.
 
 To buy or borrow, best first: Feynman, QED; Weyl, Symmetry; Holden and Morrison, Crystals and Crystal Growing; Becker, What Is Real?; Conway and Guy, The Book of Numbers; Hall, The Crystal Bible, a clean copy (ours was read from photographs).
