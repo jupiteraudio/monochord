@@ -52,6 +52,7 @@ Etymology still to be read.
 - 13: kingdoms that each tell another birth of the bringer of light. The one people without a king know the true one. Note: A bird carried him, a rock bore him, a drop fell from heaven, a Muse wished him alone. Every tale ends in the same words: so he came to the water. It is a small collection of the myths of its time, and it says that all of them miss something. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Apocalypse of Adam, V 77 to 83.
 - 360: ten powers and twelve powers multiply until together they fill the days of a year. Note: The ten come from Word and Life, the twelve from Man and Church. The ten grow to a hundred and the twelve to three hundred and sixty. The year is the full measure of the world above. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., A Valentinian Exposition, XI 30.
 - 13: seals on the way up. The first three belong to matter, the last to the one who keeps silent. Note: In between come the mind and powers that have no body. Twelve steps can be described. Of the thirteenth the book says only that it was not known. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Marsanes, X 2 to 4.
+- 60: heaven counts by six and earth by five. They meet after thirty years, and all signs come round after sixty. Note: Thirty is the smallest number that both five and six divide. In thirty years there are 720 breaths of the year, 24 each year, and in sixty there are 1,440. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, ch. 66.
 
 ## History
 
@@ -87,6 +88,7 @@ Number > Numbers and their meanings > Numbers beyond twelve.
 - [Cube](cube.md): 42: the last number under a hundred to be written as a sum of three cubes. It took until 2019 and the spare time of 400,000 computers.
 - [Chakras](chakras.md): 50: the petals of the six lower lotuses, one for each letter of Sanskrit.
 - [The number eight](eight.md): 13: seals on the way up. The first three belong to matter, the last to the one who keeps silent.
+- [Falling into step](in-step.md): 60: heaven counts by six and earth by five. They meet after thirty years, and all signs come round after sixty.
 - [Chinese medicine](chinese-medicine.md): A person has 365 joints, as the year has 365 days.
 - [The number eleven](eleven.md): Eleven and twenty-two are master numbers and are not added up to one digit.
 - [Orbits in step](orbits-in-step.md): After 600 years the Sun and the Moon stand together again at the same place.

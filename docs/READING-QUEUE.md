@@ -6,8 +6,7 @@ Every text that is here and still to be read, in order. A night reads about 2,40
 
 | Text | Size, thousand characters | Night it is done, about |
 |---|---|---|
-| The Inner Classic of the Yellow Emperor, Suwen 47 to 81 | 196 | 1 |
-| The Inner Classic, Lingshu, whole | 257 | 1 |
+| The Inner Classic, Lingshu, from chapter 5 | 229 | 1 |
 
 ## Healing, the new subject
 

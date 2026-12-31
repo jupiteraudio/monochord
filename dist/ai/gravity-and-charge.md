@@ -28,6 +28,7 @@ Etymology still to be read.
 - In the first picture of the atom, electrons obey the law of the planets: the square of the time grows with the cube of the distance. Note: It follows because both forces fade with the square. So the likeness of atom and solar system had a true root. But it goes only so far: later it was found that electrons have no paths at all. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 7.
 - Light is electricity and magnetism taking turns. Two numbers measured on a table, with coils and plates, give its speed. Note: One number says how strongly charges pull, the other how strongly currents do. Multiply, take the root, and turn it upside down: 299,792 kilometres a second. Maxwell saw this in the 1860s. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 7.
 - Hydrogen and oxygen hold their last electron almost equally tightly. So they pass it back and forth. Note: 13.60 and 13.62: as tones, a fortieth of a semitone apart. In glowing clouds between the stars this makes the two change together. The two atoms of water are nearly in unison. It is chance: 14 other pairs are just as close or closer, and most of them do nothing with it. [Several witnesses. Can be tested] For: Authors named at the link, A charge-exchange method for measuring electron temperatures within HII regions, the physical ground; Monochord, Our own sums, with the code to run them again, question 18.
+- The earth hangs in the middle of a great emptiness, and the great breath holds it up. Note: The emperor asks whether the earth is below. It is below people, says the teacher, but it stands in the void. Then what does it lean on? Nothing but breath. The chapter is hard to date, but was in the book by 762. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, ch. 67.
 
 ## History
 
@@ -52,4 +53,5 @@ Matter > One law, many bodies > Gravity and electricity.
 - [Transduction](transduction.md): Light is electricity and magnetism taking turns. Two numbers measured on a table, with coils and plates, give its speed.
 - [Nikola Tesla](tesla.md): Light is electricity and magnetism taking turns. Two numbers measured on a table, with coils and plates, give its speed.
 - [Resonance](resonance.md): Hydrogen and oxygen hold their last electron almost equally tightly. So they pass it back and forth.
+- [Chinese medicine](chinese-medicine.md): The earth hangs in the middle of a great emptiness, and the great breath holds it up.
 - [Relativity](relativity.md): Time runs faster upstairs. A clock raised by 33 centimetres gets ahead.

@@ -595,6 +595,23 @@
       "against": [],
       "sort": "taught",
       "note": "In between come the mind and powers that have no body. Twelve steps can be described. Of the thirteenth the book says only that it was not known."
+    },
+    {
+      "text": "60: heaven counts by six and earth by five. They meet after thirty years, and all signs come round after sixty.",
+      "sources": [
+        {
+          "id": "suwen-full",
+          "at": "ch. 66"
+        }
+      ],
+      "links": [
+        "five",
+        "six",
+        "in-step"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Thirty is the smallest number that both five and six divide. In thirty years there are 720 breaths of the year, 24 each year, and in sixty there are 1,440."
     }
   ]
 }

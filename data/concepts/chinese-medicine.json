@@ -548,6 +548,113 @@
       "against": [],
       "sort": "taught",
       "note": "First come the three yang layers, then the three yin. What came in first gets well first. It is a teaching of the time and not a rule to treat a fever by."
+    },
+    {
+      "text": "What goes too far does harm. What comes after it holds it back, and only then can things grow.",
+      "sources": [
+        {
+          "id": "suwen-full",
+          "at": "ch. 68"
+        }
+      ],
+      "links": [
+        "five",
+        "in-step"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Under fire waits water, under water earth, under earth wind. Today we would call it a loop that corrects itself. The next chapter compares the year with a balance: what is high is pressed down, what is low is lifted."
+    },
+    {
+      "text": "Everything that has a form lives by going in and out, up and down. When that stops, the form falls apart.",
+      "sources": [
+        {
+          "id": "suwen-full",
+          "at": "ch. 68"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The word used is vessel. A person is one, and so is any other thing."
+    },
+    {
+      "text": "The number of pricks follows the Moon: one on the first day, two on the second, up to fifteen, and then down again.",
+      "sources": [
+        {
+          "id": "suwen-full",
+          "at": "ch. 63"
+        }
+      ],
+      "links": [
+        "beyond-twelve"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The needle goes in on the other side: pain on the left is treated on the right. It shows how the calendar ruled the hand. That it works better so has not been shown."
+    },
+    {
+      "text": "Strong medicine should take away six parts of an illness in ten, mild medicine nine. Food does the rest.",
+      "sources": [
+        {
+          "id": "suwen-full",
+          "at": "ch. 70"
+        }
+      ],
+      "links": [
+        "alchemy"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The stronger the remedy, the earlier it must stop, so that it does not hurt what is healthy. The five grains, fruits, meats and vegetables finish the work."
+    },
+    {
+      "text": "Some illness comes from no enemy outside. Ask first whether someone has lost their rank or their wealth.",
+      "sources": [
+        {
+          "id": "suwen-full",
+          "at": "ch. 77"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "It is the first of five mistakes of a healer: not to ask how a person has lived. The body grows thin and no one finds the cause."
+    },
+    {
+      "text": "Before you enter a house of plague, picture five breaths around you: a wood in the east, armour in the west, flames in the south, water in the north, earth in the middle.",
+      "sources": [
+        {
+          "id": "suwen-full",
+          "at": "ch. 72"
+        }
+      ],
+      "links": [
+        "western-esotericism",
+        "five"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Then the Dipper shines over your head. The chapter was lost and put back later, so it is younger than the rest. It says that all fall ill alike, large and small, so it knew that plague spreads. A picture in the mind does not stop an infection."
+    },
+    {
+      "text": "A weak organ sends its own dreams: weak kidneys dream of boats and drowning, a weak heart of fire, a weak liver of plants.",
+      "sources": [
+        {
+          "id": "suwen-full",
+          "at": "ch. 80"
+        }
+      ],
+      "links": [
+        "five"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The dream follows the element of the organ. The lungs dream of white things, the spleen of too little food."
     }
   ]
 }

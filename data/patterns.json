@@ -46,6 +46,10 @@
         {
           "concept": "in-step",
           "claim": "A fever that comes back"
+        },
+        {
+          "concept": "beyond-twelve",
+          "claim": "60: heaven counts"
         }
       ],
       "why": [
@@ -1054,6 +1058,10 @@
         {
           "concept": "beyond-twelve",
           "claim": "360: ten powers and twelve"
+        },
+        {
+          "concept": "chinese-medicine",
+          "claim": "The number of pricks"
         }
       ],
       "why": [
@@ -1266,6 +1274,10 @@
         {
           "concept": "relativity",
           "claim": "Space is not empty"
+        },
+        {
+          "concept": "gravity-and-charge",
+          "claim": "The earth hangs"
         }
       ],
       "why": [
