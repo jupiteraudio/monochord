@@ -562,6 +562,39 @@
       "against": [],
       "sort": "taught",
       "note": "A bird carried him, a rock bore him, a drop fell from heaven, a Muse wished him alone. Every tale ends in the same words: so he came to the water. It is a small collection of the myths of its time, and it says that all of them miss something."
+    },
+    {
+      "text": "360: ten powers and twelve powers multiply until together they fill the days of a year.",
+      "sources": [
+        {
+          "id": "robinson-nhl",
+          "at": "A Valentinian Exposition, XI 30"
+        }
+      ],
+      "links": [
+        "ten",
+        "twelve",
+        "counting-systems"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The ten come from Word and Life, the twelve from Man and Church. The ten grow to a hundred and the twelve to three hundred and sixty. The year is the full measure of the world above."
+    },
+    {
+      "text": "13: seals on the way up. The first three belong to matter, the last to the one who keeps silent.",
+      "sources": [
+        {
+          "id": "robinson-nhl",
+          "at": "Marsanes, X 2 to 4"
+        }
+      ],
+      "links": [
+        "twelve",
+        "eight"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "In between come the mind and powers that have no body. Twelve steps can be described. Of the thirteenth the book says only that it was not known."
     }
   ]
 }

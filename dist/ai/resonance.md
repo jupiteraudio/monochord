@@ -36,6 +36,7 @@ Etymology still to be read.
 - A rite brings the mind into accord with the god, as one string wakes its neighbour. Note: Kircher on the Table of Isis, quoted by Hall. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 162.
 - Chanted names, songs and instruments were a way of healing: sound was to undo the discord of the body. Note: Hall reports this as the second of seven Hermetic ways. He names no ancient text for it, and it is not proof of an effect. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 341.
 - A lyre can stir another lyre, because they share one tuning. The universe is tuned as one too, even though it is made of opposites. Note: The answering string is a real effect, and easy to try. That the whole universe works this way is Plotinus' step, made to explain how a prayer is answered. [Single witness. Taught or told] For: Plotinus, Enneads IV.4.41, tr. Stephen MacKenna and B. S. Page, IV.4.41.
+- The power that speaks and the power that understands are one and the same. Note: It is said to people who envy a good speaker. What he says is yours too, because the same thing in you can hear it. One string wakes another in the same way. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Interpretation of Knowledge, XI 16.
 
 ## History
 
@@ -82,4 +83,5 @@ Sound > Resonance. Holds: Falling into step, Cymatics, Transduction, The resonan
 - [Solfeggio tones](solfeggio-tones.md): The tones heal.
 - [The sound of atoms](sound-of-atoms.md): Each element has one deep inner tone, in X-rays. From step to step it rises with the square of its place in the table.
 - [Sounding cosmos](sounding-cosmos.md): The Sun rings like a bell, in millions of tones at once.
+- [The number three](three.md): One thought comes into the world three times: first as a voice, then as speech, then as a word.
 - [Matter in tune](tuned-matter.md): One curve fits a circuit, a salt crystal, a magnet and the nucleus of an atom: little answer, then a peak, then little again.

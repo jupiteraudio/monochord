@@ -378,6 +378,14 @@
         {
           "concept": "three",
           "claim": "Climb by three hymns"
+        },
+        {
+          "concept": "beyond-twelve",
+          "claim": "13: seals on the way up"
+        },
+        {
+          "concept": "seven",
+          "claim": "Seven powers of anger"
         }
       ],
       "why": [
@@ -490,6 +498,10 @@
         {
           "concept": "two",
           "claim": "One voice says"
+        },
+        {
+          "concept": "two",
+          "claim": "Nothing above should"
         }
       ],
       "why": [
@@ -642,6 +654,14 @@
         {
           "concept": "seven",
           "claim": "A prayer of Hermes"
+        },
+        {
+          "concept": "gematria",
+          "claim": "Vowels are the shape"
+        },
+        {
+          "concept": "three",
+          "claim": "One thought comes"
         }
       ],
       "why": [
@@ -1026,6 +1046,10 @@
         {
           "concept": "counting-systems",
           "claim": "The powers of this world"
+        },
+        {
+          "concept": "beyond-twelve",
+          "claim": "360: ten powers and twelve"
         }
       ],
       "why": [

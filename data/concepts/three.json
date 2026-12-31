@@ -219,6 +219,22 @@
       "against": [],
       "sort": "taught",
       "note": "Each water belongs to one level of the world above. The pages are badly damaged, so much of the plan is lost."
+    },
+    {
+      "text": "One thought comes into the world three times: first as a voice, then as speech, then as a word.",
+      "sources": [
+        {
+          "id": "robinson-nhl",
+          "at": "Trimorphic Protennoia, XIII 35 to 47"
+        }
+      ],
+      "links": [
+        "transduction",
+        "resonance"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "She speaks for herself, as the first thought of God. Each time she is clearer: a sound, then language, then something that can be understood."
     }
   ]
 }

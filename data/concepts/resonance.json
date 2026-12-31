@@ -271,6 +271,21 @@
       "against": [],
       "note": "The answering string is a real effect, and easy to try. That the whole universe works this way is Plotinus' step, made to explain how a prayer is answered.",
       "sort": "taught"
+    },
+    {
+      "text": "The power that speaks and the power that understands are one and the same.",
+      "sources": [
+        {
+          "id": "robinson-nhl",
+          "at": "The Interpretation of Knowledge, XI 16"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "It is said to people who envy a good speaker. What he says is yours too, because the same thing in you can hear it. One string wakes another in the same way."
     }
   ]
 }

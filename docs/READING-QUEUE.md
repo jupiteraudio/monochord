@@ -6,7 +6,6 @@ Every text that is here and still to be read, in order. A night reads about 2,40
 
 | Text | Size, thousand characters | Night it is done, about |
 |---|---|---|
-| The Nag Hammadi Library, the rest | 266 | 1 |
 | The Inner Classic of the Yellow Emperor, Suwen 27 to 81 | 252 | 1 |
 | The Inner Classic, Lingshu, whole | 257 | 1 |
 

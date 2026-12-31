@@ -120,6 +120,7 @@ Sound > Resonance > Transduction.
 - [Symmetry](symmetry.md): Energy is never lost because the laws of today are the laws of tomorrow.
 - [Nikola Tesla](tesla.md): High-frequency currents can warm the human body. Whether they do good remains to be shown.
 - [The Theosophical Society](theosophy.md): A thought has a colour and a shape, and music builds forms in the air.
+- [The number three](three.md): One thought comes into the world three times: first as a voice, then as speech, then as a word.
 - [As above, so below](macrocosm-and-microcosm.md): Iron rings hang from a magnet in a chain, and each holds more weakly than the one before. So every copy is fainter than its model.
 - [Gematria](gematria.md): Give each letter its own note, and two musicians can talk through their instruments.
 - [Matter in tune](tuned-matter.md): Two gases make up almost all of the air, and warmth passes through both. A trace of carbon dioxide has the right swing, and holds it back.

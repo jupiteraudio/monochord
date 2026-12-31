@@ -49,6 +49,7 @@ No etymology read yet.
 - Egypt is the image of heaven, and its temples are the temple of the whole world. Note: The praise turns into a lament. The gods will leave, the river will run with blood, and of all the holy things only stories will remain. It was written when the old temples were still open. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Asclepius, VI 70.
 - You grow like the part of yourself that you turn towards. Note: Turn to the mind and you become clear, turn to the animal and you become an animal. Pico said nearly this in 1486, in his speech on the human being who has no fixed nature. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Teachings of Silvanus, VII 93 to 94.
 - This world is the reflection of a reflection. Note: Its maker saw only an image and copied that. Each level is modelled on the one above it and is a little less exact. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Zostrianos, VIII 10.
+- Know yourself by means of the whole. Note: The book calls this the perfect life. Part of the line is damaged, and the word for self was filled in by the editors. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Testimony of Truth, IX 36.
 
 ## History
 

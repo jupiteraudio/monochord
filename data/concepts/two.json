@@ -182,6 +182,21 @@
       "against": [],
       "sort": "taught",
       "note": "It is the voice of a woman, and she never gives her name except as Thunder. She does not choose between the two sides and does not blend them. She is both. The scholars who edited the text found something like it in old Indian hymns, but no source."
+    },
+    {
+      "text": "Nothing above should come about without its partner. What Wisdom made alone came out without form.",
+      "sources": [
+        {
+          "id": "robinson-nhl",
+          "at": "A Valentinian Exposition, XI 34 to 36"
+        }
+      ],
+      "links": [
+        "three"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "This is how one Christian school of Egypt explained why the world is unfinished. The cure is that the two find each other again."
     }
   ]
 }

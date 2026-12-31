@@ -72,7 +72,7 @@ Egypt under Rome: Hermes, gnosis, Plotinus. Knowledge as remembering who you are
 - The Gospel of Truth, Gospel of Truth, translated by Mark M. Mattison. Short and beautiful: ignorance as a bad dream. Cited in the almanac. https://www.gospels.net/truth
 - The Gospel of Philip, Gospel of Philip, translated by Mark M. Mattison. Images of names, colours, seeds and mirrors. Cited in the almanac. https://www.gospels.net/philip
 - Enneads, Plotinus. The One, and the way back to it. Read in part. https://sacred-texts.com/cla/plotenn/enn360.htm
-- The Nag Hammadi Library in English, 3rd ed., James M. Robinson (ed.). All the books of the find, for when the short ones are not enough. Read in part.
+- The Nag Hammadi Library in English, 3rd ed., James M. Robinson (ed.). All the books of the find, for when the short ones are not enough. Read whole.
 
 Do: Read one page aloud, slowly, twice. Write down only the images.
 

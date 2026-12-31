@@ -490,6 +490,21 @@
       "against": [],
       "sort": "taught",
       "note": "Its maker saw only an image and copied that. Each level is modelled on the one above it and is a little less exact."
+    },
+    {
+      "text": "Know yourself by means of the whole.",
+      "sources": [
+        {
+          "id": "robinson-nhl",
+          "at": "The Testimony of Truth, IX 36"
+        }
+      ],
+      "links": [
+        "one"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The book calls this the perfect life. Part of the line is damaged, and the word for self was filled in by the editors."
     }
   ]
 }

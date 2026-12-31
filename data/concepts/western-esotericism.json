@@ -219,6 +219,36 @@
       "against": [],
       "sort": "taught",
       "note": "The story is about the children of Seth, son of Adam. It is a legend, but the advice is sound: keep two copies, in two materials that fail in different ways."
+    },
+    {
+      "text": "None of the books found at Nag Hammadi calls itself gnostic. The name was mostly given by others.",
+      "sources": [
+        {
+          "id": "robinson-nhl",
+          "at": "Afterword by Richard Smith, page 549"
+        }
+      ],
+      "links": [
+        "gospel-of-thomas"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "One of the books even attacks the famous gnostic teachers as heretics. So the word covers many groups that did not agree."
+    },
+    {
+      "text": "The old Gnostics came back through writers: Voltaire, Blake, Melville, Yeats, Blavatsky and Jung each found their own.",
+      "sources": [
+        {
+          "id": "robinson-nhl",
+          "at": "Afterword by Richard Smith, pages 532 to 549"
+        }
+      ],
+      "links": [
+        "theosophy"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "For Voltaire they were a weapon against the Church, for Blake a picture of a cold maker who measures the world, for Jung early psychologists. The afterword warns that this tells us more about the readers than about the books."
     }
   ]
 }
