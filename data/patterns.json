@@ -686,6 +686,10 @@
         {
           "concept": "three",
           "claim": "One thought comes"
+        },
+        {
+          "concept": "resonance",
+          "claim": "A sacred text works only"
         }
       ],
       "why": [
@@ -978,6 +982,10 @@
         {
           "concept": "gematria",
           "claim": "The letters of Abraxas"
+        },
+        {
+          "concept": "first-gods",
+          "claim": "Sun, Hearth and Winds"
         }
       ],
       "why": [
@@ -2140,6 +2148,66 @@
       ],
       "test": "Collect dated predictions before the day comes, all of them. Count hits and misses, and compare with dates picked by dice.",
       "try": "Write down three things you expect for next month, with a date. Put the paper away, and read it when the month is over."
+    },
+    {
+      "id": "down-and-up",
+      "name": "Down into the dark, and up again",
+      "figure": "mysteries",
+      "lead": "A daughter, a shepherd, a goddess, two young ball players: someone goes below, the world above waits, and then there is green again.",
+      "see": [
+        {
+          "concept": "mysteries",
+          "claim": "The greatest secret of Eleusis"
+        },
+        {
+          "concept": "three",
+          "claim": "Persephone spends one third"
+        },
+        {
+          "concept": "seven",
+          "claim": "Ishtar goes down"
+        },
+        {
+          "concept": "travelling-gods",
+          "claim": "For Attis people wept"
+        },
+        {
+          "concept": "travelling-gods",
+          "claim": "The gods of Olympus never die"
+        },
+        {
+          "concept": "first-gods",
+          "claim": "Two young men go down"
+        },
+        {
+          "concept": "first-gods",
+          "claim": "Every spring was a question"
+        },
+        {
+          "concept": "mysteries",
+          "claim": "To die is like being let in"
+        }
+      ],
+      "why": [
+        {
+          "by": "The field",
+          "text": "A seed disappears in the ground and comes back as many. Farmers on two sides of an ocean saw the same thing with barley and with maize."
+        },
+        {
+          "by": "The sky",
+          "text": "The Moon is gone for two or three nights, and the Sun goes under every evening."
+        },
+        {
+          "by": "Mind",
+          "text": "After a loss people go through a dark time, and many come out changed. The story gives that time a beginning and an end."
+        },
+        {
+          "by": "Scholars",
+          "text": "About 1900 all these were called one kind, the dying and rising god. Later scholars found that the stories differ a lot: Persephone does not die, and not everyone returns."
+        }
+      ],
+      "test": "Take a list of myths that somebody else made. Count how many have a way down and a way up, and compare peoples who farm with peoples who hunt.",
+      "try": "Plant one bean in a glass with wet paper, where you can see it, and one in earth. Notice which of the two you worry about."
     }
   ]
 }

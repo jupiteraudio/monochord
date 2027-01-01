@@ -82,6 +82,7 @@ Number > Gematria.
 - [Numbers and their meanings](numbers.md): Three questions for every reading by numbers: who fixed what each one means, why count in this way, and has it ever found anything new?
 - [Sphere](sphere.md): Vowels are the shape of the soul, and consonants serve them.
 - [Astrology](astrology.md): Ptolemy leaves out lots and numbers, because he can find no cause in them.
+- [The mysteries](mysteries.md): The high priest gave up his name. It was thrown into the sea.
 - [Planets beyond Saturn](newer-planets.md): A new planet gets its name first. The meaning follows the name.
 - [The number one](one.md): The first of the ten Sefirot is the Spirit of the living God.
 - [Pentagram](pentagram.md): The Pythagoreans wrote the letters of the Greek word for health in the inner angles of the star.

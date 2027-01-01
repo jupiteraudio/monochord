@@ -118,6 +118,22 @@
       "against": [],
       "sort": "past",
       "note": "His atoms were a fine guess, and he freed people from the fear of angry stars. Others measured and came much closer to the true size. A calm answer and a tested answer are two different things."
+    },
+    {
+      "text": "Plato has five sciences on the way up, and not four. Solids stand on their own.",
+      "sources": [
+        {
+          "id": "theon-initiation",
+          "at": ""
+        }
+      ],
+      "links": [
+        "platonic-solids",
+        "mysteries"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Number, plane figures, solids, music and the stars. Theon compares them with the washing before the mysteries. Later schools put the solids into geometry, and so the four ways were left."
     }
   ]
 }

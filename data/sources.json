@@ -7442,5 +7442,96 @@
     "rights": "Free to read, passage read",
     "url": "https://astrologie.de/en/astrology-in-early-modern-history/",
     "witness": "niederwieser"
+  },
+  {
+    "id": "farnell-outline",
+    "author": "L. R. Farnell",
+    "short": "Farnell",
+    "title": "Outline-History of Greek Religion",
+    "year": 1920,
+    "when": "1920",
+    "kind": "scholarship",
+    "rights": "Public domain, passage read",
+    "url": "https://www.gutenberg.org/ebooks/71402",
+    "witness": "farnell-outline"
+  },
+  {
+    "id": "wright-eleusis",
+    "author": "Dudley Wright",
+    "short": "Wright",
+    "title": "The Eleusinian Mysteries and Rites",
+    "year": 1919,
+    "when": "1919",
+    "kind": "modern",
+    "rights": "Free to read, passage read",
+    "url": "https://www.gutenberg.org/ebooks/35087",
+    "witness": "wright-eleusis"
+  },
+  {
+    "id": "spence-popol",
+    "author": "Lewis Spence",
+    "short": "Spence",
+    "title": "The Popol Vuh, retold in English",
+    "year": 1908,
+    "when": "1908",
+    "kind": "scholarship",
+    "rights": "Free to read, passage read",
+    "url": "https://www.gutenberg.org/ebooks/56550",
+    "witness": "spence-popol"
+  },
+  {
+    "id": "theon-initiation",
+    "author": "Theon of Smyrna",
+    "title": "On the five parts of initiation, in Dudley Wright, The Eleusinian Mysteries",
+    "year": 130,
+    "when": "2nd century",
+    "kind": "primary",
+    "rights": "Free to read, passage read",
+    "url": "https://www.gutenberg.org/ebooks/35087",
+    "witness": "theon-initiation"
+  },
+  {
+    "id": "plutarch-initiation",
+    "author": "Plutarch",
+    "title": "On the soul, fragment, in Dudley Wright, The Eleusinian Mysteries",
+    "year": 100,
+    "when": "about 100",
+    "kind": "primary",
+    "rights": "Free to read, passage read",
+    "url": "https://www.gutenberg.org/ebooks/35087",
+    "witness": "plutarch-initiation"
+  },
+  {
+    "id": "dickerson-eleusis",
+    "author": "Dickerson",
+    "title": "Summary of a lecture on the Eleusinian Mysteries, Stockton University",
+    "year": 1993,
+    "when": "date not checked",
+    "kind": "scholarship",
+    "rights": "Free to read, short passage read",
+    "url": "https://stockton.edu/hellenic-studies/documents/chs-summaries/dickerson93.pdf",
+    "witness": "dickerson-eleusis"
+  },
+  {
+    "id": "bizzotto-entheogens",
+    "author": "Jacopo Bizzotto",
+    "title": "The hypothesis on the presence of entheogens in the Eleusinian Mysteries, Medicina Historica 2",
+    "year": 2018,
+    "when": "2018",
+    "kind": "scholarship",
+    "rights": "Free to read, summary read",
+    "url": "https://mattioli1885journals.com/index.php/MedHistor/article/download/7443/7419",
+    "witness": "bizzotto-entheogens"
+  },
+  {
+    "id": "greekreporter-ergot",
+    "author": "Greek Reporter",
+    "title": "Ergot fungus and the Eleusinian Mysteries",
+    "year": 2026,
+    "when": "2026",
+    "kind": "reference",
+    "rights": "Free to read, summary read",
+    "url": "https://greekreporter.com/2026/02/17/ancient-greeks-ergot-fungus-eleusinian-mysteries/",
+    "witness": "greekreporter-ergot"
   }
 ]

@@ -357,6 +357,37 @@
       "against": [],
       "sort": "taught",
       "note": "Hermes says this to Apollo when he gives the instrument away. Every player knows it, and so does everyone who measures: a system answers in the way it is asked."
+    },
+    {
+      "text": "Apollo had a calm song and Dionysus a wild one. Each god had a rhythm of his own.",
+      "sources": [
+        {
+          "id": "farnell-outline",
+          "at": "chapter III"
+        }
+      ],
+      "links": [
+        "music-of-the-spheres",
+        "first-gods"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The paean stood for order and the dithyramb for ecstasy. A slow foot of two long beats is called spondee, after the spondé, the wine poured out for Zeus."
+    },
+    {
+      "text": "A sacred text works only if the tone is right. One wrong note, and nothing happens.",
+      "sources": [
+        {
+          "id": "wright-eleusis",
+          "at": "chapter II, quoting Maspero"
+        }
+      ],
+      "links": [
+        "gematria"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Maspero says it of Egypt. The high priests of Eleusis came from a family called Eumolpids, from a word for good singing. For the ear there is a plain side to it: a room answers some tones much more than others."
     }
   ]
 }

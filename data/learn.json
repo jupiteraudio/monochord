@@ -528,6 +528,12 @@
       "why": "It shows how a true observation, that the sky goes in circles, can grow into a claim about everything.",
       "try": "Take two clocks. Let one run five minutes fast each hour. When do both show twelve again? Then add a third clock.",
       "ask": "If everything came back exactly as before, how could anyone notice it?"
+    },
+    "mysteries": {
+      "what": "The mysteries were rites that people could only know by taking part. The best known were held at Eleusis near Athens for about a thousand years.",
+      "why": "They show that some things change us by what we go through, and not by what we are told.",
+      "try": "With a friend, walk for one hour after sunset without a light and without talking, in a place you both know well and away from traffic. Afterwards, each write down three things you noticed.",
+      "ask": "What do you know that you could not explain to somebody who was not there?"
     }
   }
 }

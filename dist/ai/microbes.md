@@ -73,3 +73,4 @@ Cosmos > As above, so below > Microbes.
 - [Flower of life](flower-of-life.md): The number of parts in such a shell is 60 times 1, 3, 4, 7, 9, 12 or 13. Two and five are left out.
 - [The number six](six.md): The number of parts in such a shell is 60 times 1, 3, 4, 7, 9, 12 or 13. Two and five are left out.
 - [The number one](one.md): You carry about 38 trillion bacteria and 30 trillion cells of your own.
+- [The mysteries](mysteries.md): The drink of Eleusis may have brought visions. This has not been proved.

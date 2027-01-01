@@ -1,0 +1,250 @@
+{
+  "id": "mysteries",
+  "name": "The mysteries",
+  "also": [
+    "initiation",
+    "Eleusis",
+    "Eleusinian Mysteries",
+    "Demeter",
+    "Persephone",
+    "Orphic",
+    "secret rites",
+    "rebirth"
+  ],
+  "numbers": [
+    3,
+    5,
+    9
+  ],
+  "summary": "People walked through the night to a hall near Athens. What they saw there changed how they thought about death. They never told.",
+  "roots": [],
+  "roots_note": "Greek mysteria, secret rites. A mystes is one who has been let in, and the word is often linked with closing the eyes or the lips.",
+  "timeline": [
+    {
+      "year": -600,
+      "when": "about 600 BC",
+      "text": "The Hymn to Demeter promises a better lot after death to those who have seen the rites.",
+      "source": "wright-eleusis",
+      "lane": "esoteric"
+    },
+    {
+      "year": -415,
+      "when": "415 BC",
+      "text": "Alcibiades is condemned for playing the mysteries at a party.",
+      "source": "wright-eleusis",
+      "lane": "wider"
+    },
+    {
+      "year": 125,
+      "when": "AD 125",
+      "text": "The emperor Hadrian is initiated at Eleusis.",
+      "source": "wright-eleusis",
+      "lane": "wider"
+    },
+    {
+      "year": 395,
+      "when": "about 395",
+      "text": "The temple of Eleusis is destroyed.",
+      "source": "wright-eleusis",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "The greatest secret of Eleusis was an ear of corn, shown in silence.",
+      "sources": [
+        {
+          "id": "wright-eleusis",
+          "at": "chapter IV, on Hippolytus"
+        }
+      ],
+      "links": [
+        "first-gods"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The one who tells it is Hippolytus, a Christian who wrote against the mysteries. If he is right, the sign is simple: what is put into the earth comes back."
+    },
+    {
+      "text": "Nothing was taught there. Something was shown.",
+      "sources": [
+        {
+          "id": "farnell-outline",
+          "at": "chapter III"
+        },
+        {
+          "id": "wright-eleusis",
+          "at": "chapter V"
+        }
+      ],
+      "links": [
+        "first-gods"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "There was no book and no creed. People had fasted, washed in the sea and walked all day. Then they stood in the dark and saw a play of a mother who loses her daughter and finds her again."
+    },
+    {
+      "text": "The torches were needed. On that evening the Moon came up only about three hours after sunset.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 58"
+        },
+        {
+          "id": "wright-eleusis",
+          "at": "chapter III"
+        }
+      ],
+      "links": [
+        "great-year"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "The feast began near the full Moon, and the long walk came four or five days later. We computed it for 201 years. The walkers had between two and a half and four and a half hours of real darkness."
+    },
+    {
+      "text": "Women, strangers and slaves could enter. You had to speak Greek and have no blood on your hands.",
+      "sources": [
+        {
+          "id": "farnell-outline",
+          "at": "chapter III"
+        },
+        {
+          "id": "wright-eleusis",
+          "at": "chapter IV"
+        }
+      ],
+      "links": [
+        "travelling-gods"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Most temples belonged to one city and its families. This one asked who you were, and not where you were born. Nero is said to have been turned away because of his killings."
+    },
+    {
+      "text": "The mysteries have five steps: to be made clean, to be told, to see, to be crowned, and to become a friend of God.",
+      "sources": [
+        {
+          "id": "theon-initiation",
+          "at": ""
+        }
+      ],
+      "links": [
+        "quadrivium"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Theon uses them as a picture of philosophy. The cleansing is then done by five sciences: number, plane figures, solids, music and the stars."
+    },
+    {
+      "text": "The high priest gave up his name. It was thrown into the sea.",
+      "sources": [
+        {
+          "id": "wright-eleusis",
+          "at": "chapter II"
+        }
+      ],
+      "links": [
+        "gematria"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "From then on he was called only by his office. On one tomb the children give the name back after his death. He also needed a good voice, because words said in the wrong tone had no force."
+    },
+    {
+      "text": "To die is like being let into the great mysteries.",
+      "sources": [
+        {
+          "id": "plutarch-initiation",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": [],
+      "sort": "taught",
+      "note": "First there is wandering and fear in the dark, says Plutarch. Then comes a wonderful light, and meadows with voices and dances. People who come back from the edge of death sometimes tell something like it today."
+    },
+    {
+      "text": "For 55 days around the feast the wars of Greece had to stop.",
+      "sources": [
+        {
+          "id": "wright-eleusis",
+          "at": "chapter II"
+        },
+        {
+          "id": "dickerson-eleusis",
+          "at": ""
+        }
+      ],
+      "links": [
+        "circle"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Heralds went out two months before to ask every city for peace on the roads. Not every city agreed each time."
+    },
+    {
+      "text": "A robber who has been initiated will fare better than a good man who has not? asked Diogenes.",
+      "sources": [
+        {
+          "id": "wright-eleusis",
+          "at": "chapter IV"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "sort": "past",
+      "note": "He refused to take part. It is the old question to every rite: does it change you, or does it only count you in? The heralds of Eleusis asked for clean hands first."
+    },
+    {
+      "text": "The drink of Eleusis may have brought visions. This has not been proved.",
+      "sources": [
+        {
+          "id": "bizzotto-entheogens",
+          "at": ""
+        },
+        {
+          "id": "greekreporter-ergot",
+          "at": ""
+        }
+      ],
+      "links": [
+        "microbes"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "It was made of barley and mint. In 1978 three authors proposed that a fungus of the grain, ergot, was in it. That fungus is a strong poison. Newer studies find hints, and many scholars think that fasting, night and song are enough."
+    },
+    {
+      "text": "Thin leaves of gold in graves tell the dead what to say.",
+      "sources": [
+        {
+          "id": "farnell-outline",
+          "at": "chapter III"
+        }
+      ],
+      "links": [
+        "western-esotericism"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "They come from Crete and the south of Italy, from the 5th century BC on. The soul is to say that it comes from the gods. The followers of Orpheus taught that the body holds it like a prison, and that it returns to other lives until it is clean."
+    },
+    {
+      "text": "The first rule of a temple in Rhodes: be clean in hand and heart, and free from a bad conscience.",
+      "sources": [
+        {
+          "id": "farnell-outline",
+          "at": "chapter V"
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "In older times clean meant washed. Slowly it came to mean honest. The poet Epicharmus had said it already in the 5th century BC: who is clean in mind is clean in the whole body."
+    }
+  ]
+}

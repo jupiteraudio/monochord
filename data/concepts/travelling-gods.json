@@ -256,6 +256,21 @@
       "against": [],
       "sort": "taught",
       "note": "She was said to punish with swellings. Travellers of the 19th century became sick after such a meal. Cumont proposes that a good warning had taken the form of a holy law."
+    },
+    {
+      "text": "On Kos the temple of the healing god and the school of Hippocrates stood side by side.",
+      "sources": [
+        {
+          "id": "farnell-outline",
+          "at": "chapter IV"
+        }
+      ],
+      "links": [
+        "chinese-medicine"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "People slept in the temple and hoped for a dream that heals. Nearby, doctors began to write down how an illness runs. For a long time the two did not exclude each other."
     }
   ]
 }

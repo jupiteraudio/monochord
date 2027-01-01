@@ -60,10 +60,12 @@ Teachings > Western esotericism. Holds: Alchemy, The Theosophical Society, Gospe
 - [Circle](circle.md): Truth stands at the centre, and falsehood on the rim.
 - [The number eight](eight.md): Orpheus swore by eight gods.
 - [The electric body](electric-body.md): The Latin Ave Maria and the mantra om mani padme hum both slow the breath to six a minute. Then heart, breath and blood pressure swing together.
+- [The first gods](first-gods.md): Greek religion had no holy book. So nobody could be wrong by not believing it.
 - [Law of octaves](law-of-octaves.md): The Chemical Society did not print his paper, and one listener mocked it.
 - [Ley lines](ley-lines.md): The lines carry an energy of the Earth.
 - [As above, so below](macrocosm-and-microcosm.md): The stars give signs, but they are not the first cause of what happens.
 - [Music of the spheres](music-of-the-spheres.md): Hidden groups of the Middle Ages matched each grade of their teaching to one of the spheres, and spoke in signs taken from that harmony.
+- [The mysteries](mysteries.md): Thin leaves of gold in graves tell the dead what to say.
 - [The number one](one.md): Its Pythagorean names include mind, Apollo, the seed, the axis and the tower of Jupiter.
 - [Pentagram](pentagram.md): The Pythagoreans used the pentagram as a password among themselves and called it Health.
 - [The number seven](seven.md): Seven is the birthday of the world: a feast for all the Earth, not for one city.
