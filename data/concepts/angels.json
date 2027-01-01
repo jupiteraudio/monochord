@@ -1,0 +1,224 @@
+{
+  "id": "angels",
+  "name": "Angels",
+  "also": [
+    "archangels",
+    "seraphim",
+    "cherubim",
+    "Michael",
+    "Gabriel",
+    "Raphael",
+    "Uriel",
+    "Metatron",
+    "444",
+    "royal stars"
+  ],
+  "numbers": [
+    3,
+    4,
+    7,
+    9
+  ],
+  "summary": "Messengers between heaven and earth. People have put them in rows, counted them and given them stars, colours and names.",
+  "roots": [],
+  "roots_note": "Angel: from Greek angelos, messenger.",
+  "timeline": [
+    {
+      "year": -3000,
+      "when": "about 3000 BC",
+      "text": "Four bright stars stand close to the four corners of the year.",
+      "source": "own-queries",
+      "lane": "wider"
+    },
+    {
+      "year": -300,
+      "when": "3rd century BC",
+      "text": "The Book of the Watchers, part of 1 Enoch, names angels who keep watch.",
+      "source": "wiki-archangels",
+      "lane": "esoteric"
+    },
+    {
+      "year": 500,
+      "when": "about 500",
+      "text": "An unknown writer, under the name of Dionysius, explains nine choirs of angels.",
+      "source": "sep-dionysius",
+      "lane": "esoteric"
+    },
+    {
+      "year": 745,
+      "when": "745",
+      "text": "A council in Rome tries to hold back the worship of angels.",
+      "source": "wiki-uriel",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "There are nine choirs of angels, in three rows of three. The first row stays with God, the last row comes to us.",
+      "sources": [
+        {
+          "id": "fairchild-angels",
+          "at": "chapter 2"
+        },
+        {
+          "id": "sep-dionysius",
+          "at": ""
+        }
+      ],
+      "links": [
+        "nine",
+        "three",
+        "world-tree"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Seraphim, cherubim, thrones. Dominions, virtues, powers. Principalities, archangels, angels. So an archangel stands only one step above the bottom."
+    },
+    {
+      "text": "The writer who made the rows famous used the name of a man who had lived more than four centuries before him.",
+      "sources": [
+        {
+          "id": "sep-dionysius",
+          "at": ""
+        }
+      ],
+      "links": [
+        "western-esotericism"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "He signed as Dionysius, the Athenian whom Saint Paul converted. But he knows the philosopher Proclus, who died in 485. Many modern books, the one we read too, still place him in the first century."
+    },
+    {
+      "text": "Seven archangels, says the tradition. But the lists do not agree on who they are.",
+      "sources": [
+        {
+          "id": "wiki-archangels",
+          "at": ""
+        }
+      ],
+      "links": [
+        "seven"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Michael and Gabriel are nearly always there, and Raphael mostly. After that come Uriel, Raguel, Remiel, Jophiel, Zadkiel, Camael, Barachiel and more. The number was fixed before the names were. The same thing happens with the seven wise men of Greece."
+    },
+    {
+      "text": "Michael protects, Raphael heals, Gabriel brings the message, and Uriel carries light to the earth.",
+      "sources": [
+        {
+          "id": "fairchild-angels",
+          "at": "chapters 3 and 6 to 9"
+        }
+      ],
+      "links": [
+        "four"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "In this modern book they are blue, green, white and gold, and go with fire, air, water and earth. The names explain the work. Raphael means God heals. Uriel means God is my light, or my flame."
+    },
+    {
+      "text": "Four faces look out of the wheel: a man, a lion, an ox and an eagle. They are also four signs of the zodiac.",
+      "sources": [
+        {
+          "id": "ezekiel-1",
+          "at": "verses 10 and 16"
+        },
+        {
+          "id": "fairchild-angels",
+          "at": "chapter 2"
+        }
+      ],
+      "links": [
+        "four",
+        "astrology"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The man is Aquarius, the lion Leo and the ox Taurus. The eagle stands for Scorpio. These are the four signs in the middle of the seasons. The same four sit in the corners of the tarot card the World, and beside the four evangelists."
+    },
+    {
+      "text": "Four royal stars watch the four corners of the sky: Aldebaran, Regulus, Antares and Fomalhaut.",
+      "sources": [
+        {
+          "id": "wiki-royal-stars",
+          "at": ""
+        }
+      ],
+      "links": [
+        "astrology",
+        "great-year"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "They are said to come from ancient Persia, and new books give each star an archangel. In 1945 George A. Davis asked whether the Persians ever had such a group of four."
+    },
+    {
+      "text": "The four stars did mark the corners of the year, but around 3000 BC, long before the Persian empire.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 64"
+        }
+      ],
+      "links": [
+        "great-year"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "We turned the sky back. In 3000 BC Aldebaran stood within 1 degree of the spring point and Antares within 1 degree of the autumn point. Regulus and Fomalhaut were 9 and 6 degrees off. In 500 BC all four had moved on by 25 to 35 degrees."
+    },
+    {
+      "text": "See 444 again and again, and the angels are near.",
+      "sources": [
+        {
+          "id": "fairchild-angels",
+          "at": "chapter 1"
+        }
+      ],
+      "links": [
+        "four",
+        "numbers"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "For one reader it was the number on her bank account. A clock shows 4:44 twice a day, and prices, pages and number plates do the rest. Once a number means something to you, you stop missing it. What you then do with the moment is yours."
+    },
+    {
+      "text": "Two wolves fight in every heart. The one that you feed will win.",
+      "sources": [
+        {
+          "id": "wiki-two-wolves",
+          "at": ""
+        },
+        {
+          "id": "fairchild-angels",
+          "at": "chapter 1"
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "It is told everywhere as an old Native American story. The oldest known versions are Christian and from 1965 and 1978, and the second has two dogs and a fisherman. The thought can still be a good one. Cree writer Chelsea Vowel asks people to check the label first."
+    },
+    {
+      "text": "Ask for help, and then respect that the other person is free.",
+      "sources": [
+        {
+          "id": "fairchild-angels",
+          "at": "chapters 4 and 5"
+        }
+      ],
+      "links": [
+        "mysteries"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The book returns to this rule on almost every page: never use a prayer to control somebody. It also says to give thanks, to close the circle, and to come back with both feet on the ground. It does not replace a doctor or a friend."
+    }
+  ]
+}

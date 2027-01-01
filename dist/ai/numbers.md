@@ -56,6 +56,7 @@ Number > Numbers and their meanings. Holds: The number one, The number two, The 
 
 ## Connected to
 
+- [Angels](angels.md): See 444 again and again, and the angels are near.
 - [Aspects, midpoints and waves](aspects.md): With the usual margins, more than half of all planet pairs make an aspect.
 - [Astrology](astrology.md): An eclipse of the Sun works for as many years as it lasted hours. For the Moon it is months.
 - [Numbers beyond twelve](beyond-twelve.md): 108: the beads of the mala, one for each delusion of the human mind.

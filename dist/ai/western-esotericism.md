@@ -54,6 +54,7 @@ Teachings > Western esotericism. Holds: Alchemy, The Theosophical Society, Gospe
 ## Connected to
 
 - [Alchemy](alchemy.md): Making gold is part of the art, but not the best or most needed part.
+- [Angels](angels.md): The writer who made the rows famous used the name of a man who had lived more than four centuries before him.
 - [Numbers beyond twelve](beyond-twelve.md): 42: judges of the dead. Before each of them the dead in Egypt declare that they are innocent of one fault.
 - [Chakras](chakras.md): Grounding, feeling, power, love, speech, sight and knowing: this list of meanings is modern. In 1977 it was joined to the rainbow.
 - [Chinese medicine](chinese-medicine.md): The one system called Traditional Chinese Medicine was put together in the 1950s.

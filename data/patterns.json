@@ -874,6 +874,10 @@
         {
           "concept": "thoth-of-atlantis",
           "claim": "Thoth, a priest king"
+        },
+        {
+          "concept": "angels",
+          "claim": "Two wolves fight"
         }
       ],
       "why": [
@@ -2126,6 +2130,10 @@
         {
           "concept": "divine-farmer",
           "claim": "Six mushrooms"
+        },
+        {
+          "concept": "angels",
+          "claim": "Seven archangels"
         }
       ],
       "why": [
@@ -2374,6 +2382,10 @@
         {
           "concept": "leaf-spirals",
           "claim": "All plants follow"
+        },
+        {
+          "concept": "angels",
+          "claim": "See 444"
         }
       ],
       "why": [
@@ -2392,6 +2404,54 @@
       ],
       "test": "Name the number before you look, and count the misses too. Then look for its neighbour in the same way. If 13 does as well as 14, there was nothing in it.",
       "try": "Choose any number from 1 to 31. Find it in the dates of your own life. Now try the next number."
+    },
+    {
+      "id": "older-name",
+      "name": "An older name on the cover",
+      "figure": "angels",
+      "lead": "A writer has something to say, and signs with the name of somebody who lived long ago. It happens in every age and in every country.",
+      "see": [
+        {
+          "concept": "angels",
+          "claim": "The writer who made"
+        },
+        {
+          "concept": "thoth-of-atlantis",
+          "claim": "Thoth, a priest king"
+        },
+        {
+          "concept": "thoth-of-atlantis",
+          "claim": "One God, one truth"
+        },
+        {
+          "concept": "birth-chart",
+          "claim": "Love and hatred spoil"
+        },
+        {
+          "concept": "four",
+          "claim": "One is the Sun god"
+        },
+        {
+          "concept": "gospel-of-thomas",
+          "claim": "The soul is a king"
+        }
+      ],
+      "why": [
+        {
+          "by": "Respect",
+          "text": "Pupils wrote down the teaching of a school and gave it to the founder. They did not think of it as lying."
+        },
+        {
+          "by": "Safety",
+          "text": "A new thought could be dangerous. An old saint or king protected it."
+        },
+        {
+          "by": "Selling",
+          "text": "Some writers simply knew that an old name is believed sooner and bought more often."
+        }
+      ],
+      "test": "Look for what the writer could not have known: a later book, a later word, a later machine. One such thing is enough to date the text.",
+      "try": "Write one good piece of advice. Show it to two friends, once with your name and once with the name of a wise man. Then tell them the truth."
     }
   ]
 }
