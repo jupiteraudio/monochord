@@ -165,7 +165,7 @@
 - Fourteen Lessons in Yogi Philosophy and Oriental Occultism, Yogi Ramacharaka, 1903. Read whole. Given by Tommy and read whole. Written by William Walker Atkinson of Chicago under an Indian name. It ranks peoples as higher and lower, as many books of its time did. We do not follow it there.
 - Attaining the Worlds Beyond, Michael Laitman, 2003. Searched, every page. Modern Kabbalah as a path of practice.
 - Introduction to the Book of Zohar, vol. 1, Yehuda Ashlag, with Michael Laitman, 20th century; ed. 2005. Searched, every page. Ashlag's Preface to the Wisdom of Kabbalah, Hebrew and English.
-- Introduction to the Book of Zohar, vol. 2, Yehuda Ashlag, with Michael Laitman, 20th century; ed. 2005. Searched, every page. More of Ashlag's introductions, with commentary.
+- Introduction to the Book of Zohar, vol. 2, Yehuda Ashlag, with Michael Laitman, 20th century; ed. 2005. Read whole. Read whole. Ashlag explains, and Laitman comments in talks given around 2004. We kept the pictures and the thoughts about seeing, wishing and likeness. Left out: threats of disaster, suffering as a tool, and the call to lean on one teacher and his group.
 - The Zohar, Pritzker Edition, vol. 2, tr. Daniel C. Matt, 13th century; tr. 2004. Searched, every page. Genesis: Lekh Lekha to Toledot and beyond.
 - The Zohar, Pritzker Edition, vol. 3, tr. Daniel C. Matt, 13th century; tr. 2006. Searched, every page. The last part of Genesis.
 - The Zohar, Pritzker Edition, vol. 4, tr. Daniel C. Matt, 13th century; tr. 2007. Searched, every page. The first part of Exodus.
@@ -942,3 +942,8 @@
 - Health and Safety Issues with Geological Specimens, U.S. National Park Service, 2006. Cited in the almanac. https://nps.gov/subjects/museums/upload/11-11_508.pdf
 - Vermilion, CAMEO, Museum of Fine Arts, Boston, read 2027. Cited in the almanac. https://cameo.mfa.org/wiki/Zinnober
 - Mineral spotlight: Cinnabar, Calvin University, 2024. Cited in the almanac. https://calvin.edu/sites/default/files/2024-09/Cinnabar.pdf
+- Introduction to the Book of Zohar, volume 2, Yehuda Ashlag, with talks by Michael Laitman, 2005. Cited in the almanac. https://www.kabbalah.info/
+- Makkot 23b, the saying of Rabbi Simlai, Babylonian Talmud, 500. Cited in the almanac. https://voices.sefaria.org/sheets/409514.21
+- Empathy and Pro-Social Behavior in Rats, Inbal Ben-Ami Bartal, Jean Decety and Peggy Mason, 2011. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC3760221
+- The Zohar, National Library of Israel, 2026. Cited in the almanac. https://www.nli.org.il/en/discover/judaism/jewish-bookshelf/zohar
+- Makkot 24, My Jewish Learning, 2025. Cited in the almanac. https://www.myjewishlearning.com/article/makkot-24/

@@ -1,0 +1,291 @@
+{
+  "id": "sefirot",
+  "name": "Sefirot",
+  "also": [
+    "sephiroth",
+    "Kabbalah",
+    "Zohar",
+    "Tree of Life",
+    "Ashlag",
+    "Keter",
+    "Malchut"
+  ],
+  "numbers": [
+    4,
+    5,
+    10,
+    125,
+    613
+  ],
+  "summary": "Ten vessels for one light. In the Kabbalah they join what has no end to the world that we can touch.",
+  "roots": [],
+  "roots_note": "From the Hebrew root s-f-r, to count. Sefer, a book, and sippur, a story, grow from the same root.",
+  "timeline": [
+    {
+      "year": 1280,
+      "when": "about 1280",
+      "text": "The Zohar becomes known in Spain through Moses de León.",
+      "source": "nli-zohar",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1572,
+      "when": "1572",
+      "text": "Isaac Luria dies in Safed. His pupil Chaim Vital writes his teaching down.",
+      "source": "ashlag-zohar",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "One light without any colour falls through four glasses: white, red, green and black. Only the glass gives it a colour.",
+      "sources": [
+        {
+          "id": "ashlag-zohar",
+          "at": "Preface, section 7"
+        }
+      ],
+      "links": [
+        "transduction",
+        "four",
+        "alchemy"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The glasses are the Sefirot wisdom, understanding, beauty and kingdom. The light itself never changes. The alchemists name almost the same row for their Work: black, white, yellow and red."
+    },
+    {
+      "text": "You read the black letters. But it is the white of the page that gives them their shape.",
+      "sources": [
+        {
+          "id": "ashlag-zohar",
+          "at": "Preface, sections 8 and 28"
+        }
+      ],
+      "links": [
+        "gematria"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The white stands for the light that nobody can grasp by itself. We notice it only where something stands in its way."
+    },
+    {
+      "text": "One candle lights ten thousand others and loses nothing.",
+      "sources": [
+        {
+          "id": "ashlag-zohar",
+          "at": "Preface, section 32"
+        }
+      ],
+      "links": [
+        "transduction",
+        "one"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "So the source is not made less by what it gives. In another old picture iron rings hang from a magnet, and each holds more weakly than the one before. Both are true, of different things: a flame feeds on new wax each time, a magnet’s pull is shared out."
+    },
+    {
+      "text": "In the spirit, near means alike. Two who love the same things are close, and two who are opposite stand as far apart as east and west.",
+      "sources": [
+        {
+          "id": "ashlag-zohar",
+          "at": "Introduction, sections 8 and 9"
+        }
+      ],
+      "links": [
+        "resonance",
+        "two"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "An axe cuts a stone from the rock. What cuts a soul from God is only that it has become different. So the way back is not a journey. It is a change."
+    },
+    {
+      "text": "Stone, plant, animal, human: each step feels more. Only the human being feels what another feels.",
+      "sources": [
+        {
+          "id": "ashlag-zohar",
+          "at": "Introduction, sections 35 to 38"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm",
+        "four"
+      ],
+      "against": [
+        {
+          "id": "bartal-2011",
+          "at": ""
+        }
+      ],
+      "sort": "taught",
+      "note": "A stone moves only as a whole. Plants grow each by itself, but they drop their leaves together. Every animal goes its own way. To feel the joy and pain of others, he says, is to hold the whole world. The thought about people is worth keeping. About animals he was too strict: rats free a trapped companion, even when chocolate is waiting."
+    },
+    {
+      "text": "A worm was born in a radish and thought that the whole world was as bitter and dark as that. Then it put out its head.",
+      "sources": [
+        {
+          "id": "ashlag-zohar",
+          "at": "Introduction, section 40"
+        }
+      ],
+      "links": [
+        "aura",
+        "transduction"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The radish is the wish to have everything for oneself."
+    },
+    {
+      "text": "We never meet a thing itself. We meet only what it does to us.",
+      "sources": [
+        {
+          "id": "ashlag-zohar",
+          "at": "Preface, sections 12 and 34"
+        }
+      ],
+      "links": [
+        "transduction",
+        "quantum"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The eye gets light and the ear gets moving air. The picture is made at the back of the head, and we put it outside ourselves. Ashlag wants his readers to know this before they speak about heaven."
+    },
+    {
+      "text": "Cut a virtue loose from life, and it turns into its opposite. Whoever will not lie to save a life has lost the truth.",
+      "sources": [
+        {
+          "id": "ashlag-zohar",
+          "at": "Preface, section 15"
+        }
+      ],
+      "links": [
+        "one"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "He warns against ideas that float free of any real case. First look at a true word or a false one at work among people, and then judge."
+    },
+    {
+      "text": "The end comes first in the thought and last in the work, as with a house.",
+      "sources": [
+        {
+          "id": "ashlag-zohar",
+          "at": "Preface, sections 24 to 26; Introduction, section 4"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm",
+        "circle"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "First the finished house in the mind, then the plan, then wood and stones. So do not judge a thing while it is half done."
+    },
+    {
+      "text": "There are five worlds, five in each of them, and five in each of those. That makes 125 steps.",
+      "sources": [
+        {
+          "id": "ashlag-zohar",
+          "at": "Introduction, sections 41 to 43"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 72"
+        }
+      ],
+      "links": [
+        "fractals",
+        "five"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "The smallest part is built like the whole. It is the rule by which a fern or a coastline is drawn, only that here it stops after three rounds."
+    },
+    {
+      "text": "The mind is not the master of the house. First comes a wish, and then the thoughts that serve it.",
+      "sources": [
+        {
+          "id": "ashlag-zohar",
+          "at": "Introduction, sections 21 and 22"
+        }
+      ],
+      "links": [
+        "yoga"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "So he does not ask what people know. He asks what they want, and for whom."
+    },
+    {
+      "text": "What was buried rises again with its old faults, so that everyone can see it is the same one.",
+      "sources": [
+        {
+          "id": "ashlag-zohar",
+          "at": "Introduction, sections 25 to 28"
+        }
+      ],
+      "links": [
+        "alchemy",
+        "mysteries"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "He reads the rising of the dead as something within. A wish is given up, lies in the dark and comes back. The wish is the same, and the aim is new."
+    },
+    {
+      "text": "A rabbi told a man that he was ugly. Go to the craftsman who made me, said the man, and tell him.",
+      "sources": [
+        {
+          "id": "ashlag-zohar",
+          "at": "Introduction, section 4, after the Talmud"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Ashlag uses the old story to say: whoever despises a creature despises its maker."
+    },
+    {
+      "text": "The Zohar was written by Shimon bar Yochai in the second century.",
+      "sources": [
+        {
+          "id": "ashlag-zohar",
+          "at": "Introduction, sections 59 and 60"
+        }
+      ],
+      "links": [
+        "western-esotericism"
+      ],
+      "against": [
+        {
+          "id": "nli-zohar",
+          "at": ""
+        }
+      ],
+      "sort": "taught",
+      "note": "It became known only at the end of the 13th century, through Moses de León in Spain. Many scholars think that it was written close to that time. Ashlag knew of this and had a fine answer: if Moses de León wrote it, then he must think all the more of Moses de León."
+    },
+    {
+      "text": "A ladder is there to reach the attic. Whoever stops halfway has not understood the ladder.",
+      "sources": [
+        {
+          "id": "ashlag-zohar",
+          "at": "Introduction, section 58"
+        }
+      ],
+      "links": [
+        "seven",
+        "western-esotericism"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "So he named his own commentary: Sulam, the ladder. A book about the way is not yet the way."
+    }
+  ]
+}

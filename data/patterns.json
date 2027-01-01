@@ -422,6 +422,10 @@
         {
           "concept": "yoga",
           "claim": "Seven great planes"
+        },
+        {
+          "concept": "sefirot",
+          "claim": "A ladder is there"
         }
       ],
       "why": [
@@ -594,6 +598,10 @@
         {
           "concept": "one",
           "claim": "Learn how things that were joined"
+        },
+        {
+          "concept": "sefirot",
+          "claim": "What was buried"
         }
       ],
       "why": [
@@ -646,6 +654,10 @@
         {
           "concept": "solomons-temple",
           "claim": "The temple is inside you"
+        },
+        {
+          "concept": "beyond-twelve",
+          "claim": "613: the commands"
         }
       ],
       "why": [
@@ -966,6 +978,10 @@
         {
           "concept": "macrocosm-and-microcosm",
           "claim": "If the blood and breath"
+        },
+        {
+          "concept": "sefirot",
+          "claim": "There are five worlds"
         }
       ],
       "why": [
@@ -1126,6 +1142,10 @@
         {
           "concept": "divine-farmer",
           "claim": "365 medicines"
+        },
+        {
+          "concept": "beyond-twelve",
+          "claim": "613: the commands"
         }
       ],
       "why": [
@@ -2478,6 +2498,10 @@
         {
           "concept": "yoga",
           "claim": "Yogi Ramacharaka never"
+        },
+        {
+          "concept": "sefirot",
+          "claim": "The Zohar was written"
         }
       ],
       "why": [
@@ -2800,6 +2824,66 @@
       ],
       "test": "Count the parts before and after. If nothing came and nothing went, the order did it.",
       "try": "Take the letters of one word and make another word from them. You have added nothing. Where does the new meaning come from?"
+    },
+    {
+      "id": "own-glass",
+      "name": "Each through their own glass",
+      "figure": "aura",
+      "lead": "A worm in a radish, a lion that would give its god a mane, a light that takes the colour of the window. Again and again someone notices: part of what I see is me.",
+      "see": [
+        {
+          "concept": "sefirot",
+          "claim": "One light without"
+        },
+        {
+          "concept": "sefirot",
+          "claim": "A worm was born"
+        },
+        {
+          "concept": "sefirot",
+          "claim": "We never meet"
+        },
+        {
+          "concept": "first-gods",
+          "claim": "If bulls and lions"
+        },
+        {
+          "concept": "aura",
+          "claim": "We look at the world"
+        },
+        {
+          "concept": "aura",
+          "claim": "Some people really do see"
+        },
+        {
+          "concept": "crystals",
+          "claim": "The pictures are not in the crystal ball"
+        },
+        {
+          "concept": "macrocosm-and-microcosm",
+          "claim": "This world is the reflection"
+        },
+        {
+          "concept": "omens",
+          "claim": "The same kind of birth"
+        }
+      ],
+      "why": [
+        {
+          "by": "Body",
+          "text": "Eyes and ears pass on only a narrow part of what is there, and the brain fills in the rest."
+        },
+        {
+          "by": "Habit",
+          "text": "We notice what we have a word for."
+        },
+        {
+          "by": "Modesty",
+          "text": "Many teachers say it so that their pupils do not take the teaching itself for the thing."
+        }
+      ],
+      "test": "Let two people look at the same thing without speaking to each other. Where they agree, it may be in the thing. Where they differ, look at the glass.",
+      "try": "Ask a friend to draw your room from memory. What is missing tells you about your friend, and what you miss tells you about yourself."
     }
   ]
 }

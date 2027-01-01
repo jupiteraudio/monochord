@@ -69,6 +69,7 @@ Teachings > Western esotericism. Holds: Alchemy, The Theosophical Society, Gospe
 - [The mysteries](mysteries.md): Thin leaves of gold in graves tell the dead what to say.
 - [The number one](one.md): Its Pythagorean names include mind, Apollo, the seed, the axis and the tower of Jupiter.
 - [Pentagram](pentagram.md): The Pythagoreans used the pentagram as a password among themselves and called it Health.
+- [Sefirot](sefirot.md): The Zohar was written by Shimon bar Yochai in the second century.
 - [The number seven](seven.md): Seven is the birthday of the world: a feast for all the Earth, not for one city.
 - [Solomon's temple](solomons-temple.md): Its remains have been found.
 - [The number ten](ten.md): Ten powers come in the new birth and drive out twelve torments. The human being is then made divine.

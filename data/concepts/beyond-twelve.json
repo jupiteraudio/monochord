@@ -18,6 +18,7 @@
     "260",
     "360",
     "365",
+    "613",
     "forty-two",
     "forty two",
     "quarantadue",
@@ -37,9 +38,10 @@
     108,
     260,
     360,
-    365
+    365,
+    613
   ],
-  "summary": "From thirteen to 365: calendars, letters, judges, names and beads.",
+  "summary": "From thirteen to 613: calendars, letters, judges, names and beads.",
   "roots": [],
   "roots_source": "",
   "roots_note": "Etymology still to be read.",
@@ -612,6 +614,27 @@
       "against": [],
       "sort": "taught",
       "note": "Thirty is the smallest number that both five and six divide. In thirty years there are 720 breaths of the year, 24 each year, and in sixty there are 1,440."
+    },
+    {
+      "text": "613: the commands in the Torah. 365 say do not, one for each day of the Sun. 248 say do, one for each part of the body.",
+      "sources": [
+        {
+          "id": "makkot-23b",
+          "at": ""
+        },
+        {
+          "id": "ashlag-zohar",
+          "at": "Preface, section 38"
+        }
+      ],
+      "links": [
+        "twelve",
+        "macrocosm-and-microcosm",
+        "sefirot"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Rabbi Simlai said it in the third century. He did not give a list. When scholars later tried to count, they did not agree on which ones belong to it."
     }
   ]
 }

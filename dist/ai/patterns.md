@@ -173,6 +173,7 @@ A soul, a goddess or a seeker goes through seven gates, and gives something up o
 - Seven powers of anger stop the soul and ask where it comes from: darkness, desire, ignorance and four more. Note: She passes by naming what no longer holds her. Mary Magdalene tells the story. Peter doubts that a woman was told such a thing, and Levi defends her. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Gospel of Mary, page 16.
 - The soul puts on a garment at each planet on its way down, and takes it off again on its way up. Note: The garments are the passions and the gifts of a life. In the rites of Mithras there were seven grades, and each had its own dress. Cumont thinks that they stood for these seven garments. [Single witness. Taught or told] For: Franz Cumont, The Oriental Religions in Roman Paganism, chapter V, and note 54 to chapter VI.
 - Seven great planes, each with seven parts, and each part with seven more. Note: That makes 343, and the book says: and so on. The planes are not places. They fill the same room, as sunlight, lamplight and X-rays do. Fine things pass through every sieve, coarse ones stay where they are. [Single witness. Taught or told] For: Yogi Ramacharaka (William Walker Atkinson), Fourteen Lessons in Yogi Philosophy and Oriental Occultism, lesson 11.
+- A ladder is there to reach the attic. Whoever stops halfway has not understood the ladder. Note: So he named his own commentary: Sulam, the ladder. A book about the way is not yet the way. [Single witness. Taught or told] For: Yehuda Ashlag, with talks by Michael Laitman, Introduction to the Book of Zohar, volume 2, Introduction, section 58.
 
 Why it may be so:
 
@@ -243,6 +244,7 @@ The dreamer is cut in pieces, the king dies in the flask, a giant becomes the wo
 - The elements must first die and turn black. Without that the Work cannot be done. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 491.
 - The Work told as a wedding: king and queen die, are dissolved, become an egg, a bird and ash, and wake again. [Single witness. Taught or told] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, days 4 to 6.
 - Learn how things that were joined come apart, and how things that were parted join again. Note: Whoever understands this has had the highest of three washings. Alchemists later put it as a rule for the work: dissolve and bind. That the one comes from the other is not shown. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Zostrianos, VIII 23.
+- What was buried rises again with its old faults, so that everyone can see it is the same one. Note: He reads the rising of the dead as something within. A wish is given up, lies in the dark and comes back. The wish is the same, and the aim is new. [Single witness. Taught or told] For: Yehuda Ashlag, with talks by Michael Laitman, Introduction to the Book of Zohar, volume 2, Introduction, sections 25 to 28.
 
 Why it may be so:
 
@@ -265,6 +267,7 @@ Ten fingers, two arms, one head. Long before there were rulers people measured w
 - Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep. Note: The ark is 300 cubits long, 50 wide and 30 high. Checked: 300 is 6 x 50 and 10 x 30. [Single witness. Taught or told] For: Augustine of Hippo, tr. M. Dods, The City of God, book XV, ch. 26.
 - Skin is like the sky, flesh like the earth, bones like mountains, veins like rivers, blood like the sea and hair like plants. Note: A Zoroastrian book in Middle Persian, written down about the 9th century from older matter. [Single witness. Taught or told] For: Encyclopaedia Iranica, Microcosm and macrocosm, quoting the Bundahishn, ch. 28.
 - The temple is inside you. Knock on yourself as on a door. Note: You were a temple, the teacher says, and have made yourself a tomb. Light the lamp again, drive out the traders and serve there as your own priest. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Teachings of Silvanus, VII 106 to 109 and 117.
+- 613: the commands in the Torah. 365 say do not, one for each day of the Sun. 248 say do, one for each part of the body. Note: Rabbi Simlai said it in the third century. He did not give a list. When scholars later tried to count, they did not agree on which ones belong to it. [Several witnesses. Taught or told] For: Babylonian Talmud, Makkot 23b, the saying of Rabbi Simlai; Yehuda Ashlag, with talks by Michael Laitman, Introduction to the Book of Zohar, volume 2, Preface, section 38.
 
 Why it may be so:
 
@@ -390,6 +393,7 @@ A garden in every drop. A tower made of towers. The sky in a human being. Again 
 - Egypt is the image of heaven, and its temples are the temple of the whole world. Note: The praise turns into a lament. The gods will leave, the river will run with blood, and of all the holy things only stories will remain. It was written when the old temples were still open. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Asclepius, VI 70.
 - This world is the reflection of a reflection. Note: Its maker saw only an image and copied that. Each level is modelled on the one above it and is a little less exact. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Zostrianos, VIII 10.
 - If the blood and breath of all people were alike, the world would be one and nothing would be in disorder. Note: But I asked about one person, says the emperor, not about the world. The answer: one person too has unruly breath, as the world has unruly people. It is the same thing at two sizes. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 40.
+- There are five worlds, five in each of them, and five in each of those. That makes 125 steps. Note: The smallest part is built like the whole. It is the rule by which a fern or a coastline is drawn, only that here it stops after three rounds. [Several witnesses. Can be worked out] For: Yehuda Ashlag, with talks by Michael Laitman, Introduction to the Book of Zohar, volume 2, Introduction, sections 41 to 43; Monochord, Our own sums, with the code to run them again, question 72.
 
 Why it may be so:
 
@@ -457,6 +461,7 @@ Twelve months, twelve channels, twelve signs, 365 days, 365 joints. From China t
 - 360: ten powers and twelve powers multiply until together they fill the days of a year. Note: The ten come from Word and Life, the twelve from Man and Church. The ten grow to a hundred and the twelve to three hundred and sixty. The year is the full measure of the world above. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., A Valentinian Exposition, XI 30.
 - The number of pricks follows the Moon: one on the first day, two on the second, up to fifteen, and then down again. Note: The needle goes in on the other side: pain on the left is treated on the right. It shows how the calendar ruled the hand. That it works better so has not been shown. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, ch. 63.
 - 365 medicines, one for each day of the year. Note: The book says so itself: one for each degree of the sky. The same years gave the body 365 joints. Later editors had to count some medicines as one and split others to keep the number. [Single witness. Taught or told] For: Anonymous, in the edition of Sun Xingyan (1799), The Divine Farmer's Materia Medica (Shennong bencao jing), on the three grades.
+- 613: the commands in the Torah. 365 say do not, one for each day of the Sun. 248 say do, one for each part of the body. Note: Rabbi Simlai said it in the third century. He did not give a list. When scholars later tried to count, they did not agree on which ones belong to it. [Several witnesses. Taught or told] For: Babylonian Talmud, Makkot 23b, the saying of Rabbi Simlai; Yehuda Ashlag, with talks by Michael Laitman, Introduction to the Book of Zohar, volume 2, Preface, section 38.
 
 Why it may be so:
 
@@ -1038,6 +1043,7 @@ A writer has something to say, and signs with the name of somebody who lived lon
 - One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed. Note: Jung signed the text with the name of Basilides, a Gnostic teacher of the 2nd century, but wrote it himself. Most other sources on this page see four as solid and just. [Single witness. Taught or told] For: C. G. Jung, Seven Sermons to the Dead, Sermon IV.
 - The soul is a king's child sent to a far country for a pearl. It falls asleep there, and a letter from home wakes it. Note: From a different book under the name of Thomas. The child is met on the way home by its own robe, which looks back at it like a mirror. That the child stands for the soul is the usual reading, not a statement in the poem. [Single witness. Taught or told] For: Acts of Thomas, translated by M. R. James, The Hymn of the Soul, or of the Pearl, 108-113.
 - Yogi Ramacharaka never lived. The books were written by William Walker Atkinson, a lawyer from Baltimore. Note: He used more than a dozen names. As Swami Panchadasi he wrote The Human Aura, and he is widely thought to be behind The Kybalion too. Thirteen Ramacharaka books went round the world, and for many readers they were the first yoga. [Several witnesses. About the past] For: Philip Deslippe, Charting the Early History of Modern Yoga Through Latin America and Iberia with the Works of Yogi Ramacharaka; Wikipedia, William Walker Atkinson.
+- The Zohar was written by Shimon bar Yochai in the second century. Note: It became known only at the end of the 13th century, through Moses de León in Spain. Many scholars think that it was written close to that time. Ashlag knew of this and had a fine answer: if Moses de León wrote it, then he must think all the more of Moses de León. [Disputed. Taught or told] For: Yehuda Ashlag, with talks by Michael Laitman, Introduction to the Book of Zohar, volume 2, Introduction, sections 59 and 60. Against: National Library of Israel, The Zohar.
 
 Why it may be so:
 
@@ -1178,3 +1184,27 @@ Why it may be so:
 How to test it: Count the parts before and after. If nothing came and nothing went, the order did it.
 
 Try it: Take the letters of one word and make another word from them. You have added nothing. Where does the new meaning come from?
+
+## Each through their own glass
+
+A worm in a radish, a lion that would give its god a mane, a light that takes the colour of the window. Again and again someone notices: part of what I see is me.
+
+- One light without any colour falls through four glasses: white, red, green and black. Only the glass gives it a colour. Note: The glasses are the Sefirot wisdom, understanding, beauty and kingdom. The light itself never changes. The alchemists name almost the same row for their Work: black, white, yellow and red. [Single witness. Taught or told] For: Yehuda Ashlag, with talks by Michael Laitman, Introduction to the Book of Zohar, volume 2, Preface, section 7.
+- A worm was born in a radish and thought that the whole world was as bitter and dark as that. Then it put out its head. Note: The radish is the wish to have everything for oneself. [Single witness. Taught or told] For: Yehuda Ashlag, with talks by Michael Laitman, Introduction to the Book of Zohar, volume 2, Introduction, section 40.
+- We never meet a thing itself. We meet only what it does to us. Note: The eye gets light and the ear gets moving air. The picture is made at the back of the head, and we put it outside ourselves. Ashlag wants his readers to know this before they speak about heaven. [Single witness. Taught or told] For: Yehuda Ashlag, with talks by Michael Laitman, Introduction to the Book of Zohar, volume 2, Preface, sections 12 and 34.
+- If bulls and lions could draw, their gods would look like bulls and lions. Note: Xenophanes wrote it in the 6th century BC. For him God is one, and all of him sees, hears and thinks. [Single witness. Taught or told] For: Gilbert Murray, Five Stages of Greek Religion, chapter I, on Xenophanes.
+- We look at the world through the cloud of our own habits of thought, as through coloured glass. Note: Besant and Leadbeater mean it literally. It is also a good picture of something that psychology finds again and again: a mood colours what we notice. [Single witness. Taught or told] For: Annie Besant and C. W. Leadbeater, Thought-Forms, The form and its effect.
+- Some people really do see a colour around a friend. It is made in their own brain. Note: It is called synaesthesia: one sense wakes another, as when a name has a colour. The woman in the study saw purple or blue for people she knew. So a seer can be honest, and the colour can still not be in the air. [Disputed. Can be tested] For: University College London, Why some people see auras around their loved ones. Against: Skepticblog, Is Aura Reading Synaesthesia? Probably Not.
+- The pictures are not in the crystal ball. A mist comes between, and the soul sees. Note: So wrote the historian Ibn Khaldun in the 14th century. Kunz tells of a woman who had thrown away a letter and forgot the address. She looked into her crystal and read it there. She had seen it before, and the ball gave it back. [Single witness. Taught or told] For: George Frederick Kunz, The Curious Lore of Precious Stones, ch. VI, after Ibn Khaldun.
+- This world is the reflection of a reflection. Note: Its maker saw only an image and copied that. Each level is modelled on the one above it and is a little less exact. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Zostrianos, VIII 10.
+- The same kind of birth was read against the Protestants in 1569 and against the Pope in 1605. Note: Both times twins had grown together. Between the two dates France had made peace with its Protestants. The sign stayed the same, and its meaning followed the times. [Single witness. About the past] For: Morris Jastrow, Babylonian-Assyrian Birth-Omens and Their Cultural Significance, part X.
+
+Why it may be so:
+
+- Body: Eyes and ears pass on only a narrow part of what is there, and the brain fills in the rest.
+- Habit: We notice what we have a word for.
+- Modesty: Many teachers say it so that their pupils do not take the teaching itself for the thing.
+
+How to test it: Let two people look at the same thing without speaking to each other. Where they agree, it may be in the thing. Where they differ, look at the glass.
+
+Try it: Ask a friend to draw your room from memory. What is missing tells you about your friend, and what you miss tells you about yourself.

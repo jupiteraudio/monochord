@@ -8177,5 +8177,65 @@
     "short": "Calvin University",
     "rights": "Free to read, short passage read",
     "kind": "reference"
+  },
+  {
+    "id": "ashlag-zohar",
+    "author": "Yehuda Ashlag, with talks by Michael Laitman",
+    "short": "Ashlag",
+    "title": "Introduction to the Book of Zohar, volume 2",
+    "year": 2005,
+    "when": "2005",
+    "kind": "modern",
+    "rights": "In copyright; read whole",
+    "url": "https://www.kabbalah.info/",
+    "witness": "ashlag-zohar"
+  },
+  {
+    "id": "makkot-23b",
+    "author": "Babylonian Talmud",
+    "short": "Talmud",
+    "title": "Makkot 23b, the saying of Rabbi Simlai",
+    "year": 500,
+    "when": "500",
+    "kind": "primary",
+    "rights": "Free to read, short passage read",
+    "url": "https://voices.sefaria.org/sheets/409514.21",
+    "witness": "makkot-23b"
+  },
+  {
+    "id": "bartal-2011",
+    "author": "Inbal Ben-Ami Bartal, Jean Decety and Peggy Mason",
+    "short": "Bartal",
+    "title": "Empathy and Pro-Social Behavior in Rats",
+    "year": 2011,
+    "when": "2011",
+    "kind": "scholarship",
+    "rights": "Free to read, short passage read",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3760221",
+    "witness": "bartal-2011"
+  },
+  {
+    "id": "nli-zohar",
+    "author": "National Library of Israel",
+    "short": "National Library of Israel",
+    "title": "The Zohar",
+    "year": 2026,
+    "when": "2026",
+    "kind": "reference",
+    "rights": "Free to read, short passage read",
+    "url": "https://www.nli.org.il/en/discover/judaism/jewish-bookshelf/zohar",
+    "witness": "nli-zohar"
+  },
+  {
+    "id": "mjl-makkot",
+    "author": "My Jewish Learning",
+    "short": "My Jewish Learning",
+    "title": "Makkot 24",
+    "year": 2025,
+    "when": "2025",
+    "kind": "reference",
+    "rights": "Free to read, short passage read",
+    "url": "https://www.myjewishlearning.com/article/makkot-24/",
+    "witness": "mjl-makkot"
   }
 ]

@@ -95,6 +95,7 @@ Number > Numbers and their meanings > The number two.
 - [Quantum](quantum.md): Two particles can share one state. Measure one, and the other fits, however far away.
 - [Relativity](relativity.md): Speeds do not simply add, but intervals do. A fifth and a fourth make an octave, in the sky as on the string.
 - [One law, many bodies](same-law.md): Many chemical reactions and all radioactive atoms fade by halves: the same time for each half.
+- [Sefirot](sefirot.md): In the spirit, near means alike. Two who love the same things are close, and two who are opposite stand as far apart as east and west.
 - [Patterns that make themselves](self-made-patterns.md): Two chemicals that react and spread can make spots and stripes from an even mixture.
 - [The number six](six.md): Six joins male and female, because it is two times three.
 - [Solomon's temple](solomons-temple.md): Two bronze pillars stood at the entrance and had names: Jachin and Boaz.

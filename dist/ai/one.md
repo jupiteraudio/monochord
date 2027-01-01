@@ -97,6 +97,7 @@ Number > Numbers and their meanings > The number one.
 - [The number six](six.md): Essence, breath, sweat, moisture, blood and vessel: six names for one breath.
 - [Chinese medicine](chinese-medicine.md): Essence, breath, sweat, moisture, blood and vessel: six names for one breath.
 - [Gods that travel](travelling-gods.md): There is one God, and we call him by many names because we do not know his own.
+- [Sefirot](sefirot.md): One candle lights ten thousand others and loses nothing.
 - [The Theosophical Society](theosophy.md): In 1894 Rudolf Steiner wrote that you cannot understand a person through their people, family or sex. Each one is a riddle of their own.
 - [Tales that travel](travelling-tales.md): William Tell shot an apple from the head of his son. A Danish king had forced another archer to do so, in a book written a century before.
 - [Equilateral triangle](triangle.md): The triangle in your head and the triangle in mine are one triangle, although we are two.

@@ -99,6 +99,7 @@ Number > Numbers and their meanings > The number seven.
 - [The number one](one.md): White light holds many colours. A prism spreads them, a lens gathers them, and the light is white again.
 - [Signs of the planets](planet-glyphs.md): The signs of the planets go back to Greek handwriting of late antiquity.
 - [Squares of the planets](planetary-squares.md): Each planet has its square: Saturn three rows, Jupiter four, Mars five, the Sun six, Venus seven, Mercury eight, the Moon nine.
+- [Sefirot](sefirot.md): A ladder is there to reach the attic. Whoever stops halfway has not understood the ladder.
 - [Western esotericism](western-esotericism.md): Seven is the birthday of the world: a feast for all the Earth, not for one city.
 - [Tetractys](tetractys.md): Within ten, seven neither makes another number nor is made by one. So it was called motherless, and likened to the ruler of all.
 - [Music of the spheres](music-of-the-spheres.md): Seven strings of the lyre answer to seven planets.
