@@ -103,3 +103,4 @@ Number > Numbers and their meanings > The number three.
 - [The number twelve](twelve.md): Twelve places on a circle fall into four triangles and three squares.
 - [Vortex mathematics](vortex-mathematics.md): 3 and 6 turn into each other, and 9 stays 9. Rodin calls 9 the control, and spirit.
 - [World tree](world-tree.md): Three seeds of the tree of life are laid under the tongue of dead Adam. A cedar, a cypress and a pine grow from them, join into one trunk, and become the wood of the Cross.
+- [Yoga](yoga.md): There are three roads and one goal: training the mind, working without asking for a reward, and seeking to know.

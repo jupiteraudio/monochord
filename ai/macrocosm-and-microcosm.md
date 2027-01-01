@@ -116,3 +116,4 @@ Cosmos > As above, so below. Holds: Chakras, Chinese medicine, Iridology, Microb
 - [Tales that travel](travelling-tales.md): What do you see in the full Moon? A man with a bundle of sticks, a hare, or two children with a pail of water.
 - [The number twelve](twelve.md): Twelve simple letters made the signs, the months and the limbs of the body.
 - [World tree](world-tree.md): The human being is a plant of heaven, not of earth. The head is its root, and it hangs from the sky.
+- [Yoga](yoga.md): Everything that has happened is kept in a great memory. We see it only mirrored, as the sky in a lake.

@@ -83,3 +83,4 @@ Teachings > Western esotericism. Holds: Alchemy, The Theosophical Society, Gospe
 - [Gospel of Thomas](gospel-of-thomas.md): Esotericism is one hidden inner tradition behind all religions.
 - [Numbers and their meanings](numbers.md): Agrippa says that he reports many things rather than affirms them, and that he later took back much of the book.
 - [The number two](two.md): The oldest wisdom was cut twice, on stone to outlast a flood and on brick to outlast a fire.
+- [Yoga](yoga.md): Yogi Ramacharaka never lived. The books were written by William Walker Atkinson, a lawyer from Baltimore.

@@ -162,7 +162,7 @@
 - The Emerald Tablets of Thoth the Atlantean (Italian), Maurice Doreal, tr. Elio Lupo, c. 1930. Read whole. Given by Tommy and read whole. Presented as 38,000 years old. Its sources are Ptahhotep in the English of 1906, the Barddas and magazine stories of 1929.
 - Selected Writings, Paracelsus, ed. Jolande Jacobi, 16th century; ed. 1951. Read whole. An anthology in his own words. Start with man as a small world, then the chapter on alchemy: bringing to completion what nature leaves unfinished.
 - The Chymical Wedding of Christian Rosenkreutz, anonymous (Johann Valentin Andreae), 1616; tr. 1690. Read whole. A seven-day alchemical story, free of copyright. Seven weights test the guests: 126 of them each match a different combination.
-- Fourteen Lessons in Yogi Philosophy and Oriental Occultism, Yogi Ramacharaka, 1903. Searched, every page. Seven principles of man, vibration and aura, as told to Western readers.
+- Fourteen Lessons in Yogi Philosophy and Oriental Occultism, Yogi Ramacharaka, 1903. Read whole. Given by Tommy and read whole. Written by William Walker Atkinson of Chicago under an Indian name. It ranks peoples as higher and lower, as many books of its time did. We do not follow it there.
 - Attaining the Worlds Beyond, Michael Laitman, 2003. Searched, every page. Modern Kabbalah as a path of practice.
 - Introduction to the Book of Zohar, vol. 1, Yehuda Ashlag, with Michael Laitman, 20th century; ed. 2005. Searched, every page. Ashlag's Preface to the Wisdom of Kabbalah, Hebrew and English.
 - Introduction to the Book of Zohar, vol. 2, Yehuda Ashlag, with Michael Laitman, 20th century; ed. 2005. Searched, every page. More of Ashlag's introductions, with commentary.
@@ -927,3 +927,6 @@
 - The Emerald Tablets of Thoth: A Lovecraftian Plagiarism, Jason Colavito, 2014. Cited in the almanac. https://www.jasoncolavito.com/blog/the-emerald-tablets-of-thoth-a-lovecraftian-plagiarism
 - Pseudo-Dionysius the Areopagite, Stanford Encyclopedia of Philosophy, 2019. Cited in the almanac. https://plato.stanford.edu/entries/pseudo-dionysius-areopagite/
 - Ezekiel, chapter 1, The Bible, King James Version, 1611. Cited in the almanac. https://www.gutenberg.org/ebooks/10
+- Charting the Early History of Modern Yoga Through Latin America and Iberia with the Works of Yogi Ramacharaka, Philip Deslippe, 2024. Cited in the almanac. https://www.conferences.uni-hamburg.de/event/350/contributions/1727/contribution.pdf
+- Yoga, St Andrews Encyclopaedia of Theology, 2024. Cited in the almanac. https://www.saet.ac.uk/Hinduism/Yoga
+- Descartes and the Pineal Gland, Stanford Encyclopedia of Philosophy, 2024. Cited in the almanac. https://plato.stanford.edu/archives/sum2024/entries/pineal-gland/

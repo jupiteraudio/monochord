@@ -110,3 +110,4 @@ Number > Numbers and their meanings > The number two.
 - [Cosmic octave](cosmic-octave.md): Half a string sounds the octave. Two to one is the first interval of all.
 - [Vortex mathematics](vortex-mathematics.md): Double one again and again, add the digits, and the result runs 1, 2, 4, 8, 7, 5 and starts anew.
 - [Western esotericism](western-esotericism.md): The oldest wisdom was cut twice, on stone to outlast a flood and on brick to outlast a fire.
+- [Yoga](yoga.md): Yoga first meant a yoke. Then it meant holding the senses steady, as a driver holds his horses.
