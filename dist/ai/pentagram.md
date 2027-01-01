@@ -48,3 +48,4 @@ Form > Golden ratio > Pentagram.
 - [Western esotericism](western-esotericism.md): The Pythagoreans used the pentagram as a password among themselves and called it Health.
 - [Gematria](gematria.md): The Pythagoreans wrote the letters of the Greek word for health in the inner angles of the star.
 - [Phi, pi and four](phi-pi-four.md): Phi is twice the cosine of a fifth of pi. That is exact.
+- [The pulse](pulse.md): When an illness walks round the five in the order of birth, it heals. When it jumps in the order of mastery, it is grave.

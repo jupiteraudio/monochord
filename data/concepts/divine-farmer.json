@@ -1,0 +1,196 @@
+{
+  "id": "divine-farmer",
+  "name": "The Divine Farmer",
+  "also": [
+    "Shennong",
+    "materia medica",
+    "herbal",
+    "herbs",
+    "three grades",
+    "five tastes"
+  ],
+  "numbers": [
+    3,
+    5,
+    365
+  ],
+  "summary": "The oldest Chinese book of medicines has 365 of them, one for every day. The best are said to make you as light as a bird.",
+  "roots": [],
+  "roots_note": "Shennong: the divine farmer, who tasted every plant.",
+  "timeline": [
+    {
+      "year": 100,
+      "when": "about the 1st century",
+      "text": "The Divine Farmer’s book sorts 365 medicines into three grades.",
+      "source": "yan-liu-poisons",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1799,
+      "when": "1799",
+      "text": "Sun Xingyan puts the lost book together again from quotations.",
+      "source": "shennong",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "365 medicines, one for each day of the year.",
+      "sources": [
+        {
+          "id": "shennong",
+          "at": "on the three grades"
+        }
+      ],
+      "links": [
+        "beyond-twelve",
+        "chinese-medicine"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The book says so itself: one for each degree of the sky. The same years gave the body 365 joints. Later editors had to count some medicines as one and split others to keep the number."
+    },
+    {
+      "text": "The highest medicines rule like a king and answer to heaven. The middle ones are ministers and answer to the human being. The lowest are servants, and answer to the earth.",
+      "sources": [
+        {
+          "id": "shennong",
+          "at": "openings of the three books"
+        }
+      ],
+      "links": [
+        "three"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The highest feed life, the middle feed our nature, and the lowest drive out illness. So the strong drugs that we would call real medicine stand at the bottom."
+    },
+    {
+      "text": "The body grows light. This promise stands in three of four entries of the top grade, and in one of twenty-five at the bottom.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 60"
+        },
+        {
+          "id": "shennong",
+          "at": ""
+        }
+      ],
+      "links": [
+        "levitation"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "103 of 138, then 18 of 109, then 4 of 99. Lightness was the sign of those who become immortal and fly. So the top of the list is not about illness at all."
+    },
+    {
+      "text": "The upper grade is sweet, and the lower one is sharp and bitter.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 60"
+        },
+        {
+          "id": "shennong",
+          "at": ""
+        }
+      ],
+      "links": [
+        "five"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Sweet is the first taste named in 40 of 100 entries at the top, and in 6 of 100 at the bottom. The tongue may have helped to sort: most food is mild, and many poisons are bitter."
+    },
+    {
+      "text": "The first medicine of all, called free of poison, is cinnabar. It is made of mercury.",
+      "sources": [
+        {
+          "id": "shennong",
+          "at": "book 1, cinnabar"
+        },
+        {
+          "id": "yan-liu-poisons",
+          "at": ""
+        },
+        {
+          "id": "wiki-elixir",
+          "at": ""
+        }
+      ],
+      "links": [
+        "alchemy",
+        "crystals"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "It is red like blood and never fades, and in the fire it turns into living silver. That looked like the secret of long life. Several emperors are said to have died of such elixirs. Never take it."
+    },
+    {
+      "text": "The plant that gave the world a drug against malaria is in the oldest herbal. It stands there for itching and lice.",
+      "sources": [
+        {
+          "id": "shennong",
+          "at": "book 3, qinghao"
+        },
+        {
+          "id": "su-artemisinin",
+          "at": ""
+        }
+      ],
+      "links": [
+        "chinese-medicine"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Another plant, changshan, is the one named for the shaking fevers. The hint for fever came some centuries later, in another book. An old list holds treasures, and does not know which ones they are."
+    },
+    {
+      "text": "Six mushrooms in six colours feed six parts of a person: red the heart and its wisdom, green the liver and its kindness, white the lungs and its courage.",
+      "sources": [
+        {
+          "id": "shennong",
+          "at": "book 1, the six mushrooms"
+        }
+      ],
+      "links": [
+        "five",
+        "aura"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Yellow feeds the spleen and makes people honest, black feeds the kidneys. Each has the taste that fits its colour. It looks as if the table of five came first, and the mushrooms were put into it."
+    },
+    {
+      "text": "Medicines are like people. Some help each other, some tame each other, and some must never meet.",
+      "sources": [
+        {
+          "id": "shennong",
+          "at": "on the seven ways to combine"
+        }
+      ],
+      "links": [
+        "tuned-matter"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The book names seven such ways. Modern pharmacists also keep lists of medicines that must not be taken together. Tell them about every herb you use."
+    },
+    {
+      "text": "Begin with a grain as small as millet. When the illness goes, stop.",
+      "sources": [
+        {
+          "id": "shennong",
+          "at": "on strong medicines"
+        }
+      ],
+      "links": [
+        "homeopathy"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "This is about strong drugs: the least that works, and no longer than needed. It is a good thought, and the plants themselves need a doctor."
+    }
+  ]
+}

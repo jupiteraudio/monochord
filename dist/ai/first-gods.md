@@ -64,7 +64,7 @@ Chaos in Greek is a gap, a yawning space. Theogony is the birth of the gods.
 
 ## Its place
 
-Teachings > The first gods. Holds: Gods that travel, The mysteries.
+Teachings > The first gods. Holds: Gods that travel, The mysteries, Tales that travel.
 
 ## Connected to
 

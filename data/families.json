@@ -135,7 +135,9 @@
             [
               "chinese-medicine",
               [
-                "reiki"
+                "reiki",
+                "pulse",
+                "divine-farmer"
               ]
             ],
             "iridology",
@@ -225,7 +227,8 @@
           "first-gods",
           [
             "travelling-gods",
-            "mysteries"
+            "mysteries",
+            "travelling-tales"
           ]
         ]
       ]

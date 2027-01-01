@@ -540,6 +540,24 @@
       "why": "It shows how an honest experience, a school that explains it and a test can each say something different, and all of it is worth knowing.",
       "try": "Do the test with the two hands: your own and one cut from grey paper, in dim light on a dark cloth. Write down what you see around each.",
       "ask": "When you feel the mood of a room as you walk in, what did you really notice?"
+    },
+    "pulse": {
+      "what": "The pulse is the push of the heart that you feel in an artery. In old medicine it was a language.",
+      "why": "It shows how a real feeling under the fingers can be joined to numbers from the sky, and how to tell the two apart.",
+      "try": "Find the pulse on your wrist. Count your beats during one calm breath, in and out. Is it four? Do it again after climbing the stairs.",
+      "ask": "What do your hands know that you could not put into words?"
+    },
+    "divine-farmer": {
+      "what": "The Divine Farmer is the hero who taught China to farm, and the name on its oldest book of medicines.",
+      "why": "It shows a whole culture sorting the things of the world, and what such an order can see and what it hides.",
+      "try": "Sort ten things from your kitchen by taste: sour, bitter, sweet, sharp, salty. Which taste do you eat every day, and which only a little of?",
+      "ask": "If you had to put all medicines in three grades, what would be at the top?"
+    },
+    "travelling-tales": {
+      "what": "Some stories are found in many lands, with the same bones and other clothes.",
+      "why": "Whoever looks for patterns must know that stories travel, and that a clever eye can find a pattern in anything.",
+      "try": "Tell a short story to a friend, who tells it to another, and so on through five people. Write down the last version. What stayed?",
+      "ask": "Which story of your own town have you also heard about another town?"
     }
   }
 }

@@ -53,3 +53,4 @@ Cosmos > As above, so below > Chakras > The aura.
 - [Iridology](iridology.md): Hold your hand in dim light against a dark cloth, with the eyes half closed. A pale rim appears around the fingers.
 - [As above, so below](macrocosm-and-microcosm.md): We look at the world through the cloud of our own habits of thought, as through coloured glass.
 - [Music of the spheres](music-of-the-spheres.md): Two pendulums draw a figure from the ratio of their swings. Besant asked whether a thought holds a ratio too.
+- [The Divine Farmer](divine-farmer.md): Six mushrooms in six colours feed six parts of a person: red the heart and its wisdom, green the liver and its kindness, white the lungs and its courage.

@@ -91,6 +91,8 @@ Number > Numbers and their meanings > Numbers beyond twelve.
 - [The number eight](eight.md): 13: seals on the way up. The first three belong to matter, the last to the one who keeps silent.
 - [Falling into step](in-step.md): 60: heaven counts by six and earth by five. They meet after thirty years, and all signs come round after sixty.
 - [Chinese medicine](chinese-medicine.md): A person has 365 joints, as the year has 365 days.
+- [The Divine Farmer](divine-farmer.md): 365 medicines, one for each day of the year.
 - [The number eleven](eleven.md): Eleven and twenty-two are master numbers and are not added up to one digit.
 - [Planets beyond Saturn](newer-planets.md): Half a round of Uranus takes 42 years.
 - [Orbits in step](orbits-in-step.md): After 600 years the Sun and the Moon stand together again at the same place.
+- [The pulse](pulse.md): A healthy pulse beats four times in one breath, says the Nan Jing. It also says that we breathe 13,500 times a day. The two do not fit.

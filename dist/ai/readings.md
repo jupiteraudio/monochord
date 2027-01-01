@@ -288,7 +288,7 @@
 - The Philosophy of Freedom, Rudolf Steiner, 1894, revised 1918. Read whole. Can a person be free, and how would we know? Steiner starts from thinking, the one thing we make ourselves and can still look at. Slow reading, and worth it. His later teaching on races goes against the chapter on the individual in this book. https://gutenberg.org/files/55761/55761-h/55761-h.htm
 - The Inner Classic of the Yellow Emperor (Huangdi neijing), Anonymous, c. 100 BCE. Read whole. The root of all Chinese medicine, in two halves of 81 chapters, the Suwen and the Lingshu. Both are read whole, in Chinese. https://github.com/xiaopangxia/TCM-Ancient-Books
 - The Divining Rod, Charles Latimer, 1876. Read whole. A railway engineer who believed in the rod, with a good collection of older reports. Read word by word. https://www.gutenberg.org/ebooks/45020
-- Curious Myths of the Middle Ages, Sabine Baring-Gould, 1866. Read in part. The chapter on the divining rod is read word by word. The others wait: the Sleepers of Ephesus, the Grail, the Man in the Moon. https://www.gutenberg.org/ebooks/36127
+- Curious Myths of the Middle Ages, Sabine Baring-Gould, 1866. Read whole. Read whole. Sleepers, tails, apples and the man in the Moon, traced from land to land. It also repeats old hatred of Jews in two chapters, and we leave that out. https://www.gutenberg.org/ebooks/36127
 - De Re Metallica, Georgius Agricola, tr. Herbert and Lou Hoover, 1556. Read in part. The first great book on mining. Read so far: how to find a vein, and the quarrel over the twig, at the end of book II. https://www.gutenberg.org/ebooks/38015
 - Letter to Ampère on a class of muscular movements, Michel-Eugène Chevreul, 1833. Read in part. The pendulum explained. So far known from a summary of the English translation. https://cdn.centerforinquiry.org/wp-content/uploads/sites/29/2001/07/22164826/p35.pdf
 - De la baguette divinatoire, Michel-Eugène Chevreul, 1854. Still to read. His whole book on the rod, the pendulum and turning tables. In French, free. https://fr.wikisource.org/wiki/De_la_baguette_divinatoire/Introduction
@@ -349,6 +349,8 @@
 - Babylonian-Assyrian Birth-Omens, Morris Jastrow, 1914. Read whole. Read whole with its notes. The lists, how they were made, and what came of them. https://www.gutenberg.org/ebooks/35791
 - Astrology: How to Make and Read Your Own Horoscope, Sepharial, 1920. Read whole. A small handbook of 1920. Read whole on 31 December. The rules for reading a chart on the Sky page follow it. https://www.gutenberg.org/ebooks/46963
 - Astronomica, Book II, with an English translation by H. W. Garrod, Marcus Manilius, about AD 15. Read in part. The passage on the gods of the signs. A free copy was found at the Warburg Institute. https://resources.warburg.sas.ac.uk/pdf/FAH250b2344483.pdf
+- The Classic of Difficulties (Nan Jing), Anonymous, 1st century. Read whole. Read whole in Chinese: 81 questions on the pulse, the channels and the needle. https://github.com/xiaopangxia/TCM-Ancient-Books
+- The Divine Farmer's Materia Medica, Anonymous, edition of Sun Xingyan, about the 1st century. Read whole. Read whole in Chinese, with the notes. We leave out doses. https://github.com/xiaopangxia/TCM-Ancient-Books
 - Elements, Book I, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html
 - Elements, subject index (Books I-XIII), Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/subjindex.html
 - Elements, Book XIII, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookXIII/bookXIII.html
@@ -908,3 +910,13 @@
 - Is Aura Reading Synaesthesia? Probably Not, Skepticblog, 2012. Cited in the almanac. https://skepticblog.org/2012/05/07/is-aura-reading-synaesthesia-probably-not/
 - Universal Patterns in Color-Emotion Associations, Psychological Science 31, D. Jonauskaite and others, 2020. Cited in the almanac. https://eprints.whiterose.ac.uk/id/eprint/169496/
 - Seeing red or feeling blue?, Emma Young, British Psychological Society, 2020. Cited in the almanac. https://bps.org.uk/node/1441
+- Nan Jing: The Classic of Difficult Issues, University of California Press, on the translation by Paul Unschuld, 2016. Cited in the almanac. https://www.ucpress.edu/books/nan-jing/hardcover
+- Experimental Studies of Inter-Rater Agreement in Traditional Chinese Medicine: A Systematic Review, Eric Jacobson and others, 2019. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC6864748
+- The reliable measurement of radial pulse characteristics, Emma King and others, 2002. Cited in the almanac. https://researchers.westernsydney.edu.au/en/publications/the-reliable-measurement-of-radial-pulse-characteristics/
+- Effects of Questionnaire-Based Diagnosis and Training on Inter-Rater Reliability, Scott Mist, Cheryl Ritenbaugh and Mikel Aickin, 2009. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC3188999
+- Herophilus on pulse, Schole 9, Eugene Afonasin and Anna Afonasina, 2015. Cited in the almanac. https://classics.nsu.ru/schole/9/9-1-afon-ger.pdf
+- The Divine Farmer's Materia Medica (Shennong bencao jing), Anonymous, in the edition of Sun Xingyan (1799), 100. Cited in the almanac. https://github.com/xiaopangxia/TCM-Ancient-Books
+- Poisons in the Premodern World, Yan Liu, 2021. Cited in the almanac. https://ethos.lps.library.cmu.edu/article/id/468/
+- Comme quoi Napoléon n’a jamais existé, Jean-Baptiste Pérès, 1827. Cited in the almanac. https://www.gutenberg.org/ebooks/56212
+- Henri IV, Archontology, with Jean-Pierre Babelon, 2026. Cited in the almanac. https://archontology.org/nations/france/france_roi2/henri4.php
+- Llewellyn and His Dog Gellert, and other folktales of type 178A, D. L. Ashliman, 2014. Cited in the almanac. https://sites.pitt.edu/~dash/type0178a.html

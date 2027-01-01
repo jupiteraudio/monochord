@@ -92,3 +92,4 @@ Cosmos > Astrology. Holds: Reading a birth chart, Planets beyond Saturn, Astrolo
 - [Gematria](gematria.md): Ptolemy leaves out lots and numbers, because he can find no cause in them.
 - [The great year](great-year.md): When all the planets meet in the Crab, the world burns. When they meet in the Goat, it drowns.
 - [Houses and quarters](houses.md): Signs follow the path of the Sun in a year. Houses follow the turning of the Earth in a day.
+- [Tales that travel](travelling-tales.md): Napoleon never lived. He is the Sun: born on an island like Apollo, with twelve marshals for the zodiac, rising in the east and setting in the western sea.

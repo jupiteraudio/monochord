@@ -1094,6 +1094,10 @@
         {
           "concept": "chinese-medicine",
           "claim": "The number of pricks"
+        },
+        {
+          "concept": "divine-farmer",
+          "claim": "365 medicines"
         }
       ],
       "why": [
@@ -1202,6 +1206,10 @@
         {
           "concept": "aura",
           "claim": "If the aura sticks out"
+        },
+        {
+          "concept": "pulse",
+          "claim": "Two trained testers"
         }
       ],
       "why": [
@@ -1250,6 +1258,10 @@
         {
           "concept": "iridology",
           "claim": "The charts do not agree"
+        },
+        {
+          "concept": "pulse",
+          "claim": "All twelve channels beat"
         }
       ],
       "why": [
@@ -1766,6 +1778,10 @@
         {
           "concept": "cosmic-octave",
           "claim": "Fold any number"
+        },
+        {
+          "concept": "travelling-tales",
+          "claim": "Napoleon never lived"
         }
       ],
       "why": [
@@ -2098,6 +2114,10 @@
         {
           "concept": "chinese-medicine",
           "claim": "Nine needles for nine things"
+        },
+        {
+          "concept": "divine-farmer",
+          "claim": "Six mushrooms"
         }
       ],
       "why": [
@@ -2246,6 +2266,14 @@
         {
           "concept": "western-esotericism",
           "claim": "All who walk the same road"
+        },
+        {
+          "concept": "travelling-tales",
+          "claim": "In Wales they show"
+        },
+        {
+          "concept": "travelling-tales",
+          "claim": "William Tell shot"
         }
       ],
       "why": [
@@ -2264,6 +2292,90 @@
       ],
       "test": "Find out who read whom, and when. Agreement counts most between people who never met, and about details that nobody would guess.",
       "try": "Take a saying that everybody knows. Look for its oldest source. How many of the later ones copied it?"
+    },
+    {
+      "id": "beyond-map",
+      "name": "Just beyond the map",
+      "figure": "travelling-tales",
+      "lead": "Paradise, the priest king, the people with tails, the land of the blessed: they are always real, and always one step further than anyone has been.",
+      "see": [
+        {
+          "concept": "travelling-tales",
+          "claim": "Paradise lay in the far east"
+        },
+        {
+          "concept": "travelling-tales",
+          "claim": "In Devon they said"
+        },
+        {
+          "concept": "theosophy",
+          "claim": "Masters in Tibet"
+        },
+        {
+          "concept": "travelling-gods",
+          "claim": "The highest god moved beyond"
+        }
+      ],
+      "why": [
+        {
+          "by": "Map",
+          "text": "A tale can live only where nobody can check it. When the map grows, the tale must move."
+        },
+        {
+          "by": "Longing",
+          "text": "The edge of the known is where hopes and fears have room."
+        },
+        {
+          "by": "Teaching",
+          "text": "Many teachers say that the place was never on a map. An old man tells Alexander that the way to Paradise is humility."
+        }
+      ],
+      "test": "Take one wonder and write down where it was said to be, century by century. Does it move away as fast as travellers come near?",
+      "try": "Where are the wonders of our own time said to live? Ask when somebody last went to look."
+    },
+    {
+      "id": "find-anything",
+      "name": "Who seeks will find",
+      "figure": "travelling-tales",
+      "lead": "Look for one number, one god or one shape, and soon it is everywhere. This is the danger of every page on this site.",
+      "see": [
+        {
+          "concept": "travelling-tales",
+          "claim": "Napoleon never lived"
+        },
+        {
+          "concept": "travelling-tales",
+          "claim": "The number 14 followed"
+        },
+        {
+          "concept": "travelling-tales",
+          "claim": "What do you see in the full Moon"
+        },
+        {
+          "concept": "cosmic-octave",
+          "claim": "Fold any number"
+        },
+        {
+          "concept": "leaf-spirals",
+          "claim": "All plants follow"
+        }
+      ],
+      "why": [
+        {
+          "by": "Count",
+          "text": "A long list has room for many hits. The misses are not written down."
+        },
+        {
+          "by": "Mind",
+          "text": "We are made to see faces, paths and reasons. It has kept us alive, and it does not switch off."
+        },
+        {
+          "by": "Kindness of numbers",
+          "text": "When a date is off by one, we round it without noticing. So was the birthday of a king."
+        }
+      ],
+      "test": "Name the number before you look, and count the misses too. Then look for its neighbour in the same way. If 13 does as well as 14, there was nothing in it.",
+      "try": "Choose any number from 1 to 31. Find it in the dates of your own life. Now try the next number."
     }
   ]
 }

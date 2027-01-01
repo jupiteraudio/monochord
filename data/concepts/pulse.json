@@ -1,0 +1,205 @@
+{
+  "id": "pulse",
+  "name": "The pulse",
+  "also": [
+    "pulse diagnosis",
+    "wrist",
+    "sphygmology",
+    "Nan Jing",
+    "four examinations"
+  ],
+  "numbers": [
+    4,
+    5,
+    81
+  ],
+  "summary": "Three fingers on a wrist. In China and in Greece doctors listened there for the whole body, and both heard numbers.",
+  "roots": [],
+  "roots_note": "Latin pulsus, a beat or a push.",
+  "timeline": [
+    {
+      "year": -300,
+      "when": "about 300 BC",
+      "text": "Herophilus in Alexandria measures the pulse with a water clock.",
+      "source": "afonasin-herophilus",
+      "lane": "wider"
+    },
+    {
+      "year": 100,
+      "when": "1st century",
+      "text": "The Nan Jing answers 81 questions, and the first is about the wrist.",
+      "source": "ucpress-nanjing",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "All twelve channels beat, and yet one place on the wrist is enough. There all of them meet.",
+      "sources": [
+        {
+          "id": "nan-jing",
+          "at": "question 1"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm",
+        "iridology"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "So the wrist becomes a small map of the body. The part near the hand stands for the chest and head, the middle for the belly, the part below for the legs. It is heaven, human and earth again."
+    },
+    {
+      "text": "Press as lightly as three beans weigh, and you meet the lungs. Six beans is the heart, nine the spleen, twelve the liver, and at the bone are the kidneys.",
+      "sources": [
+        {
+          "id": "nan-jing",
+          "at": "question 5"
+        }
+      ],
+      "links": [
+        "three"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Five organs lie one under the other, like tones from high to low. The steps are all threes."
+    },
+    {
+      "text": "The pulse of spring is a string, of summer a hook, of autumn a feather, of winter a stone.",
+      "sources": [
+        {
+          "id": "nan-jing",
+          "at": "question 15"
+        }
+      ],
+      "links": [
+        "five"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The images come from the trees. In spring they have no leaves yet, in summer the branches hang down, in autumn only bare twigs are left, and in winter the water is hard."
+    },
+    {
+      "text": "Who knows by looking is called a spirit. Who knows by listening is a sage, by asking an artist, and by touching the pulse a craftsman.",
+      "sources": [
+        {
+          "id": "nan-jing",
+          "at": "question 61"
+        }
+      ],
+      "links": [
+        "chinese-medicine",
+        "four"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Four ways to know a sick person, and the famous pulse is the lowest of the four. The same book says that the good needler trusts the left hand, the one that feels, and the poor one trusts the right."
+    },
+    {
+      "text": "When an illness walks round the five in the order of birth, it heals. When it jumps in the order of mastery, it is grave.",
+      "sources": [
+        {
+          "id": "nan-jing",
+          "at": "questions 53 and 54"
+        }
+      ],
+      "links": [
+        "five",
+        "pentagram"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Put five points on a circle. Step to the next one, and you draw a pentagon. Always skip one, and you draw a five-pointed star. With five points there are no other ways round, apart from going backwards."
+    },
+    {
+      "text": "A healthy pulse beats four times in one breath, says the Nan Jing. It also says that we breathe 13,500 times a day. The two do not fit.",
+      "sources": [
+        {
+          "id": "nan-jing",
+          "at": "questions 1 and 14"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 61"
+        }
+      ],
+      "links": [
+        "chinese-medicine",
+        "beyond-twelve"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Four times 13,500 in a day makes about 38 beats a minute, far too slow for most people. The four was felt on a wrist. The 13,500 was worked out from the sky: 16.2 measures of channel, fifty rounds a day."
+    },
+    {
+      "text": "The channels add up to 162 feet, which is twice 81. Fifty rounds are 8,100 feet, a hundred times 81. And the book has 81 questions.",
+      "sources": [
+        {
+          "id": "nan-jing",
+          "at": "questions 1 and 23"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 61"
+        }
+      ],
+      "links": [
+        "nine",
+        "music-of-the-spheres"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "81 is nine times nine, and the length of the first pitch pipe. We cannot prove that the lengths were chosen for it. But nobody measured a channel, so the number had to come from somewhere."
+    },
+    {
+      "text": "Herophilus of Alexandria sorted pulses by the ratios of music.",
+      "sources": [
+        {
+          "id": "afonasin-herophilus",
+          "at": ""
+        }
+      ],
+      "links": [
+        "music-of-the-spheres",
+        "resonance"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "He is said to have timed them with a small water clock. The theory of harmony gave him a beautiful order. The bodies of the sick did not keep to it."
+    },
+    {
+      "text": "Two trained testers agreed on the qualities of a pulse about eight times in ten.",
+      "sources": [
+        {
+          "id": "king-pulse",
+          "at": ""
+        }
+      ],
+      "links": [
+        "radiesthesia"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "They had first agreed on exact words for what they felt. So there is something to feel. Whether it shows the state of each organ is another question."
+    },
+    {
+      "text": "Ten healers saw the same people and came to different names for the illness. After training together they agreed far more.",
+      "sources": [
+        {
+          "id": "mist-tcm",
+          "at": ""
+        },
+        {
+          "id": "jacobson-tcm",
+          "at": ""
+        }
+      ],
+      "links": [
+        "in-step"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "The measure of agreement went from 0.11 to 0.62, where 1 is perfect. Agreement is not yet truth: a school can also agree on a mistake."
+    }
+  ]
+}

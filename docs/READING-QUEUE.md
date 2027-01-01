@@ -2,14 +2,6 @@
 
 Every text that is here and still to be read, in order. A night reads about 1,000 thousand characters, as measured on 31 December. The first estimate of 2,400 was too high. Update the list after each round.
 
-## Healing, the new subject
-
-| Text | Size, thousand characters | Night it is done, about |
-|---|---|---|
-| Classic of Difficulties (Nan Jing) | 148 | 5 |
-| The Divine Farmer's Materia Medica | 744 | 5 |
-| Curious Myths of the Middle Ages, the other chapters | 242 | 6 |
-
 ## Books given by Tommy
 
 | Text | Size, thousand characters | Night it is done, about |

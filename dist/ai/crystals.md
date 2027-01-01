@@ -147,6 +147,7 @@ Matter > Crystals.
 - [Quantum](quantum.md): Some diamonds shine in the dark after they have been in the sun.
 - [Iridology](iridology.md): The pictures are not in the crystal ball. A mist comes between, and the soul sees.
 - [Rows of numbers](number-series.md): A ruby lost its shine, and the jeweller feared a death. It was a drop of water.
+- [The Divine Farmer](divine-farmer.md): The first medicine of all, called free of poison, is cinnabar. It is made of mercury.
 - [The electric body](electric-body.md): Bone gives a voltage when it bends.
 - [Fractals](fractals.md): Nature is fractal.
 - [Floating bodies](levitation.md): A magnet floats above a very cold superconductor, which pushes its field out.

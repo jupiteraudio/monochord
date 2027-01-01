@@ -73,6 +73,7 @@ Number > Numbers and their meanings > The number three.
 - [Astrology](astrology.md): Egypt counted thirty-six: every ten days another group of stars rose at dawn.
 - [Numbers beyond twelve](beyond-twelve.md): 40: Moses stayed forty days on the mountain, three times over: for the law, its soul and the soul of its soul.
 - [Reading a birth chart](birth-chart.md): There are three kinds of friendship: one from the heart, one for gain and one for pleasure.
+- [The Divine Farmer](divine-farmer.md): The highest medicines rule like a king and answer to heaven. The middle ones are ministers and answer to the human being. The lowest are servants, and answer to the earth.
 - [The first gods](first-gods.md): Three kings rule heaven in turn, and each one falls to his youngest son.
 - [The number five](five.md): Five is marriage, because it joins the first even number with the first odd one.
 - [The number four](four.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
@@ -83,6 +84,7 @@ Number > Numbers and their meanings > The number three.
 - [Numbers and their meanings](numbers.md): Odd numbers are male and even ones female.
 - [The number one](one.md): The Way produced one, one produced two, two produced three, and three produced all things.
 - [Signs of the planets](planet-glyphs.md): Circle is spirit, crescent is soul, cross is matter.
+- [The pulse](pulse.md): Press as lightly as three beans weigh, and you meet the lungs. Six beans is the heart, nine the spleen, twelve the liver, and at the bone are the kidneys.
 - [Relativity](relativity.md): Speeds do not simply add, but intervals do. A fifth and a fourth make an octave, in the sky as on the string.
 - [The number seven](seven.md): Seven ages of life follow the planets: Moon, Mercury, Venus, Sun, Mars, Jupiter and, last, Saturn.
 - [The number six](six.md): Six joins male and female, because it is two times three.

@@ -52,6 +52,7 @@ Matter > The electric body > Radiesthesia.
 - [Crystals](crystals.md): Eighty people held real quartz or glass while they meditated. They felt the same things.
 - [The electric body](electric-body.md): One tree in the garden of Franklin was magnetised. A boy with covered eyes was led to four others, and fainted at the wrong one.
 - [Iridology](iridology.md): Shown only photographs, iris readers found the sick about as often as a coin would.
+- [The pulse](pulse.md): Two trained testers agreed on the qualities of a pulse about eight times in ten.
 - [Resonance](resonance.md): Everything sends out rays, and a sensitive person feels them. The pendulum only makes the feeling visible.
 - [Alchemy](alchemy.md): A forked hazel twig dips where metal lies below. Miners in Germany used it, and argued about it.
 - [Nikola Tesla](tesla.md): On glass or rubber soles the rod is dead. So the force must be electricity.

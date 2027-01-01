@@ -1,0 +1,204 @@
+{
+  "id": "travelling-tales",
+  "name": "Tales that travel",
+  "also": [
+    "folk tales",
+    "legends",
+    "Man in the Moon",
+    "Seven Sleepers",
+    "William Tell",
+    "Prester John",
+    "Gelert",
+    "earthly paradise"
+  ],
+  "numbers": [
+    7,
+    14
+  ],
+  "summary": "A dog in Wales was once a mongoose in India. Stories walk from land to land, and in each place people can show you the grave.",
+  "roots": [],
+  "roots_note": "Tale, from Old English talu: what is told.",
+  "timeline": [
+    {
+      "year": 540,
+      "when": "about 540",
+      "text": "The Indian story of the brahmin and the mongoose is translated into Persian.",
+      "source": "baring-gould-myths",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1165,
+      "when": "about 1165",
+      "text": "A letter from the priest king John goes round Europe. Nobody finds him.",
+      "source": "baring-gould-myths",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1827,
+      "when": "1827",
+      "text": "Jean-Baptiste Pérès proves, as a joke, that Napoleon is the Sun.",
+      "source": "peres-napoleon",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "In Wales they show the grave of Gelert, the dog who saved a child and was killed by mistake. The story comes from India, where he is a mongoose.",
+      "sources": [
+        {
+          "id": "baring-gould-myths",
+          "at": "The Dog Gellert"
+        },
+        {
+          "id": "ashliman-178a",
+          "at": ""
+        },
+        {
+          "id": "wiki-gelert",
+          "at": ""
+        }
+      ],
+      "links": [
+        "travelling-gods"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "On the way he was a weasel in Arabic, a polecat in Mongolia and a cat in Persia. Every land gave the part to an animal it knew. The name of the village is older than the dog, and seems to belong to a saint."
+    },
+    {
+      "text": "William Tell shot an apple from the head of his son. A Danish king had forced another archer to do so, in a book written a century before.",
+      "sources": [
+        {
+          "id": "baring-gould-myths",
+          "at": "William Tell"
+        }
+      ],
+      "links": [
+        "one"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "In Denmark he is Toki, and he too keeps more arrows ready for the king. Norway and the Faroe Islands have the tale, Finland has one where the son shoots, and a Persian poet has a sad one."
+    },
+    {
+      "text": "Seven young men fell asleep in a cave at Ephesus. They thought it was one night, and it was some two hundred years.",
+      "sources": [
+        {
+          "id": "baring-gould-myths",
+          "at": "The Seven Sleepers of Ephesus"
+        }
+      ],
+      "links": [
+        "seven",
+        "relativity"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "They hid from an emperor who hated Christians, and woke under one who was a Christian. The bread they wanted to buy cost coins that nobody knew. The Koran tells it too. Before them the Greek Epimenides slept 57 years in a cave."
+    },
+    {
+      "text": "A singer stays seven years in the mountain of Venus. A Swede stays forty years with the elves, and it feels like an hour.",
+      "sources": [
+        {
+          "id": "baring-gould-myths",
+          "at": "The Mountain of Venus"
+        }
+      ],
+      "links": [
+        "seven"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Baring-Gould found the same bones under many tales: someone goes inside a hill, longs for home, comes back, and does not belong any more."
+    },
+    {
+      "text": "What do you see in the full Moon? A man with a bundle of sticks, a hare, or two children with a pail of water.",
+      "sources": [
+        {
+          "id": "baring-gould-myths",
+          "at": "The Man in the Moon"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Germany sees the man, punished for working on a Sunday. India sees the hare, who gave himself as food to a hungry guest. The old North saw the children. The spots are the same for all."
+    },
+    {
+      "text": "Paradise lay in the far east of the map. When people had drawn the far east, it moved on.",
+      "sources": [
+        {
+          "id": "baring-gould-myths",
+          "at": "The Terrestrial Paradise"
+        }
+      ],
+      "links": [
+        "world-tree"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "It was in China, then on an island beyond India, then on a mountain too high for the Flood. Prester John, the priest king whom no one could find in Asia, moved to Ethiopia."
+    },
+    {
+      "text": "In Devon they said that the Cornish have tails. Old chronicles said it of the men of Kent, and the rest of Europe said it of all the English.",
+      "sources": [
+        {
+          "id": "baring-gould-myths",
+          "at": "Tailed Men"
+        }
+      ],
+      "links": [
+        "western-esotericism"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Travellers then said it of people in Africa and Asia. The tail is always on somebody else. Such tales were not harmless: they made it easier to treat people like animals."
+    },
+    {
+      "text": "Napoleon never lived. He is the Sun: born on an island like Apollo, with twelve marshals for the zodiac, rising in the east and setting in the western sea.",
+      "sources": [
+        {
+          "id": "peres-napoleon",
+          "at": ""
+        },
+        {
+          "id": "baring-gould-myths",
+          "at": "William Tell"
+        }
+      ],
+      "links": [
+        "astrology",
+        "twelve"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Pérès wrote it as a joke, in 1827, when many people had seen the living Napoleon. He wanted to show that anything can be read as a Sun myth. It is the best warning for a site like this one."
+    },
+    {
+      "text": "The number 14 followed King Henry IV of France all his life. He was born on the 14th, he was killed on the 14th, and his name has 14 letters.",
+      "sources": [
+        {
+          "id": "baring-gould-myths",
+          "at": "Fatality of Numbers"
+        },
+        {
+          "id": "archontology-henri",
+          "at": ""
+        },
+        {
+          "id": "own-queries",
+          "at": "question 62"
+        }
+      ],
+      "links": [
+        "numbers",
+        "gematria"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "He was born on the 13th. The list moved the day by one, and for centuries others copied it. A long life has hundreds of dates, so every day of the month comes up many times. Who looks only for 14 will find 14."
+    }
+  ]
+}

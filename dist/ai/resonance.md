@@ -80,6 +80,7 @@ Sound > Resonance. Holds: Falling into step, Cymatics, Transduction, The resonan
 - [Music of the spheres](music-of-the-spheres.md): The universe is a monochord: one string, fixed above to spirit and below to matter.
 - [Rows of numbers](number-series.md): The secret heartbeat of the prime numbers and the tones of heavy atoms keep the same distance.
 - [Orbits in step](orbits-in-step.md): Six planets of TRAPPIST-1 have periods close to 8:5, 5:3, 3:2, 3:2 and 4:3. The last ones are fifths and a fourth.
+- [The pulse](pulse.md): Herophilus of Alexandria sorted pulses by the ratios of music.
 - [Quadrivium](quadrivium.md): In a shorter form: number alone, number in space, number in time, and number in space and time.
 - [Quantum](quantum.md): The whole numbers of the atom arise as they do on a vibrating string, from the number of still points.
 - [Radiesthesia](radiesthesia.md): Everything sends out rays, and a sensitive person feels them. The pendulum only makes the feeling visible.

@@ -96,6 +96,7 @@ Number > Numbers and their meanings > The number four.
 - [Shapes of molecules](molecule-shapes.md): Pairs of electrons around an atom push each other away. Two make a line, three a triangle, four a tetrahedron, six an octahedron.
 - [Numbers and their meanings](numbers.md): All things are alike and none are equal. 22, 31 and 1,111 all come down to four, but each is four in its own way.
 - [Phi, pi and four](phi-pi-four.md): Four goes into pi in another way: 4 less 4/3, plus 4/5, less 4/7, and on without end.
+- [The pulse](pulse.md): Who knows by looking is called a spirit. Who knows by listening is a sage, by asking an artist, and by touching the pulse a craftsman.
 - [One law, many bodies](same-law.md): Light, sound, gravity and electric force from a point fade with the square of the distance.
 - [The number seven](seven.md): The year has four parts of three months, and one extra day stands at the head of each part: 360 and 4 make 364.
 - [The number twelve](twelve.md): Twelve places on a circle fall into four triangles and three squares.

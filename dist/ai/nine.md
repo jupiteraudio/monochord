@@ -81,5 +81,6 @@ Number > Numbers and their meanings > The number nine.
 - [Vortex mathematics](vortex-mathematics.md): Nine multiplied by any number leads back to nine.
 - [Numbers and their meanings](numbers.md): Add nine to a number, or take nine away, and its last digit sum stays the same. So nine stands for mere appearance.
 - [Crystals](crystals.md): India sets nine stones in one jewel, one for each planet, each in its own direction.
+- [The pulse](pulse.md): The channels add up to 162 feet, which is twice 81. Fifty rounds are 8,100 feet, a hundred times 81. And the book has 81 questions.
 - [The number seven](seven.md): The years of care are 7, 16, 25, 34, 43, 52 and 61. Each time nine years are added.
 - [World tree](world-tree.md): A great tree with roots under the ground holds nine worlds.

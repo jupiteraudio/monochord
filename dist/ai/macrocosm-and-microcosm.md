@@ -105,11 +105,13 @@ Cosmos > As above, so below. Holds: Chakras, Chinese medicine, Iridology, Microb
 - [Microbes](microbes.md): Life in the sea holds carbon, nitrogen and phosphorus as 106 to 16 to 1, and so does the deep water around it.
 - [The number nine](nine.md): Nine is the number of the human being, after the nine months in the womb.
 - [Omens](omens.md): Babylon had three great books to read the future in: the liver of a sheep, the sky, and births.
+- [The pulse](pulse.md): All twelve channels beat, and yet one place on the wrist is enough. There all of them meet.
 - [Patterns that make themselves](self-made-patterns.md): Ripples in sand and stripes of a zebra follow the same kind of rule.
 - [The number six](six.md): Six is the scale of the world. In six days it was finished, and on the sixth the human being was made.
 - [Solomon's temple](solomons-temple.md): Newton worked out the plan and measured it in a sacred cubit, longer than the common one by a sixth.
 - [Nikola Tesla](tesla.md): Atoms and molecules spin and move in orbits, much as the heavenly bodies do. He said this in 1891, 22 years before Bohr's model.
 - [The Theosophical Society](theosophy.md): A human being has seven parts, from the body up to pure spirit.
 - [Transduction](transduction.md): Iron rings hang from a magnet in a chain, and each holds more weakly than the one before. So every copy is fainter than its model.
+- [Tales that travel](travelling-tales.md): What do you see in the full Moon? A man with a bundle of sticks, a hare, or two children with a pail of water.
 - [The number twelve](twelve.md): Twelve simple letters made the signs, the months and the limbs of the body.
 - [World tree](world-tree.md): The human being is a plant of heaven, not of earth. The head is its root, and it hangs from the sky.

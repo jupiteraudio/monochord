@@ -449,6 +449,7 @@ Twelve months, twelve channels, twelve signs, 365 days, 365 joints. From China t
 - The powers of this world were given 1,460 years. Note: The text does not explain the number. But four times 365 is 1,460. The Egyptian year had 365 days and no leap day, so it slipped by one day in four years and came round again after 1,460. It may well be that great year. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Concept of Our Great Power, VI 46.
 - 360: ten powers and twelve powers multiply until together they fill the days of a year. Note: The ten come from Word and Life, the twelve from Man and Church. The ten grow to a hundred and the twelve to three hundred and sixty. The year is the full measure of the world above. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., A Valentinian Exposition, XI 30.
 - The number of pricks follows the Moon: one on the first day, two on the second, up to fifteen, and then down again. Note: The needle goes in on the other side: pain on the left is treated on the right. It shows how the calendar ruled the hand. That it works better so has not been shown. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, ch. 63.
+- 365 medicines, one for each day of the year. Note: The book says so itself: one for each degree of the sky. The same years gave the body 365 joints. Later editors had to count some medicines as one and split others to keep the number. [Single witness. Taught or told] For: Anonymous, in the edition of Sun Xingyan (1799), The Divine Farmer's Materia Medica (Shennong bencao jing), on the three grades.
 
 Why it may be so:
 
@@ -494,6 +495,7 @@ A pendulum, a healing hand, a photograph of an eye, a needle, a drop of water. A
 - Some people fall ill near phones and power lines. In 46 tests, with 1,175 of them, they could not tell when the field was on. Note: The illness is real. The field does not seem to be its cause. Strong fields do act on the body, and there are limits for them. [Single witness. Can be tested] For: G. James Rubin and others, Idiopathic environmental intolerance attributed to electromagnetic fields: an updated systematic review of provocation studies, abstract.
 - Three testers with a Vega machine could not tell who was allergic, in more than 1,500 tries on thirty people. Note: A skin test had shown before who was allergic and who was not. No tester did better than the others. [Single witness. Can be tested] For: George Lewith and others, Is electrodermal testing as effective as skin prick tests for diagnosing allergies? BMJ 322, results.
 - If the aura sticks out from the body, it should show past the edge of a door. In tests, seers did not find it there. Note: Somebody stands behind a wall, close to the doorway or further away, and the seer says which. One well known healer tried it ten times and did as well as luck. Other groups tried too, with the same result. [Single witness. Can be tested] For: Susan Blackmore, Out-of-Body Experiences: The Human Aura, on Tart and Palmer, and others.
+- Two trained testers agreed on the qualities of a pulse about eight times in ten. Note: They had first agreed on exact words for what they felt. So there is something to feel. Whether it shows the state of each organ is another question. [Single witness. Can be tested] For: Emma King and others, The reliable measurement of radial pulse characteristics.
 
 Why it may be so:
 
@@ -515,6 +517,7 @@ The sky holds a body, and the eye holds a body. People have drawn the whole huma
 - The body is a country. The heart is its ruler, the lungs the minister, the liver the general who makes the plans. Note: The stomach keeps the granary and the gall bladder decides. When the ruler is clear, says the chapter, those below are at peace. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), chapters 8 and 9, ch. 8.
 - Each of the seven planets has its organ in the body: the Sun, for one, is the heart. [Single witness. Taught or told] For: Wikipedia, Macrocosm and microcosm, on Fludd.
 - The charts do not agree. The same field belongs to one organ here and to another there. Note: If nature had drawn the map, different readers should find the same one. [Single witness. About the past] For: Lorenzo Iuliano, Daniele Veritti and Paolo Lanzetta, Iridology: biological plausibility, clinical evidence, and implications for ophthalmic practice, iris maps.
+- All twelve channels beat, and yet one place on the wrist is enough. There all of them meet. Note: So the wrist becomes a small map of the body. The part near the hand stands for the chest and head, the middle for the belly, the part below for the legs. It is heaven, human and earth again. [Single witness. Taught or told] For: Anonymous, under the name of Bian Que, The Classic of Difficulties (Nan Jing), question 1.
 
 Why it may be so:
 
@@ -734,6 +737,7 @@ Atom and solar system, body and star, chord and molecule: they look alike. Somet
 - The swings of a molecule make a chord, but not a consonant one. Note: Twelve molecules, from water to silane. Shake their tones a little and the chords are as pure as before. The exception is carbon dioxide with its near octave, and there the two swings really do mix. [Several witnesses. Can be worked out] For: Takehiko Shimanouchi, Tables of Molecular Vibrational Frequencies, Consolidated Volume I, tables; Monochord, Our own sums, with the code to run them again, question 12.
 - Marsh gas, one carbon with four hydrogens, has the angle at which the edges of soap foam meet: 109.5 degrees. Note: Both are four directions with equal room. Plato gave the tetrahedron to fire, and marsh gas burns. That is chance: a molecule of the same shape, with chlorine, was once used to put fires out. [Several witnesses. Can be tested] For: Paul McCord, University of Texas, Tetrahedral molecules, a guide to the repulsion of electron pairs, tetrahedral; Monochord, Our own sums, with the code to run them again, question 8.
 - Fold any number by octaves and it soon meets a note. With twelve notes, two of every five numbers land within a fifth of a semitone by chance. Note: So a meeting after octaves proves little. This holds for our own page as well: when we lower a tone by octaves, we do it to make it heard. It is no sign of a tie. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 5.
+- Napoleon never lived. He is the Sun: born on an island like Apollo, with twelve marshals for the zodiac, rising in the east and setting in the western sea. Note: Pérès wrote it as a joke, in 1827, when many people had seen the living Napoleon. He wanted to show that anything can be read as a Sun myth. It is the best warning for a site like this one. [Several witnesses. Can be tested] For: Jean-Baptiste Pérès, Comme quoi Napoléon n’a jamais existé; Sabine Baring-Gould, Curious Myths of the Middle Ages, William Tell.
 
 Why it may be so:
 
@@ -889,6 +893,7 @@ A system begins with things that people have seen. Then it goes on by itself and
 - The lists run on past what can happen. They say what it means if a ewe has ten lambs. Note: Twins and triplets are real, so the priests simply went on counting. A system likes to be complete. It fills its empty places by rule, even where nobody has ever looked. [Single witness. About the past] For: Morris Jastrow, Babylonian-Assyrian Birth-Omens and Their Cultural Significance, parts III and IV.
 - Every country received a sign: Britain the Ram, Italy the Lion, Spain the Archer. Note: Ptolemy divides the known world into four quarters, one for each group of three signs. He wrote in Egypt, and the people around him come out as the cleverest. A map like this also shows where its maker stood. [Single witness. About the past] For: Claudius Ptolemy, Tetrabiblos, Book II, tr. J. M. Ashmand, chapter 3.
 - Nine needles for nine things: heaven, earth, human, seasons, tones, pitch pipes, stars, winds and fields. Nine times nine is 81, and there the first pitch pipe begins. Note: So the doctor counts his tools as the musician counts his pipe. The needle of the sixth place stands for the pipes, which tune the seasons and join the twelve channels. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 78.
+- Six mushrooms in six colours feed six parts of a person: red the heart and its wisdom, green the liver and its kindness, white the lungs and its courage. Note: Yellow feeds the spleen and makes people honest, black feeds the kidneys. Each has the taste that fits its colour. It looks as if the table of five came first, and the mushrooms were put into it. [Single witness. Taught or told] For: Anonymous, in the edition of Sun Xingyan (1799), The Divine Farmer's Materia Medica (Shennong bencao jing), book 1, the six mushrooms.
 
 Why it may be so:
 
@@ -953,6 +958,8 @@ Two books agree, two peoples tell the same story, two seers name the same colour
 - Babylon counted 432,000 years of kings before the flood. India gives the same number to the present age. Note: Ten kings ruled for 120 sars of 3,600 years. The Kali Yuga has 1,200 years of the gods, and each of them is 360 of ours. Astronomy travelled between Babylon, Greece and India, so the two may be related. [Several witnesses. About the past] For: Cristian Tolsa, Revisiting Berossus' Astronomical Fragments, GRBS, page 386; S. N. Sen, Planetary Theories in Sanskrit Astronomical Texts.
 - The same story was told in Anatolia about five hundred years before Hesiod. Note: There the kings are called Alalu, Anu and Kumarbi, and a storm god wins. Kumarbi harms the sky god as Cronos does. Most scholars see a link. How the story travelled is open, and some warn against drawing one straight line. [Several witnesses. About the past] For: Adrian Kelly, Sexing and Gendering the Succession Myth in Hesiod and the Ancient Near East; Duke University, Greek, Roman and Byzantine Studies, The Song of Going Forth and Hesiod's Theogony.
 - All who walk the same road say the same things, although they never met. Note: Kirchberger found one thought in Jacob Boehme and in Madame Guyon, who could not have read each other. There is a second way to explain it: both grew up with the same Bible and the same older mystics. [Single witness. Taught or told] For: Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863), letters 5 and 8.
+- In Wales they show the grave of Gelert, the dog who saved a child and was killed by mistake. The story comes from India, where he is a mongoose. Note: On the way he was a weasel in Arabic, a polecat in Mongolia and a cat in Persia. Every land gave the part to an animal it knew. The name of the village is older than the dog, and seems to belong to a saint. [Several witnesses. About the past] For: Sabine Baring-Gould, Curious Myths of the Middle Ages, The Dog Gellert; D. L. Ashliman, Llewellyn and His Dog Gellert, and other folktales of type 178A; Wikipedia, Gelert.
+- William Tell shot an apple from the head of his son. A Danish king had forced another archer to do so, in a book written a century before. Note: In Denmark he is Toki, and he too keeps more arrows ready for the king. Norway and the Faroe Islands have the tale, Finland has one where the son shoots, and a Persian poet has a sad one. [Single witness. About the past] For: Sabine Baring-Gould, Curious Myths of the Middle Ages, William Tell.
 
 Why it may be so:
 
@@ -963,3 +970,42 @@ Why it may be so:
 How to test it: Find out who read whom, and when. Agreement counts most between people who never met, and about details that nobody would guess.
 
 Try it: Take a saying that everybody knows. Look for its oldest source. How many of the later ones copied it?
+
+## Just beyond the map
+
+Paradise, the priest king, the people with tails, the land of the blessed: they are always real, and always one step further than anyone has been.
+
+- Paradise lay in the far east of the map. When people had drawn the far east, it moved on. Note: It was in China, then on an island beyond India, then on a mountain too high for the Flood. Prester John, the priest king whom no one could find in Asia, moved to Ethiopia. [Single witness. About the past] For: Sabine Baring-Gould, Curious Myths of the Middle Ages, The Terrestrial Paradise.
+- In Devon they said that the Cornish have tails. Old chronicles said it of the men of Kent, and the rest of Europe said it of all the English. Note: Travellers then said it of people in Africa and Asia. The tail is always on somebody else. Such tales were not harmless: they made it easier to treat people like animals. [Single witness. About the past] For: Sabine Baring-Gould, Curious Myths of the Middle Ages, Tailed Men.
+- Masters in Tibet wrote letters to members and sent them by unseen means. Note: The report of 1885 by Richard Hodgson called it fraud, and said she wrote them herself. In 1986 Vernon Harrison, who had worked on forged documents, found the report unfair and full of guesses. He did not prove that the Masters exist. [Disputed. About the past] For: Nicholas Goodrick-Clarke, The Western Esoteric Traditions, chapters 11 and 12, ch. 11, reports the claim. Against: Psi Encyclopedia, Society for Psychical Research, The Hodgson Report on Theosophy, the report of 1885.
+- The highest god moved beyond the stars, and the Sun became his visible image. Note: When the sky was measured and grew larger, its lord had to grow with it. Stars that always return made people think of a god without beginning or end. In 274 the emperor Aurelian gave Rome a feast of the Unconquered Sun. [Single witness. About the past] For: Franz Cumont, The Oriental Religions in Roman Paganism, chapter V.
+
+Why it may be so:
+
+- Map: A tale can live only where nobody can check it. When the map grows, the tale must move.
+- Longing: The edge of the known is where hopes and fears have room.
+- Teaching: Many teachers say that the place was never on a map. An old man tells Alexander that the way to Paradise is humility.
+
+How to test it: Take one wonder and write down where it was said to be, century by century. Does it move away as fast as travellers come near?
+
+Try it: Where are the wonders of our own time said to live? Ask when somebody last went to look.
+
+## Who seeks will find
+
+Look for one number, one god or one shape, and soon it is everywhere. This is the danger of every page on this site.
+
+- Napoleon never lived. He is the Sun: born on an island like Apollo, with twelve marshals for the zodiac, rising in the east and setting in the western sea. Note: Pérès wrote it as a joke, in 1827, when many people had seen the living Napoleon. He wanted to show that anything can be read as a Sun myth. It is the best warning for a site like this one. [Several witnesses. Can be tested] For: Jean-Baptiste Pérès, Comme quoi Napoléon n’a jamais existé; Sabine Baring-Gould, Curious Myths of the Middle Ages, William Tell.
+- The number 14 followed King Henry IV of France all his life. He was born on the 14th, he was killed on the 14th, and his name has 14 letters. Note: He was born on the 13th. The list moved the day by one, and for centuries others copied it. A long life has hundreds of dates, so every day of the month comes up many times. Who looks only for 14 will find 14. [Several witnesses. Can be tested] For: Sabine Baring-Gould, Curious Myths of the Middle Ages, Fatality of Numbers; Archontology, with Jean-Pierre Babelon, Henri IV; Monochord, Our own sums, with the code to run them again, question 62.
+- What do you see in the full Moon? A man with a bundle of sticks, a hare, or two children with a pail of water. Note: Germany sees the man, punished for working on a Sunday. India sees the hare, who gave himself as food to a hungry guest. The old North saw the children. The spots are the same for all. [Single witness. About the past] For: Sabine Baring-Gould, Curious Myths of the Middle Ages, The Man in the Moon.
+- Fold any number by octaves and it soon meets a note. With twelve notes, two of every five numbers land within a fifth of a semitone by chance. Note: So a meeting after octaves proves little. This holds for our own page as well: when we lower a tone by octaves, we do it to make it heard. It is no sign of a tie. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 5.
+- All plants follow the Fibonacci numbers. [No source found. Can be tested] Against: A. Košmrlj, Princeton University, MAE 545, lecture 12: phyllotaxis, pine trees in Norway: 95% Fibonacci, 4% Lucas numbers, 1% irregular.
+
+Why it may be so:
+
+- Count: A long list has room for many hits. The misses are not written down.
+- Mind: We are made to see faces, paths and reasons. It has kept us alive, and it does not switch off.
+- Kindness of numbers: When a date is off by one, we round it without noticing. So was the birthday of a king.
+
+How to test it: Name the number before you look, and count the misses too. Then look for its neighbour in the same way. If 13 does as well as 14, there was nothing in it.
+
+Try it: Choose any number from 1 to 31. Find it in the dates of your own life. Now try the next number.

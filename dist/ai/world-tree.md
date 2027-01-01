@@ -44,6 +44,7 @@ Cosmos > World tree.
 - [Ley lines](ley-lines.md): Around Cusco 41 or 42 lines ran out from the Temple of the Sun, with 328 shrines along them.
 - [Solomon's temple](solomons-temple.md): There was not one temple. After the first came a second, which Herod made far larger.
 - [Tetractys](tetractys.md): The four Hindu ages last 1,728,000, 1,296,000, 864,000 and 432,000 years. They stand to each other as 4, 3, 2 and 1.
+- [Tales that travel](travelling-tales.md): Paradise lay in the far east of the map. When people had drawn the far east, it moved on.
 - [The number nine](nine.md): A great tree with roots under the ground holds nine worlds.
 - [The number one](one.md): An eternal tree grows upside down, with its roots above and its branches below. All worlds rest in it.
 - [As above, so below](macrocosm-and-microcosm.md): The human being is a plant of heaven, not of earth. The head is its root, and it hangs from the sky.

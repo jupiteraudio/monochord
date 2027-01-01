@@ -72,6 +72,7 @@ Number > Numbers and their meanings > The number twelve.
 - [Planets beyond Saturn](newer-planets.md): The old order of the signs had no seat left for a new planet.
 - [The number seven](seven.md): Samson is the Sun, and his seven locks are the seven warm months. When they are cut, his strength is gone until spring.
 - [The number ten](ten.md): Ten powers come in the new birth and drive out twelve torments. The human being is then made divine.
+- [Tales that travel](travelling-tales.md): Napoleon never lived. He is the Sun: born on an island like Apollo, with twelve marshals for the zodiac, rising in the east and setting in the western sea.
 - [Orbits in step](orbits-in-step.md): Twelve is the measure of the sky: twelve signs, twelve months, and twelve years for one round of Jupiter.
 - [Music of the spheres](music-of-the-spheres.md): Twelve is the measure of the sky: twelve signs, twelve months, and twelve years for one round of Jupiter.
 - [Western esotericism](western-esotericism.md): Twelve tribes, twelve prophets, twelve apostles: one twelvefold God shows himself in twelve ways.
