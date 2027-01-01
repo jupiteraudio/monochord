@@ -40,6 +40,7 @@ Some things grow by adding, like the rungs of a ladder. Others grow by multiplyi
 - Many chemical reactions and all radioactive atoms fade by halves: the same time for each half. Note: No atom knows how old it is. If each one has the same chance of falling apart in the next second, halves follow by themselves. [Single witness. Can be tested] For: Bruce Averill and Patricia Eldredge, Half-lives and radioactive decay kinetics.
 - Each element has one deep inner tone, in X-rays. From step to step it rises with the square of its place in the table. Note: Henry Moseley found it in 1913, and since then the elements have been numbered and no longer weighed. Take one from the place and double what is left: the tone is two octaves higher. From aluminium to manganese this is right within a sixth of a semitone. [Several witnesses. Can be tested] For: Wikipedia, Moseley's law, the law; Matthew Newville and others, XrayDB, X-ray reference data in SQLite, K alpha lines; Monochord, Our own sums, with the code to run them again, question 9.
 - Play two tones in the golden ratio. Their sum and their difference belong to the same family again. Note: Take 100 and 161.8. The sum is 261.8 and the difference 61.8, and each step is the same ratio. When two tones are mixed in a bent way, as in a radio or a loud speaker, exactly such sums and differences appear. So the family grows by itself. No other ratio does this from one step to the next. [Several witnesses. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 67; Dan Winter, Implosion’s Grand Attractor: Sacred Geometry and Coherent Emotion, glossary, heterodyning.
+- Take any two numbers above zero and keep adding the last two. Sooner or later every step is the golden ratio. Note: Start with 1 and 2, with 7 and 100, or with the year of your birth and your age. Going up, all families become golden. Going down by taking away, only the golden pair goes on for ever. All others run out. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 70.
 
 Why it may be so:
 
@@ -220,6 +221,7 @@ Heavy and light, male and female, above and below. In many texts harmony is not 
 - One voice says: I am the first and the last, honoured and scorned, war and peace, silence and many words. Note: It is the voice of a woman, and she never gives her name except as Thunder. She does not choose between the two sides and does not blend them. She is both. The scholars who edited the text found something like it in old Indian hymns, but no source. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Thunder, Perfect Mind, VI 13 to 19.
 - Nothing above should come about without its partner. What Wisdom made alone came out without form. Note: This is how one Christian school of Egypt explained why the world is unfinished. The cure is that the two find each other again. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., A Valentinian Exposition, XI 34 to 36.
 - A Roman poet gave each sign a god. Across the circle a god always faces a goddess. Note: Athena faces Hephaistos, Aphrodite faces Ares, Apollo faces Artemis, Hermes faces Hestia, Zeus faces Hera, Demeter faces Poseidon. By chance it would come out so in 7 of 100 cases. So Manilius, or his source, probably meant it. [Several witnesses. Can be worked out] For: Marcus Manilius, Astronomica, Book II, tr. H. W. Garrod (1911), lines 439 to 447; Monochord, Our own sums, with the code to run them again, question 57.
+- Sulphur and mercury, the two parents of all metals, lie together in one red stone: cinnabar. Note: Mix the two and you get a black powder. Heat it in a closed flask, and it settles on the glass as bright red. China made it first, and the West learned it from the Islamic world. So black and then red, as in the Work, could be seen in a flask. Rulers of China took it to live for ever, and some of them died of it. [Several witnesses. Can be tested] For: U.S. National Park Service, Health and Safety Issues with Geological Specimens, cinnabar, mercury sulfide; Museum of Fine Arts, Boston, Vermilion, CAMEO, how it is made; Calvin University, Mineral spotlight: Cinnabar.
 
 Why it may be so:
 
@@ -501,6 +503,7 @@ A pendulum, a healing hand, a photograph of an eye, a needle, a drop of water. A
 - Three testers with a Vega machine could not tell who was allergic, in more than 1,500 tries on thirty people. Note: A skin test had shown before who was allergic and who was not. No tester did better than the others. [Single witness. Can be tested] For: George Lewith and others, Is electrodermal testing as effective as skin prick tests for diagnosing allergies? BMJ 322, results.
 - If the aura sticks out from the body, it should show past the edge of a door. In tests, seers did not find it there. Note: Somebody stands behind a wall, close to the doorway or further away, and the seer says which. One well known healer tried it ten times and did as well as luck. Other groups tried too, with the same result. [Single witness. Can be tested] For: Susan Blackmore, Out-of-Body Experiences: The Human Aura, on Tart and Palmer, and others.
 - Two trained testers agreed on the qualities of a pulse about eight times in ten. Note: They had first agreed on exact words for what they felt. So there is something to feel. Whether it shows the state of each organ is another question. [Single witness. Can be tested] For: Emma King and others, The reliable measurement of radial pulse characteristics.
+- Eighty people held real quartz or glass while they meditated. They felt the same things. Note: Warmth, tingling, calm. Those who had been told what to expect felt more. The study was shown at congresses and never printed in a journal, and it seems to be the only one. The calm was real for both groups. [Single witness. Can be tested] For: Time magazine, Do healing crystals actually work?, the study of Christopher French.
 
 Why it may be so:
 
@@ -616,6 +619,7 @@ An aura, a magnetism in the body, a force that heals wounds. Each of these was s
 - A cure can move from stone to stone when a name moves. Note: Egypt put a blue copper stone in eye-washes, and copper really does tighten the skin of the eye. Then costly lapis lazuli took its place, because it was blue too. Lapis was called sapphire. When that name passed to the gem we know, the cure went with it. [Single witness. About the past] For: George Frederick Kunz, The Curious Lore of Precious Stones, ch. XI, sapphire.
 - A new planet gets its name first. The meaning follows the name. Note: Eris was named after the goddess of strife because she had started a quarrel about Pluto. Now astrologers read strife from her place in a chart. Makemake comes from Easter Island and Haumea from Hawaii. Would they mean the same with other names? [Single witness. About the past] For: Walter Pullen, Astrolog, Dwarf planets in astrology.
 - A heart that loves beats in the golden ratio. Note: He takes the spectrum of the spectrum of a heartbeat. He reads 1.0 as head, 0.79 as balance and 0.62 as love. [Disputed. Taught or told] For: Dan Winter, Implosion’s Grand Attractor: Sacred Geometry and Coherent Emotion, the HeartTuner. Against: Monochord, Our own sums, with the code to run them again, question 66; Alan V. Oppenheim and Ronald W. Schafer, From Frequency to Quefrency: A History of the Cepstrum.
+- A disc of quartz glass can hold all the letters of a human genome, perhaps for billions of years. Note: A laser writes tiny marks into it, in Southampton. It is sold as a memory crystal, but it is glass. It remembers what someone has written, and nothing else. The billions of years are worked out from tests with heat. [Single witness. Can be tested] For: University of Southampton, Human genome stored on everlasting memory crystal.
 
 Why it may be so:
 
@@ -843,6 +847,7 @@ A drawing or a name is made for a plain reason. Later somebody finds a deep reas
 - A new planet gets its name first. The meaning follows the name. Note: Eris was named after the goddess of strife because she had started a quarrel about Pluto. Now astrologers read strife from her place in a chart. Makemake comes from Easter Island and Haumea from Hawaii. Would they mean the same with other names? [Single witness. About the past] For: Walter Pullen, Astrolog, Dwarf planets in astrology.
 - A school in Hamburg reads eight planets that nobody has ever seen. Note: Alfred Witte and Friedrich Sieggrün gave them orbits and names, from Cupido to Poseidon. The school itself calls them centres of energy without a body. The Sky page draws them with a dashed line. [Single witness. Taught or told] For: Astrodienst Astrowiki, Uranian Astrology.
 - The same kind of birth was read against the Protestants in 1569 and against the Pope in 1605. Note: Both times twins had grown together. Between the two dates France had made peace with its Protestants. The sign stayed the same, and its meaning followed the times. [Single witness. About the past] For: Morris Jastrow, Babylonian-Assyrian Birth-Omens and Their Cultural Significance, part X.
+- A small slanting window on a quartz opens time. Leaning left it leads to the past, leaning right to the future. Note: Such a face does show which hand a quartz has. The meaning is laid on top of it: in many languages that are written from left to right, the past is on the left. [Single witness. Taught or told] For: Judy Hall, The Crystal Bible, time link crystals.
 
 Why it may be so:
 
@@ -1043,3 +1048,133 @@ Why it may be so:
 How to test it: Look for what the writer could not have known: a later book, a later word, a later machine. One such thing is enough to date the text.
 
 Try it: Write one good piece of advice. Show it to two friends, once with your name and once with the name of a wise man. Then tell them the truth.
+
+## The look tells the use
+
+A yellow stone for a yellow skin, a red one for the blood, a mushroom for the part of the body that has its colour. People have read the world as if each thing carried a label.
+
+- The look of a stone tells what it is good for. Bloodstone is for the blood, branching agate for veins and nerves, a stone like a brain for the mind. Note: The old herbals read plants in the same way. Chemistry is read like this too: a stone with iron for the blood, one with lithium for the mood. Lithium is a real medicine, but a stone in the hand gives off none. [Single witness. Taught or told] For: Judy Hall, The Crystal Bible, bloodstone, dendritic agate, magnesite.
+- Yellow stones were given for jaundice, red ones to stop blood, green ones to rest the eyes. Note: Like is cured by like, by colour alone. It is the same way of thinking as in the chakra tables of today: the eye finds the match first, and the cure follows from it. [Single witness. Taught or told] For: George Frederick Kunz, The Curious Lore of Precious Stones, ch. II.
+- In a well known book of healing stones the colour chooses the chakra. Note: We took each sentence of The Crystal Bible that joins one chakra to a coloured stone. In 20 of 32 the colour is that of the chakra. By lot it would be about 8. So the system follows the eye. The rainbow of the chakras is itself a child of the 20th century. [Several witnesses. Can be worked out] For: Judy Hall, The Crystal Bible, the directory; Monochord, Our own sums, with the code to run them again, question 19.
+- Six mushrooms in six colours feed six parts of a person: red the heart and its wisdom, green the liver and its kindness, white the lungs and its courage. Note: Yellow feeds the spleen and makes people honest, black feeds the kidneys. Each has the taste that fits its colour. It looks as if the table of five came first, and the mushrooms were put into it. [Single witness. Taught or told] For: Anonymous, in the edition of Sun Xingyan (1799), The Divine Farmer's Materia Medica (Shennong bencao jing), book 1, the six mushrooms.
+- What is hidden in a thing shows itself outside, in a certain proportion, shape and bearing. This is the alphabet of natural magic. Note: Khunrath finds these signs in the four elements, plants, animals, stones and metals, and most of all in the human face. [Single witness. Taught or told] For: Heinrich Khunrath, Amphitheatrum sapientiae aeternae (Amphitheatre of eternal wisdom), p. 141, fifth step.
+- From the look of an animal people went on to read the human face. Della Porta gave Plato the forehead of a dog. Note: A nose like an eagle meant a noble mind. But one face can recall five animals, and then the rule contradicts itself. Such readings of faces have done harm, and they tell nothing about character. [Single witness. About the past] For: Morris Jastrow, Babylonian-Assyrian Birth-Omens and Their Cultural Significance, part VI.
+- Wood, wind, sour, blue-green, sinews, liver and anger belong together. So it goes round through all five phases. Note: It is a net of likenesses. Its use was to remember and to think. It was not found by measuring, and it does not tell you what a sick liver needs. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), chapter 67, the east.
+- The human mind holds the signature of all things, like a well made instrument. It only needs the master who can play it. Note: By signature Boehme means the outer form that shows what a thing is within. [Single witness. Taught or told] For: Jacob Boehme, The Signature of All Things, chapter I.
+
+Why it may be so:
+
+- Memory: A cure that looks like the illness is easy to remember. In a world without books that matters.
+- Faith: If one hand made everything, it may have left signs for us.
+- Chance: Enough plants and stones were tried. Those that helped kept their story, and the story grew to fit the look.
+
+How to test it: Take away the look. Grind the stone to powder, or heat it until its colour changes. If the use changes with the colour, then the eye made the cure.
+
+Try it: Choose five things from your kitchen and guess by their look what they are good for. Then read up on them. How often were you right?
+
+## It fits almost everyone
+
+A stone that calms, a number that says you are on the right way, a portrait drawn by the stars. It feels as if it was made for you. It would feel like that to nearly everybody.
+
+- Any stone will calm you and protect you. In one well known book about seven entries in ten promise it. Note: We counted words in 121 entries: protection 84, calm 83, courage and confidence 69. Choose three wishes and take a stone with your eyes closed. In three cases out of four it promises at least one of them. So it is easy to feel that the right stone has found you. [Several witnesses. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 69; Judy Hall, The Crystal Bible, the directory.
+- A portrait that fits everyone feels as if it was made for you. Note: Forer took sentences from a book of astrology and gave all 39 students the same page as their own result. Of them, 34 gave it four or five points out of five. [Single witness. Can be tested] For: C2Care, The Barnum effect: definition, origin and examples.
+- See 444 again and again, and the angels are near. Note: For one reader it was the number on her bank account. A clock shows 4:44 twice a day, and prices, pages and number plates do the rest. Once a number means something to you, you stop missing it. What you then do with the moment is yours. [Single witness. Taught or told] For: Alana Fairchild, Angelic Lightwork, chapter 1.
+- One sign could have seven meanings. Sooner or later one of them came true. Note: The priests copied the readings of several old lists side by side. The same happens in a long birth chart: with enough lines, something always fits. [Single witness. About the past] For: Morris Jastrow, Babylonian-Assyrian Birth-Omens and Their Cultural Significance, note 55.
+- Fold any number by octaves and it soon meets a note. With twelve notes, two of every five numbers land within a fifth of a semitone by chance. Note: So a meeting after octaves proves little. This holds for our own page as well: when we lower a tone by octaves, we do it to make it heard. It is no sign of a tie. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 5.
+
+Why it may be so:
+
+- Need: Nearly everyone would like more calm, more courage and less fear. Whoever promises these is always right about the wish.
+- Kindness: Good words help, also when they are meant for all. That is a real effect, and it needs no stone.
+- Memory: We keep the sentence that fits and forget the nine that do not.
+
+How to test it: Exchange the answers. Give a friend your stone, your number or your chart, and do not say so. If it fits as well, it was not about you.
+
+Try it: In the Monitor choose three wishes and see how many of 121 stones would grant one of them.
+
+## Nothing is lost
+
+Somewhere all that has happened is still there: in the sky, in water, in a stone. The wish is old. And some things really do keep a trace, though never all of it.
+
+- Everything that has happened is kept in a great memory. We see it only mirrored, as the sky in a lake. Note: This record is called akashic. Waves on the water bend the picture, so a seer can be wrong. It is a neat rule, because it explains every miss, and for the same reason it cannot be tested. [Single witness. Taught or told] For: Yogi Ramacharaka (William Walker Atkinson), Fourteen Lessons in Yogi Philosophy and Oriental Occultism, lesson 6.
+- Quartz is a library. It keeps what has happened on Earth, for those who can read it. Note: The thought is that of the Akashic Record, a memory of the world. In this book dozens of stones open it. [Single witness. Taught or told] For: Judy Hall, The Crystal Bible, quartz, cathedral quartz, record keeper.
+- Water keeps an imprint of what was in it. [Disputed. Can be tested] For: L. Montagnier and others, Transduction of DNA information through water and electromagnetic waves. Against: Wikipedia, Benveniste affair; Wikipedia, Water memory.
+- An image of a god is like the lyre of someone you love. You keep it to remember. Note: Maximus of Tyre defends all images at once: the statues of Greece, the animals of Egypt, a river, a fire. None of them is God. Whoever knows, loves and remembers by means of them does well. [Single witness. Taught or told] For: Maximus of Tyre, Oration on images, in Gilbert Murray, Five Stages of Greek Religion, last paragraph.
+- A disc of quartz glass can hold all the letters of a human genome, perhaps for billions of years. Note: A laser writes tiny marks into it, in Southampton. It is sold as a memory crystal, but it is glass. It remembers what someone has written, and nothing else. The billions of years are worked out from tests with heat. [Single witness. Can be tested] For: University of Southampton, Human genome stored on everlasting memory crystal.
+- Sound in the young universe left its measure in the galaxies: they stand about 500 million light years apart more often than chance. [Single witness. Can be tested] For: NASA, Echoes of the Universe's Creation.
+
+Why it may be so:
+
+- Grief: It is hard to believe that a life or a voice is simply gone.
+- Justice: If everything is written down, no wrong is forgotten and no kindness either.
+- Nature: Matter does keep traces: rings in a tree, layers in ice, sound in the spacing of galaxies.
+
+How to test it: Ask who wrote, how, and who can read it back. Let two readers read the same stone without speaking to each other, and compare.
+
+Try it: Look around your room for one trace of something that happened before you were born. What does it tell, and what is missing?
+
+## Left and right
+
+Two things are equal in every part, and still one is not the other, like your hands. People gave the two sides a meaning. Nature sometimes takes a side as well.
+
+- Right is you, and left is the enemy. Note: A fault on the right side is bad news for the king. The same fault on the left is bad news for his enemy, and so it is good. We counted the pairs about ears in the translation: 10 of 12 follow the rule. [Several witnesses. Can be worked out] For: Morris Jastrow, Babylonian-Assyrian Birth-Omens and Their Cultural Significance, parts IV and V; Monochord, Our own sums, with the code to run them again, question 51.
+- Romans counted on their fingers: one to ninety-nine on the left hand. At a hundred the count moved to the right. Note: Bede describes the same method later. The signs for a hundred on the right hand copy those for ten on the left. [Single witness. About the past] For: Edward A. Bechtel, Finger-counting among the Romans in the Fourth Century, Classical Philology 4, pp. 25 to 31, with passages from Augustine and Jerome.
+- Ninety-nine lacks one, so it stands on the left. Find the one, and the whole passes to the right. Note: The Gospel of Truth tells it of the shepherd and his lost sheep. Irenaeus reports the same idea among the followers of Marcus, in order to reject it. A way of counting on the hands had become a picture of being made whole. [Several witnesses. Taught or told] For: Irenaeus of Lyon, Against Heresies, book I, chapter 16, I.16.2; Gospel of Truth, translated by Mark M. Mattison, The Gospel of Truth, pages 31 to 32.
+- Quartz comes in two kinds, like a left and a right hand. They turn light in opposite directions. Note: The atoms wind like a staircase, one way or the other. Melt the quartz into glass, and the turning is gone. So here the order does do something that you can see. [Single witness. Can be tested] For: R. Nave, HyperPhysics, Optical Activity.
+- A small slanting window on a quartz opens time. Leaning left it leads to the past, leaning right to the future. Note: Such a face does show which hand a quartz has. The meaning is laid on top of it: in many languages that are written from left to right, the past is on the left. [Single witness. Taught or told] For: Judy Hall, The Crystal Bible, time link crystals.
+- Near 110 Hz, brain activity at the front of the head shifted from the left side to the right. Note: One study. It measured a change, not a benefit. [Single witness. Can be tested] For: Ian A. Cook, Sarah K. Pajot and Andrew F. Leuchter, Ancient Architectural Acoustic Resonance Patterns and Regional Brain Activity, summary.
+- A wave and its mirror cancel out. So a mirrored swing can silence an illness. Note: The first sentence is true, and headphones use it. But wave and mirror must be equal and meet at the same place at the same moment. For that you must first have heard the wave. [Single witness. Taught or told] For: Wikipedia contributors, Bioresonance therapy, history and method.
+
+Why it may be so:
+
+- Body: Most people use the right hand for what matters. So right became good, and left became strange.
+- Writing: Who reads from left to right sees time go that way too.
+- Geometry: A thing that winds can wind in two ways and in no more.
+
+How to test it: Look at it in a mirror. If the meaning turns round with it, we have put it there. If light or a screw behaves differently, it is in the thing.
+
+Try it: Write your name for a mirror. Then find three things in your house that exist only in one hand, such as screws or scissors.
+
+## It works both ways
+
+A loudspeaker can listen, and a pressed crystal can push back. What turns one thing into another can often turn it round again.
+
+- Many transducers work both ways. What listens can also speak. [Several witnesses. Can be tested] For: IEEE, Transducers, topic page; Wikipedia, Transducer.
+- Press a quartz, and the middle of its plus charges moves away from the middle of its minus charges. That is the voltage. Note: Let go and it is over. So the crystal gives back what you put in, for a moment, and has no store of its own. [Single witness. Can be tested] For: International Union of Crystallography, Piezoelectricity, International Tables for Crystallography D, 1.1.4.4.3.
+- Iron loses its magnetism when it glows and finds it again when it cools. So a flame can keep a piece of iron swinging, or make a current. Note: In one small test the iron swung 400 to 500 times a minute. [Single witness. Can be tested] For: Nikola Tesla, ed. T. C. Martin, The Inventions, Researches and Writings of Nikola Tesla, ch. XXXVI.
+- Light is electricity and magnetism taking turns. Two numbers measured on a table, with coils and plates, give its speed. Note: One number says how strongly charges pull, the other how strongly currents do. Multiply, take the root, and turn it upside down: 299,792 kilometres a second. Maxwell saw this in the 1860s. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 7.
+- Two currents meet in every wheel. The one going up sets free, the one going down makes real: an idea becomes a picture, a word, a plan, a house. Note: Judith takes the pair, freedom and enjoyment, from Woodroffe. Her own point is that the way down is as holy as the way up. To make something you must accept a limit. [Single witness. Taught or told] For: Anodea Judith, Wheels of Life, second edition, pdf pp. 70-74 and 454-463.
+- At its height yin becomes yang, and yang becomes yin. Note: The deepest cold brings heat, says the text, and the greatest heat brings cold. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, ch. 5.
+- Inside and outside answer each other like drum and sound, or a shape and its shadow. So you can read one from the other. Note: Whoever stands far off reads the inside from the outside. Whoever stands near reads the outside from the inside. The book calls this the furthest reach of yin and yang. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 45.
+
+Why it may be so:
+
+- Physics: Most simple laws do not care which side you call the cause.
+- Tradition: A way that leads down must also lead up, or nobody could come home.
+- Caution: It is not always so. An egg does not unbreak, and heat does not go back into the match.
+
+How to test it: Turn it round. Drive the thing from the other end and measure whether the first end moves.
+
+Try it: Plug headphones into a microphone socket and speak into them. On many old sound cards you will hear yourself.
+
+## The same parts, in another order
+
+Diamond and pencil are one substance. Ruby and emerald owe their colour to one metal. Sulphur and mercury make a red stone or a black powder. What a thing is depends on how its parts stand together.
+
+- Diamond is the shape of marsh gas without end: every atom has four neighbours in a tetrahedron. Note: Pencil lead is the same carbon laid in sheets of six. One cuts glass, the other rubs off on paper. Only the geometry differs. [Several witnesses. Can be tested] For: Monochord, Our own sums, with the code to run them again, question 8; Wikipedia, Crystal, atomic structure.
+- A trace of one metal makes the ruby red and the emerald green. Note: It is chromium both times. In the ruby its neighbours press it harder than in the emerald, and so it swallows other colours. Both stones without the trace are clear as glass. The colour lies in the company and not in the atom alone. [Several witnesses. Can be tested] For: Emily Dubinsky and others, GIA, A Quantitative Description of the Causes of Color in Corundum, introduction; University of California, Berkeley, Color in minerals, lecture 7, impurities.
+- Heat an amethyst and it turns into citrine. Note: Both are quartz with a little iron. Healers give the two quite different powers: the violet one goes to the brow, the yellow one to the belly. The stone is the same, the colour is not. [Several witnesses. Can be tested] For: Kurt Nassau, Heat Treating Ruby and Sapphire, introduction; Judy Hall, The Crystal Bible, amethyst and citrine.
+- Sulphur and mercury, the two parents of all metals, lie together in one red stone: cinnabar. Note: Mix the two and you get a black powder. Heat it in a closed flask, and it settles on the glass as bright red. China made it first, and the West learned it from the Islamic world. So black and then red, as in the Work, could be seen in a flask. Rulers of China took it to live for ever, and some of them died of it. [Several witnesses. Can be tested] For: U.S. National Park Service, Health and Safety Issues with Geological Specimens, cinnabar, mercury sulfide; Museum of Fine Arts, Boston, Vermilion, CAMEO, how it is made; Calvin University, Mineral spotlight: Cinnabar.
+- The shape decides the chord. A line of three atoms swings differently from a bent one. Note: Three in a line, as in carbon dioxide, and three with a bend, as in water. Chemists hear the shape from the tones, as you can tell a bell from a bar. [Single witness. Can be tested] For: Takehiko Shimanouchi, Tables of Molecular Vibrational Frequencies, Consolidated Volume I, tables.
+- The shape of the plate decides which figures can appear. The tone only picks one of them. [Single witness. Can be tested] For: Wikipedia, Cymatics, on Jenny's work.
+- The art makes nothing out of nothing. It helps along what already grows, and does quickly what nature does slowly. Note: He quotes a text by A. Dee: art should not ask for what nature refuses. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 484 and 486.
+
+Why it may be so:
+
+- Chemistry: Atoms do not change when they join. Only their places do, and that is enough.
+- Alchemy: If a new order makes a new thing, then lead might become gold. The thought was good. The order that matters for gold lies deeper, in the core of the atom.
+- Music: Three tones make a chord or a tune. The tones are the same.
+
+How to test it: Count the parts before and after. If nothing came and nothing went, the order did it.
+
+Try it: Take the letters of one word and make another word from them. You have added nothing. Where does the new meaning come from?

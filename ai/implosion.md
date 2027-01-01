@@ -47,7 +47,7 @@ Form > Golden ratio > Implosion.
 
 ## Connected to
 
-- [Golden ratio](golden-ratio.md): Play two tones in the golden ratio. Their sum and their difference belong to the same family again.
+- [Golden ratio](golden-ratio.md): Take any two numbers above zero and keep adding the last two. Sooner or later every step is the golden ratio.
 - [Resonance](resonance.md): Play two tones in the golden ratio. Their sum and their difference belong to the same family again.
 - [Gravity and electricity](gravity-and-charge.md): Waves that meet in this ratio add and never cancel, so they fall inward faster and faster, past the speed of light. That is gravity.
 - [Relativity](relativity.md): Waves that meet in this ratio add and never cancel, so they fall inward faster and faster, past the speed of light. That is gravity.

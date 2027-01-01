@@ -41,13 +41,13 @@ Cosmos > As above, so below > Chinese medicine > The Divine Farmer.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): Sulphur and mercury, the two parents of all metals, lie together in one red stone: cinnabar.
+- [Crystals](crystals.md): Cinnabar brings riches. Keep it in the cash box or hold it in your hand.
 - [Numbers beyond twelve](beyond-twelve.md): 365 medicines, one for each day of the year.
 - [Chinese medicine](chinese-medicine.md): 365 medicines, one for each day of the year.
 - [The number three](three.md): The highest medicines rule like a king and answer to heaven. The middle ones are ministers and answer to the human being. The lowest are servants, and answer to the earth.
 - [Floating bodies](levitation.md): The body grows light. This promise stands in three of four entries of the top grade, and in one of twenty-five at the bottom.
 - [The number five](five.md): The upper grade is sweet, and the lower one is sharp and bitter.
-- [Alchemy](alchemy.md): The first medicine of all, called free of poison, is cinnabar. It is made of mercury.
-- [Crystals](crystals.md): The first medicine of all, called free of poison, is cinnabar. It is made of mercury.
 - [The aura](aura.md): Six mushrooms in six colours feed six parts of a person: red the heart and its wisdom, green the liver and its kindness, white the lungs and its courage.
 - [Matter in tune](tuned-matter.md): Medicines are like people. Some help each other, some tame each other, and some must never meet.
 - [Homeopathy](homeopathy.md): Begin with a grain as small as millet. When the illness goes, stop.

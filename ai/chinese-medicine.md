@@ -79,6 +79,7 @@ Cosmos > As above, so below > Chinese medicine. Holds: Reiki, The pulse, The Div
 
 ## Connected to
 
+- [Alchemy](alchemy.md): Sulphur and mercury, the two parents of all metals, lie together in one red stone: cinnabar.
 - [Astrology](astrology.md): China and India both have a ring of 28 stations for the Moon.
 - [Reading a birth chart](birth-chart.md): Each planet rules parts of the body: Saturn the bones, the Sun the heart, Mercury the tongue.
 - [Resonance](resonance.md): Each of the five organs has a tone: liver jue, heart zhi, spleen gong, lungs shang, kidneys yu.
@@ -91,7 +92,6 @@ Cosmos > As above, so below > Chinese medicine. Holds: Reiki, The pulse, The Div
 - [Numbers beyond twelve](beyond-twelve.md): A person has 365 joints, as the year has 365 days.
 - [Circle](circle.md): The head is round like heaven and the feet are square like the earth.
 - [Square](square.md): The head is round like heaven and the feet are square like the earth.
-- [Alchemy](alchemy.md): They also looked inside. A living person can be measured from outside, says the classic, and a dead one can be opened and seen.
 - [Western esotericism](western-esotericism.md): The one system called Traditional Chinese Medicine was put together in the 1950s.
 - [Homeopathy](homeopathy.md): Needles ease long-lasting pain a little more than sham needles do.
 - [Transduction](transduction.md): No one has shown that the points and channels carry electricity differently from the skin beside them.
@@ -104,6 +104,7 @@ Cosmos > As above, so below > Chinese medicine. Holds: Reiki, The pulse, The Div
 - [The number six](six.md): A fever from cold goes inward through six layers in six days, and leaves them in the same order in the next six.
 - [Falling into step](in-step.md): What goes too far does harm. What comes after it holds it back, and only then can things grow.
 - [Microbes](microbes.md): An illness without a cause you can see looks like the work of ghosts. It is an old harm that was hidden.
+- [Crystals](crystals.md): Cinnabar brings riches. Keep it in the cash box or hold it in your hand.
 - [The Divine Farmer](divine-farmer.md): 365 medicines, one for each day of the year.
 - [The electric body](electric-body.md): The body gives off light, a thousand times too weak for the eye. It is brightest in the late afternoon, and on the face.
 - [Gravity and electricity](gravity-and-charge.md): The earth hangs in the middle of a great emptiness, and the great breath holds it up.
