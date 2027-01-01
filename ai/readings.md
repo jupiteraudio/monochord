@@ -163,8 +163,8 @@
 - Selected Writings, Paracelsus, ed. Jolande Jacobi, 16th century; ed. 1951. Read whole. An anthology in his own words. Start with man as a small world, then the chapter on alchemy: bringing to completion what nature leaves unfinished.
 - The Chymical Wedding of Christian Rosenkreutz, anonymous (Johann Valentin Andreae), 1616; tr. 1690. Read whole. A seven-day alchemical story, free of copyright. Seven weights test the guests: 126 of them each match a different combination.
 - Fourteen Lessons in Yogi Philosophy and Oriental Occultism, Yogi Ramacharaka, 1903. Read whole. Given by Tommy and read whole. Written by William Walker Atkinson of Chicago under an Indian name. It ranks peoples as higher and lower, as many books of its time did. We do not follow it there.
-- Attaining the Worlds Beyond, Michael Laitman, 2003. Read in part. Read so far: up to page 211 of 446. We keep the pictures: the table, the ladder, the doll. Left out: suffering as a tool, laying reason aside, and hard words about other religions and about people who do not follow this way.
-- Introduction to the Book of Zohar, vol. 1, Yehuda Ashlag, with Michael Laitman, 20th century; ed. 2005. Searched, every page. Ashlag's Preface to the Wisdom of Kabbalah, Hebrew and English.
+- Attaining the Worlds Beyond, Michael Laitman, 2003. Read in part. Read so far: up to page 211 of 446. We keep the pictures: the table, the ladder, the doll. Left out: suffering as a tool, laying reason aside, and hard words about other religions and about people who do not follow this way. Set aside on 1 January 2027: the scriptures themselves come first.
+- Introduction to the Book of Zohar, vol. 1, Yehuda Ashlag, with Michael Laitman, 20th century; ed. 2005. Searched, every page. Ashlag's Preface to the Wisdom of Kabbalah, Hebrew and English. Set aside on 1 January 2027: the scriptures themselves come first.
 - Introduction to the Book of Zohar, vol. 2, Yehuda Ashlag, with Michael Laitman, 20th century; ed. 2005. Read whole. Read whole. Ashlag explains, and Laitman comments in talks given around 2004. We kept the pictures and the thoughts about seeing, wishing and likeness. Left out: threats of disaster, suffering as a tool, and the call to lean on one teacher and his group.
 - The Zohar, Pritzker Edition, vol. 2, tr. Daniel C. Matt, 13th century; tr. 2004. Searched, every page. Genesis: Lekh Lekha to Toledot and beyond.
 - The Zohar, Pritzker Edition, vol. 3, tr. Daniel C. Matt, 13th century; tr. 2006. Searched, every page. The last part of Genesis.
@@ -366,6 +366,19 @@
 - The Art of Music, volume 1, Daniel Gregory Mason (editor), 1915. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/65658
 - Curiosities of Music, Louis C. Elson, 1880. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/66216
 - Piano Tuning, Jerry Cree Fischer, 1907. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/17571
+- The Torah and the Hebrew Bible, Jewish Publication Society, 1917, about the 10th to 2nd century BC. Searched, every page. Counted for numbers, colours and metals. To be read whole. https://www.sefaria.org/texts/Tanakh
+- The New Testament, King James Version, 1st to 2nd century. Searched, every page. Counted for numbers, colours and metals. To be read whole. https://www.gutenberg.org/ebooks/30
+- The Quran, tr. Marmaduke Pickthall, 7th century. Searched, every page. Counted for numbers, colours and metals. To be read whole. https://www.gutenberg.org/ebooks/16955
+- The Apocrypha, King James translators, 3rd century BC to 1st century. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/124
+- The Bhagavad Gita, tr. Edwin Arnold, about the 2nd century BC. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/2388
+- The Upanishads, tr. Swami Paramananda, about 800 to 300 BC. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/3283
+- The Dhammapada, tr. Max Müller, 3rd century BC. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/2017
+- The Tao Te Ching, tr. James Legge, about the 4th century BC. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/216
+- The Analects of Confucius, tr. James Legge, 5th to 3rd century BC. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/3330
+- Chuang Tzu, tr. Herbert Giles, about the 4th century BC. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/59709
+- The Egyptian Book of the Dead, see the edition, from about 1550 BC. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/69566
+- The Eddas, tr. Thorpe and Blackwell, 13th century. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/14726
+- Hebraic Literature, from the Talmud and Midrash, ed. Maurice Harris, 3rd to 12th century. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/14368
 - Elements, Book I, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html
 - Elements, subject index (Books I-XIII), Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/subjindex.html
 - Elements, Book XIII, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookXIII/bookXIII.html
@@ -970,3 +983,6 @@
 - The alchemy of red mercury sulphide: the production of vermilion for medieval art, Catarina Miguel and others, 2014. Cited in the almanac. https://docentes.fct.unl.pt/jdvp/publications/alchemy-red-mercury-sulphide-production-vermilion-medieval-art-0
 - Berlin and Kay Theory, C. L. Hardin, 2013. Cited in the almanac. https://sites.socsci.uci.edu/~kjameson/ECST/Hardin_BerlinKayTheory.pdf
 - World Color Survey color naming reveals universal motifs and their within-language diversity, Delwin Lindsey and Angela Brown, 2009. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC2775038
+- The Holy Scriptures according to the Masoretic Text, Jewish Publication Society, 1917. Cited in the almanac. https://www.sefaria.org/texts/Tanakh
+- The Bible, King James Version, Translators of King James, 1611. Cited in the almanac. https://www.gutenberg.org/ebooks/30
+- The Meaning of the Glorious Koran, The Quran, translated by Marmaduke Pickthall, 1930. Cited in the almanac. https://www.gutenberg.org/ebooks/16955
