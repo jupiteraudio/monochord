@@ -51,6 +51,7 @@ Number > Ways of counting. Holds: Rows of numbers, Vortex mathematics.
 - [The number nine](nine.md): A digit sum belongs to counting in tens. Count in twelves, and the same number leads to another digit.
 - [The number one](one.md): Ninety-nine lacks one, so it stands on the left. Find the one, and the whole passes to the right.
 - [Numbers and their meanings](numbers.md): The powers of this world were given 1,460 years.
+- [The great year](great-year.md): Babylon counted 432,000 years of kings before the flood. India gives the same number to the present age.
 - [Measured temples](measured-temples.md): The pyramid of Kukulkan at Chichén Itzá has one step for each day of the year.
 - [Rows of numbers](number-series.md): The digit sums of the Fibonacci numbers repeat after 24 steps.
 - [Orbits in step](orbits-in-step.md): The Egyptian year of 365 days slips against the star Sirius by one day in four years. In the 1,461st year the two meet again, and that return is the phoenix.

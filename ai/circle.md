@@ -72,9 +72,11 @@ Form > Circle. Holds: Vesica piscis.
 - [Alchemy](alchemy.md): Make a circle out of man and woman, then a square, then a triangle, then a circle again. That is the stone of the wise.
 - [Phi, pi and four](phi-pi-four.md): Make a circle out of man and woman, then a square, then a triangle, then a circle again. That is the stone of the wise.
 - [Cymatics](cymatics.md): The shape of the plate decides which figures can appear. The tone only picks one of them.
+- [The first gods](first-gods.md): A myth tells of things that never happened and always are.
 - [Flower of life](flower-of-life.md): The pattern is built from circles whose radius equals the distance between their centres.
 - [Fractals](fractals.md): Villages in Africa were laid out as circles made of circles.
 - [Gematria](gematria.md): The number 318 is a sign for Christ. It is also how wide a circle is that measures 1,000 around.
+- [The great year](great-year.md): The same stars bring the same world, said some Stoics: the same people, the same lives, again and again.
 - [Iridology](iridology.md): Every organ has its place in the ring of the iris, as every hour has its place on a clock.
 - [Leaf spirals](leaf-spirals.md): New leaves often stand about 137.5 degrees from the last one: the circle cut in the golden ratio.
 - [Ley lines](ley-lines.md): Scatter enough points on a map, and straight lines through four, five or more appear by chance.
@@ -86,3 +88,4 @@ Form > Circle. Holds: Vesica piscis.
 - [The resonant room](resonant-room.md): People call rounded rooms beautiful more often than straight-lined ones.
 - [One law, many bodies](same-law.md): Mathematics made for one purpose turns out to describe quite another.
 - [Symmetry](symmetry.md): For each smooth symmetry in the laws of nature, something stays the same for ever.
+- [Gods that travel](travelling-gods.md): For Attis people wept, and on 25 March they laughed. By the old calendar the day then grows longer than the night.

@@ -39,13 +39,13 @@ Matter > One law, many bodies. Holds: Gravity and electricity, Relativity, Symme
 - [The electric body](electric-body.md): The heart has a magnetic field. At the chest it is about half a million times weaker than the Earth's.
 - [Gravity and electricity](gravity-and-charge.md): Gravity and electricity fade in the same way: twice as far, a quarter as strong.
 - [Omens](omens.md): The search for signs taught people to look. The liver led to anatomy, the sky to astronomy.
+- [Quadrivium](quadrivium.md): Epicurus said that the Sun is about as big as it looks. He wanted peace of mind, and there he stopped asking.
 - [Resonance](resonance.md): A weight on a spring and a current in a circuit obey the same equation.
 - [Transduction](transduction.md): A weight on a spring and a current in a circuit obey the same equation.
 - [Sphere](sphere.md): Light, sound, gravity and electric force from a point fade with the square of the distance.
 - [The number four](four.md): Light, sound, gravity and electric force from a point fade with the square of the distance.
 - [The number two](two.md): Many chemical reactions and all radioactive atoms fade by halves: the same time for each half.
 - [Cosmic octave](cosmic-octave.md): Many chemical reactions and all radioactive atoms fade by halves: the same time for each half.
-- [Quadrivium](quadrivium.md): Mathematics made for one purpose turns out to describe quite another.
 - [Numbers and their meanings](numbers.md): Mathematics made for one purpose turns out to describe quite another.
 - [Circle](circle.md): Mathematics made for one purpose turns out to describe quite another.
 - [Gods that travel](travelling-gods.md): Two faiths that look alike did not always borrow. Sometimes both drank from the same spring.

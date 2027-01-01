@@ -68,6 +68,7 @@ Etymology still to be read.
 - Seven powers of anger stop the soul and ask where it comes from: darkness, desire, ignorance and four more. Note: She passes by naming what no longer holds her. Mary Magdalene tells the story. Peter doubts that a woman was told such a thing, and Levi defends her. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Gospel of Mary, page 16.
 - The years of care are 7, 16, 25, 34, 43, 52 and 61. Each time nine years are added. Note: Add the digits of any of them and you get seven again: 1 and 6, 2 and 5, 3 and 4. That is no secret of life. Adding nine never changes the sum you reach in the end. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 64.
 - In the hymn, the first lyre is a tortoise shell with seven strings of sheep gut. Note: Hermes makes it on the day he is born, and by noon he plays. The seven strings help to date the poem: the Greeks gave that number to Terpander, about 676 BC. [Single witness. About the past] For: Homeric Hymns, To Hermes, tr. H. G. Evelyn-White, lines 24 to 51.
+- The soul puts on a garment at each planet on its way down, and takes it off again on its way up. Note: The garments are the passions and the gifts of a life. In the rites of Mithras there were seven grades, and each had its own dress. Cumont thinks that they stood for these seven garments. [Single witness. Taught or told] For: Franz Cumont, The Oriental Religions in Roman Paganism, chapter V, and note 54 to chapter VI.
 
 ## History
 
@@ -89,6 +90,7 @@ Number > Numbers and their meanings > The number seven.
 - [Cube](cube.md): The Kaaba in Mecca is built close to a cube, though its sides are not quite equal.
 - [The number eight](eight.md): Above the seven planets lies an eighth nature. The soul lays down one fault at each sphere and enters it free, singing.
 - [Gematria](gematria.md): The Hebrew letters mirror the sky: twelve simple ones for the signs, seven double ones for the planets and three mothers for fire, water and earth.
+- [The great year](great-year.md): When all the planets meet in the Crab, the world burns. When they meet in the Goat, it drowns.
 - [Law of octaves](law-of-octaves.md): Put the elements in order of weight, and every eighth one is like the first, as in a scale.
 - [As above, so below](macrocosm-and-microcosm.md): A human being is a small heaven that lives a short time, and carries starlike natures within.
 - [Measured temples](measured-temples.md): The Great Pyramid was planned 280 cubits high on a side of 440: seven parts up for eleven along each side.

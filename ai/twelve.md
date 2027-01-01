@@ -46,6 +46,8 @@ Etymology still to be read.
 - Twelve equal balls fit around one, each touching it. [Single witness. Can be worked out] For: Wikipedia, Sphere packing.
 - Twelve signs of the sky rule the body from head to foot: the Ram has the head, the Fishes the feet. Note: Doctors in Europe looked at this figure before they let blood. China did the same with twelve channels. [Single witness. Taught or told] For: Yale University Library, Medical Astrology: Astrological Anatomy.
 - Twelve places on a circle fall into four triangles and three squares. Note: Each place is in exactly one triangle and one square, and no two places share both. That works because three and four have no common divisor. In signs the triangles are the elements and the squares the modes. In music the triangles are the four augmented chords, and the squares the three diminished ones. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 43.
+- Twelve gods are four kinds of work, and each work has a beginning, a middle and an end. Note: Zeus, Poseidon and Hephaistos make the world. Demeter, Hera and Artemis give it life. Apollo, Aphrodite and Hermes bring it into tune. Hestia, Athena and Ares guard it. Four times three is also how the zodiac is built. [Single witness. Taught or told] For: Sallustius, On the Gods and the World, tr. Gilbert Murray, chapter VI.
+- A Roman poet gave each sign a god. Across the circle a god always faces a goddess. Note: Athena faces Hephaistos, Aphrodite faces Ares, Apollo faces Artemis, Hermes faces Hestia, Zeus faces Hera, Demeter faces Poseidon. By chance it would come out so in 7 of 100 cases. So Manilius, or his source, probably meant it. [Several witnesses. Can be worked out] For: Marcus Manilius, Astronomica, Book II, tr. H. W. Garrod (1911), lines 439 to 447; Monochord, Our own sums, with the code to run them again, question 57.
 
 ## History
 
@@ -80,3 +82,4 @@ Number > Numbers and their meanings > The number twelve.
 - [The number four](four.md): Twelve places on a circle fall into four triangles and three squares.
 - [Equilateral triangle](triangle.md): Twelve places on a circle fall into four triangles and three squares.
 - [Square](square.md): Twelve places on a circle fall into four triangles and three squares.
+- [The number two](two.md): A Roman poet gave each sign a god. Across the circle a god always faces a goddess.

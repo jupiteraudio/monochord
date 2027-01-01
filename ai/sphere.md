@@ -63,3 +63,4 @@ Form > Sphere. Holds: Platonic solids, Close packing.
 - [One law, many bodies](same-law.md): Light, sound, gravity and electric force from a point fade with the square of the distance.
 - [The number two](two.md): The first human beings were round, with four arms, four legs and two faces. They were cut in half, and each half still looks for the other.
 - [Symmetry](symmetry.md): For each smooth symmetry in the laws of nature, something stays the same for ever.
+- [Gods that travel](travelling-gods.md): The highest god moved beyond the stars, and the Sun became his visible image.

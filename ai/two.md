@@ -52,6 +52,8 @@ Etymology still to be read.
 - Nature loves opposites and makes harmony out of them, not out of things that are alike. Note: The book compares it with paint (white and black), with music (high and low notes) and with writing (vowels and consonants), and quotes Heraclitus for it. [Single witness. Taught or told] For: Pseudo-Aristotle, translated by E. S. Forster, On the Universe (De mundo), ch. 5, 396b.
 - One voice says: I am the first and the last, honoured and scorned, war and peace, silence and many words. Note: It is the voice of a woman, and she never gives her name except as Thunder. She does not choose between the two sides and does not blend them. She is both. The scholars who edited the text found something like it in old Indian hymns, but no source. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Thunder, Perfect Mind, VI 13 to 19.
 - Nothing above should come about without its partner. What Wisdom made alone came out without form. Note: This is how one Christian school of Egypt explained why the world is unfinished. The cure is that the two find each other again. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., A Valentinian Exposition, XI 34 to 36.
+- Evil is nothing of its own, as darkness is only missing light. Persia answered: no, there are two powers at war. Note: In the first view nobody does evil for its own sake: a thief wants the money, and not the theft. In the second view every good act is help in a battle. Cumont says that this gave the followers of Mithras their strength. [Several witnesses. Taught or told] For: Sallustius, On the Gods and the World, tr. Gilbert Murray, chapter XII; Franz Cumont, The Oriental Religions in Roman Paganism, chapter VI.
+- Two things far apart need a third between them. Note: Sallustius says it of gods and human beings. Plato had said it of the elements, and a middle term between two numbers is the same thought in mathematics: 1, 2, 4. [Single witness. Taught or told] For: Sallustius, On the Gods and the World, tr. Gilbert Murray, chapter XVI.
 
 ## History
 
@@ -100,6 +102,7 @@ Number > Numbers and their meanings > The number two.
 - [The number three](three.md): In the beginning were three roots: light above, darkness below, and a gentle breath between them.
 - [Gods that travel](travelling-gods.md): Serapis joined Osiris, the bull Apis and Zeus in one god for two peoples.
 - [Matter in tune](tuned-matter.md): In carbon dioxide one swing is almost exactly the octave of another: 1,337 to 667. The two mix, and the gas holds warmth on a wider band.
+- [The number twelve](twelve.md): A Roman poet gave each sign a god. Across the circle a god always faces a goddess.
 - [Tetractys](tetractys.md): Two is the line, drawn out from the point.
 - [Cosmic octave](cosmic-octave.md): Half a string sounds the octave. Two to one is the first interval of all.
 - [Vortex mathematics](vortex-mathematics.md): Double one again and again, add the digits, and the result runs 1, 2, 4, 8, 7, 5 and starts anew.

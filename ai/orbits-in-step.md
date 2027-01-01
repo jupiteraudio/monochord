@@ -41,6 +41,7 @@ Cosmos > Music of the spheres > Orbits in step.
 - [Chinese medicine](chinese-medicine.md): The breath goes round the body fifty times in a day and a night, past 28 marks, as the sky passes its 28 houses.
 - [Gematria](gematria.md): The Hebrew word for year adds up to 355, the days of a long year of twelve moons.
 - [Gravity and electricity](gravity-and-charge.md): In the first picture of the atom, electrons obey the law of the planets: the square of the time grows with the cube of the distance.
+- [The great year](great-year.md): India begins the present age with all planets in one point. That night they really stood spread over 41 degrees.
 - [Falling into step](in-step.md): Most neighbouring planets around young stars move in a simple ratio. Around old stars few still do.
 - [Music of the spheres](music-of-the-spheres.md): Kepler gave each planet a chord: its fastest speed against its slowest. He measured well, but chance would have found chords as good.
 - [Planets beyond Saturn](newer-planets.md): Neptune goes round three times while Pluto goes round twice.

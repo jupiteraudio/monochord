@@ -110,3 +110,4 @@ Cosmos > As above, so below > Chinese medicine. Holds: Reiki.
 - [Squares of the planets](planetary-squares.md): In the Inner Classic the square of nine is also a calendar. The Great One moves through eight houses, and the ninth is the middle.
 - [Reiki](reiki.md): A life force flows through the hands to whoever needs it. The healer only lets it pass.
 - [The number ten](ten.md): Ten fingers answer to the ten days of the old week, and the twelve channels of the legs to the twelve months.
+- [Gods that travel](travelling-gods.md): It was forbidden to eat the fish of the Syrian goddess. Some fish of those rivers really make people ill.
