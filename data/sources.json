@@ -7954,5 +7954,62 @@
     "rights": "Public domain",
     "url": "https://www.gutenberg.org/ebooks/10",
     "witness": "ezekiel-1"
+  },
+  {
+    "id": "ramacharaka-14",
+    "author": "Yogi Ramacharaka (William Walker Atkinson)",
+    "short": "Ramacharaka",
+    "title": "Fourteen Lessons in Yogi Philosophy and Oriental Occultism",
+    "year": 1903,
+    "when": "1903",
+    "kind": "modern",
+    "rights": "Public domain; read whole",
+    "url": "https://www.sacred-texts.com/hin/yoga/",
+    "witness": "ramacharaka-14"
+  },
+  {
+    "id": "deslippe-ramacharaka",
+    "author": "Philip Deslippe",
+    "short": "Deslippe",
+    "title": "Charting the Early History of Modern Yoga Through Latin America and Iberia with the Works of Yogi Ramacharaka",
+    "year": 2024,
+    "when": "2024",
+    "kind": "scholarship",
+    "rights": "Free to read, short passage read",
+    "url": "https://www.conferences.uni-hamburg.de/event/350/contributions/1727/contribution.pdf",
+    "witness": "deslippe-ramacharaka"
+  },
+  {
+    "id": "saet-yoga",
+    "author": "St Andrews Encyclopaedia of Theology",
+    "title": "Yoga",
+    "year": 2024,
+    "when": "2024",
+    "kind": "scholarship",
+    "rights": "Free to read, short passage read",
+    "url": "https://www.saet.ac.uk/Hinduism/Yoga",
+    "witness": "saet-yoga"
+  },
+  {
+    "id": "sep-pineal",
+    "author": "Stanford Encyclopedia of Philosophy",
+    "title": "Descartes and the Pineal Gland",
+    "year": 2024,
+    "when": "2024",
+    "kind": "scholarship",
+    "rights": "Free to read, short passage read",
+    "url": "https://plato.stanford.edu/archives/sum2024/entries/pineal-gland/",
+    "witness": "sep-pineal"
+  },
+  {
+    "id": "wiki-pineal",
+    "author": "Wikipedia",
+    "title": "History of the pineal gland",
+    "year": 2026,
+    "when": "2026",
+    "kind": "reference",
+    "rights": "CC BY-SA",
+    "url": "https://en.wikipedia.org/wiki/History_of_the_pineal_gland",
+    "witness": "wiki-pineal"
   }
 ]

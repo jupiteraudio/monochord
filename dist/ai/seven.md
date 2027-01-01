@@ -119,3 +119,4 @@ Number > Numbers and their meanings > The number seven.
 - [Thoth of Atlantis](thoth-of-atlantis.md): Seven Lords sit below the earth, and their names are numbers: Three, Four, Five, Six, Seven, Eight and Nine.
 - [Gods that travel](travelling-gods.md): The planets carry translated gods.
 - [Tales that travel](travelling-tales.md): Seven young men fell asleep in a cave at Ephesus. They thought it was one night, and it was some two hundred years.
+- [Yoga](yoga.md): A human being has seven parts: body, astral body, life force, instinct, intellect, spiritual mind and spirit.

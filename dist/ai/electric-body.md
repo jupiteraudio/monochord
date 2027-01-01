@@ -75,3 +75,4 @@ Matter > The electric body. Holds: Radiesthesia.
 - [Microbes](microbes.md): One bacterium on a drum of carbon, two atoms thick, can be heard. It drums with its tails.
 - [Relativity](relativity.md): Space is not empty. It has qualities of its own, and in this sense there is an ether.
 - [The sound of atoms](sound-of-atoms.md): In the field of the Earth the cores of atoms really do turn at tones we can hear.
+- [Yoga](yoga.md): The lessons of 1903 explain the soul with X-rays, wireless, telegraph, telephone, phonograph, telescope and batteries.
