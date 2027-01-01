@@ -58,4 +58,5 @@ Form > Fractals.
 - [Golden ratio](golden-ratio.md): A growth spiral, made larger or smaller, is the same spiral again.
 - [Implosion](implosion.md): Breathe each time 0.618 as long as the time before. All the breaths together last 2.618 times the first.
 - [Rows of numbers](number-series.md): Colour the odd numbers in this triangle, and a fractal appears.
+- [Sefirot](sefirot.md): There are five worlds, five in each of them, and five in each of those. That makes 125 steps.
 - [Yoga](yoga.md): Seven great planes, each with seven parts, and each part with seven more.

@@ -99,6 +99,7 @@ Number > Numbers and their meanings > The number four.
 - [Phi, pi and four](phi-pi-four.md): Four goes into pi in another way: 4 less 4/3, plus 4/5, less 4/7, and on without end.
 - [The pulse](pulse.md): Who knows by looking is called a spirit. Who knows by listening is a sage, by asking an artist, and by touching the pulse a craftsman.
 - [One law, many bodies](same-law.md): Light, sound, gravity and electric force from a point fade with the square of the distance.
+- [Sefirot](sefirot.md): One light without any colour falls through four glasses: white, red, green and black. Only the glass gives it a colour.
 - [The number seven](seven.md): The year has four parts of three months, and one extra day stands at the head of each part: 360 and 4 make 364.
 - [The number twelve](twelve.md): Twelve places on a circle fall into four triangles and three squares.
 - [World tree](world-tree.md): Zoroaster sees a tree with four branches: gold, silver, steel and mixed iron. They are four ages still to come.

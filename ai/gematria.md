@@ -46,6 +46,7 @@ The path is debated: the same page also gives Greek grammatia and 'gamma tria', 
 - Three questions for every reading by numbers: who fixed what each one means, why count in this way, and has it ever found anything new? Note: Asked in 1796, by a friend of the art. They are still the right three. [Single witness. Taught or told] For: Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863), letter 89, Kirchberger.
 - Vowels are the shape of the soul, and consonants serve them. Note: The book sorts letters as a grammar does, into vowels, half vowels, breathed and silent ones, and then gives them ranks like angels. Rows such as ba, be, bi, bo, bu were perhaps chanted. A row of vowels stands for a sphere. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Marsanes, X 25 to 31.
 - Ptolemy leaves out lots and numbers, because he can find no cause in them. Note: He wants a reason behind each rule, such as heat, cold, or the height of a planet. Others kept both. The line between a reason and a likeness was already being drawn in his time. [Single witness. About the past] For: Claudius Ptolemy, Tetrabiblos, Books III and IV, tr. J. M. Ashmand, book III, chapter 4.
+- Torah adds up to 611. Two commands the people heard from God himself, and that makes 613. Note: In the same way Abraham adds up to 248, the number of the parts of the body. The crown, Keter, adds up to 620, which is 613 and seven more. The sums are right. But nobody can say how many words were tried before these were kept. [Several witnesses. Can be worked out] For: My Jewish Learning, Makkot 24; Monochord, Our own sums, with the code to run them again, question 72.
 
 ## History
 
@@ -82,6 +83,7 @@ Number > Gematria.
 - [Numbers and their meanings](numbers.md): Three questions for every reading by numbers: who fixed what each one means, why count in this way, and has it ever found anything new?
 - [Sphere](sphere.md): Vowels are the shape of the soul, and consonants serve them.
 - [Astrology](astrology.md): Ptolemy leaves out lots and numbers, because he can find no cause in them.
+- [Sefirot](sefirot.md): Torah adds up to 611. Two commands the people heard from God himself, and that makes 613.
 - [The mysteries](mysteries.md): The high priest gave up his name. It was thrown into the sea.
 - [Planets beyond Saturn](newer-planets.md): A new planet gets its name first. The meaning follows the name.
 - [The number one](one.md): The first of the ten Sefirot is the Spirit of the living God.

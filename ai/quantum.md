@@ -56,5 +56,6 @@ Matter > Quantum. Holds: Law of octaves, The sound of atoms, Shapes of molecules
 - [Transduction](transduction.md): A very short tone has no clear pitch. The same sum forbids knowing at once where a particle is and how fast it goes.
 - [The number two](two.md): Two particles can share one state. Measure one, and the other fits, however far away.
 - [Symmetry](symmetry.md): Two particles can share one state. Measure one, and the other fits, however far away.
+- [Sefirot](sefirot.md): We never meet a thing itself. We meet only what it does to us.
 - [The sound of atoms](sound-of-atoms.md): Hydrogen holds the steps of the old scale. The end of its first series lies above the first line by a fourth, above the second by a whole tone, above the third by a semitone.
 - [Matter in tune](tuned-matter.md): Every molecule has its own set of swings. Nitrogen has one. Carbon dioxide has three.

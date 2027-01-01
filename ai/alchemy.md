@@ -78,6 +78,7 @@ Teachings > Western esotericism > Alchemy.
 - [Platonic solids](platonic-solids.md): In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe.
 - [Radiesthesia](radiesthesia.md): A forked hazel twig dips where metal lies below. Miners in Germany used it, and argued about it.
 - [Relativity](relativity.md): Gold is yellow and quicksilver is liquid because their electrons move so fast.
+- [Sefirot](sefirot.md): One light without any colour falls through four glasses: white, red, green and black. Only the glass gives it a colour.
 - [Symmetry](symmetry.md): Energy is never lost because the laws of today are the laws of tomorrow.
 - [Nikola Tesla](tesla.md): Matter never dies, because all things must move and vibrate, and that is to live.
 - [The Theosophical Society](theosophy.md): All religions come from one ancient wisdom.

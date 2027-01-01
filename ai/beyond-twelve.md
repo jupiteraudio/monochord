@@ -1,6 +1,6 @@
 # Numbers beyond twelve
 
-From thirteen to 365: calendars, letters, judges, names and beads.
+From thirteen to 613: calendars, letters, judges, names and beads.
 
 ## In plain words
 
@@ -12,7 +12,7 @@ Try it: Take any big number from an old story and divide it by 12, 7 and 360. Se
 
 A question: How many different readings can one number carry before it carries none?
 
-Also called: 13, 20, 22, 24, 28, 30, 32, 36, 40, 42, 60, 72, 108, 260, 360, 365, forty-two, forty two, quarantadue, mem bet. Numbers: 13, 18, 20, 24, 32, 36, 40, 42, 60, 72, 108, 260, 360, 365.
+Also called: 13, 20, 22, 24, 28, 30, 32, 36, 40, 42, 60, 72, 108, 260, 360, 365, 613, forty-two, forty two, quarantadue, mem bet. Numbers: 13, 18, 20, 24, 32, 36, 40, 42, 60, 72, 108, 260, 360, 365, 613.
 
 ## The word
 
@@ -53,6 +53,7 @@ Etymology still to be read.
 - 360: ten powers and twelve powers multiply until together they fill the days of a year. Note: The ten come from Word and Life, the twelve from Man and Church. The ten grow to a hundred and the twelve to three hundred and sixty. The year is the full measure of the world above. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., A Valentinian Exposition, XI 30.
 - 13: seals on the way up. The first three belong to matter, the last to the one who keeps silent. Note: In between come the mind and powers that have no body. Twelve steps can be described. Of the thirteenth the book says only that it was not known. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Marsanes, X 2 to 4.
 - 60: heaven counts by six and earth by five. They meet after thirty years, and all signs come round after sixty. Note: Thirty is the smallest number that both five and six divide. In thirty years there are 720 breaths of the year, 24 each year, and in sixty there are 1,440. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, ch. 66.
+- 613: the commands in the Torah. 365 say do not, one for each day of the Sun. 248 say do, one for each part of the body. Note: Rabbi Simlai said it in the third century. He did not give a list. When scholars later tried to count, they did not agree on which ones belong to it. [Several witnesses. Taught or told] For: Babylonian Talmud, Makkot 23b, the saying of Rabbi Simlai; Yehuda Ashlag, with talks by Michael Laitman, Introduction to the Book of Zohar, volume 2, Preface, section 38.
 
 ## History
 
@@ -90,6 +91,7 @@ Number > Numbers and their meanings > Numbers beyond twelve.
 - [Chakras](chakras.md): 50: the petals of the six lower lotuses, one for each letter of Sanskrit.
 - [The number eight](eight.md): 13: seals on the way up. The first three belong to matter, the last to the one who keeps silent.
 - [Falling into step](in-step.md): 60: heaven counts by six and earth by five. They meet after thirty years, and all signs come round after sixty.
+- [Sefirot](sefirot.md): 613: the commands in the Torah. 365 say do not, one for each day of the Sun. 248 say do, one for each part of the body.
 - [Chinese medicine](chinese-medicine.md): A person has 365 joints, as the year has 365 days.
 - [The Divine Farmer](divine-farmer.md): 365 medicines, one for each day of the year.
 - [The number eleven](eleven.md): Eleven and twenty-two are master numbers and are not added up to one digit.

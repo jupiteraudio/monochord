@@ -90,6 +90,7 @@ Sound > Resonance. Holds: Falling into step, Cymatics, Transduction, The resonan
 - [The resonant room](resonant-room.md): At Dodona brass vases stood in a row. Strike one, and the sound passed on to all the others.
 - [Matter in tune](tuned-matter.md): Ask the lyre with skill and it teaches you. Force it, and it only chatters.
 - [One law, many bodies](same-law.md): A weight on a spring and a current in a circuit obey the same equation.
+- [Sefirot](sefirot.md): In the spirit, near means alike. Two who love the same things are close, and two who are opposite stand as far apart as east and west.
 - [The number seven](seven.md): A prayer of Hermes runs through the Greek vowels in rows that grow longer and longer.
 - [The number six](six.md): A jet stream with six sides runs around the north pole of Saturn.
 - [Solfeggio tones](solfeggio-tones.md): The tones heal.

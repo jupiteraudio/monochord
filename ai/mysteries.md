@@ -56,5 +56,6 @@ Teachings > The first gods > The mysteries.
 - [Microbes](microbes.md): The drink of Eleusis may have brought visions. This has not been proved.
 - [Western esotericism](western-esotericism.md): Thin leaves of gold in graves tell the dead what to say.
 - [The number two](two.md): The first rule of a temple in Rhodes: be clean in hand and heart, and free from a bad conscience.
+- [Sefirot](sefirot.md): What was buried rises again with its old faults, so that everyone can see it is the same one.
 - [Thoth of Atlantis](thoth-of-atlantis.md): The human being is a star bound to a body.
 - [Yoga](yoga.md): Watch out for the person who leads you with a sure voice and no reasons.
