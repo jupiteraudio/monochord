@@ -43,6 +43,7 @@ Matter > Homeopathy.
 
 - [Chinese medicine](chinese-medicine.md): Needles ease long-lasting pain a little more than sham needles do.
 - [Crystals](crystals.md): Crystals heal.
+- [The Divine Farmer](divine-farmer.md): Begin with a grain as small as millet. When the illness goes, stop.
 - [As above, so below](macrocosm-and-microcosm.md): Like is healed by like: a remedy is chosen by the signs it causes in the healthy.
 - [Transduction](transduction.md): Shaking and diluting raise the power of a remedy.
 - [Quantum](quantum.md): Beyond the step called 12C it is unlikely that one molecule of the substance is left.

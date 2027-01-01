@@ -75,7 +75,7 @@ The words qi (breath, vapour) and mai (vessel, channel) are still to be traced.
 
 ## Its place
 
-Cosmos > As above, so below > Chinese medicine. Holds: Reiki.
+Cosmos > As above, so below > Chinese medicine. Holds: Reiki, The pulse, The Divine Farmer.
 
 ## Connected to
 
@@ -104,10 +104,12 @@ Cosmos > As above, so below > Chinese medicine. Holds: Reiki.
 - [The number six](six.md): A fever from cold goes inward through six layers in six days, and leaves them in the same order in the next six.
 - [Falling into step](in-step.md): What goes too far does harm. What comes after it holds it back, and only then can things grow.
 - [Microbes](microbes.md): An illness without a cause you can see looks like the work of ghosts. It is an old harm that was hidden.
+- [The Divine Farmer](divine-farmer.md): 365 medicines, one for each day of the year.
 - [The electric body](electric-body.md): The body gives off light, a thousand times too weak for the eye. It is brightest in the late afternoon, and on the face.
 - [Gravity and electricity](gravity-and-charge.md): The earth hangs in the middle of a great emptiness, and the great breath holds it up.
 - [The number one](one.md): Essence, breath, sweat, moisture, blood and vessel: six names for one breath.
 - [Squares of the planets](planetary-squares.md): In the Inner Classic the square of nine is also a calendar. The Great One moves through eight houses, and the ninth is the middle.
+- [The pulse](pulse.md): Who knows by looking is called a spirit. Who knows by listening is a sage, by asking an artist, and by touching the pulse a craftsman.
 - [Reiki](reiki.md): A life force flows through the hands to whoever needs it. The healer only lets it pass.
 - [The number ten](ten.md): Ten fingers answer to the ten days of the old week, and the twelve channels of the legs to the twelve months.
 - [Gods that travel](travelling-gods.md): It was forbidden to eat the fish of the Syrian goddess. Some fish of those rivers really make people ill.

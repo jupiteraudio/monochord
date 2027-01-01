@@ -64,3 +64,4 @@ Teachings > The first gods > Gods that travel.
 - [Circle](circle.md): For Attis people wept, and on 25 March they laughed. By the old calendar the day then grows longer than the night.
 - [Sphere](sphere.md): The highest god moved beyond the stars, and the Sun became his visible image.
 - [Chinese medicine](chinese-medicine.md): It was forbidden to eat the fish of the Syrian goddess. Some fish of those rivers really make people ill.
+- [Tales that travel](travelling-tales.md): In Wales they show the grave of Gelert, the dog who saved a child and was killed by mistake. The story comes from India, where he is a mongoose.

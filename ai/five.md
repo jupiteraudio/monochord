@@ -68,6 +68,7 @@ Number > Numbers and their meanings > The number five.
 - [Chinese medicine](chinese-medicine.md): Each of the five organs has a tone: liver jue, heart zhi, spleen gong, lungs shang, kidneys yu.
 - [Ways of counting](counting-systems.md): The Maya counted in twenties, on fingers and toes. Five has a sign of its own.
 - [Crystals](crystals.md): A crystal can turn onto itself by a half, a third, a quarter or a sixth, and by nothing else. A fifth is barred by the golden ratio.
+- [The Divine Farmer](divine-farmer.md): The upper grade is sweet, and the lower one is sharp and bitter.
 - [The first gods](first-gods.md): There were five ages of mankind: gold, silver, bronze, the heroes, and iron.
 - [The number two](two.md): Five is marriage, because it joins the first even number with the first odd one.
 - [The number three](three.md): Five is marriage, because it joins the first even number with the first odd one.
@@ -84,5 +85,6 @@ Number > Numbers and their meanings > The number five.
 - [The number nine](nine.md): One to nine in a square give fifteen in every row, column and diagonal. A turtle brought the figure out of the river Luo.
 - [Phi, pi and four](phi-pi-four.md): Phi is twice the cosine of a fifth of pi. That is exact.
 - [Squares of the planets](planetary-squares.md): The square of three rows is the oldest. In China it is the Lo Shu, with five in the middle.
+- [The pulse](pulse.md): The pulse of spring is a string, of summer a hook, of autumn a feather, of winter a stone.
 - [Reiki](reiki.md): Five rules, for today only: no anger, no worry, be thankful, work hard, be kind.
 - [The number six](six.md): Six joins male and female, because it is two times three.

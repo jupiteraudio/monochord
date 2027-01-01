@@ -46,3 +46,4 @@ Cosmos > As above, so below > Iridology.
 - [Circle](circle.md): Every organ has its place in the ring of the iris, as every hour has its place on a clock.
 - [Radiesthesia](radiesthesia.md): Shown only photographs, iris readers found the sick about as often as a coin would.
 - [Omens](omens.md): From the look of an animal people went on to read the human face. Della Porta gave Plato the forehead of a dog.
+- [The pulse](pulse.md): All twelve channels beat, and yet one place on the wrist is enough. There all of them meet.

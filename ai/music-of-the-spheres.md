@@ -103,6 +103,7 @@ Cosmos > Music of the spheres. Holds: Orbits in step, Sounding cosmos.
 - [Rows of numbers](number-series.md): A row of doublings gave the places of the planets, foretold two finds, and then broke.
 - [Numbers and their meanings](numbers.md): Numbers act on the soul, figures on the body, and harmony on the whole living being.
 - [Squares of the planets](planetary-squares.md): Each planet has its square: Saturn three rows, Jupiter four, Mars five, the Sun six, Venus seven, Mercury eight, the Moon nine.
+- [The pulse](pulse.md): The channels add up to 162 feet, which is twice 81. Fifty rounds are 8,100 feet, a hundred times 81. And the book has 81 questions.
 - [Quadrivium](quadrivium.md): Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion.
 - [Quantum](quantum.md): The colours of glowing hydrogen follow a simple rule of whole numbers.
 - [Relativity](relativity.md): Every musical interval has a speed, and every one of these speeds draws a triangle of Pythagoras.

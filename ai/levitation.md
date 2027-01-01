@@ -77,6 +77,7 @@ Matter > Floating bodies. Holds: Flying saucers.
 
 ## Connected to
 
+- [The Divine Farmer](divine-farmer.md): The body grows light. This promise stands in three of four entries of the top grade, and in one of twenty-five at the bottom.
 - [Flying saucers](flying-saucers.md): A disc under high voltage loses weight. This is how saucers fly.
 - [Resonance](resonance.md): Strong sound pushes. In a standing wave it holds small things at the quiet points.
 - [Cymatics](cymatics.md): Strong sound pushes. In a standing wave it holds small things at the quiet points.

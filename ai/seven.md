@@ -116,3 +116,4 @@ Number > Numbers and their meanings > The number seven.
 - [The number ten](ten.md): A life goes by tens. At ten a child likes to run, at twenty to hurry, at thirty to walk, at forty to sit, at sixty to lie down.
 - [The Theosophical Society](theosophy.md): A human being has seven parts, from the body up to pure spirit.
 - [Gods that travel](travelling-gods.md): The planets carry translated gods.
+- [Tales that travel](travelling-tales.md): Seven young men fell asleep in a cave at Ephesus. They thought it was one night, and it was some two hundred years.

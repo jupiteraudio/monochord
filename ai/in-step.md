@@ -66,3 +66,4 @@ Sound > Resonance > Falling into step.
 - [Golden ratio](golden-ratio.md): The golden ratio is the hardest to catch. What must never repeat finds shelter there.
 - [Leaf spirals](leaf-spirals.md): The golden ratio is the hardest to catch. What must never repeat finds shelter there.
 - [Microbes](microbes.md): In malaria the fever does keep time: the parasites ripen in the blood cells for two or three days, then the cells burst.
+- [The pulse](pulse.md): Ten healers saw the same people and came to different names for the illness. After training together they agreed far more.

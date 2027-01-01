@@ -90,4 +90,5 @@ Number > Gematria.
 - [The number ten](ten.md): Ten Sefirot out of nothing: ten and not nine, ten and not eleven.
 - [The number three](three.md): Three letters are mothers of the rest: Aleph, Mem and Shin, for air, water and fire.
 - [Transduction](transduction.md): Give each letter its own note, and two musicians can talk through their instruments.
+- [Tales that travel](travelling-tales.md): The number 14 followed King Henry IV of France all his life. He was born on the 14th, he was killed on the 14th, and his name has 14 letters.
 - [The number twelve](twelve.md): Twelve simple letters made the signs, the months and the limbs of the body.
