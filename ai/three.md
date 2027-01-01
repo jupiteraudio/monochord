@@ -69,6 +69,7 @@ Number > Numbers and their meanings > The number three.
 ## Connected to
 
 - [Alchemy](alchemy.md): The Work can be sung. Fifty pictures each carry a verse and a fugue for three voices.
+- [Angels](angels.md): There are nine choirs of angels, in three rows of three. The first row stays with God, the last row comes to us.
 - [Aspects, midpoints and waves](aspects.md): Triangle and hexagon are called easy. Line and square are called hard.
 - [Astrology](astrology.md): Egypt counted thirty-six: every ten days another group of stars rose at dawn.
 - [Numbers beyond twelve](beyond-twelve.md): 40: Moses stayed forty days on the mountain, three times over: for the law, its soul and the soul of its soul.

@@ -44,6 +44,7 @@ Cosmos > The great year.
 
 ## Connected to
 
+- [Angels](angels.md): Four royal stars watch the four corners of the sky: Aldebaran, Regulus, Antares and Fomalhaut.
 - [Astrology](astrology.md): When all the planets meet in the Crab, the world burns. When they meet in the Goat, it drowns.
 - [The number seven](seven.md): When all the planets meet in the Crab, the world burns. When they meet in the Goat, it drowns.
 - [Omens](omens.md): In 1186 all planets met in the Scales, and a letter foretold the end of the world. The day passed.

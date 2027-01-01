@@ -46,6 +46,7 @@ Teachings > The first gods > The mysteries.
 
 ## Connected to
 
+- [Angels](angels.md): Ask for help, and then respect that the other person is free.
 - [The first gods](first-gods.md): Two young men go down to play ball with the lords of death. At home two canes wither and grow green again with them.
 - [The great year](great-year.md): The torches were needed. On that evening the Moon came up only about three hours after sunset.
 - [Gods that travel](travelling-gods.md): Women, strangers and slaves could enter. You had to speak Greek and have no blood on your hands.

@@ -38,6 +38,7 @@ Cosmos > World tree.
 
 ## Connected to
 
+- [Angels](angels.md): There are nine choirs of angels, in three rows of three. The first row stays with God, the last row comes to us.
 - [Chakras](chakras.md): Six lotuses stand one above the other along the spine, and a seventh, with a thousand petals, crowns the head.
 - [The first gods](first-gods.md): Sky lay on Earth, and their children could not come into the light. A sickle parted them.
 - [Fractals](fractals.md): The airways of the lung branch about 23 times. That is how a surface almost as large as a tennis court fits into your chest.

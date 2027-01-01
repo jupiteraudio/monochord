@@ -153,7 +153,7 @@
 - Implosion's Grand Attractor, Dan Winter, c. 2005. Read in part. Links golden ratio, waves and emotion. The author's own theory. Read to page 52: many claims, no tests so far.
 - Sacred Geometry: Philosophy and Practice, Robert Lawlor, 1982. Read whole. Geometry as an exercise in contemplation, with drawings to follow.
 - LOVE: The Real Da Vinci Code, Leonard G. Horowitz, 2007. Read whole. Joins letter numbers, Rodin's circuit and the Solfeggio tones.
-- Angelic Lightwork: Magic and Manifestation with the Angels, Alana Fairchild, 2020. Searched, every page. Practices with angels, many of them paired with a stone.
+- Angelic Lightwork, Alana Fairchild, 2020. Read whole. Given by Tommy and read whole. Nine choirs, thirteen named angels and prayers to four archangels. Prayers about illness and danger are left out: for these, people need people.
 - The Nag Hammadi Library in English, 3rd ed., James M. Robinson (ed.), 1988. Read whole. The Coptic books found in 1945, with introductions. Read whole, first page to last. Many pages of the originals are torn. Best places to start: The Thunder, The Eighth and Ninth, The Teachings of Silvanus and The Gospel of Mary.
 - Corpus Hermeticum, books I-XVIII (Italian), attributed to Hermes Trismegistus, 2nd-3rd century. Read whole. Read XII 15 on the number in every body, VIII 5 on man as image of the cosmos, XVIII on God as musician. https://archive.sacred-texts.com/chr/herm/index.htm
 - Cryptex: Map of Consciousness, Austinaut, Static in the Attic, 2020s. Read whole. A ladder of art, writing and temples through the ages.
@@ -925,3 +925,5 @@
 - Barddas, volume 1, Iolo Morganwg, edited by John Williams ab Ithel, 1862. Cited in the almanac. https://sacred-texts.com/neu/celt/bim1/bim1079.htm
 - The Hounds of Tindalos, Weird Tales, March 1929, Frank Belknap Long, 1929. Cited in the almanac. https://www.gutenberg.org/ebooks/73575
 - The Emerald Tablets of Thoth: A Lovecraftian Plagiarism, Jason Colavito, 2014. Cited in the almanac. https://www.jasoncolavito.com/blog/the-emerald-tablets-of-thoth-a-lovecraftian-plagiarism
+- Pseudo-Dionysius the Areopagite, Stanford Encyclopedia of Philosophy, 2019. Cited in the almanac. https://plato.stanford.edu/entries/pseudo-dionysius-areopagite/
+- Ezekiel, chapter 1, The Bible, King James Version, 1611. Cited in the almanac. https://www.gutenberg.org/ebooks/10

@@ -358,6 +358,7 @@ Some of the best known "ancient" ideas are younger than the railway. The thing m
 - The list of birthstones was fixed by American jewellers in Kansas City in 1912. Note: Before it lie the twelve stones on the breast of the high priest and the twelve foundations of the city in Revelation. But the old lists do not agree with each other, nor with the new one. In 2002 a stone was added that was found in 1967. [Single witness. About the past] For: Wikipedia, Birthstone, history.
 - The unlucky opal is a modern idea. Note: In the Middle Ages it was one of the luckiest stones. Kunz points to a novel by Walter Scott, read carelessly, and to stone cutters who had to pay when the brittle opal broke. [Single witness. About the past] For: George Frederick Kunz, The Curious Lore of Precious Stones, ch. V.
 - Thoth, a priest king of Atlantis, flew to Egypt, built the Great Pyramid and wrote his wisdom on twelve green tablets that nothing can break. Note: Doreal said that he found them in a temple of the Maya and brought them back to the pyramid. Nobody else has seen them. He was born Claude Doggins, in Oklahoma. This is not the Emerald Tablet of the alchemists, which is a few lines long and known since about 800. [Disputed. Taught or told] For: Maurice Doreal, in the Italian translation by Elio Lupo, The Emerald Tablets of Thoth the Atlantean, preface and Tablet I. Against: Wikipedia, Emerald Tablets of Thoth the Atlantean.
+- Two wolves fight in every heart. The one that you feed will win. Note: It is told everywhere as an old Native American story. The oldest known versions are Christian and from 1965 and 1978, and the second has two dogs and a fisherman. The thought can still be a good one. Cree writer Chelsea Vowel asks people to check the label first. [Several witnesses. About the past] For: Wikipedia, Two Wolves; Alana Fairchild, Angelic Lightwork, chapter 1.
 
 Why it may be so:
 
@@ -896,6 +897,7 @@ A system begins with things that people have seen. Then it goes on by itself and
 - Every country received a sign: Britain the Ram, Italy the Lion, Spain the Archer. Note: Ptolemy divides the known world into four quarters, one for each group of three signs. He wrote in Egypt, and the people around him come out as the cleverest. A map like this also shows where its maker stood. [Single witness. About the past] For: Claudius Ptolemy, Tetrabiblos, Book II, tr. J. M. Ashmand, chapter 3.
 - Nine needles for nine things: heaven, earth, human, seasons, tones, pitch pipes, stars, winds and fields. Nine times nine is 81, and there the first pitch pipe begins. Note: So the doctor counts his tools as the musician counts his pipe. The needle of the sixth place stands for the pipes, which tune the seasons and join the twelve channels. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 78.
 - Six mushrooms in six colours feed six parts of a person: red the heart and its wisdom, green the liver and its kindness, white the lungs and its courage. Note: Yellow feeds the spleen and makes people honest, black feeds the kidneys. Each has the taste that fits its colour. It looks as if the table of five came first, and the mushrooms were put into it. [Single witness. Taught or told] For: Anonymous, in the edition of Sun Xingyan (1799), The Divine Farmer's Materia Medica (Shennong bencao jing), book 1, the six mushrooms.
+- Seven archangels, says the tradition. But the lists do not agree on who they are. Note: Michael and Gabriel are nearly always there, and Raphael mostly. After that come Uriel, Raguel, Remiel, Jophiel, Zadkiel, Camael, Barachiel and more. The number was fixed before the names were. The same thing happens with the seven wise men of Greece. [Single witness. About the past] For: Wikipedia, Seven Archangels.
 
 Why it may be so:
 
@@ -1003,6 +1005,7 @@ Look for one number, one god or one shape, and soon it is everywhere. This is th
 - What do you see in the full Moon? A man with a bundle of sticks, a hare, or two children with a pail of water. Note: Germany sees the man, punished for working on a Sunday. India sees the hare, who gave himself as food to a hungry guest. The old North saw the children. The spots are the same for all. [Single witness. About the past] For: Sabine Baring-Gould, Curious Myths of the Middle Ages, The Man in the Moon.
 - Fold any number by octaves and it soon meets a note. With twelve notes, two of every five numbers land within a fifth of a semitone by chance. Note: So a meeting after octaves proves little. This holds for our own page as well: when we lower a tone by octaves, we do it to make it heard. It is no sign of a tie. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 5.
 - All plants follow the Fibonacci numbers. [No source found. Can be tested] Against: A. Košmrlj, Princeton University, MAE 545, lecture 12: phyllotaxis, pine trees in Norway: 95% Fibonacci, 4% Lucas numbers, 1% irregular.
+- See 444 again and again, and the angels are near. Note: For one reader it was the number on her bank account. A clock shows 4:44 twice a day, and prices, pages and number plates do the rest. Once a number means something to you, you stop missing it. What you then do with the moment is yours. [Single witness. Taught or told] For: Alana Fairchild, Angelic Lightwork, chapter 1.
 
 Why it may be so:
 
@@ -1013,3 +1016,24 @@ Why it may be so:
 How to test it: Name the number before you look, and count the misses too. Then look for its neighbour in the same way. If 13 does as well as 14, there was nothing in it.
 
 Try it: Choose any number from 1 to 31. Find it in the dates of your own life. Now try the next number.
+
+## An older name on the cover
+
+A writer has something to say, and signs with the name of somebody who lived long ago. It happens in every age and in every country.
+
+- The writer who made the rows famous used the name of a man who had lived more than four centuries before him. Note: He signed as Dionysius, the Athenian whom Saint Paul converted. But he knows the philosopher Proclus, who died in 485. Many modern books, the one we read too, still place him in the first century. [Single witness. About the past] For: Stanford Encyclopedia of Philosophy, Pseudo-Dionysius the Areopagite.
+- Thoth, a priest king of Atlantis, flew to Egypt, built the Great Pyramid and wrote his wisdom on twelve green tablets that nothing can break. Note: Doreal said that he found them in a temple of the Maya and brought them back to the pyramid. Nobody else has seen them. He was born Claude Doggins, in Oklahoma. This is not the Emerald Tablet of the alchemists, which is a few lines long and known since about 800. [Disputed. Taught or told] For: Maurice Doreal, in the Italian translation by Elio Lupo, The Emerald Tablets of Thoth the Atlantean, preface and Tablet I. Against: Wikipedia, Emerald Tablets of Thoth the Atlantean.
+- One God, one truth, one point of liberty. Tablet XIV takes this from the Barddas, a book of Welsh triads. Note: All life, all goodness and all power come along too, and the three circles of existence. The Barddas was itself put together around 1800 by Iolo Morganwg, who passed off his own verses as those of the old druids. So one invented past was built on another. [Disputed. Can be worked out] For: Maurice Doreal, in the Italian translation by Elio Lupo, The Emerald Tablets of Thoth the Atlantean, Tablet XIV; Iolo Morganwg, edited by John Williams ab Ithel, Barddas, volume 1, triads 1, 2, 12 and 14. Against: Wikipedia, Barddas.
+- Love and hatred spoil a judgement. They make great things small and small things great. Note: The Hundred Sayings went around under the name of Ptolemy. They also ask the reader to use his own sense, and to check the harmless meaning of a sign before the terrible one. [Single witness. Taught or told] For: Ascribed to Ptolemy, The Centiloquy, or Hundred Aphorisms, tr. J. M. Ashmand, aphorism 12.
+- One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed. Note: Jung signed the text with the name of Basilides, a Gnostic teacher of the 2nd century, but wrote it himself. Most other sources on this page see four as solid and just. [Single witness. Taught or told] For: C. G. Jung, Seven Sermons to the Dead, Sermon IV.
+- The soul is a king's child sent to a far country for a pearl. It falls asleep there, and a letter from home wakes it. Note: From a different book under the name of Thomas. The child is met on the way home by its own robe, which looks back at it like a mirror. That the child stands for the soul is the usual reading, not a statement in the poem. [Single witness. Taught or told] For: Acts of Thomas, translated by M. R. James, The Hymn of the Soul, or of the Pearl, 108-113.
+
+Why it may be so:
+
+- Respect: Pupils wrote down the teaching of a school and gave it to the founder. They did not think of it as lying.
+- Safety: A new thought could be dangerous. An old saint or king protected it.
+- Selling: Some writers simply knew that an old name is believed sooner and bought more often.
+
+How to test it: Look for what the writer could not have known: a later book, a later word, a later machine. One such thing is enough to date the text.
+
+Try it: Write one good piece of advice. Show it to two friends, once with your name and once with the name of a wise man. Then tell them the truth.

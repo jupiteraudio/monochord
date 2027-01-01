@@ -66,6 +66,7 @@ Number > Numbers and their meanings > The number two.
 ## Connected to
 
 - [Alchemy](alchemy.md): The Work told as a wedding: king and queen die, are dissolved, become an egg, a bird and ash, and wake again.
+- [Angels](angels.md): Two wolves fight in every heart. The one that you feed will win.
 - [Aspects, midpoints and waves](aspects.md): Triangle and hexagon are called easy. Line and square are called hard.
 - [Bioresonance](bioresonance.md): A wave and its mirror cancel out. So a mirrored swing can silence an illness.
 - [Reading a birth chart](birth-chart.md): A hard planet is softened by its opposite. That is why Saturn belongs to the day and Mars to the night.

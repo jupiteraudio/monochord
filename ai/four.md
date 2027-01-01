@@ -71,6 +71,7 @@ Number > Numbers and their meanings > The number four.
 ## Connected to
 
 - [Alchemy](alchemy.md): The Work has four colours: black, white, yellow, red.
+- [Angels](angels.md): Michael protects, Raphael heals, Gabriel brings the message, and Uriel carries light to the earth.
 - [Astrology](astrology.md): Every country received a sign: Britain the Ram, Italy the Lion, Spain the Archer.
 - [The aura](aura.md): In 30 countries people were asked what colours feel like. Black, red, pink and grey fit the old table. Yellow, orange and white do not.
 - [Reading a birth chart](birth-chart.md): Ptolemy explains the good and the bad planets by weather.

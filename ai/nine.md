@@ -65,6 +65,7 @@ Number > Numbers and their meanings > The number nine.
 
 ## Connected to
 
+- [Angels](angels.md): There are nine choirs of angels, in three rows of three. The first row stays with God, the last row comes to us.
 - [Astrology](astrology.md): India follows the Moon through 27 houses, one for each night of its round.
 - [Numbers beyond twelve](beyond-twelve.md): 108: twelve parts of the sky times nine planets. So the number stands for the universe.
 - [Chinese medicine](chinese-medicine.md): The five tones come from one length of 81. Take away a third and add a third in turn: 81, 54, 72, 48, 64.
