@@ -159,7 +159,7 @@
 - Cryptex: Map of Consciousness, Austinaut, Static in the Attic, 2020s. Read whole. A ladder of art, writing and temples through the ages.
 - The Crystal Bible, Judy Hall, 2003. Read in part. A directory of stones and what crystal healers use them for.
 - The Geomatrix, Tyler Engle, Static in the Attic, 2020s. Read whole. A modern picture book, from the circle to four dimensions and fractals. Mixes textbook physics with belief and gives few sources. One slip: the eight-pointed star holds 1 + root 2, not the golden ratio.
-- The Emerald Tablets of Thoth the Atlantean (Italian), Maurice Doreal, tr. Elio Lupo, c. 1930. Searched, every page. Presented as very ancient. First known around 1930, from Doreal. Not the Arabic Emerald Tablet.
+- The Emerald Tablets of Thoth the Atlantean (Italian), Maurice Doreal, tr. Elio Lupo, c. 1930. Read whole. Given by Tommy and read whole. Presented as 38,000 years old. Its sources are Ptahhotep in the English of 1906, the Barddas and magazine stories of 1929.
 - Selected Writings, Paracelsus, ed. Jolande Jacobi, 16th century; ed. 1951. Read whole. An anthology in his own words. Start with man as a small world, then the chapter on alchemy: bringing to completion what nature leaves unfinished.
 - The Chymical Wedding of Christian Rosenkreutz, anonymous (Johann Valentin Andreae), 1616; tr. 1690. Read whole. A seven-day alchemical story, free of copyright. Seven weights test the guests: 126 of them each match a different combination.
 - Fourteen Lessons in Yogi Philosophy and Oriental Occultism, Yogi Ramacharaka, 1903. Searched, every page. Seven principles of man, vibration and aura, as told to Western readers.
@@ -920,3 +920,8 @@
 - Comme quoi Napoléon n’a jamais existé, Jean-Baptiste Pérès, 1827. Cited in the almanac. https://www.gutenberg.org/ebooks/56212
 - Henri IV, Archontology, with Jean-Pierre Babelon, 2026. Cited in the almanac. https://archontology.org/nations/france/france_roi2/henri4.php
 - Llewellyn and His Dog Gellert, and other folktales of type 178A, D. L. Ashliman, 2014. Cited in the almanac. https://sites.pitt.edu/~dash/type0178a.html
+- The Emerald Tablets of Thoth the Atlantean, Maurice Doreal, in the Italian translation by Elio Lupo, 1930s or 1940s. Cited in the almanac. https://en.wikipedia.org/wiki/Emerald_Tablets_of_Thoth_the_Atlantean
+- The Instruction of Ptah-hotep and the Instruction of Ke’gemni, Battiscombe Gunn, 1906. Cited in the almanac. https://www.gutenberg.org/ebooks/30508
+- Barddas, volume 1, Iolo Morganwg, edited by John Williams ab Ithel, 1862. Cited in the almanac. https://sacred-texts.com/neu/celt/bim1/bim1079.htm
+- The Hounds of Tindalos, Weird Tales, March 1929, Frank Belknap Long, 1929. Cited in the almanac. https://www.gutenberg.org/ebooks/73575
+- The Emerald Tablets of Thoth: A Lovecraftian Plagiarism, Jason Colavito, 2014. Cited in the almanac. https://www.jasoncolavito.com/blog/the-emerald-tablets-of-thoth-a-lovecraftian-plagiarism

@@ -54,4 +54,5 @@ Matter > One law, many bodies > Relativity.
 - [The electric body](electric-body.md): Space is not empty. It has qualities of its own, and in this sense there is an ether.
 - [Flower of life](flower-of-life.md): The world can be finite and still have no edge, as the skin of a ball has none.
 - [Close packing](close-packing.md): The world can be finite and still have no edge, as the skin of a ball has none.
+- [Thoth of Atlantis](thoth-of-atlantis.md): Time does not move. We move through it, from one event to the next.
 - [Tales that travel](travelling-tales.md): Seven young men fell asleep in a cave at Ephesus. They thought it was one night, and it was some two hundred years.

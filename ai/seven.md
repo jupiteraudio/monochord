@@ -115,5 +115,6 @@ Number > Numbers and their meanings > The number seven.
 - [Solomon's temple](solomons-temple.md): Demons built Jerusalem for Solomon, and he then shut them in seven water jars.
 - [The number ten](ten.md): A life goes by tens. At ten a child likes to run, at twenty to hurry, at thirty to walk, at forty to sit, at sixty to lie down.
 - [The Theosophical Society](theosophy.md): A human being has seven parts, from the body up to pure spirit.
+- [Thoth of Atlantis](thoth-of-atlantis.md): Seven Lords sit below the earth, and their names are numbers: Three, Four, Five, Six, Seven, Eight and Nine.
 - [Gods that travel](travelling-gods.md): The planets carry translated gods.
 - [Tales that travel](travelling-tales.md): Seven young men fell asleep in a cave at Ephesus. They thought it was one night, and it was some two hundred years.

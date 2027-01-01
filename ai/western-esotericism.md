@@ -73,6 +73,7 @@ Teachings > Western esotericism. Holds: Alchemy, The Theosophical Society, Gospe
 - [The number ten](ten.md): Ten powers come in the new birth and drive out twelve torments. The human being is then made divine.
 - [Tetractys](tetractys.md): The Pythagoreans swore their oath by it.
 - [The Theosophical Society](theosophy.md): It has three aims: a brotherhood of all people without distinction, the study of religions, philosophies and sciences, and the study of laws of nature that are not yet explained.
+- [Thoth of Atlantis](thoth-of-atlantis.md): A text that hides its sources can still be a good one. It cannot be a witness for Atlantis.
 - [The number three](three.md): Apollo spoke from a tripod, and offerings are poured three times.
 - [Gods that travel](travelling-gods.md): Serapis joined Osiris, the bull Apis and Zeus in one god for two peoples.
 - [Tales that travel](travelling-tales.md): In Devon they said that the Cornish have tails. Old chronicles said it of the men of Kent, and the rest of Europe said it of all the English.
