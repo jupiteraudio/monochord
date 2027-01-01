@@ -219,7 +219,12 @@
           "western-esotericism",
           [
             "alchemy",
-            "theosophy",
+            [
+              "theosophy",
+              [
+                "thoth-of-atlantis"
+              ]
+            ],
             "gospel-of-thomas"
           ]
         ],

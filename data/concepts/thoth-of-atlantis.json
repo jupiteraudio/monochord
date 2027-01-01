@@ -1,0 +1,220 @@
+{
+  "id": "thoth-of-atlantis",
+  "name": "Thoth of Atlantis",
+  "also": [
+    "Emerald Tablets of Thoth",
+    "Doreal",
+    "Halls of Amenti",
+    "Atlantis",
+    "Flower of Life",
+    "Doggins"
+  ],
+  "numbers": [
+    3,
+    7,
+    9
+  ],
+  "summary": "A book that says it is 38,000 years old. Read beside other books it tells another story, and a good detective story too.",
+  "roots": [],
+  "roots_note": "Thoth: the Greek form of Djehuty, the Egyptian god of writing and measure.",
+  "timeline": [
+    {
+      "year": 1906,
+      "when": "1906",
+      "text": "Battiscombe Gunn puts the advice of Ptahhotep into English.",
+      "source": "gunn-ptahhotep",
+      "lane": "wider"
+    },
+    {
+      "year": 1929,
+      "when": "March 1929",
+      "text": "A magazine prints a story about hounds that hunt through the corners of time.",
+      "source": "long-tindalos",
+      "lane": "wider"
+    },
+    {
+      "year": 1930,
+      "when": "about 1930",
+      "text": "Maurice Doreal founds his brotherhood. His Tablets of Thoth go round in copies, and are printed later.",
+      "source": "wiki-doreal",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Thoth, a priest king of Atlantis, flew to Egypt, built the Great Pyramid and wrote his wisdom on twelve green tablets that nothing can break.",
+      "sources": [
+        {
+          "id": "doreal-thoth",
+          "at": "preface and Tablet I"
+        }
+      ],
+      "links": [
+        "measured-temples"
+      ],
+      "against": [
+        {
+          "id": "wiki-doreal",
+          "at": ""
+        }
+      ],
+      "sort": "taught",
+      "note": "Doreal said that he found them in a temple of the Maya and brought them back to the pyramid. Nobody else has seen them. He was born Claude Doggins, in Oklahoma. This is not the Emerald Tablet of the alchemists, which is a few lines long and known since about 800."
+    },
+    {
+      "text": "Tablet III is the advice of a real Egyptian, the vizier Ptahhotep, in the English words of 1906.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 63"
+        },
+        {
+          "id": "gunn-ptahhotep",
+          "at": "sections 1, 11, 17, 23, 24, 25, 33 and 40"
+        },
+        {
+          "id": "doreal-thoth",
+          "at": "Tablet III"
+        }
+      ],
+      "links": [
+        "travelling-tales"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Be not proud of what you know, and speak with the ignorant as with the wise. Let the one who asks for advice speak freely. Silence helps more than many words. We found eight such sayings, and all eight stand in the same order as in the book of Battiscombe Gunn."
+    },
+    {
+      "text": "One God, one truth, one point of liberty. Tablet XIV takes this from the Barddas, a book of Welsh triads.",
+      "sources": [
+        {
+          "id": "doreal-thoth",
+          "at": "Tablet XIV"
+        },
+        {
+          "id": "barddas",
+          "at": "triads 1, 2, 12 and 14"
+        }
+      ],
+      "links": [
+        "three",
+        "travelling-tales"
+      ],
+      "against": [
+        {
+          "id": "wiki-barddas",
+          "at": ""
+        }
+      ],
+      "sort": "worked",
+      "note": "All life, all goodness and all power come along too, and the three circles of existence. The Barddas was itself put together around 1800 by Iolo Morganwg, who passed off his own verses as those of the old druids. So one invented past was built on another."
+    },
+    {
+      "text": "Hounds guard the edge of time. They move only through corners, never through curves, so a circle keeps you safe.",
+      "sources": [
+        {
+          "id": "doreal-thoth",
+          "at": "Tablet VIII"
+        },
+        {
+          "id": "long-tindalos",
+          "at": ""
+        }
+      ],
+      "links": [
+        "circle"
+      ],
+      "against": [
+        {
+          "id": "colavito-thoth",
+          "at": ""
+        }
+      ],
+      "sort": "past",
+      "note": "The same hounds had come out in March 1929, in a horror story by Frank Belknap Long. There the hero fills the corners of his room with plaster. Kings with the heads of snakes, who cannot say one certain word, are in the same Tablet, and were in the tales of Robert E. Howard."
+    },
+    {
+      "text": "Seven Lords sit below the earth, and their names are numbers: Three, Four, Five, Six, Seven, Eight and Nine.",
+      "sources": [
+        {
+          "id": "doreal-thoth",
+          "at": "Tablets II and III"
+        }
+      ],
+      "links": [
+        "seven",
+        "nine",
+        "numbers"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Three holds the key of hidden magic, Five is the master of the word, Seven the lord of space, Nine the father. One and Two are missing, and the book does not say why."
+    },
+    {
+      "text": "The human being is a star bound to a body.",
+      "sources": [
+        {
+          "id": "doreal-thoth",
+          "at": "Tablet III"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm",
+        "mysteries"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Gold leaves in old Greek graves say something close: I am a child of Earth and of starry Heaven. And our atoms were made in stars. Three ways to say that we come from there, and each means it differently."
+    },
+    {
+      "text": "Time does not move. We move through it, from one event to the next.",
+      "sources": [
+        {
+          "id": "doreal-thoth",
+          "at": "Tablet X"
+        }
+      ],
+      "links": [
+        "relativity"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The physics of Einstein, known to every newspaper reader by 1925, can be read in this way too, and physicists still argue about it."
+    },
+    {
+      "text": "Darkness is only disorder, and light is order. Turn the one into the other, and nothing has to be destroyed.",
+      "sources": [
+        {
+          "id": "doreal-thoth",
+          "at": "Tablets IX and XV"
+        }
+      ],
+      "links": [
+        "two",
+        "alchemy"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Each step that you take makes the mountain higher, says the same book. Such sentences have helped readers, and for that it does not matter who wrote them. It matters when somebody says that they are 38,000 years old."
+    },
+    {
+      "text": "A text that hides its sources can still be a good one. It cannot be a witness for Atlantis.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 63"
+        },
+        {
+          "id": "wiki-doreal",
+          "at": ""
+        }
+      ],
+      "links": [
+        "western-esotericism"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "The tablets speak of ionised atoms, atomic engines and flying ships. A book knows what its own century knows. This is how scholars date a letter or a charter."
+    }
+  ]
+}

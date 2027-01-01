@@ -83,4 +83,5 @@ Number > Numbers and their meanings > The number nine.
 - [Crystals](crystals.md): India sets nine stones in one jewel, one for each planet, each in its own direction.
 - [The pulse](pulse.md): The channels add up to 162 feet, which is twice 81. Fifty rounds are 8,100 feet, a hundred times 81. And the book has 81 questions.
 - [The number seven](seven.md): The years of care are 7, 16, 25, 34, 43, 52 and 61. Each time nine years are added.
+- [Thoth of Atlantis](thoth-of-atlantis.md): Seven Lords sit below the earth, and their names are numbers: Three, Four, Five, Six, Seven, Eight and Nine.
 - [World tree](world-tree.md): A great tree with roots under the ground holds nine worlds.

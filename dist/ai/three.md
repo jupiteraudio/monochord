@@ -91,6 +91,7 @@ Number > Numbers and their meanings > The number three.
 - [Solomon's temple](solomons-temple.md): The house was 60 cubits long, 20 wide and 30 high.
 - [The sound of atoms](sound-of-atoms.md): The first two lines of hydrogen stand 32 to 27: the minor third of Pythagoras.
 - [The Theosophical Society](theosophy.md): It has three aims: a brotherhood of all people without distinction, the study of religions, philosophies and sciences, and the study of laws of nature that are not yet explained.
+- [Thoth of Atlantis](thoth-of-atlantis.md): One God, one truth, one point of liberty. Tablet XIV takes this from the Barddas, a book of Welsh triads.
 - [The number eight](eight.md): Three is justice, because it stands in the middle between doing wrong and suffering it.
 - [Equilateral triangle](triangle.md): Three is the first true odd number, and one and two together make it. So the triangle is its sign.
 - [Western esotericism](western-esotericism.md): Apollo spoke from a tripod, and offerings are poured three times.

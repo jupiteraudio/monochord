@@ -80,3 +80,4 @@ Teachings > Western esotericism > Alchemy.
 - [Symmetry](symmetry.md): Energy is never lost because the laws of today are the laws of tomorrow.
 - [Nikola Tesla](tesla.md): Matter never dies, because all things must move and vibrate, and that is to live.
 - [The Theosophical Society](theosophy.md): All religions come from one ancient wisdom.
+- [Thoth of Atlantis](thoth-of-atlantis.md): Darkness is only disorder, and light is order. Turn the one into the other, and nothing has to be destroyed.

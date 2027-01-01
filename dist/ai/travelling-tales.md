@@ -42,6 +42,7 @@ Teachings > The first gods > Tales that travel.
 
 ## Connected to
 
+- [Thoth of Atlantis](thoth-of-atlantis.md): Tablet III is the advice of a real Egyptian, the vizier Ptahhotep, in the English words of 1906.
 - [Gods that travel](travelling-gods.md): In Wales they show the grave of Gelert, the dog who saved a child and was killed by mistake. The story comes from India, where he is a mongoose.
 - [The number one](one.md): William Tell shot an apple from the head of his son. A Danish king had forced another archer to do so, in a book written a century before.
 - [The number seven](seven.md): Seven young men fell asleep in a cave at Ephesus. They thought it was one night, and it was some two hundred years.

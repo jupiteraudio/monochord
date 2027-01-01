@@ -100,6 +100,7 @@ Number > Numbers and their meanings > The number two.
 - [The sound of atoms](sound-of-atoms.md): Put heavy hydrogen into water and every tone sinks by nearly half an octave.
 - [Sphere](sphere.md): The first human beings were round, with four arms, four legs and two faces. They were cut in half, and each half still looks for the other.
 - [The Theosophical Society](theosophy.md): Of the seven parts of a human being, desire is the fourth and the middle one. Like a pair of scales, it can tip up or down.
+- [Thoth of Atlantis](thoth-of-atlantis.md): Darkness is only disorder, and light is order. Turn the one into the other, and nothing has to be destroyed.
 - [The number three](three.md): In the beginning were three roots: light above, darkness below, and a gentle breath between them.
 - [Gods that travel](travelling-gods.md): Serapis joined Osiris, the bull Apis and Zeus in one god for two peoples.
 - [Matter in tune](tuned-matter.md): In carbon dioxide one swing is almost exactly the octave of another: 1,337 to 667. The two mix, and the gas holds warmth on a wider band.

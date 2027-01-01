@@ -51,7 +51,7 @@ The word is much older than the Society. Neoplatonists used it, and it also name
 
 ## Its place
 
-Teachings > Western esotericism > The Theosophical Society.
+Teachings > Western esotericism > The Theosophical Society. Holds: Thoth of Atlantis.
 
 ## Connected to
 

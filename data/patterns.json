@@ -870,6 +870,10 @@
         {
           "concept": "crystals",
           "claim": "The unlucky opal"
+        },
+        {
+          "concept": "thoth-of-atlantis",
+          "claim": "Thoth, a priest king"
         }
       ],
       "why": [
@@ -2034,6 +2038,10 @@
         {
           "concept": "aura",
           "claim": "Two pendulums draw"
+        },
+        {
+          "concept": "thoth-of-atlantis",
+          "claim": "A text that hides"
         }
       ],
       "why": [
@@ -2274,6 +2282,10 @@
         {
           "concept": "travelling-tales",
           "claim": "William Tell shot"
+        },
+        {
+          "concept": "thoth-of-atlantis",
+          "claim": "Tablet III is the advice"
         }
       ],
       "why": [
@@ -2314,6 +2326,10 @@
         {
           "concept": "travelling-gods",
           "claim": "The highest god moved beyond"
+        },
+        {
+          "concept": "thoth-of-atlantis",
+          "claim": "Seven Lords sit below"
         }
       ],
       "why": [

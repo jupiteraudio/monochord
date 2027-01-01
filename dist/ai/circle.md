@@ -89,4 +89,5 @@ Form > Circle. Holds: Vesica piscis.
 - [The resonant room](resonant-room.md): People call rounded rooms beautiful more often than straight-lined ones.
 - [One law, many bodies](same-law.md): Mathematics made for one purpose turns out to describe quite another.
 - [Symmetry](symmetry.md): For each smooth symmetry in the laws of nature, something stays the same for ever.
+- [Thoth of Atlantis](thoth-of-atlantis.md): Hounds guard the edge of time. They move only through corners, never through curves, so a circle keeps you safe.
 - [Gods that travel](travelling-gods.md): For Attis people wept, and on 25 March they laughed. By the old calendar the day then grows longer than the night.

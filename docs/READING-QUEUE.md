@@ -6,7 +6,6 @@ Every text that is here and still to be read, in order. A night reads about 1,00
 
 | Text | Size, thousand characters | Night it is done, about |
 |---|---|---|
-| The Emerald Tablets of Thoth | 226 | 6 |
 | Angelic Lightwork | 310 | 6 |
 | Implosion's Grand Attractor, the rest | 410 | 7 |
 | Fourteen Lessons in Yogi Philosophy | 456 | 7 |

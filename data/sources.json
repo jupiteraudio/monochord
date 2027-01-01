@@ -7794,5 +7794,86 @@
   "rights": "Free to read, short passage read",
   "url": "https://sites.pitt.edu/~dash/type0178a.html",
   "witness": "ashliman-178a"
+ },
+ {
+  "id": "doreal-thoth",
+  "author": "Maurice Doreal, in the Italian translation by Elio Lupo",
+  "short": "Doreal",
+  "title": "The Emerald Tablets of Thoth the Atlantean",
+  "year": 1940,
+  "when": "1930s or 1940s",
+  "kind": "modern",
+  "rights": "In copyright; read whole in Italian",
+  "url": "https://en.wikipedia.org/wiki/Emerald_Tablets_of_Thoth_the_Atlantean",
+  "witness": "doreal-thoth"
+ },
+ {
+  "id": "wiki-doreal",
+  "author": "Wikipedia",
+  "title": "Emerald Tablets of Thoth the Atlantean",
+  "year": 2026,
+  "when": "2026",
+  "kind": "reference",
+  "rights": "CC BY-SA",
+  "url": "https://en.wikipedia.org/wiki/Emerald_Tablets_of_Thoth_the_Atlantean",
+  "witness": "wiki-doreal"
+ },
+ {
+  "id": "gunn-ptahhotep",
+  "author": "Battiscombe Gunn",
+  "short": "Gunn",
+  "title": "The Instruction of Ptah-hotep and the Instruction of Ke’gemni",
+  "year": 1906,
+  "when": "1906",
+  "kind": "primary",
+  "rights": "Free to read, passage read",
+  "url": "https://www.gutenberg.org/ebooks/30508",
+  "witness": "gunn-ptahhotep"
+ },
+ {
+  "id": "barddas",
+  "author": "Iolo Morganwg, edited by John Williams ab Ithel",
+  "short": "Barddas",
+  "title": "Barddas, volume 1",
+  "year": 1862,
+  "when": "1862",
+  "kind": "primary",
+  "rights": "Free to read, short passage read",
+  "url": "https://sacred-texts.com/neu/celt/bim1/bim1079.htm",
+  "witness": "barddas"
+ },
+ {
+  "id": "wiki-barddas",
+  "author": "Wikipedia",
+  "title": "Barddas",
+  "year": 2026,
+  "when": "2026",
+  "kind": "reference",
+  "rights": "CC BY-SA",
+  "url": "https://en.wikipedia.org/wiki/Barddas",
+  "witness": "wiki-barddas"
+ },
+ {
+  "id": "long-tindalos",
+  "author": "Frank Belknap Long",
+  "short": "Long",
+  "title": "The Hounds of Tindalos, Weird Tales, March 1929",
+  "year": 1929,
+  "when": "1929",
+  "kind": "modern",
+  "rights": "Free to read, short passage read",
+  "url": "https://www.gutenberg.org/ebooks/73575",
+  "witness": "long-tindalos"
+ },
+ {
+  "id": "colavito-thoth",
+  "author": "Jason Colavito",
+  "title": "The Emerald Tablets of Thoth: A Lovecraftian Plagiarism",
+  "year": 2014,
+  "when": "2014",
+  "kind": "scholarship",
+  "rights": "Free to read, short passage read",
+  "url": "https://www.jasoncolavito.com/blog/the-emerald-tablets-of-thoth-a-lovecraftian-plagiarism",
+  "witness": "colavito-thoth"
  }
 ]

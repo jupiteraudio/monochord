@@ -85,5 +85,6 @@ Number > Numbers and their meanings. Holds: The number one, The number two, The 
 - [Squares of the planets](planetary-squares.md): The rows add up to 15, 34, 65, 111, 175, 260 and 369.
 - [One law, many bodies](same-law.md): Mathematics made for one purpose turns out to describe quite another.
 - [The number seven](seven.md): Seven letters are double: they can be said hard or soft. With them the planets, the days and the gates of the head were made.
+- [Thoth of Atlantis](thoth-of-atlantis.md): Seven Lords sit below the earth, and their names are numbers: Three, Four, Five, Six, Seven, Eight and Nine.
 - [Tales that travel](travelling-tales.md): The number 14 followed King Henry IV of France all his life. He was born on the 14th, he was killed on the 14th, and his name has 14 letters.
 - [Western esotericism](western-esotericism.md): Agrippa says that he reports many things rather than affirms them, and that he later took back much of the book.

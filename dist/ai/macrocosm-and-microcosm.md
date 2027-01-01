@@ -111,6 +111,7 @@ Cosmos > As above, so below. Holds: Chakras, Chinese medicine, Iridology, Microb
 - [Solomon's temple](solomons-temple.md): Newton worked out the plan and measured it in a sacred cubit, longer than the common one by a sixth.
 - [Nikola Tesla](tesla.md): Atoms and molecules spin and move in orbits, much as the heavenly bodies do. He said this in 1891, 22 years before Bohr's model.
 - [The Theosophical Society](theosophy.md): A human being has seven parts, from the body up to pure spirit.
+- [Thoth of Atlantis](thoth-of-atlantis.md): The human being is a star bound to a body.
 - [Transduction](transduction.md): Iron rings hang from a magnet in a chain, and each holds more weakly than the one before. So every copy is fainter than its model.
 - [Tales that travel](travelling-tales.md): What do you see in the full Moon? A man with a bundle of sticks, a hare, or two children with a pail of water.
 - [The number twelve](twelve.md): Twelve simple letters made the signs, the months and the limbs of the body.
