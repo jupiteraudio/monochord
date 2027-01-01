@@ -85,6 +85,7 @@ Number > Numbers and their meanings > The number two.
 - [Planets beyond Saturn](newer-planets.md): Half a round of Uranus takes 42 years.
 - [Rows of numbers](number-series.md): One triangle holds many rows: the counting numbers, the tetractys, the pyramids of balls, the doublings and the Fibonacci numbers.
 - [Numbers and their meanings](numbers.md): Odd numbers are male and even ones female.
+- [Omens](omens.md): Right is you, and left is the enemy.
 - [The number one](one.md): One is both odd and even. Added to an even number it makes it odd, and added to an odd one it makes it even.
 - [Squares of the planets](planetary-squares.md): Opposite houses always add up to ten. A wind from your own house feeds you, and one from the opposite house harms.
 - [Quantum](quantum.md): Two particles can share one state. Measure one, and the other fits, however far away.

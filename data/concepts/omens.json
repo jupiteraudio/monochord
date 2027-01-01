@@ -1,0 +1,250 @@
+{
+  "id": "omens",
+  "name": "Omens",
+  "also": [
+    "omen",
+    "signs",
+    "portent",
+    "divination",
+    "birth omens",
+    "liver reading",
+    "monster"
+  ],
+  "numbers": [
+    3
+  ],
+  "summary": "Something unusual happens, and people ask what it announces.",
+  "roots": [],
+  "roots_note": "Latin omen. Its older origin is not certain.",
+  "timeline": [
+    {
+      "year": -2000,
+      "when": "about 2000 BC",
+      "text": "Babylonian priests begin to collect what unusual births announce.",
+      "source": "jastrow-births",
+      "lane": "esoteric"
+    },
+    {
+      "year": -650,
+      "when": "about 650 BC",
+      "text": "King Ashurbanipal has the lists copied for his library.",
+      "source": "jastrow-births",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1826,
+      "when": "1826",
+      "text": "Geoffroy Saint-Hilaire explains unusual births by natural growth, and a branch of medicine begins.",
+      "source": "jastrow-births",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Babylon had three great books to read the future in: the liver of a sheep, the sky, and births.",
+      "sources": [
+        {
+          "id": "jastrow-births",
+          "at": "part I"
+        }
+      ],
+      "links": [
+        "astrology",
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "For the liver you ask a question and kill the animal. The sky and a birth speak without being asked. The stars are the only one of the three that is still widely read."
+    },
+    {
+      "text": "If something happened once after a sign, the two were joined for good.",
+      "sources": [
+        {
+          "id": "jastrow-births",
+          "at": "part III"
+        }
+      ],
+      "links": [
+        "modern-astrology"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "That was the rule of the lists: once favourable, always favourable. Nobody wrote down how often the sign came and nothing followed. That missing column is what a test adds today."
+    },
+    {
+      "text": "Right is you, and left is the enemy.",
+      "sources": [
+        {
+          "id": "jastrow-births",
+          "at": "parts IV and V"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 51"
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "A fault on the right side is bad news for the king. The same fault on the left is bad news for his enemy, and so it is good. We counted the pairs about ears in the translation: 10 of 12 follow the rule."
+    },
+    {
+      "text": "One head means one ruler, and two heads mean a divided land.",
+      "sources": [
+        {
+          "id": "jastrow-births",
+          "at": "part IV"
+        },
+        {
+          "id": "dezorzi-izbu",
+          "at": "abstract"
+        }
+      ],
+      "links": [
+        "one",
+        "two"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Most readings work by likeness, and not by memory of real events. A large ear gives power, a closed body gives a land shut in. Later scholars also find such links between the sign and its meaning."
+    },
+    {
+      "text": "The lists run on past what can happen. They say what it means if a ewe has ten lambs.",
+      "sources": [
+        {
+          "id": "jastrow-births",
+          "at": "parts III and IV"
+        }
+      ],
+      "links": [
+        "number-series"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Twins and triplets are real, so the priests simply went on counting. A system likes to be complete. It fills its empty places by rule, even where nobody has ever looked."
+    },
+    {
+      "text": "One sign could have seven meanings. Sooner or later one of them came true.",
+      "sources": [
+        {
+          "id": "jastrow-births",
+          "at": "note 55"
+        }
+      ],
+      "links": [
+        "birth-chart"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The priests copied the readings of several old lists side by side. The same happens in a long birth chart: with enough lines, something always fits."
+    },
+    {
+      "text": "A priest sent the king a report on a strange piglet. He kept it in salt as proof.",
+      "sources": [
+        {
+          "id": "jastrow-births",
+          "at": "part III"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "sort": "past",
+      "note": "He names the butcher who saw it born. Another priest writes about a foal that he does not yet know if the story is true, and will find out. Careful witness is older than science."
+    },
+    {
+      "text": "The search for signs taught people to look. The liver led to anatomy, the sky to astronomy.",
+      "sources": [
+        {
+          "id": "jastrow-births",
+          "at": "part VI"
+        }
+      ],
+      "links": [
+        "quadrivium",
+        "same-law"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "This is the view of Jastrow, who translated the lists. The question was wrong, and the looking was good. What they wrote down could be used again with another question."
+    },
+    {
+      "text": "The same kind of birth was read against the Protestants in 1569 and against the Pope in 1605.",
+      "sources": [
+        {
+          "id": "jastrow-births",
+          "at": "part X"
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Both times twins had grown together. Between the two dates France had made peace with its Protestants. The sign stayed the same, and its meaning followed the times."
+    },
+    {
+      "text": "The word monster first meant a sign from the gods.",
+      "sources": [
+        {
+          "id": "mw-monster",
+          "at": ""
+        },
+        {
+          "id": "jastrow-births",
+          "at": "part VIII"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "sort": "past",
+      "note": "Latin monstrum is an omen, from a verb that means to warn. Jastrow links it to showing. Behind the old word stood real children and animals who were born different. They announced nothing, and many of them paid for the belief."
+    },
+    {
+      "text": "Nothing is against nature, says Aristotle. It is only against what usually happens.",
+      "sources": [
+        {
+          "id": "jastrow-births",
+          "at": "parts VI and VII, on The Generation of Animals"
+        }
+      ],
+      "links": [
+        "same-law"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "With this sentence an omen turns into a question: how did it come about? It took more than two thousand years until medicine could begin to answer."
+    },
+    {
+      "text": "From the look of an animal people went on to read the human face. Della Porta gave Plato the forehead of a dog.",
+      "sources": [
+        {
+          "id": "jastrow-births",
+          "at": "part VI"
+        }
+      ],
+      "links": [
+        "iridology"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "A nose like an eagle meant a noble mind. But one face can recall five animals, and then the rule contradicts itself. Such readings of faces have done harm, and they tell nothing about character."
+    },
+    {
+      "text": "Centaurs, sirens and sphinxes may come from real births, grown larger in the telling.",
+      "sources": [
+        {
+          "id": "jastrow-births",
+          "at": "parts VIII and IX"
+        }
+      ],
+      "links": [
+        "first-gods"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Jastrow proposed it, and a doctor named Schatz had the same idea before him. He himself warns against explaining every creature in this way. It is a guess, and no old text says so."
+    }
+  ]
+}

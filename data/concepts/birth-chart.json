@@ -162,7 +162,7 @@
       "note": "Forer took sentences from a book of astrology and gave all 39 students the same page as their own result. Of them, 34 gave it four or five points out of five."
     },
     {
-      "text": "A full reading of one chart holds about 86 statements.",
+      "text": "A full reading of one chart holds almost ninety statements.",
       "sources": [
         {
           "id": "own-queries",
@@ -324,6 +324,81 @@
       "against": [],
       "sort": "tested",
       "note": "We tried it on 911 members of ruling families and 561 known French people, all with a recorded hour of birth. The foretold age came within two years of the true one for 3.5 and 2.1 in 100. Chance gives 3.2 and 2.0. A study in an astrological journal looked at 400 violent deaths with another method and found nothing either."
+    },
+    {
+      "text": "The sky at birth does not make the child, says Ptolemy. It only shows what was made before.",
+      "sources": [
+        {
+          "id": "ptolemy-3",
+          "at": "book III, chapter 2"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "For him the true beginning is the conception, which nobody can date. Nature then lets the birth happen under a sky that fits. So the chart is a sign, and not a cause."
+    },
+    {
+      "text": "Water clocks and sundials are wrong, says Ptolemy. So he corrects the hour of birth with the sky itself.",
+      "sources": [
+        {
+          "id": "ptolemy-3",
+          "at": "book III, chapter 3"
+        }
+      ],
+      "links": [
+        "houses"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "He takes the last new or full Moon, looks for the planet that rules its place, and gives the rising degree the same number. It is clever, and it also means that the chart is bent until it obeys the rule."
+    },
+    {
+      "text": "Venus and Mercury together give musicians, and those who build their instruments.",
+      "sources": [
+        {
+          "id": "ptolemy-3",
+          "at": "book IV, chapter 4"
+        }
+      ],
+      "links": [
+        "planet-glyphs"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Mercury alone gives writers and bankers, Venus perfume, wine and colour, and Mars those who work with fire and metal. The list is a good picture of the streets of Alexandria."
+    },
+    {
+      "text": "There are three kinds of friendship: one from the heart, one for gain and one for pleasure.",
+      "sources": [
+        {
+          "id": "ptolemy-3",
+          "at": "book IV, chapter 7"
+        }
+      ],
+      "links": [
+        "three"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The first is the best, and its enmity is the worst. Ptolemy reads them from the Sun and Moon, the Lot of Fortune and the rising degree of two people."
+    },
+    {
+      "text": "Love and hatred spoil a judgement. They make great things small and small things great.",
+      "sources": [
+        {
+          "id": "centiloquy",
+          "at": "aphorism 12"
+        }
+      ],
+      "links": [
+        "theosophy"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The Hundred Sayings went around under the name of Ptolemy. They also ask the reader to use his own sense, and to check the harmless meaning of a sign before the terrible one."
     }
   ]
 }

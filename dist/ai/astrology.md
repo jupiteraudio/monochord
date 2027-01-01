@@ -46,6 +46,7 @@ Zodiac comes from the Greek for circle of animals. Horoscope is the watcher of t
 - Every country received a sign: Britain the Ram, Italy the Lion, Spain the Archer. Note: Ptolemy divides the known world into four quarters, one for each group of three signs. He wrote in Egypt, and the people around him come out as the cleverest. A map like this also shows where its maker stood. [Single witness. About the past] For: Claudius Ptolemy, Tetrabiblos, Book II, tr. J. M. Ashmand, chapter 3.
 - An eclipse of the Sun works for as many years as it lasted hours. For the Moon it is months. Note: Its colour tells which planet speaks: dark for Saturn, white for Jupiter, red for Mars, yellow for Venus and many colours for Mercury. It is a rule of likeness, and he gives no counted cases. [Single witness. Taught or told] For: Claudius Ptolemy, Tetrabiblos, Book II, tr. J. M. Ashmand, chapter 7.
 - A circle has no beginning. The zodiac starts in spring because people chose it. Note: Ptolemy says so himself. He gives his reasons: from then on the day is longer than the night, and the season is moist, like everything that begins to grow. [Single witness. About the past] For: Claudius Ptolemy, Tetrabiblos, Book II, tr. J. M. Ashmand, chapter 11.
+- Ptolemy describes a place by the length of its longest day. His table is right to about a tenth of a degree. Note: Fourteen hours is Lower Egypt, sixteen and a half is the south of Britain. We worked out all 31 places again: 24 agree within 0.1 degree. One is off by half a degree, and that looks like a slip in copying. [Several witnesses. Can be tested] For: Claudius Ptolemy, Almagest, Book II, table of latitudes, tr. J. M. Ashmand, chapters 6 and 9; Monochord, Our own sums, with the code to run them again, question 52.
 
 ## History
 
@@ -84,4 +85,7 @@ Cosmos > Astrology. Holds: Reading a birth chart, Planets beyond Saturn, Astrolo
 - [Reading a birth chart](birth-chart.md): For Ptolemy most of what is foretold can still be turned aside.
 - [The number four](four.md): Every country received a sign: Britain the Ram, Italy the Lion, Spain the Archer.
 - [Numbers and their meanings](numbers.md): An eclipse of the Sun works for as many years as it lasted hours. For the Moon it is months.
+- [Sphere](sphere.md): Ptolemy describes a place by the length of its longest day. His table is right to about a tenth of a degree.
+- [Gematria](gematria.md): Ptolemy leaves out lots and numbers, because he can find no cause in them.
 - [Houses and quarters](houses.md): Signs follow the path of the Sun in a year. Houses follow the turning of the Earth in a day.
+- [Omens](omens.md): Babylon had three great books to read the future in: the liver of a sheep, the sky, and births.

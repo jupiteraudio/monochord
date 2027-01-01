@@ -407,6 +407,22 @@
       "against": [],
       "sort": "taught",
       "note": "The book sorts letters as a grammar does, into vowels, half vowels, breathed and silent ones, and then gives them ranks like angels. Rows such as ba, be, bi, bo, bu were perhaps chanted. A row of vowels stands for a sphere."
+    },
+    {
+      "text": "Ptolemy leaves out lots and numbers, because he can find no cause in them.",
+      "sources": [
+        {
+          "id": "ptolemy-3",
+          "at": "book III, chapter 4"
+        }
+      ],
+      "links": [
+        "numbers",
+        "astrology"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "He wants a reason behind each rule, such as heat, cold, or the height of a planet. Others kept both. The line between a reason and a likeness was already being drawn in his time."
     }
   ]
 }

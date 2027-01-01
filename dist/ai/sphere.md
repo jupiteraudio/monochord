@@ -46,6 +46,7 @@ Form > Sphere. Holds: Platonic solids, Close packing.
 
 ## Connected to
 
+- [Astrology](astrology.md): Ptolemy describes a place by the length of its longest day. His table is right to about a tenth of a degree.
 - [Circle](circle.md): A circle is a plane figure bounded by one line, with all straight lines from one inner point to that line equal.
 - [Close packing](close-packing.md): Equal balls fill at most about 74 percent of space, as in a pile of oranges.
 - [Cube](cube.md): The cube can be constructed inside a sphere.

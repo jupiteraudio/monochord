@@ -1371,9 +1371,9 @@
         "macrocosm-and-microcosm",
         "astrology"
       ],
-      "url": "",
-      "read": "part",
-      "note": "Books I and II are read whole. From books III and IV: parents, length of life, illness, the mind, death and the ages. The rest is next."
+      "url": "https://www.gutenberg.org/ebooks/70850",
+      "read": "whole",
+      "note": "Read whole, with the Centiloquy and the tables from the Almagest in the same volume."
     },
     {
       "title": "The Greek Magical Papyri in Translation",
@@ -8007,8 +8007,8 @@
         "astrology"
       ],
       "url": "https://www.gutenberg.org/ebooks/22213",
-      "read": "no",
-      "note": ""
+      "read": "part",
+      "note": "Read up to the chapter on Asia Minor. The rest is next."
     },
     {
       "title": "After Life in Roman Paganism",
@@ -8237,11 +8237,12 @@
         "West Asia"
       ],
       "concepts": [
+        "omens",
         "astrology"
       ],
       "url": "https://www.gutenberg.org/ebooks/35791",
-      "read": "no",
-      "note": ""
+      "read": "whole",
+      "note": "Read whole with its notes. The lists, how they were made, and what came of them."
     },
     {
       "title": "Astrology: How to Make and Read Your Own Horoscope",

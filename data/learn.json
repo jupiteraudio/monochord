@@ -516,6 +516,12 @@
       "why": "It is the heart of astrology since the time of Alexandria. To see how the rules work is the best way to judge them.",
       "try": "Open the Sky page, set your moment of birth and choose Read as a birth chart. Then take the blind test before you believe it.",
       "ask": "If five portraits lay in front of you without names, would you find your own?"
+    },
+    "omens": {
+      "what": "An omen is an event that people read as a message about another event. Babylon collected thousands of them in lists.",
+      "why": "The lists show how meaning is made: by likeness, by memory, and by forgetting the times when nothing followed.",
+      "try": "Choose a sign for one week, such as a black cat or a red car. Write down each time you see it, and also how the day went. Do the same for the days without it.",
+      "ask": "How many times must two things come together before you call one the sign of the other?"
     }
   }
 }

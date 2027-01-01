@@ -78,6 +78,7 @@ Number > Numbers and their meanings > The number one.
 - [Music of the spheres](music-of-the-spheres.md): The seeker is the instrument, and Mind is the plectrum that plucks him.
 - [Rows of numbers](number-series.md): In many lists of the world a third of the numbers begin with one.
 - [Numbers and their meanings](numbers.md): Numbers have powers of their own, hidden in things and at work in nature.
+- [Omens](omens.md): One head means one ruler, and two heads mean a divided land.
 - [The number two](two.md): One is both odd and even. Added to an even number it makes it odd, and added to an odd one it makes it even.
 - [The number three](three.md): The Way produced one, one produced two, two produced three, and three produced all things.
 - [Tetractys](tetractys.md): One is the point, from which line, surface and body follow.

@@ -74,3 +74,4 @@ Teachings > The first gods. Holds: Gods that travel.
 - [Alchemy](alchemy.md): There were five ages of mankind: gold, silver, bronze, the heroes, and iron.
 - [Rows of numbers](number-series.md): A nymph lives 9,720 times as long as an old man.
 - [The Theosophical Society](theosophy.md): Homer sang of battle and Hesiod of the harvest. The people cheered for Homer, and the king gave the prize to Hesiod.
+- [Omens](omens.md): Centaurs, sirens and sphinxes may come from real births, grown larger in the telling.

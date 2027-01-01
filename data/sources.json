@@ -7254,5 +7254,71 @@
     "rights": "CC BY-SA",
     "url": "https://en.wikipedia.org/wiki/Shuanggudui",
     "witness": "wiki-shuanggudui"
+  },
+  {
+    "id": "jastrow-births",
+    "author": "Morris Jastrow",
+    "title": "Babylonian-Assyrian Birth-Omens and Their Cultural Significance",
+    "year": 1914,
+    "when": "1914",
+    "kind": "scholarship",
+    "rights": "Public domain, passage read",
+    "url": "https://www.gutenberg.org/ebooks/35791",
+    "witness": "jastrow-births"
+  },
+  {
+    "id": "mw-monster",
+    "author": "Merriam-Webster",
+    "title": "Monster, word history",
+    "year": 2026,
+    "when": "2026",
+    "kind": "etymology",
+    "rights": "Free to read, passage read",
+    "url": "https://www.merriam-webster.com/dictionary/monster",
+    "witness": "mw-monster"
+  },
+  {
+    "id": "dezorzi-izbu",
+    "author": "Nicla De Zorzi",
+    "title": "The omen series Summa izbu: internal structure and hermeneutic strategies",
+    "year": 2011,
+    "when": "date not checked",
+    "kind": "scholarship",
+    "rights": "Free to read, abstract read",
+    "url": "https://www.academia.edu/1196992/The_omen_series_shumma_izbu_internal_structure_and_hermeneutic_strategies",
+    "witness": "dezorzi-izbu"
+  },
+  {
+    "id": "centiloquy",
+    "author": "Ascribed to Ptolemy",
+    "title": "The Centiloquy, or Hundred Aphorisms, tr. J. M. Ashmand",
+    "year": 900,
+    "when": "date not certain, later than Ptolemy",
+    "kind": "primary",
+    "rights": "Public domain, passage read",
+    "url": "https://www.gutenberg.org/ebooks/70850",
+    "witness": "centiloquy"
+  },
+  {
+    "id": "ptolemy-almagest-2",
+    "author": "Claudius Ptolemy",
+    "title": "Almagest, Book II, table of latitudes, tr. J. M. Ashmand",
+    "year": 150,
+    "when": "about 150",
+    "kind": "primary",
+    "rights": "Public domain, passage read",
+    "url": "https://www.gutenberg.org/ebooks/70850",
+    "witness": "ptolemy-almagest-2"
+  },
+  {
+    "id": "cumont-oriental",
+    "author": "Franz Cumont",
+    "title": "The Oriental Religions in Roman Paganism",
+    "year": 1911,
+    "when": "1911",
+    "kind": "scholarship",
+    "rights": "Public domain, passage read",
+    "url": "https://www.gutenberg.org/ebooks/22213",
+    "witness": "cumont-oriental"
   }
 ]

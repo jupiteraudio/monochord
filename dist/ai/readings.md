@@ -75,7 +75,7 @@
 - Sefaria, Sefaria, online. Still to read. https://www.sefaria.org
 - Magie: Rezeptions- und diskursgeschichtliche Analysen, Bernd-Christian Otto, 2011. Still to read.
 - Magic in the Middle Ages, Richard Kieckhefer, 1989. Still to read.
-- Tetrabiblos, Ptolemy, 2nd century. Read in part. Books I and II are read whole. From books III and IV: parents, length of life, illness, the mind, death and the ages. The rest is next.
+- Tetrabiblos, Ptolemy, 2nd century. Read whole. Read whole, with the Centiloquy and the tables from the Almagest in the same volume. https://www.gutenberg.org/ebooks/70850
 - The Greek Magical Papyri in Translation, Hans Dieter Betz (ed.), 1986. Still to read.
 - De radiis (On Rays), attributed to al-Kindi, 9th century. Still to read.
 - A History of Western Astrology, Jim Tester, 1987. Still to read.
@@ -333,7 +333,7 @@
 - The Babylonian Legends of the Creation, E. A. Wallis Budge, British Museum, 1921. Read whole. The seven tablets of the creation, with a list of the signs. Read whole on 31 December. https://www.gutenberg.org/ebooks/9914
 - Five Stages of Greek Religion, Gilbert Murray, 1925. Still to read. https://www.gutenberg.org/ebooks/30250
 - Outline-History of Greek Religion, L. R. Farnell, 1920. Still to read. https://www.gutenberg.org/ebooks/71402
-- The Oriental Religions in Roman Paganism, Franz Cumont, 1911. Still to read. https://www.gutenberg.org/ebooks/22213
+- The Oriental Religions in Roman Paganism, Franz Cumont, 1911. Read in part. Read up to the chapter on Asia Minor. The rest is next. https://www.gutenberg.org/ebooks/22213
 - After Life in Roman Paganism, Franz Cumont, 1922. Still to read. https://www.gutenberg.org/ebooks/64297
 - The Eleusinian Mysteries and Rites, Dudley Wright, 1919. Still to read. https://www.gutenberg.org/ebooks/35087
 - The Sea-Kings of Crete, James Baikie, 1910. Still to read. https://www.gutenberg.org/ebooks/19328
@@ -345,7 +345,7 @@
 - Prometheus Bound and three other plays, Aeschylus, 5th century BC. Still to read. https://www.gutenberg.org/ebooks/8714
 - The Bacchae, Euripides, 405 BC. Still to read. https://www.gutenberg.org/ebooks/8418
 - The Popol Vuh, Lewis Spence, 1908. Still to read. https://www.gutenberg.org/ebooks/56550
-- Babylonian-Assyrian Birth-Omens, Morris Jastrow, 1914. Still to read. https://www.gutenberg.org/ebooks/35791
+- Babylonian-Assyrian Birth-Omens, Morris Jastrow, 1914. Read whole. Read whole with its notes. The lists, how they were made, and what came of them. https://www.gutenberg.org/ebooks/35791
 - Astrology: How to Make and Read Your Own Horoscope, Sepharial, 1920. Read whole. A small handbook of 1920. Read whole on 31 December. The rules for reading a chart on the Sky page follow it. https://www.gutenberg.org/ebooks/46963
 - Elements, Book I, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html
 - Elements, subject index (Books I-XIII), Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/subjindex.html
@@ -880,3 +880,7 @@
 - Tetrabiblos, Book II, tr. J. M. Ashmand, Claudius Ptolemy, about 150. Cited in the almanac. https://www.gutenberg.org/ebooks/70850
 - Magnets and garlic: an enduring antipathy in early-modern science, Christoph Sander, 2019. Cited in the almanac. https://www.tandfonline.com/doi/full/10.1080/17496977.2019.1648924
 - Hetu luoshu, Ulrich Theobald, ChinaKnowledge, date not checked. Cited in the almanac. http://www.chinaknowledge.de/Literature/Daoists/hetuluoshu.html
+- Babylonian-Assyrian Birth-Omens and Their Cultural Significance, Morris Jastrow, 1914. Cited in the almanac. https://www.gutenberg.org/ebooks/35791
+- The omen series Summa izbu: internal structure and hermeneutic strategies, Nicla De Zorzi, date not checked. Cited in the almanac. https://www.academia.edu/1196992/The_omen_series_shumma_izbu_internal_structure_and_hermeneutic_strategies
+- The Centiloquy, or Hundred Aphorisms, tr. J. M. Ashmand, Ascribed to Ptolemy, date not certain, later than Ptolemy. Cited in the almanac. https://www.gutenberg.org/ebooks/70850
+- Almagest, Book II, table of latitudes, tr. J. M. Ashmand, Claudius Ptolemy, about 150. Cited in the almanac. https://www.gutenberg.org/ebooks/70850

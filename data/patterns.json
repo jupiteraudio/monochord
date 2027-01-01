@@ -1946,6 +1946,10 @@
         {
           "concept": "modern-astrology",
           "claim": "A school in Hamburg"
+        },
+        {
+          "concept": "omens",
+          "claim": "The same kind of birth was read"
         }
       ],
       "why": [
@@ -2040,6 +2044,42 @@
       ],
       "test": "Take ten old calendars. Write down what each one leaves over in a year, and how many years pass until somebody repairs it. Does a smaller rest live longer?",
       "try": "Clap every fourth beat with one hand and every fifth with the other. Then change five into five and a bit. Where do the hands meet now?"
+    },
+    {
+      "id": "full-list",
+      "name": "The list must be full",
+      "figure": "omens",
+      "lead": "A system begins with things that people have seen. Then it goes on by itself and fills the places where nobody has looked.",
+      "see": [
+        {
+          "concept": "omens",
+          "claim": "The lists run on past"
+        },
+        {
+          "concept": "astrology",
+          "claim": "Every country received a sign"
+        },
+        {
+          "concept": "chinese-medicine",
+          "claim": "Nine needles for nine things"
+        }
+      ],
+      "why": [
+        {
+          "by": "Mind",
+          "text": "An empty place in a table troubles us. We would rather have a weak answer than none."
+        },
+        {
+          "by": "Teaching",
+          "text": "A full list is easy to learn and looks as if somebody had tested all of it."
+        },
+        {
+          "by": "Science",
+          "text": "Sometimes the empty place is a true prediction. Mendeleev left gaps in his table, and the elements were found."
+        }
+      ],
+      "test": "Take a table of correspondences and mark each cell: seen, reasoned or filled in. Do the filled cells hold as well as the seen ones?",
+      "try": "Write the twelve months and give each one a colour. Notice where the answer comes by itself, and where you begin to fill."
     }
   ]
 }

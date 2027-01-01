@@ -6,8 +6,6 @@ Every text that is here and still to be read, in order. A night reads about 1,00
 
 | Text | Size, thousand characters | Night it is done, about |
 |---|---|---|
-| Tetrabiblos, Ptolemy, books III and IV and the Centiloquy | 230 | 1 |
-| Babylonian-Assyrian Birth-Omens, Jastrow | 212 | 2 |
 | The Oriental Religions in Roman Paganism, Cumont | 613 | 3 |
 | Five Stages of Greek Religion, Murray | 459 | 3 |
 | Outline-History of Greek Religion, Farnell | 289 | 3 |

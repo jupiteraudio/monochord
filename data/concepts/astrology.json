@@ -517,6 +517,26 @@
       "against": [],
       "sort": "past",
       "note": "Ptolemy says so himself. He gives his reasons: from then on the day is longer than the night, and the season is moist, like everything that begins to grow."
+    },
+    {
+      "text": "Ptolemy describes a place by the length of its longest day. His table is right to about a tenth of a degree.",
+      "sources": [
+        {
+          "id": "ptolemy-almagest-2",
+          "at": "chapters 6 and 9"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 52"
+        }
+      ],
+      "links": [
+        "sphere",
+        "numbers"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Fourteen hours is Lower Egypt, sixteen and a half is the south of Britain. We worked out all 31 places again: 24 agree within 0.1 degree. One is off by half a degree, and that looks like a slip in copying."
     }
   ]
 }

@@ -132,6 +132,64 @@
       "against": [],
       "sort": "past",
       "note": "The translation places him above the third heaven. The poet asks the god of war for the courage to live in peace. God and planet have become one."
+    },
+    {
+      "text": "Gods travelled with merchants, soldiers and slaves.",
+      "sources": [
+        {
+          "id": "cumont-oriental",
+          "at": "chapter II"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "sort": "past",
+      "note": "That explains how they came to Rome, says Cumont, and not why they stayed. He names three reasons: they moved the senses, they gave the mind an order of the world, and they spoke to the conscience."
+    },
+    {
+      "text": "The gods of Olympus never die. The gods from the East suffer, die and return, and people wept and rejoiced with them.",
+      "sources": [
+        {
+          "id": "cumont-oriental",
+          "at": "chapter II"
+        }
+      ],
+      "links": [
+        "first-gods"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Cumont names Osiris, Attis and Adonis. Later scholars doubt that all of them truly return, so each story has to be read by itself."
+    },
+    {
+      "text": "In the new mysteries a freed slave could stand above a senator.",
+      "sources": [
+        {
+          "id": "cumont-oriental",
+          "at": "chapter II"
+        }
+      ],
+      "links": [
+        "theosophy"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The old gods belonged to a city or a family. The new ones called every human being a child, and the members called each other brothers, wherever they came from."
+    },
+    {
+      "text": "Two faiths that look alike did not always borrow. Sometimes both drank from the same spring.",
+      "sources": [
+        {
+          "id": "cumont-oriental",
+          "at": "preface"
+        }
+      ],
+      "links": [
+        "same-law"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Mithras, Isis, the Stoics and Paul all speak of the faithful as soldiers. Cumont finds the source behind all of them, in the oath that soldiers swore to the kings after Alexander."
     }
   ]
 }
