@@ -8429,5 +8429,41 @@
     "rights": "Free to read; data DaMuSc, CC BY 4.0, used here",
     "url": "https://arxiv.org/abs/2108.00842",
     "witness": "mcbride-2023"
+  },
+  {
+    "id": "jps-1917",
+    "author": "Jewish Publication Society",
+    "short": "Hebrew Bible, JPS",
+    "title": "The Holy Scriptures according to the Masoretic Text",
+    "year": 1917,
+    "when": "1917",
+    "kind": "primary",
+    "rights": "Public domain, being read",
+    "url": "https://www.sefaria.org/texts/Tanakh",
+    "witness": "jps-1917"
+  },
+  {
+    "id": "kjv",
+    "author": "Translators of King James",
+    "short": "King James Bible",
+    "title": "The Bible, King James Version",
+    "year": 1611,
+    "when": "1611",
+    "kind": "primary",
+    "rights": "Public domain, being read",
+    "url": "https://www.gutenberg.org/ebooks/30",
+    "witness": "kjv"
+  },
+  {
+    "id": "pickthall",
+    "author": "The Quran, translated by Marmaduke Pickthall",
+    "short": "Quran, Pickthall",
+    "title": "The Meaning of the Glorious Koran",
+    "year": 1930,
+    "when": "1930",
+    "kind": "primary",
+    "rights": "Public domain, being read",
+    "url": "https://www.gutenberg.org/ebooks/16955",
+    "witness": "pickthall"
   }
 ]

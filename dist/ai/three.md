@@ -57,6 +57,7 @@ Etymology still to be read.
 - A traveller through the heavens is told of three waters: one of life, one of blessedness, one of being. Note: Each water belongs to one level of the world above. The pages are badly damaged, so much of the plan is lost. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Zostrianos, VIII 15.
 - One thought comes into the world three times: first as a voice, then as speech, then as a word. Note: She speaks for herself, as the first thought of God. Each time she is clearer: a sound, then language, then something that can be understood. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Trimorphic Protennoia, XIII 35 to 47.
 - Persephone spends one third of the year below the earth and two thirds above. Note: She comes up with the spring flowers. Later tellings make it half and half. The seasons are explained by a daughter who is missed, and the field rests while her mother waits. [Single witness. About the past] For: Homeric Hymns, To Demeter, tr. H. G. Evelyn-White, lines 398 to 403 and 445 to 447.
+- In the Bhagavad Gita, three is the number that returns most. Note: We counted 21 times three in the English of Edwin Arnold, and no other number above seven times. The Gita sorts nearly everything by three strands: clear, restless and dull. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 77.
 
 ## History
 
@@ -100,7 +101,7 @@ Number > Numbers and their meanings > The number three.
 - [The number two](two.md): In the beginning were three roots: light above, darkness below, and a gentle breath between them.
 - [Transduction](transduction.md): One thought comes into the world three times: first as a voice, then as speech, then as a word.
 - [Resonance](resonance.md): One thought comes into the world three times: first as a voice, then as speech, then as a word.
+- [Yoga](yoga.md): In the Bhagavad Gita, three is the number that returns most.
 - [The number twelve](twelve.md): Twelve places on a circle fall into four triangles and three squares.
 - [Vortex mathematics](vortex-mathematics.md): 3 and 6 turn into each other, and 9 stays 9. Rodin calls 9 the control, and spirit.
 - [World tree](world-tree.md): Three seeds of the tree of life are laid under the tongue of dead Adam. A cedar, a cypress and a pine grow from them, join into one trunk, and become the wood of the Cross.
-- [Yoga](yoga.md): There are three roads and one goal: training the mind, working without asking for a reward, and seeking to know.

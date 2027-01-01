@@ -4,7 +4,7 @@ Every text that is here and still to be read, in order. A night reads about 1,00
 
 ## First: alchemy and colour (Tommy, 1 January 2027, evening)
 
-Alchemy goes first. Of every four runs two read here, one reads music (next list), and one reads the older lists below, beginning with Laitman. After every book: compare its colours, numbers and forms with everything read before, and file what fits in Colours, Alchemy and the patterns.
+The runs take turns: alchemy, scripture, music, and again from the start. After every book: compare its colours, numbers and forms with everything read before, and file what fits in Colours, Alchemy and the patterns.
 
 | Text | Size, thousand characters |
 |---|---|
@@ -41,14 +41,38 @@ Ask of each system: how many notes, which intervals, how it is built (fifths, gr
 
 Systems still without a good book here: India (raga, shruti, tala), the Arab world, Turkey and Iran (maqam, makam, dastgah), China, Japan, Java and Bali, Byzantium, Africa, counterpoint and harmony in Europe, twelve notes and after, just intonation. Free but not here yet: Helmholtz, On the Sensations of Tone; Ellis, On the Musical Scales of Various Nations (1885); Aristoxenus, Harmonics (Macran); Fox Strangways, The Music of Hindostan; Van Aalst, Chinese Music; Rameau, Treatise on Harmony. To buy or borrow, best first: Sethares, Tuning, Timbre, Spectrum, Scale; Partch, Genesis of a Music; Danielou, Music and the Power of Sound; Barker, Greek Musical Writings; Touma, The Music of the Arabs; Farhat, The Dastgah Concept in Persian Music.
 
+## Third: the holy books themselves (Tommy, 1 January 2027, night: rather these than books like Laitman)
+
+Read each one whole and in its own voice, as its own people understand it. Note numbers, colours, metals, measures, music, buildings, dreams, journeys and sayings. Name the translation. Do not play one faith against another.
+
+| Text | Size, thousand characters |
+|---|---|
+| Torah, the five books (JPS 1917, with the Hebrew) | 837 |
+| Prophets and Writings (JPS 1917) | 2,449 |
+| New Testament (King James) | 1,038 |
+| Quran (Pickthall, with Yusuf Ali, Shakir and the Arabic beside it) | 842 |
+| Apocrypha | 823 |
+| Upanishads, three of them (Paramananda) | 101 |
+| Bhagavad Gita (Arnold) | 118 |
+| Dhammapada (Max Müller) | 66 |
+| Tao Te Ching (Legge) | 58 |
+| Analects (Legge) | 175 |
+| Chuang Tzu (Giles) | 635 |
+| Egyptian Book of the Dead | 787 |
+| The Eddas | 488 |
+| From the Talmud and Midrash (Harris) | 817 |
+| Mahabharata, books 1 to 3 | 3,697 |
+
+Still to find: Rig Veda, the longer Upanishads, Avesta, the discourses of the Buddha (SuttaCentral, free), the Book of Enoch, the Mishnah, the I Ching, the Guru Granth Sahib, the Kojiki, the Jain sutras, hadith.
+
 ## Books given by Tommy
 
 | Text | Size, thousand characters | Night it is done, about |
 |---|---|---|
 | The Crystal Bible | read whole on 1 January 2027 | 0 |
 | Introduction to the Book of Zohar, 2 | read whole on 1 January 2027 | 0 |
-| Attaining the Worlds Beyond | 408 left of 744 | 9 |
-| Introduction to the Book of Zohar, 1 | 1,284 | 10 |
+| Attaining the Worlds Beyond | read to page 211, set aside, 408 left |
+| Introduction to the Book of Zohar, 1 | 1,284, set aside |
 | Jung, the notes | 378 | 10 |
 
 ## The old foundations

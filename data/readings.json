@@ -4193,7 +4193,7 @@
       ],
       "url": "",
       "read": "part",
-      "note": "Read so far: up to page 211 of 446. We keep the pictures: the table, the ladder, the doll. Left out: suffering as a tool, laying reason aside, and hard words about other religions and about people who do not follow this way.",
+      "note": "Read so far: up to page 211 of 446. We keep the pictures: the table, the ladder, the doll. Left out: suffering as a tool, laying reason aside, and hard words about other religions and about people who do not follow this way. Set aside on 1 January 2027: the scriptures themselves come first.",
       "pages": 456,
       "find": {
         "sphere": [
@@ -4228,7 +4228,7 @@
       ],
       "url": "",
       "read": "search",
-      "note": "Ashlag's Preface to the Wisdom of Kabbalah, Hebrew and English.",
+      "note": "Ashlag's Preface to the Wisdom of Kabbalah, Hebrew and English. Set aside on 1 January 2027: the scriptures themselves come first.",
       "pages": 612,
       "find": {
         "macrocosm-and-microcosm": [
@@ -8649,6 +8649,260 @@
         "Europe"
       ],
       "url": "https://www.gutenberg.org/ebooks/17571",
+      "read": "no"
+    },
+    {
+      "title": "The Torah and the Hebrew Bible",
+      "author": "Jewish Publication Society, 1917",
+      "when": "about the 10th to 2nd century BC",
+      "concepts": [
+        "seven",
+        "beyond-twelve",
+        "gematria"
+      ],
+      "note": "Counted for numbers, colours and metals. To be read whole.",
+      "theme": "World traditions",
+      "kind": "Original text",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "West Asia"
+      ],
+      "url": "https://www.sefaria.org/texts/Tanakh",
+      "read": "search"
+    },
+    {
+      "title": "The New Testament",
+      "author": "King James Version",
+      "when": "1st to 2nd century",
+      "concepts": [
+        "seven",
+        "three"
+      ],
+      "note": "Counted for numbers, colours and metals. To be read whole.",
+      "theme": "World traditions",
+      "kind": "Original text",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "West Asia"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/30",
+      "read": "search"
+    },
+    {
+      "title": "The Quran",
+      "author": "tr. Marmaduke Pickthall",
+      "when": "7th century",
+      "concepts": [
+        "seven",
+        "colours"
+      ],
+      "note": "Counted for numbers, colours and metals. To be read whole.",
+      "theme": "World traditions",
+      "kind": "Original text",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "West Asia"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/16955",
+      "read": "search"
+    },
+    {
+      "title": "The Apocrypha",
+      "author": "King James translators",
+      "when": "3rd century BC to 1st century",
+      "concepts": [
+        "angels"
+      ],
+      "note": "In the queue, free and complete.",
+      "theme": "World traditions",
+      "kind": "Original text",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "West Asia"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/124",
+      "read": "no"
+    },
+    {
+      "title": "The Bhagavad Gita",
+      "author": "tr. Edwin Arnold",
+      "when": "about the 2nd century BC",
+      "concepts": [
+        "yoga",
+        "three"
+      ],
+      "note": "In the queue, free and complete.",
+      "theme": "World traditions",
+      "kind": "Original text",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "South Asia"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/2388",
+      "read": "no"
+    },
+    {
+      "title": "The Upanishads",
+      "author": "tr. Swami Paramananda",
+      "when": "about 800 to 300 BC",
+      "concepts": [
+        "yoga",
+        "one"
+      ],
+      "note": "In the queue, free and complete.",
+      "theme": "World traditions",
+      "kind": "Original text",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "South Asia"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/3283",
+      "read": "no"
+    },
+    {
+      "title": "The Dhammapada",
+      "author": "tr. Max Müller",
+      "when": "3rd century BC",
+      "concepts": [
+        "yoga"
+      ],
+      "note": "In the queue, free and complete.",
+      "theme": "World traditions",
+      "kind": "Original text",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "South Asia"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/2017",
+      "read": "no"
+    },
+    {
+      "title": "The Tao Te Ching",
+      "author": "tr. James Legge",
+      "when": "about the 4th century BC",
+      "concepts": [
+        "one",
+        "two"
+      ],
+      "note": "In the queue, free and complete.",
+      "theme": "World traditions",
+      "kind": "Original text",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "East Asia"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/216",
+      "read": "no"
+    },
+    {
+      "title": "The Analects of Confucius",
+      "author": "tr. James Legge",
+      "when": "5th to 3rd century BC",
+      "concepts": [
+        "chinese-medicine"
+      ],
+      "note": "In the queue, free and complete.",
+      "theme": "World traditions",
+      "kind": "Original text",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "East Asia"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/3330",
+      "read": "no"
+    },
+    {
+      "title": "Chuang Tzu",
+      "author": "tr. Herbert Giles",
+      "when": "about the 4th century BC",
+      "concepts": [
+        "one"
+      ],
+      "note": "In the queue, free and complete.",
+      "theme": "World traditions",
+      "kind": "Original text",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "East Asia"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/59709",
+      "read": "no"
+    },
+    {
+      "title": "The Egyptian Book of the Dead",
+      "author": "see the edition",
+      "when": "from about 1550 BC",
+      "concepts": [
+        "mysteries"
+      ],
+      "note": "In the queue, free and complete.",
+      "theme": "World traditions",
+      "kind": "Original text",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "Africa"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/69566",
+      "read": "no"
+    },
+    {
+      "title": "The Eddas",
+      "author": "tr. Thorpe and Blackwell",
+      "when": "13th century",
+      "concepts": [
+        "world-tree"
+      ],
+      "note": "In the queue, free and complete.",
+      "theme": "World traditions",
+      "kind": "Original text",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/14726",
+      "read": "no"
+    },
+    {
+      "title": "Hebraic Literature, from the Talmud and Midrash",
+      "author": "ed. Maurice Harris",
+      "when": "3rd to 12th century",
+      "concepts": [
+        "gematria"
+      ],
+      "note": "In the queue, free and complete.",
+      "theme": "World traditions",
+      "kind": "Original text",
+      "eras": [
+        "temples"
+      ],
+      "regions": [
+        "West Asia"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/14368",
       "read": "no"
     }
   ]

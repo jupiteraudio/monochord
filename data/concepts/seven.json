@@ -496,6 +496,34 @@
       "against": [],
       "sort": "taught",
       "note": "The garments are the passions and the gifts of a life. In the rites of Mithras there were seven grades, and each had its own dress. Cumont thinks that they stood for these seven garments."
+    },
+    {
+      "text": "Torah, New Testament and Quran all name seven far more often than its neighbours six and eight.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": ""
+        },
+        {
+          "id": "kjv",
+          "at": ""
+        },
+        {
+          "id": "pickthall",
+          "at": ""
+        },
+        {
+          "id": "own-queries",
+          "at": "question 77"
+        }
+      ],
+      "links": [
+        "numbers",
+        "beyond-twelve"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Torah: 66 times six, 179 times seven, 21 times eight. New Testament: 14, 91 and 6. Quran: 7, 26 and 5. In plain counting, larger numbers should come up less and less often. Seven breaks this slope in all three. In the Gita and the Dhammapada it does not: there it stands once in each."
     }
   ]
 }

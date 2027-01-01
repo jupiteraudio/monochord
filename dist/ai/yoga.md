@@ -48,8 +48,8 @@ Teachings > Yoga.
 
 - [Crystals](crystals.md): Quartz is a library. It keeps what has happened on Earth, for those who can read it.
 - [Sefirot](sefirot.md): The mind is not the master of the house. First comes a wish, and then the thoughts that serve it.
+- [The number three](three.md): In the Bhagavad Gita, three is the number that returns most.
 - [The number two](two.md): Yoga first meant a yoke. Then it meant holding the senses steady, as a driver holds his horses.
-- [The number three](three.md): There are three roads and one goal: training the mind, working without asking for a reward, and seeking to know.
 - [Western esotericism](western-esotericism.md): Yogi Ramacharaka never lived. The books were written by William Walker Atkinson, a lawyer from Baltimore.
 - [The number seven](seven.md): A human being has seven parts: body, astral body, life force, instinct, intellect, spiritual mind and spirit.
 - [The Theosophical Society](theosophy.md): A human being has seven parts: body, astral body, life force, instinct, intellect, spiritual mind and spirit.

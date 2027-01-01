@@ -250,6 +250,22 @@
       "against": [],
       "sort": "past",
       "note": "She comes up with the spring flowers. Later tellings make it half and half. The seasons are explained by a daughter who is missed, and the field rests while her mother waits."
+    },
+    {
+      "text": "In the Bhagavad Gita, three is the number that returns most.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 77"
+        }
+      ],
+      "links": [
+        "numbers",
+        "yoga"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "We counted 21 times three in the English of Edwin Arnold, and no other number above seven times. The Gita sorts nearly everything by three strands: clear, restless and dull."
     }
   ]
 }

@@ -160,6 +160,29 @@
       "against": [],
       "sort": "worked",
       "note": "From deep red, 750 millionths of a millimetre, to violet, 380, is 1.97 to 1. The ear has about ten octaves. That may be why violet seems to lean back towards red, as the eighth note leans towards the first. But eye and brain close this circle, and not the light."
+    },
+    {
+      "text": "The sky is not called blue in the English New Testament or the Quran. Neither book names blue at all.",
+      "sources": [
+        {
+          "id": "kjv",
+          "at": ""
+        },
+        {
+          "id": "pickthall",
+          "at": ""
+        },
+        {
+          "id": "own-queries",
+          "at": "question 77"
+        }
+      ],
+      "links": [
+        "four"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "White comes first in both, with 29 and 11 mentions. In the Hebrew Bible blue is there 49 times, but it is mostly a dye: the thread and cloth of the holy tent. This fits the finding that blue gets its word late. Be careful, though: we counted in translations, and one word of the Arabic is read by some as blue."
     }
   ]
 }
