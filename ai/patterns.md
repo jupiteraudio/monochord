@@ -284,6 +284,7 @@ Letters build the world, a name holds power, a song raises walls. In many places
 - A prayer of Hermes runs through the Greek vowels in rows that grow longer and longer. Note: There are seven vowels, one for each planet. They stand in the middle of the prayer, where a name of God would stand. On paper they make a slope, as in a triangle of numbers. How it was sung nobody knows. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Eighth and Ninth, VI 56 and 61.
 - Vowels are the shape of the soul, and consonants serve them. Note: The book sorts letters as a grammar does, into vowels, half vowels, breathed and silent ones, and then gives them ranks like angels. Rows such as ba, be, bi, bo, bu were perhaps chanted. A row of vowels stands for a sphere. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Marsanes, X 25 to 31.
 - One thought comes into the world three times: first as a voice, then as speech, then as a word. Note: She speaks for herself, as the first thought of God. Each time she is clearer: a sound, then language, then something that can be understood. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Trimorphic Protennoia, XIII 35 to 47.
+- A sacred text works only if the tone is right. One wrong note, and nothing happens. Note: Maspero says it of Egypt. The high priests of Eleusis came from a family called Eumolpids, from a word for good singing. For the ear there is a plain side to it: a room answers some tones much more than others. [Single witness. Taught or told] For: Dudley Wright, The Eleusinian Mysteries and Rites, chapter II, quoting Maspero.
 
 Why it may be so:
 
@@ -402,6 +403,7 @@ The body is a tomb. Adam is a temple. There is a god in the jail. In every age p
 - Adam is 46 in Greek letters, and the Temple was forty-six years in the building. So the first human being is an image of the Temple. Note: 1 + 4 + 1 + 40 = 46. The four letters also begin the Greek names of east, west, north and south, so Adam stands for people everywhere. [Repeated. Taught or told] For: Augustine, Tractates on the Gospel of John, tractate 10, paragraph 12; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 390, after Augustine.
 - The four letters over the cross, I N R I, name the elements in Hebrew: water, fire, air and earth. Note: The Gospel of John gives the plain meaning: Jesus of Nazareth, King of the Jews. [Single witness. Taught or told] For: J. Ralston Skinner, Key to the Hebrew-Egyptian Mystery in the Source of Measures, pdf p. 324.
 - The letters of Abraxas add up to 365, the days of the year, and so do those of Mithras. Note: Hall takes this from Godfrey Higgins. The sum for Mithras depends on the spelling chosen. Irenaeus tells it of Abraxas only: 1 + 2 + 100 + 1 + 60 + 1 + 200 = 365. [Several witnesses. Can be worked out] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 58; Irenaeus of Lyon, Against Heresies, book I, book I, ch. 24, 7.
+- Sun, Hearth and Winds never became full persons. Their names stayed plain words. Note: It is hard to tell a life story about somebody called Fireplace. Apollo and Athena had names that nobody understood any more, and so they were free to become someone. The north wind Boreas did have a name, and one city made him a citizen. [Single witness. Taught or told] For: L. R. Farnell, Outline-History of Greek Religion, chapter III.
 
 Why it may be so:
 
@@ -914,3 +916,27 @@ Why it may be so:
 How to test it: Collect dated predictions before the day comes, all of them. Count hits and misses, and compare with dates picked by dice.
 
 Try it: Write down three things you expect for next month, with a date. Put the paper away, and read it when the month is over.
+
+## Down into the dark, and up again
+
+A daughter, a shepherd, a goddess, two young ball players: someone goes below, the world above waits, and then there is green again.
+
+- The greatest secret of Eleusis was an ear of corn, shown in silence. Note: The one who tells it is Hippolytus, a Christian who wrote against the mysteries. If he is right, the sign is simple: what is put into the earth comes back. [Single witness. About the past] For: Dudley Wright, The Eleusinian Mysteries and Rites, chapter IV, on Hippolytus.
+- Persephone spends one third of the year below the earth and two thirds above. Note: She comes up with the spring flowers. Later tellings make it half and half. The seasons are explained by a daughter who is missed, and the field rests while her mother waits. [Single witness. About the past] For: Homeric Hymns, To Demeter, tr. H. G. Evelyn-White, lines 398 to 403 and 445 to 447.
+- Ishtar goes down through seven gates and gives up one piece of her dress at each. On the way back she gets them all again. Note: Hall sets it beside the soul in the Hermetic Poimandres, which hands back one power at each of seven planetary rings. [Repeated. Taught or told] For: anonymous, Akkadian, The Descent of Ishtar to the Netherworld, the seven gates; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 87-88.
+- For Attis people wept, and on 25 March they laughed. By the old calendar the day then grows longer than the night. Note: The feast ran from 15 to 27 March, with a pine tree wrapped like a dead body, and a day of joy called Hilaria. Sallustius says it openly: the rite follows the sky, and the light that wins stands for the soul that rises. [Several witnesses. About the past] For: Franz Cumont, The Oriental Religions in Roman Paganism, chapter III; Sallustius, On the Gods and the World, tr. Gilbert Murray, chapter IV.
+- The gods of Olympus never die. The gods from the East suffer, die and return, and people wept and rejoiced with them. Note: Cumont names Osiris, Attis and Adonis. Later scholars doubt that all of them truly return, so each story has to be read by itself. [Single witness. Taught or told] For: Franz Cumont, The Oriental Religions in Roman Paganism, chapter II.
+- Two young men go down to play ball with the lords of death. At home two canes wither and grow green again with them. Note: They pass the houses of gloom, blades, cold, jaguars, fire and bats. They die, and return on the fifth day. Their father and uncle become the Sun and the Moon. [Single witness. Taught or told] For: Lewis Spence, The Popol Vuh, retold in English, book II.
+- Every spring was a question: will the food come back? Note: The stores were almost empty, and the fields were bare. So the year was a king who dies and a son who is born. Murray tells of a farmer's wife in modern Greece who feared for the harvest if Christ did not rise. [Single witness. Taught or told] For: Gilbert Murray, Five Stages of Greek Religion, preface and chapter I.
+- To die is like being let into the great mysteries. Note: First there is wandering and fear in the dark, says Plutarch. Then comes a wonderful light, and meadows with voices and dances. People who come back from the edge of death sometimes tell something like it today. [Single witness. Taught or told] For: Plutarch, On the soul, fragment, in Dudley Wright, The Eleusinian Mysteries.
+
+Why it may be so:
+
+- The field: A seed disappears in the ground and comes back as many. Farmers on two sides of an ocean saw the same thing with barley and with maize.
+- The sky: The Moon is gone for two or three nights, and the Sun goes under every evening.
+- Mind: After a loss people go through a dark time, and many come out changed. The story gives that time a beginning and an end.
+- Scholars: About 1900 all these were called one kind, the dying and rising god. Later scholars found that the stories differ a lot: Persephone does not die, and not everyone returns.
+
+How to test it: Take a list of myths that somebody else made. Count how many have a way down and a way up, and compare peoples who farm with peoples who hunt.
+
+Try it: Plant one bean in a glass with wet paper, where you can see it, and one in earth. Notice which of the two you worry about.

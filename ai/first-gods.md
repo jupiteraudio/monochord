@@ -46,6 +46,13 @@ Chaos in Greek is a gap, a yawning space. Theogony is the birth of the gods.
 - Hermes was first a stone at the border. From there he became the one who carries messages. Note: A stone post marked a grave or the end of your land. It stood between you and the stranger, and between the living and the dead. Homer turned it into a young man with quick feet. [Single witness. Taught or told] For: Gilbert Murray, Five Stages of Greek Religion, chapter II.
 - The dance came first, and the god was the feeling in it. Note: A group moves and sings as one, and something seems to lead it. Murray calls the god a shared wish that became a person, as Father Christmas grew out of Christmas. A believer will say that the dance only opened the door. [Single witness. Taught or told] For: Gilbert Murray, Five Stages of Greek Religion, chapter I, after Edmond Doutté.
 - Every spring was a question: will the food come back? Note: The stores were almost empty, and the fields were bare. So the year was a king who dies and a son who is born. Murray tells of a farmer's wife in modern Greece who feared for the harvest if Christ did not rise. [Single witness. Taught or told] For: Gilbert Murray, Five Stages of Greek Religion, preface and chapter I.
+- Some gods had one single task, and lived only for one moment. Note: The Fly-chaser was called when a sacrifice began, so that the flies would stay away. There was one for the beans and one for the plough. Usener saw in them the beginning of all gods. Farnell did not agree. [Single witness. About the past] For: L. R. Farnell, Outline-History of Greek Religion, chapter II, after Hermann Usener.
+- In Mantinea people prayed to Zeus Thunder. The god was not behind the thunder. He was the thunder. Note: There was also Demeter the Green, and a fallen stone that was called Zeus. In later stories the god stands outside and throws the lightning like a tool. [Single witness. About the past] For: L. R. Farnell, Outline-History of Greek Religion, chapter II.
+- Sun, Hearth and Winds never became full persons. Their names stayed plain words. Note: It is hard to tell a life story about somebody called Fireplace. Apollo and Athena had names that nobody understood any more, and so they were free to become someone. The north wind Boreas did have a name, and one city made him a citizen. [Single witness. Taught or told] For: L. R. Farnell, Outline-History of Greek Religion, chapter III.
+- Greek religion had no holy book. So nobody could be wrong by not believing it. Note: A scholar could say that no god had made the world, and no text spoke against him. What mattered was to take part. Yet there were limits: Socrates and others were put on trial. [Single witness. About the past] For: L. R. Farnell, Outline-History of Greek Religion, chapter III.
+- The gods made people of wood who thought of nobody. Then their own pots and millstones rose against them. Note: This is the Popol Vuh of the K'iche' in Guatemala. You ground us day after day, say the millstones, and now we grind you. The dogs complain that they were never fed. A flood ends that age. [Single witness. Taught or told] For: Lewis Spence, The Popol Vuh, retold in English, book I.
+- The first people of maize saw everything. So the gods breathed a cloud over their eyes. Note: They were too much like their makers. Since then we see only what is near. In this story the limits of knowing are not a punishment, and they are not our first state either. [Single witness. Taught or told] For: Lewis Spence, The Popol Vuh, retold in English, book III.
+- Two young men go down to play ball with the lords of death. At home two canes wither and grow green again with them. Note: They pass the houses of gloom, blades, cold, jaguars, fire and bats. They die, and return on the fifth day. Their father and uncle become the Sun and the Moon. [Single witness. Taught or told] For: Lewis Spence, The Popol Vuh, retold in English, book II.
 
 ## History
 
@@ -57,7 +64,7 @@ Chaos in Greek is a gap, a yawning space. Theogony is the birth of the gods.
 
 ## Its place
 
-Teachings > The first gods. Holds: Gods that travel.
+Teachings > The first gods. Holds: Gods that travel, The mysteries.
 
 ## Connected to
 
@@ -85,4 +92,6 @@ Teachings > The first gods. Holds: Gods that travel.
 - [Signs of the planets](planet-glyphs.md): Time swallows the hours that it makes. So one old reading explains Kronos, who ate his children.
 - [Resonance](resonance.md): The dance came first, and the god was the feeling in it.
 - [Falling into step](in-step.md): The dance came first, and the god was the feeling in it.
+- [Western esotericism](western-esotericism.md): Greek religion had no holy book. So nobody could be wrong by not believing it.
+- [The mysteries](mysteries.md): Two young men go down to play ball with the lords of death. At home two canes wither and grow green again with them.
 - [Omens](omens.md): Centaurs, sirens and sphinxes may come from real births, grown larger in the telling.

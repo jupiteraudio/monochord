@@ -332,10 +332,10 @@
 - Theogony, Works and Days, the Homeric Hymns, Hesiod and others, tr. Evelyn-White, about 700 BC. Read whole. Read whole, with the Hymns, the Catalogues, the Epic Cycle and the notes. The star calendar was tested against the computed sky. https://www.gutenberg.org/ebooks/348
 - The Babylonian Legends of the Creation, E. A. Wallis Budge, British Museum, 1921. Read whole. The seven tablets of the creation, with a list of the signs. Read whole on 31 December. https://www.gutenberg.org/ebooks/9914
 - Five Stages of Greek Religion, Gilbert Murray, 1925. Read whole. Read whole, with the little book of Sallustius On the Gods and the World at its end. https://www.gutenberg.org/ebooks/30250
-- Outline-History of Greek Religion, L. R. Farnell, 1920. Still to read. https://www.gutenberg.org/ebooks/71402
+- Outline-History of Greek Religion, L. R. Farnell, 1920. Read whole. Read whole. A clear short history, from the first spirits to the age after Alexander. https://www.gutenberg.org/ebooks/71402
 - The Oriental Religions in Roman Paganism, Franz Cumont, 1911. Read whole. Read whole with its notes. How Isis, Attis, Mithras and the stars came to Rome, and what they became there. https://www.gutenberg.org/ebooks/22213
 - After Life in Roman Paganism, Franz Cumont, 1922. Still to read. https://www.gutenberg.org/ebooks/64297
-- The Eleusinian Mysteries and Rites, Dudley Wright, 1919. Still to read. https://www.gutenberg.org/ebooks/35087
+- The Eleusinian Mysteries and Rites, Dudley Wright, 1919. Read whole. Read whole. Written for Freemasons. It gathers the old witnesses, and some scenes are more vivid than they allow. https://www.gutenberg.org/ebooks/35087
 - The Sea-Kings of Crete, James Baikie, 1910. Still to read. https://www.gutenberg.org/ebooks/19328
 - The Argonautica, Apollonius of Rhodes, 3rd century BC. Still to read. https://www.gutenberg.org/ebooks/830
 - Description of Greece, Pausanias, 2nd century. Still to read. https://www.gutenberg.org/ebooks/68946
@@ -344,7 +344,7 @@
 - Adonis, Attis, Osiris, J. G. Frazer, 1914. Still to read. https://www.gutenberg.org/ebooks/43605
 - Prometheus Bound and three other plays, Aeschylus, 5th century BC. Still to read. https://www.gutenberg.org/ebooks/8714
 - The Bacchae, Euripides, 405 BC. Still to read. https://www.gutenberg.org/ebooks/8418
-- The Popol Vuh, Lewis Spence, 1908. Still to read. https://www.gutenberg.org/ebooks/56550
+- The Popol Vuh, Lewis Spence, 1908. Read whole. Read whole. A retelling of 1908 with the judgements of its time. Newer translations from the K'iche' are better. https://www.gutenberg.org/ebooks/56550
 - Babylonian-Assyrian Birth-Omens, Morris Jastrow, 1914. Read whole. Read whole with its notes. The lists, how they were made, and what came of them. https://www.gutenberg.org/ebooks/35791
 - Astrology: How to Make and Read Your Own Horoscope, Sepharial, 1920. Read whole. A small handbook of 1920. Read whole on 31 December. The rules for reading a chart on the Sky page follow it. https://www.gutenberg.org/ebooks/46963
 - Astronomica, Book II, with an English translation by H. W. Garrod, Marcus Manilius, about AD 15. Read in part. The passage on the gods of the signs. A free copy was found at the Warburg Institute. https://resources.warburg.sas.ac.uk/pdf/FAH250b2344483.pdf
@@ -895,3 +895,9 @@
 - The Letter of Toledo, Folk-Lore 13, Moses Gaster, 1902. Cited in the almanac. https://en.wikisource.org/wiki/Folk-Lore/Volume_13/The_Letter_of_Toledo
 - The Toledo Letter (1184), Museum of Hoaxes, date not checked. Cited in the almanac. https://hoaxes.org/archive/permalink/the_toledo_letter
 - Astrology in early modern history, Christof Niederwieser, 2022. Cited in the almanac. https://astrologie.de/en/astrology-in-early-modern-history/
+- The Popol Vuh, retold in English, Lewis Spence, 1908. Cited in the almanac. https://www.gutenberg.org/ebooks/56550
+- On the five parts of initiation, in Dudley Wright, The Eleusinian Mysteries, Theon of Smyrna, 2nd century. Cited in the almanac. https://www.gutenberg.org/ebooks/35087
+- On the soul, fragment, in Dudley Wright, The Eleusinian Mysteries, Plutarch, about 100. Cited in the almanac. https://www.gutenberg.org/ebooks/35087
+- Summary of a lecture on the Eleusinian Mysteries, Stockton University, Dickerson, date not checked. Cited in the almanac. https://stockton.edu/hellenic-studies/documents/chs-summaries/dickerson93.pdf
+- The hypothesis on the presence of entheogens in the Eleusinian Mysteries, Medicina Historica 2, Jacopo Bizzotto, 2018. Cited in the almanac. https://mattioli1885journals.com/index.php/MedHistor/article/download/7443/7419
+- Ergot fungus and the Eleusinian Mysteries, Greek Reporter, 2026. Cited in the almanac. https://greekreporter.com/2026/02/17/ancient-greeks-ergot-fungus-eleusinian-mysteries/

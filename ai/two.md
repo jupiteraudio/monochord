@@ -84,6 +84,7 @@ Number > Numbers and their meanings > The number two.
 - [Law of octaves](law-of-octaves.md): The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number.
 - [As above, so below](macrocosm-and-microcosm.md): Life swings like a pendulum. Thinking carries us out into the whole, feeling brings us back to ourselves.
 - [Music of the spheres](music-of-the-spheres.md): God is like the leader of a choir: he gives the sign, and the whole sky moves and sings as one.
+- [The mysteries](mysteries.md): The first rule of a temple in Rhodes: be clean in hand and heart, and free from a bad conscience.
 - [Planets beyond Saturn](newer-planets.md): Half a round of Uranus takes 42 years.
 - [Rows of numbers](number-series.md): One triangle holds many rows: the counting numbers, the tetractys, the pyramids of balls, the doublings and the Fibonacci numbers.
 - [Numbers and their meanings](numbers.md): Odd numbers are male and even ones female.

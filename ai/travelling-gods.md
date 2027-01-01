@@ -34,6 +34,7 @@ Syncretism is the scholar's word for the blending of beliefs.
 - May Osiris give you fresh water, says many a Roman grave. Note: The wish comes from the dry land of the Nile. Latin called such refreshment refrigerium, and the word went on into Christian prayers for the dead. [Single witness. About the past] For: Franz Cumont, The Oriental Religions in Roman Paganism, chapter IV and its notes 89 to 91.
 - The highest god moved beyond the stars, and the Sun became his visible image. Note: When the sky was measured and grew larger, its lord had to grow with it. Stars that always return made people think of a god without beginning or end. In 274 the emperor Aurelian gave Rome a feast of the Unconquered Sun. [Single witness. About the past] For: Franz Cumont, The Oriental Religions in Roman Paganism, chapter V.
 - It was forbidden to eat the fish of the Syrian goddess. Some fish of those rivers really make people ill. Note: She was said to punish with swellings. Travellers of the 19th century became sick after such a meal. Cumont proposes that a good warning had taken the form of a holy law. [Single witness. Taught or told] For: Franz Cumont, The Oriental Religions in Roman Paganism, note 36 to chapter V.
+- On Kos the temple of the healing god and the school of Hippocrates stood side by side. Note: People slept in the temple and hoped for a dream that heals. Nearby, doctors began to write down how an illness runs. For a long time the two did not exclude each other. [Single witness. About the past] For: L. R. Farnell, Outline-History of Greek Religion, chapter IV.
 
 ## History
 
@@ -49,6 +50,7 @@ Teachings > The first gods > Gods that travel.
 - [Astrology](astrology.md): The chart with an hour of birth and twelve houses grew up in Greek Egypt.
 - [The first gods](first-gods.md): The same story was told in Anatolia about five hundred years before Hesiod.
 - [The number four](four.md): Four peoples were said to serve four elements: Egypt water, Phrygia earth, Syria air and Persia fire.
+- [The mysteries](mysteries.md): Women, strangers and slaves could enter. You had to speak Greek and have no blood on your hands.
 - [Planets beyond Saturn](newer-planets.md): A new planet gets its name first. The meaning follows the name.
 - [The number one](one.md): There is one God, and we call him by many names because we do not know his own.
 - [The number two](two.md): Serapis joined Osiris, the bull Apis and Zeus in one god for two peoples.
