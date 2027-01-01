@@ -708,6 +708,182 @@
       "against": [],
       "sort": "past",
       "note": "A king had ordered a dragon with rays on it. Leave one thing out and see what changes: that is the start of a real test. He did not go one step further and leave out the stone."
+    },
+    {
+      "text": "Any stone will calm you and protect you. In one well known book about seven entries in ten promise it.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 69"
+        },
+        {
+          "id": "crystal-bible",
+          "at": "the directory"
+        }
+      ],
+      "links": [
+        "homeopathy",
+        "radiesthesia"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "We counted words in 121 entries: protection 84, calm 83, courage and confidence 69. Choose three wishes and take a stone with your eyes closed. In three cases out of four it promises at least one of them. So it is easy to feel that the right stone has found you."
+    },
+    {
+      "text": "The look of a stone tells what it is good for. Bloodstone is for the blood, branching agate for veins and nerves, a stone like a brain for the mind.",
+      "sources": [
+        {
+          "id": "crystal-bible",
+          "at": "bloodstone, dendritic agate, magnesite"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm",
+        "iridology"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The old herbals read plants in the same way. Chemistry is read like this too: a stone with iron for the blood, one with lithium for the mood. Lithium is a real medicine, but a stone in the hand gives off none."
+    },
+    {
+      "text": "A crystal works through the order of its atoms.",
+      "sources": [
+        {
+          "id": "crystal-bible",
+          "at": "on formation and healing"
+        }
+      ],
+      "links": [
+        "symmetry"
+      ],
+      "against": [
+        {
+          "id": "crystal-bible",
+          "at": "obsidian and moldavite"
+        }
+      ],
+      "sort": "taught",
+      "note": "Later the book gives some of the strongest effects to obsidian and moldavite, and says itself that they have no crystal order. They are glass. So the order cannot be the reason."
+    },
+    {
+      "text": "Quartz comes in two kinds, like a left and a right hand. They turn light in opposite directions.",
+      "sources": [
+        {
+          "id": "hyper-optact",
+          "at": ""
+        }
+      ],
+      "links": [
+        "two",
+        "symmetry"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "The atoms wind like a staircase, one way or the other. Melt the quartz into glass, and the turning is gone. So here the order does do something that you can see."
+    },
+    {
+      "text": "A small slanting window on a quartz opens time. Leaning left it leads to the past, leaning right to the future.",
+      "sources": [
+        {
+          "id": "crystal-bible",
+          "at": "time link crystals"
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Such a face does show which hand a quartz has. The meaning is laid on top of it: in many languages that are written from left to right, the past is on the left."
+    },
+    {
+      "text": "Press a quartz, and the middle of its plus charges moves away from the middle of its minus charges. That is the voltage.",
+      "sources": [
+        {
+          "id": "iucr-piezo",
+          "at": ""
+        }
+      ],
+      "links": [
+        "transduction",
+        "two"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Let go and it is over. So the crystal gives back what you put in, for a moment, and has no store of its own."
+    },
+    {
+      "text": "Quartz is a library. It keeps what has happened on Earth, for those who can read it.",
+      "sources": [
+        {
+          "id": "crystal-bible",
+          "at": "quartz, cathedral quartz, record keeper"
+        }
+      ],
+      "links": [
+        "yoga",
+        "theosophy"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The thought is that of the Akashic Record, a memory of the world. In this book dozens of stones open it."
+    },
+    {
+      "text": "A disc of quartz glass can hold all the letters of a human genome, perhaps for billions of years.",
+      "sources": [
+        {
+          "id": "soton-5d",
+          "at": ""
+        }
+      ],
+      "links": [
+        "transduction",
+        "one"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "A laser writes tiny marks into it, in Southampton. It is sold as a memory crystal, but it is glass. It remembers what someone has written, and nothing else. The billions of years are worked out from tests with heat."
+    },
+    {
+      "text": "Cinnabar brings riches. Keep it in the cash box or hold it in your hand.",
+      "sources": [
+        {
+          "id": "crystal-bible",
+          "at": "cinnabar"
+        }
+      ],
+      "links": [
+        "alchemy",
+        "divine-farmer",
+        "chinese-medicine"
+      ],
+      "against": [
+        {
+          "id": "nps-minerals",
+          "at": "cinnabar"
+        }
+      ],
+      "sort": "taught",
+      "note": "The entry does not say that cinnabar is made of mercury. The warmth of a hand is often enough to drive mercury vapour out of it, and it goes in through the skin. Leave it behind glass."
+    },
+    {
+      "text": "Do not drink water in which a stone has lain, unless you know for sure what the stone is made of.",
+      "sources": [
+        {
+          "id": "nps-minerals",
+          "at": "toxic minerals"
+        },
+        {
+          "id": "crystal-bible",
+          "at": "malachite, galena, vanadinite, sulphur"
+        }
+      ],
+      "links": [
+        "homeopathy"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Some hold lead, mercury or arsenic. The Crystal Bible itself warns of malachite, galena, vanadinite and sulphur. For cinnabar it gives no warning."
     }
   ]
 }

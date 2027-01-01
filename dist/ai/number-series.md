@@ -41,10 +41,10 @@ Number > Ways of counting > Rows of numbers.
 - [Astrology](astrology.md): Champions were said to be born more often when Mars was rising or high in the sky.
 - [Crystals](crystals.md): A ruby lost its shine, and the jeweller feared a death. It was a drop of water.
 - [The first gods](first-gods.md): A nymph lives 9,720 times as long as an old man.
+- [Golden ratio](golden-ratio.md): Take any two numbers above zero and keep adding the last two. Sooner or later every step is the golden ratio.
 - [The great year](great-year.md): 432,000 is made only of twos, threes and fives. Whoever counts in sixties and twelves comes past it.
 - [Tetractys](tetractys.md): One triangle holds many rows: the counting numbers, the tetractys, the pyramids of balls, the doublings and the Fibonacci numbers.
 - [Equilateral triangle](triangle.md): One triangle holds many rows: the counting numbers, the tetractys, the pyramids of balls, the doublings and the Fibonacci numbers.
-- [Golden ratio](golden-ratio.md): One triangle holds many rows: the counting numbers, the tetractys, the pyramids of balls, the doublings and the Fibonacci numbers.
 - [The number two](two.md): One triangle holds many rows: the counting numbers, the tetractys, the pyramids of balls, the doublings and the Fibonacci numbers.
 - [Fractals](fractals.md): Colour the odd numbers in this triangle, and a fractal appears.
 - [The number one](one.md): In many lists of the world a third of the numbers begin with one.

@@ -334,6 +334,32 @@
       "against": [],
       "note": "Khunrath turns the usual tithe round: other people give a tenth to good causes and keep nine.",
       "sort": "taught"
+    },
+    {
+      "text": "Sulphur and mercury, the two parents of all metals, lie together in one red stone: cinnabar.",
+      "sources": [
+        {
+          "id": "nps-minerals",
+          "at": "cinnabar, mercury sulfide"
+        },
+        {
+          "id": "cameo-vermilion",
+          "at": "how it is made"
+        },
+        {
+          "id": "calvin-cinnabar",
+          "at": ""
+        }
+      ],
+      "links": [
+        "two",
+        "crystals",
+        "divine-farmer",
+        "chinese-medicine"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Mix the two and you get a black powder. Heat it in a closed flask, and it settles on the glass as bright red. China made it first, and the West learned it from the Islamic world. So black and then red, as in the Work, could be seen in a flask. Rulers of China took it to live for ever, and some of them died of it."
     }
   ]
 }

@@ -203,6 +203,22 @@
       "against": [],
       "note": "This is a pattern found by comparing sources. No single source here says it of both.",
       "sort": "tested"
+    },
+    {
+      "text": "Take any two numbers above zero and keep adding the last two. Sooner or later every step is the golden ratio.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 70"
+        }
+      ],
+      "links": [
+        "number-series",
+        "implosion"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Start with 1 and 2, with 7 and 100, or with the year of your birth and your age. Going up, all families become golden. Going down by taking away, only the golden pair goes on for ever. All others run out."
     }
   ]
 }

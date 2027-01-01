@@ -46,6 +46,7 @@ Teachings > Yoga.
 
 ## Connected to
 
+- [Crystals](crystals.md): Quartz is a library. It keeps what has happened on Earth, for those who can read it.
 - [The number two](two.md): Yoga first meant a yoke. Then it meant holding the senses steady, as a driver holds his horses.
 - [The number three](three.md): There are three roads and one goal: training the mind, working without asking for a reward, and seeking to know.
 - [Western esotericism](western-esotericism.md): Yogi Ramacharaka never lived. The books were written by William Walker Atkinson, a lawyer from Baltimore.

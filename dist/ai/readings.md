@@ -157,7 +157,7 @@
 - The Nag Hammadi Library in English, 3rd ed., James M. Robinson (ed.), 1988. Read whole. The Coptic books found in 1945, with introductions. Read whole, first page to last. Many pages of the originals are torn. Best places to start: The Thunder, The Eighth and Ninth, The Teachings of Silvanus and The Gospel of Mary.
 - Corpus Hermeticum, books I-XVIII (Italian), attributed to Hermes Trismegistus, 2nd-3rd century. Read whole. Read XII 15 on the number in every body, VIII 5 on man as image of the cosmos, XVIII on God as musician. https://archive.sacred-texts.com/chr/herm/index.htm
 - Cryptex: Map of Consciousness, Austinaut, Static in the Attic, 2020s. Read whole. A ladder of art, writing and temples through the ages.
-- The Crystal Bible, Judy Hall, 2003. Read in part. A directory of stones and what crystal healers use them for.
+- The Crystal Bible, Judy Hall, 2003. Read whole. Read whole. 121 entries and the shapes of crystals. We kept the minerals, the lore and the way of thinking. Cures stand here only as tradition.
 - The Geomatrix, Tyler Engle, Static in the Attic, 2020s. Read whole. A modern picture book, from the circle to four dimensions and fractals. Mixes textbook physics with belief and gives few sources. One slip: the eight-pointed star holds 1 + root 2, not the golden ratio.
 - The Emerald Tablets of Thoth the Atlantean (Italian), Maurice Doreal, tr. Elio Lupo, c. 1930. Read whole. Given by Tommy and read whole. Presented as 38,000 years old. Its sources are Ptahhotep in the English of 1906, the Barddas and magazine stories of 1929.
 - Selected Writings, Paracelsus, ed. Jolande Jacobi, 16th century; ed. 1951. Read whole. An anthology in his own words. Start with man as a small world, then the chapter on alchemy: bringing to completion what nature leaves unfinished.
@@ -936,3 +936,9 @@
 - Helical repeat of DNA in solution, J. C. Wang, 1979. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC382905
 - Asymmetrical Capacitors for Propulsion, Francis X. Canning, Cory Melcher and Edwin Winet, for NASA, 2004. Cited in the almanac. https://corpora.tika.apache.org/base/docs/govdocs1/288/288865.pdf
 - Gender and the Communication of Emotion Via Touch, Matthew J. Hertenstein and Dacher Keltner, 2011. Cited in the almanac. https://link.springer.com/article/10.1007/s11199-010-9842-y
+- Optical Activity, R. Nave, HyperPhysics, 2026. Cited in the almanac. https://hyperphysics.gsu.edu/hbase/phyopt/optact.html
+- Piezoelectricity, International Tables for Crystallography D, 1.1.4.4.3, International Union of Crystallography, 2006. Cited in the almanac. https://it.iucr.org//Da/ch1o1v0001/sec1o1o4o4o3/
+- Human genome stored on everlasting memory crystal, University of Southampton, 2024. Cited in the almanac. https://www.southampton.ac.uk/news/2024/09/human-genome-stored-on-everlasting-memory-crystal-.page
+- Health and Safety Issues with Geological Specimens, U.S. National Park Service, 2006. Cited in the almanac. https://nps.gov/subjects/museums/upload/11-11_508.pdf
+- Vermilion, CAMEO, Museum of Fine Arts, Boston, read 2027. Cited in the almanac. https://cameo.mfa.org/wiki/Zinnober
+- Mineral spotlight: Cinnabar, Calvin University, 2024. Cited in the almanac. https://calvin.edu/sites/default/files/2024-09/Cinnabar.pdf

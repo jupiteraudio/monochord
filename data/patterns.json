@@ -106,6 +106,10 @@
         {
           "concept": "implosion",
           "claim": "Play two tones"
+        },
+        {
+          "concept": "golden-ratio",
+          "claim": "Take any two numbers"
         }
       ],
       "why": [
@@ -538,6 +542,10 @@
         {
           "concept": "twelve",
           "claim": "A Roman poet gave each sign a god"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "Sulphur and mercury, the two"
         }
       ],
       "why": [
@@ -1230,6 +1238,10 @@
         {
           "concept": "pulse",
           "claim": "Two trained testers"
+        },
+        {
+          "concept": "crystals",
+          "claim": "Eighty people held"
         }
       ],
       "why": [
@@ -1510,6 +1522,10 @@
         {
           "concept": "implosion",
           "claim": "A heart that loves"
+        },
+        {
+          "concept": "crystals",
+          "claim": "A disc of quartz glass"
         }
       ],
       "why": [
@@ -2022,6 +2038,10 @@
         {
           "concept": "omens",
           "claim": "The same kind of birth was read"
+        },
+        {
+          "concept": "crystals",
+          "claim": "A small slanting window"
         }
       ],
       "why": [
@@ -2476,6 +2496,310 @@
       ],
       "test": "Look for what the writer could not have known: a later book, a later word, a later machine. One such thing is enough to date the text.",
       "try": "Write one good piece of advice. Show it to two friends, once with your name and once with the name of a wise man. Then tell them the truth."
+    },
+    {
+      "id": "looks-tell",
+      "name": "The look tells the use",
+      "figure": "crystals",
+      "lead": "A yellow stone for a yellow skin, a red one for the blood, a mushroom for the part of the body that has its colour. People have read the world as if each thing carried a label.",
+      "see": [
+        {
+          "concept": "crystals",
+          "claim": "The look of a stone"
+        },
+        {
+          "concept": "crystals",
+          "claim": "Yellow stones were given"
+        },
+        {
+          "concept": "crystals",
+          "claim": "In a well known book of healing stones"
+        },
+        {
+          "concept": "divine-farmer",
+          "claim": "Six mushrooms"
+        },
+        {
+          "concept": "macrocosm-and-microcosm",
+          "claim": "What is hidden in a thing"
+        },
+        {
+          "concept": "omens",
+          "claim": "From the look of an animal"
+        },
+        {
+          "concept": "chinese-medicine",
+          "claim": "Wood, wind, sour"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "The human mind holds the signature"
+        }
+      ],
+      "why": [
+        {
+          "by": "Memory",
+          "text": "A cure that looks like the illness is easy to remember. In a world without books that matters."
+        },
+        {
+          "by": "Faith",
+          "text": "If one hand made everything, it may have left signs for us."
+        },
+        {
+          "by": "Chance",
+          "text": "Enough plants and stones were tried. Those that helped kept their story, and the story grew to fit the look."
+        }
+      ],
+      "test": "Take away the look. Grind the stone to powder, or heat it until its colour changes. If the use changes with the colour, then the eye made the cure.",
+      "try": "Choose five things from your kitchen and guess by their look what they are good for. Then read up on them. How often were you right?"
+    },
+    {
+      "id": "fits-all",
+      "name": "It fits almost everyone",
+      "figure": "birth-chart",
+      "lead": "A stone that calms, a number that says you are on the right way, a portrait drawn by the stars. It feels as if it was made for you. It would feel like that to nearly everybody.",
+      "see": [
+        {
+          "concept": "crystals",
+          "claim": "Any stone will calm you"
+        },
+        {
+          "concept": "birth-chart",
+          "claim": "A portrait that fits everyone"
+        },
+        {
+          "concept": "angels",
+          "claim": "See 444"
+        },
+        {
+          "concept": "omens",
+          "claim": "One sign could have seven meanings"
+        },
+        {
+          "concept": "cosmic-octave",
+          "claim": "Fold any number"
+        }
+      ],
+      "why": [
+        {
+          "by": "Need",
+          "text": "Nearly everyone would like more calm, more courage and less fear. Whoever promises these is always right about the wish."
+        },
+        {
+          "by": "Kindness",
+          "text": "Good words help, also when they are meant for all. That is a real effect, and it needs no stone."
+        },
+        {
+          "by": "Memory",
+          "text": "We keep the sentence that fits and forget the nine that do not."
+        }
+      ],
+      "test": "Exchange the answers. Give a friend your stone, your number or your chart, and do not say so. If it fits as well, it was not about you.",
+      "try": "In the Monitor choose three wishes and see how many of 121 stones would grant one of them."
+    },
+    {
+      "id": "kept",
+      "name": "Nothing is lost",
+      "figure": "sounding-cosmos",
+      "lead": "Somewhere all that has happened is still there: in the sky, in water, in a stone. The wish is old. And some things really do keep a trace, though never all of it.",
+      "see": [
+        {
+          "concept": "yoga",
+          "claim": "Everything that has happened"
+        },
+        {
+          "concept": "crystals",
+          "claim": "Quartz is a library"
+        },
+        {
+          "concept": "homeopathy",
+          "claim": "Water keeps an imprint"
+        },
+        {
+          "concept": "one",
+          "claim": "An image of a god"
+        },
+        {
+          "concept": "crystals",
+          "claim": "A disc of quartz glass"
+        },
+        {
+          "concept": "sounding-cosmos",
+          "claim": "Sound in the young universe"
+        }
+      ],
+      "why": [
+        {
+          "by": "Grief",
+          "text": "It is hard to believe that a life or a voice is simply gone."
+        },
+        {
+          "by": "Justice",
+          "text": "If everything is written down, no wrong is forgotten and no kindness either."
+        },
+        {
+          "by": "Nature",
+          "text": "Matter does keep traces: rings in a tree, layers in ice, sound in the spacing of galaxies."
+        }
+      ],
+      "test": "Ask who wrote, how, and who can read it back. Let two readers read the same stone without speaking to each other, and compare.",
+      "try": "Look around your room for one trace of something that happened before you were born. What does it tell, and what is missing?"
+    },
+    {
+      "id": "two-hands",
+      "name": "Left and right",
+      "figure": "two",
+      "lead": "Two things are equal in every part, and still one is not the other, like your hands. People gave the two sides a meaning. Nature sometimes takes a side as well.",
+      "see": [
+        {
+          "concept": "omens",
+          "claim": "Right is you"
+        },
+        {
+          "concept": "counting-systems",
+          "claim": "Romans counted on their fingers"
+        },
+        {
+          "concept": "counting-systems",
+          "claim": "Ninety-nine lacks one"
+        },
+        {
+          "concept": "crystals",
+          "claim": "Quartz comes in two kinds"
+        },
+        {
+          "concept": "crystals",
+          "claim": "A small slanting window"
+        },
+        {
+          "concept": "resonant-room",
+          "claim": "Near 110 Hz"
+        },
+        {
+          "concept": "bioresonance",
+          "claim": "A wave and its mirror"
+        }
+      ],
+      "why": [
+        {
+          "by": "Body",
+          "text": "Most people use the right hand for what matters. So right became good, and left became strange."
+        },
+        {
+          "by": "Writing",
+          "text": "Who reads from left to right sees time go that way too."
+        },
+        {
+          "by": "Geometry",
+          "text": "A thing that winds can wind in two ways and in no more."
+        }
+      ],
+      "test": "Look at it in a mirror. If the meaning turns round with it, we have put it there. If light or a screw behaves differently, it is in the thing.",
+      "try": "Write your name for a mirror. Then find three things in your house that exist only in one hand, such as screws or scissors."
+    },
+    {
+      "id": "both-ways",
+      "name": "It works both ways",
+      "figure": "transduction",
+      "lead": "A loudspeaker can listen, and a pressed crystal can push back. What turns one thing into another can often turn it round again.",
+      "see": [
+        {
+          "concept": "transduction",
+          "claim": "Many transducers work both ways"
+        },
+        {
+          "concept": "crystals",
+          "claim": "Press a quartz"
+        },
+        {
+          "concept": "transduction",
+          "claim": "Iron loses its magnetism"
+        },
+        {
+          "concept": "gravity-and-charge",
+          "claim": "Light is electricity and magnetism"
+        },
+        {
+          "concept": "chakras",
+          "claim": "Two currents meet"
+        },
+        {
+          "concept": "chinese-medicine",
+          "claim": "At its height yin"
+        },
+        {
+          "concept": "resonance",
+          "claim": "Inside and outside answer"
+        }
+      ],
+      "why": [
+        {
+          "by": "Physics",
+          "text": "Most simple laws do not care which side you call the cause."
+        },
+        {
+          "by": "Tradition",
+          "text": "A way that leads down must also lead up, or nobody could come home."
+        },
+        {
+          "by": "Caution",
+          "text": "It is not always so. An egg does not unbreak, and heat does not go back into the match."
+        }
+      ],
+      "test": "Turn it round. Drive the thing from the other end and measure whether the first end moves.",
+      "try": "Plug headphones into a microphone socket and speak into them. On many old sound cards you will hear yourself."
+    },
+    {
+      "id": "other-order",
+      "name": "The same parts, in another order",
+      "figure": "molecule-shapes",
+      "lead": "Diamond and pencil are one substance. Ruby and emerald owe their colour to one metal. Sulphur and mercury make a red stone or a black powder. What a thing is depends on how its parts stand together.",
+      "see": [
+        {
+          "concept": "crystals",
+          "claim": "Diamond is the shape"
+        },
+        {
+          "concept": "crystals",
+          "claim": "A trace of one metal"
+        },
+        {
+          "concept": "crystals",
+          "claim": "Heat an amethyst"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "Sulphur and mercury, the two"
+        },
+        {
+          "concept": "molecule-shapes",
+          "claim": "The shape decides the chord"
+        },
+        {
+          "concept": "cymatics",
+          "claim": "The shape of the plate decides"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "The art makes nothing out of nothing"
+        }
+      ],
+      "why": [
+        {
+          "by": "Chemistry",
+          "text": "Atoms do not change when they join. Only their places do, and that is enough."
+        },
+        {
+          "by": "Alchemy",
+          "text": "If a new order makes a new thing, then lead might become gold. The thought was good. The order that matters for gold lies deeper, in the core of the atom."
+        },
+        {
+          "by": "Music",
+          "text": "Three tones make a chord or a tune. The tones are the same."
+        }
+      ],
+      "test": "Count the parts before and after. If nothing came and nothing went, the order did it.",
+      "try": "Take the letters of one word and make another word from them. You have added nothing. Where does the new meaning come from?"
     }
   ]
 }

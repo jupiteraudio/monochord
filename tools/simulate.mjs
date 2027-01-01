@@ -177,3 +177,30 @@ export function pascal(rows, by) { const t = [[1 % by]]; for (let n = 1; n < row
 // Share of numbers that begin with the digit d, where things grow by multiplying.
 export const leads = d => Math.log10(1 + 1 / d);
 export function firstDigits(list) { const c = Array(9).fill(0); let n = 0; for (const x of list) { const d = +String(Math.abs(x)).replace(/^[0.]+/, "")[0]; if (d) { c[d - 1]++; n++; } } return c.map(x => x / n); }
+// Two tones and the family of their sums (up) and differences (down).
+export function toneFamily(r, n = 7) { const up = [1, r], down = [1, r]; for (let i = 0; i < n; i++) up.push(up.at(-1) + up.at(-2)); for (let i = 0; i < n; i++) { const d = down[1] - down[0]; if (d < 1e-6) break; down.unshift(d); } return { up: up.slice(2), down: down.slice(0, -2) }; }
+// The spectrum of a spectrum (cepstrum) of plain equal pulses. Returns the curve over time and its highest point.
+export function pulseEcho(gap, rate = 50, n = 2000) {
+  const x = new Float64Array(n); for (let i = 0; i < n; i++) { const t = i / rate, d = t - Math.round(t / gap) * gap; x[i] = Math.exp(-d * d / .0018); }
+  const mean = x.reduce((a, b) => a + b) / n, h = n / 2, P = new Float64Array(h); let top = 0;
+  for (let k = 1; k < h; k++) { let a = 0, b = 0; const c = 2 * Math.cos(2 * Math.PI * k / n); for (let i = 0; i < n; i++) { const s = (x[i] - mean) * (.5 - .5 * Math.cos(2 * Math.PI * i / n)) + c * a - b; b = a; a = s; } P[k] = Math.max(0, a * a + b * b - c * a * b); top = Math.max(top, P[k]); }
+  const out = []; for (let t = .4; t <= 1.3001; t += .005) { let s = 0; for (let k = 1; k < h; k++) s += Math.log(P[k] + top * 1e-5) * Math.cos(2 * Math.PI * k * t * rate / n); out.push([t, s]); }
+  const best = out.reduce((a, b) => b[1] > a[1] ? b : a), max = best[1] || 1; return { curve: out.map(([t, s]) => [t, s / max]), peak: best[0] };
+}
+// How far one millimetre of quartz turns the plane of light, in degrees. A fit to measured values, 400 to 700 nm.
+export const quartzTurn = nm => { const l = (nm / 1000) ** 2; return 9.5639 / (l - .0127493) - 2.3113 / (l - .000974) - .1905; };
+// White light after a filter: pass(nm) is the share that comes through.
+export function lightThrough(pass) { const s = [0, 0, 0], w = [0, 0, 0]; for (let nm = 400; nm <= 700; nm += 5) { const c = colour(nm), p = pass(nm); for (let i = 0; i < 3; i++) { const v = (c[i] / 255) ** 2; s[i] += v * p; w[i] += v; } } return s.map((v, i) => Math.round(255 * Math.min(1, v / w[i]) ** .5)); }
+// Chromium in a stone. press = 0 is emerald, 1 is ruby: the two bands that are swallowed move to shorter waves.
+export const chromeBands = press => nm => { const g = (at, wide, deep) => deep * Math.exp(-(((nm - at) / wide) ** 2)); return Math.exp(-g(430 - 15 * press, 44, 5) - g(625 - 72 * press, 54, 6)); };
+// Six charges in a ring, plus and minus in turn, with bonds that keep their length. squeeze 0 is rest. Returns places and how far the two middles part.
+export function sixRing(squeeze) { const top = 1 - .5 * squeeze, x = Math.sqrt(1 - (top - .5) ** 2), at = [[0, top, 1], [x, .5, -1], [x, -.5, 1], [0, -top, -1], [-x, -.5, 1], [-x, .5, -1]], mid = s => at.filter(p => p[2] === s).reduce((a, p) => a + p[1], 0) / 3; return { at, plus: mid(1), minus: mid(-1) }; }
+// Place of a star along the path of the Sun in a given year, without its own small movement.
+export const ROYAL = [["Aldebaran", 69.79], ["Regulus", 149.83], ["Antares", 249.76], ["Fomalhaut", 333.86]];
+export const starPlace = (lon, year) => { const t = (year - 2000) / 100; return ((lon + (5029.0966 * t + 1.11113 * t * t) / 3600) % 360 + 360) % 360; };
+// Lists in the same order: a shuffle with a fixed seed, and the crossings between two lists.
+export function shuffledList(n, seed) { const a = Array.from({ length: n }, (_, i) => i); if (!seed) return a; let s = seed * 7919 + 13; for (let i = n - 1; i > 0; i--) { s = s * 48271 % 2147483647; const j = s % (i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+export const crossings = a => a.reduce((s, x, i) => s + a.slice(i + 1).filter(y => y < x).length, 0);
+// What The Crystal Bible promises: one number for each of its 121 entries, one bit for each wish.
+export const WISHES = ["Calm", "Protection", "Love", "Courage and confidence", "Money and success", "Sleep and dreams", "A clear mind", "Ideas", "Less fear", "Skin and hair", "Past lives", "A better computer"];
+export const STONES = "2cf10901910b3d99070cb3e70c30834006ca70715b049145adb08234910d0ef0ab00a36f3ff0e559a0202eb72f18320a28f3cf3bf0103db069bd74071d7adb00c2086bf16bce34635820081fa02ffef112dcf12b5c30ef5cde6b205347c2f4404d42292250004cf00321160e5094df24b10300240052740adc700f40200f50b9630000023af60d68947b07f00264300740040270f9690df0032c258e28208c0c828c1cb41221ffffc872f2e0105366d40200039828b".match(/.../g).map(x => parseInt(x, 16));

@@ -6004,7 +6004,7 @@
     "year": 2003,
     "when": "2003",
     "kind": "modern",
-    "rights": "In copyright, own copy, read in part",
+    "rights": "In copyright; read whole",
     "url": "",
     "witness": "crystal-bible",
     "short": "Judy Hall"
@@ -8105,5 +8105,77 @@
     "rights": "CC BY-SA",
     "url": "https://en.wikipedia.org/wiki/21_grams_experiment",
     "witness": "wiki-21-grams"
+  },
+  {
+    "id": "hyper-optact",
+    "author": "R. Nave, HyperPhysics",
+    "short": "HyperPhysics",
+    "title": "Optical Activity",
+    "year": 2026,
+    "when": "2026",
+    "kind": "reference",
+    "rights": "Free to read, short passage read",
+    "url": "https://hyperphysics.gsu.edu/hbase/phyopt/optact.html",
+    "witness": "hyper-optact"
+  },
+  {
+    "id": "iucr-piezo",
+    "author": "International Union of Crystallography",
+    "short": "Crystallography tables",
+    "title": "Piezoelectricity, International Tables for Crystallography D, 1.1.4.4.3",
+    "year": 2006,
+    "when": "2006",
+    "kind": "scholarship",
+    "rights": "Free to read, short passage read",
+    "url": "https://it.iucr.org//Da/ch1o1v0001/sec1o1o4o4o3/",
+    "witness": "iucr-piezo"
+  },
+  {
+    "id": "soton-5d",
+    "author": "University of Southampton",
+    "short": "Southampton",
+    "title": "Human genome stored on everlasting memory crystal",
+    "year": 2024,
+    "when": "2024",
+    "kind": "reference",
+    "rights": "Free to read, short passage read",
+    "url": "https://www.southampton.ac.uk/news/2024/09/human-genome-stored-on-everlasting-memory-crystal-.page",
+    "witness": "soton-5d"
+  },
+  {
+    "id": "nps-minerals",
+    "author": "U.S. National Park Service",
+    "short": "National Park Service",
+    "title": "Health and Safety Issues with Geological Specimens",
+    "year": 2006,
+    "when": "2006",
+    "kind": "reference",
+    "rights": "Free to read, short passage read",
+    "url": "https://nps.gov/subjects/museums/upload/11-11_508.pdf",
+    "witness": "nps-minerals"
+  },
+  {
+    "id": "cameo-vermilion",
+    "author": "Museum of Fine Arts, Boston",
+    "title": "Vermilion, CAMEO",
+    "year": 2026,
+    "when": "read 2027",
+    "url": "https://cameo.mfa.org/wiki/Zinnober",
+    "witness": "cameo-vermilion",
+    "short": "CAMEO",
+    "rights": "Free to read, short passage read",
+    "kind": "reference"
+  },
+  {
+    "id": "calvin-cinnabar",
+    "author": "Calvin University",
+    "title": "Mineral spotlight: Cinnabar",
+    "year": 2024,
+    "when": "2024",
+    "url": "https://calvin.edu/sites/default/files/2024-09/Cinnabar.pdf",
+    "witness": "calvin-cinnabar",
+    "short": "Calvin University",
+    "rights": "Free to read, short passage read",
+    "kind": "reference"
   }
 ]
