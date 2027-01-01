@@ -103,6 +103,7 @@ Cosmos > As above, so below. Holds: Chakras, Chinese medicine, Iridology, Microb
 - [Measured temples](measured-temples.md): Egypt is the image of heaven, and its temples are the temple of the whole world.
 - [Microbes](microbes.md): Life in the sea holds carbon, nitrogen and phosphorus as 106 to 16 to 1, and so does the deep water around it.
 - [The number nine](nine.md): Nine is the number of the human being, after the nine months in the womb.
+- [Omens](omens.md): Babylon had three great books to read the future in: the liver of a sheep, the sky, and births.
 - [Patterns that make themselves](self-made-patterns.md): Ripples in sand and stripes of a zebra follow the same kind of rule.
 - [The number six](six.md): Six is the scale of the world. In six days it was finished, and on the sixth the human being was made.
 - [Solomon's temple](solomons-temple.md): Newton worked out the plan and measured it in a sacred cubit, longer than the common one by a sixth.

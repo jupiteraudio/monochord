@@ -74,3 +74,4 @@ Teachings > Western esotericism > The Theosophical Society.
 - [Transduction](transduction.md): A thought has a colour and a shape, and music builds forms in the air.
 - [Golden ratio](golden-ratio.md): Kandinsky and Mondrian took part of their way to abstract painting from Theosophy.
 - [The number two](two.md): Of the seven parts of a human being, desire is the fourth and the middle one. Like a pair of scales, it can tip up or down.
+- [Gods that travel](travelling-gods.md): In the new mysteries a freed slave could stand above a senator.

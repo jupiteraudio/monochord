@@ -26,6 +26,10 @@ Syncretism is the scholar's word for the blending of beliefs.
 - A priest of Babylon wrote the story of the world for Greek readers. Note: Berosus did it about 250 BC. When clay tablets with the old poem came out of the ground in the 19th century, his version turned out to be close. [Single witness. About the past] For: E. A. Wallis Budge, British Museum, The Babylonian Legends of the Creation, with the Seven Tablets, the legend after Berosus.
 - Mercury on a gem was worshipped as Saint Michael, and Isis with her child as Mary. Note: Christians of the Middle Ages found old cut stones and read them in their own way. One bishop was buried with a gnostic figure on his ring. A picture lives longer than its meaning. [Single witness. About the past] For: George Frederick Kunz, The Curious Lore of Precious Stones, ch. IV and VII.
 - A late hymn prays to Ares as a planet: a ball of fire among the seven that wander. Note: The translation places him above the third heaven. The poet asks the god of war for the courage to live in peace. God and planet have become one. [Single witness. About the past] For: Homeric Hymns, To Ares, tr. H. G. Evelyn-White.
+- Gods travelled with merchants, soldiers and slaves. Note: That explains how they came to Rome, says Cumont, and not why they stayed. He names three reasons: they moved the senses, they gave the mind an order of the world, and they spoke to the conscience. [Single witness. About the past] For: Franz Cumont, The Oriental Religions in Roman Paganism, chapter II.
+- The gods of Olympus never die. The gods from the East suffer, die and return, and people wept and rejoiced with them. Note: Cumont names Osiris, Attis and Adonis. Later scholars doubt that all of them truly return, so each story has to be read by itself. [Single witness. Taught or told] For: Franz Cumont, The Oriental Religions in Roman Paganism, chapter II.
+- In the new mysteries a freed slave could stand above a senator. Note: The old gods belonged to a city or a family. The new ones called every human being a child, and the members called each other brothers, wherever they came from. [Single witness. About the past] For: Franz Cumont, The Oriental Religions in Roman Paganism, chapter II.
+- Two faiths that look alike did not always borrow. Sometimes both drank from the same spring. Note: Mithras, Isis, the Stoics and Paul all speak of the faithful as soldiers. Cumont finds the source behind all of them, in the oath that soldiers swore to the kings after Alexander. [Single witness. Taught or told] For: Franz Cumont, The Oriental Religions in Roman Paganism, preface.
 
 ## History
 
@@ -47,3 +51,5 @@ Teachings > The first gods > Gods that travel.
 - [Music of the spheres](music-of-the-spheres.md): The planets carry translated gods.
 - [Crystals](crystals.md): Mercury on a gem was worshipped as Saint Michael, and Isis with her child as Mary.
 - [Signs of the planets](planet-glyphs.md): A late hymn prays to Ares as a planet: a ball of fire among the seven that wander.
+- [The Theosophical Society](theosophy.md): In the new mysteries a freed slave could stand above a senator.
+- [One law, many bodies](same-law.md): Two faiths that look alike did not always borrow. Sometimes both drank from the same spring.

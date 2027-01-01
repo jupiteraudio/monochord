@@ -49,3 +49,4 @@ Cosmos > Astrology > Astrology since 1900.
 - [The number eight](eight.md): A school in Hamburg reads eight planets that nobody has ever seen.
 - [The number four](four.md): Modern books match the four elements with the four functions of Jung.
 - [Gravity and electricity](gravity-and-charge.md): All planets together raise a tide of at most one fifteen-thousandth of the tide of the Moon.
+- [Omens](omens.md): If something happened once after a sign, the two were joined for good.

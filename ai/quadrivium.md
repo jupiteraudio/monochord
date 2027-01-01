@@ -42,6 +42,7 @@ Number > Quadrivium.
 - [The first gods](first-gods.md): Three have always been, says Pherecydes: Zas, Time and Earth.
 - [Falling into step](in-step.md): Put the ratios in the order in which they catch, and you get the order of the consonances.
 - [Numbers and their meanings](numbers.md): Numbers act on the soul, figures on the body, and harmony on the whole living being.
+- [Omens](omens.md): The search for signs taught people to look. The liver led to anatomy, the sky to astronomy.
 - [Tetractys](tetractys.md): Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion.
 - [Circle](circle.md): Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion.
 - [Music of the spheres](music-of-the-spheres.md): Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion.

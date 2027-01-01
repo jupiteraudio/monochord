@@ -72,6 +72,7 @@ Number > Numbers and their meanings > The number three.
 - [Aspects, midpoints and waves](aspects.md): Triangle and hexagon are called easy. Line and square are called hard.
 - [Astrology](astrology.md): Egypt counted thirty-six: every ten days another group of stars rose at dawn.
 - [Numbers beyond twelve](beyond-twelve.md): 40: Moses stayed forty days on the mountain, three times over: for the law, its soul and the soul of its soul.
+- [Reading a birth chart](birth-chart.md): There are three kinds of friendship: one from the heart, one for gain and one for pleasure.
 - [The first gods](first-gods.md): Three kings rule heaven in turn, and each one falls to his youngest son.
 - [The number five](five.md): Five is marriage, because it joins the first even number with the first odd one.
 - [The number four](four.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.

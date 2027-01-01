@@ -59,7 +59,7 @@ Number > Numbers and their meanings. Holds: The number one, The number two, The 
 - [Aspects, midpoints and waves](aspects.md): With the usual margins, more than half of all planet pairs make an aspect.
 - [Astrology](astrology.md): An eclipse of the Sun works for as many years as it lasted hours. For the Moon it is months.
 - [Numbers beyond twelve](beyond-twelve.md): 108: the beads of the mala, one for each delusion of the human mind.
-- [Reading a birth chart](birth-chart.md): A full reading of one chart holds about 86 statements.
+- [Reading a birth chart](birth-chart.md): A full reading of one chart holds almost ninety statements.
 - [Ways of counting](counting-systems.md): The powers of this world were given 1,460 years.
 - [Crystals](crystals.md): There are 7 families of crystals, 14 grids, 32 kinds of symmetry and 230 patterns in all. Nobody chose these numbers.
 - [The number eleven](eleven.md): Eleven has no scale of its own.

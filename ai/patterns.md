@@ -824,6 +824,7 @@ A drawing or a name is made for a plain reason. Later somebody finds a deep reas
 - The signs of the planets go back to Greek handwriting of late antiquity. Note: Jupiter and Saturn seem to be letters of their Greek names. Early papyri draw Venus and Mercury without the little cross. The crosses came later. [Single witness. About the past] For: Wikipedia, Planetary symbols.
 - A new planet gets its name first. The meaning follows the name. Note: Eris was named after the goddess of strife because she had started a quarrel about Pluto. Now astrologers read strife from her place in a chart. Makemake comes from Easter Island and Haumea from Hawaii. Would they mean the same with other names? [Single witness. About the past] For: Walter Pullen, Astrolog, Dwarf planets in astrology.
 - A school in Hamburg reads eight planets that nobody has ever seen. Note: Alfred Witte and Friedrich Sieggrün gave them orbits and names, from Cupido to Poseidon. The school itself calls them centres of energy without a body. The Sky page draws them with a dashed line. [Single witness. Taught or told] For: Astrodienst Astrowiki, Uranian Astrology.
+- The same kind of birth was read against the Protestants in 1569 and against the Pope in 1605. Note: Both times twins had grown together. Between the two dates France had made peace with its Protestants. The sign stayed the same, and its meaning followed the times. [Single witness. About the past] For: Morris Jastrow, Babylonian-Assyrian Birth-Omens and Their Cultural Significance, part X.
 
 Why it may be so:
 
@@ -871,3 +872,21 @@ Why it may be so:
 How to test it: Take ten old calendars. Write down what each one leaves over in a year, and how many years pass until somebody repairs it. Does a smaller rest live longer?
 
 Try it: Clap every fourth beat with one hand and every fifth with the other. Then change five into five and a bit. Where do the hands meet now?
+
+## The list must be full
+
+A system begins with things that people have seen. Then it goes on by itself and fills the places where nobody has looked.
+
+- The lists run on past what can happen. They say what it means if a ewe has ten lambs. Note: Twins and triplets are real, so the priests simply went on counting. A system likes to be complete. It fills its empty places by rule, even where nobody has ever looked. [Single witness. About the past] For: Morris Jastrow, Babylonian-Assyrian Birth-Omens and Their Cultural Significance, parts III and IV.
+- Every country received a sign: Britain the Ram, Italy the Lion, Spain the Archer. Note: Ptolemy divides the known world into four quarters, one for each group of three signs. He wrote in Egypt, and the people around him come out as the cleverest. A map like this also shows where its maker stood. [Single witness. About the past] For: Claudius Ptolemy, Tetrabiblos, Book II, tr. J. M. Ashmand, chapter 3.
+- Nine needles for nine things: heaven, earth, human, seasons, tones, pitch pipes, stars, winds and fields. Nine times nine is 81, and there the first pitch pipe begins. Note: So the doctor counts his tools as the musician counts his pipe. The needle of the sixth place stands for the pipes, which tune the seasons and join the twelve channels. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 78.
+
+Why it may be so:
+
+- Mind: An empty place in a table troubles us. We would rather have a weak answer than none.
+- Teaching: A full list is easy to learn and looks as if somebody had tested all of it.
+- Science: Sometimes the empty place is a true prediction. Mendeleev left gaps in his table, and the elements were found.
+
+How to test it: Take a table of correspondences and mark each cell: seen, reasoned or filled in. Do the filled cells hold as well as the seen ones?
+
+Try it: Write the twelve months and give each one a colour. Notice where the answer comes by itself, and where you begin to fill.

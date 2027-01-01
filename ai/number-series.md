@@ -55,3 +55,4 @@ Number > Ways of counting > Rows of numbers.
 - [Music of the spheres](music-of-the-spheres.md): A row of doublings gave the places of the planets, foretold two finds, and then broke.
 - [Orbits in step](orbits-in-step.md): A row of doublings gave the places of the planets, foretold two finds, and then broke.
 - [Circle](circle.md): 1, 2, 4, 8, 16: what comes next? On a circle it is 31.
+- [Omens](omens.md): The lists run on past what can happen. They say what it means if a ewe has ten lambs.
