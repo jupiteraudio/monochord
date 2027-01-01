@@ -107,6 +107,7 @@ Sound > Resonance > Transduction.
 - [Gospel of Thomas](gospel-of-thomas.md): Light is in all things: in split wood and under a lifted stone.
 - [Gravity and electricity](gravity-and-charge.md): Light is electricity and magnetism taking turns. Two numbers measured on a table, with coils and plates, give its speed.
 - [Homeopathy](homeopathy.md): Shaking and diluting raise the power of a remedy.
+- [Implosion](implosion.md): We gave the same sum a plain pulse that feels nothing. It answered with the time between two beats.
 - [Floating bodies](levitation.md): A strong magnet lifts a living frog, drops of water and hazelnuts, because almost all matter is weakly pushed away by magnets.
 - [Microbes](microbes.md): A common gut bacterium is about two thousandths of a millimetre long. That is only a few waves of visible light.
 - [Music of the spheres](music-of-the-spheres.md): We do not hear the sound because it is too great for our ears.

@@ -8011,5 +8011,99 @@
     "rights": "CC BY-SA",
     "url": "https://en.wikipedia.org/wiki/History_of_the_pineal_gland",
     "witness": "wiki-pineal"
+  },
+  {
+    "id": "winter-implosion",
+    "author": "Dan Winter",
+    "short": "Winter",
+    "title": "Implosion’s Grand Attractor: Sacred Geometry and Coherent Emotion",
+    "year": 2005,
+    "when": "2005",
+    "kind": "modern",
+    "rights": "In copyright; read whole",
+    "url": "https://soulinvitation.com/",
+    "witness": "winter-implosion"
+  },
+  {
+    "id": "oppenheim-cepstrum",
+    "author": "Alan V. Oppenheim and Ronald W. Schafer",
+    "short": "Oppenheim and Schafer",
+    "title": "From Frequency to Quefrency: A History of the Cepstrum",
+    "year": 2004,
+    "when": "2004",
+    "kind": "scholarship",
+    "rights": "Free to read, short passage read",
+    "url": "https://dsp-group.mit.edu/wp-content/uploads/2024/11/SPMhistory_Sep2k4.pdf",
+    "witness": "oppenheim-cepstrum"
+  },
+  {
+    "id": "crick-1979",
+    "author": "F. H. C. Crick, J. C. Wang and W. R. Bauer",
+    "short": "Crick",
+    "title": "Is DNA Really a Double Helix?",
+    "year": 1979,
+    "when": "1979",
+    "kind": "scholarship",
+    "rights": "Free to read, short passage read",
+    "url": "https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101584582X448-doc",
+    "witness": "crick-1979"
+  },
+  {
+    "id": "wang-1979",
+    "author": "J. C. Wang",
+    "short": "Wang",
+    "title": "Helical repeat of DNA in solution",
+    "year": 1979,
+    "when": "1979",
+    "kind": "scholarship",
+    "rights": "Free to read, short passage read",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC382905",
+    "witness": "wang-1979"
+  },
+  {
+    "id": "canning-2004",
+    "author": "Francis X. Canning, Cory Melcher and Edwin Winet, for NASA",
+    "short": "Canning",
+    "title": "Asymmetrical Capacitors for Propulsion",
+    "year": 2004,
+    "when": "2004",
+    "kind": "scholarship",
+    "rights": "Free to read, short passage read",
+    "url": "https://corpora.tika.apache.org/base/docs/govdocs1/288/288865.pdf",
+    "witness": "canning-2004"
+  },
+  {
+    "id": "wiki-biefeld",
+    "author": "Wikipedia",
+    "title": "Biefeld–Brown effect",
+    "year": 2026,
+    "when": "2026",
+    "kind": "reference",
+    "rights": "CC BY-SA",
+    "url": "https://en.wikipedia.org/wiki/Biefeld%E2%80%93Brown_effect",
+    "witness": "wiki-biefeld"
+  },
+  {
+    "id": "hertenstein-touch",
+    "author": "Matthew J. Hertenstein and Dacher Keltner",
+    "short": "Hertenstein and Keltner",
+    "title": "Gender and the Communication of Emotion Via Touch",
+    "year": 2011,
+    "when": "2011",
+    "kind": "scholarship",
+    "rights": "Free to read, short passage read",
+    "url": "https://link.springer.com/article/10.1007/s11199-010-9842-y",
+    "witness": "hertenstein-touch"
+  },
+  {
+    "id": "wiki-21-grams",
+    "author": "Wikipedia",
+    "title": "21 grams experiment",
+    "year": 2026,
+    "when": "2026",
+    "kind": "reference",
+    "rights": "CC BY-SA",
+    "url": "https://en.wikipedia.org/wiki/21_grams_experiment",
+    "witness": "wiki-21-grams"
   }
 ]

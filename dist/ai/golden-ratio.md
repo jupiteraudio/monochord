@@ -43,7 +43,7 @@ A chain of names, not of sounds: each age renamed the same ratio. Source: D. H. 
 
 ## Its place
 
-Form > Golden ratio. Holds: Pentagram, Leaf spirals, Phi, pi and four.
+Form > Golden ratio. Holds: Pentagram, Leaf spirals, Phi, pi and four, Implosion.
 
 ## Connected to
 
@@ -54,6 +54,7 @@ Form > Golden ratio. Holds: Pentagram, Leaf spirals, Phi, pi and four.
 - [Pentagram](pentagram.md): The pentagon's diagonals cut each other in this ratio.
 - [Leaf spirals](leaf-spirals.md): The shell of the nautilus grows in a golden spiral.
 - [As above, so below](macrocosm-and-microcosm.md): The ideal human face and body are built on the golden ratio.
+- [Implosion](implosion.md): Play two tones in the golden ratio. Their sum and their difference belong to the same family again.
 - [Falling into step](in-step.md): The golden ratio is the hardest to catch. What must never repeat finds shelter there.
 - [Rows of numbers](number-series.md): One triangle holds many rows: the counting numbers, the tetractys, the pyramids of balls, the doublings and the Fibonacci numbers.
 - [Orbits in step](orbits-in-step.md): Venus and Earth are locked in the exact ratio 13 to 8.

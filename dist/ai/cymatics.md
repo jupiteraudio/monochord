@@ -56,6 +56,7 @@ Sound > Resonance > Cymatics.
 - [Nikola Tesla](tesla.md): A thread of light in thin gas can swing like a string, with points that stay still.
 - [Sounding cosmos](sounding-cosmos.md): Every sound makes an image at the same moment.
 - [Gospel of Thomas](gospel-of-thomas.md): The sign of the Father in you is movement and rest.
+- [Implosion](implosion.md): Each feeling has a shape in time. Press a button with love, anger or grief, and the curve is different.
 - [Leaf spirals](leaf-spirals.md): Drops that push each other away make the same spirals without any life.
 - [Floating bodies](levitation.md): Strong sound pushes. In a standing wave it holds small things at the quiet points.
 - [Microbes](microbes.md): Every germ has a tone of its own, and the right tone breaks it.

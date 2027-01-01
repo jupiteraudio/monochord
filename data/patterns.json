@@ -102,6 +102,10 @@
         {
           "concept": "sound-of-atoms",
           "claim": "Each element has one"
+        },
+        {
+          "concept": "implosion",
+          "claim": "Play two tones"
         }
       ],
       "why": [
@@ -150,6 +154,10 @@
         {
           "concept": "crystals",
           "claim": "A crystal can turn"
+        },
+        {
+          "concept": "implosion",
+          "claim": "Waves that meet"
         }
       ],
       "why": [
@@ -1498,6 +1506,10 @@
         {
           "concept": "newer-planets",
           "claim": "A new planet gets"
+        },
+        {
+          "concept": "implosion",
+          "claim": "A heart that loves"
         }
       ],
       "why": [

@@ -6,7 +6,6 @@ Every text that is here and still to be read, in order. A night reads about 1,00
 
 | Text | Size, thousand characters | Night it is done, about |
 |---|---|---|
-| Implosion's Grand Attractor, the rest | 410 | 7 |
 | The Crystal Bible, the rest | 489 | 7 |
 | Introduction to the Book of Zohar, 2 | 510 | 8 |
 | Attaining the Worlds Beyond | 746 | 9 |

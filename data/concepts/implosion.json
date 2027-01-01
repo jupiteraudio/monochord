@@ -1,0 +1,304 @@
+{
+  "id": "implosion",
+  "name": "Implosion",
+  "also": [
+    "Dan Winter",
+    "coherence",
+    "cepstrum",
+    "HeartTuner",
+    "833 cents",
+    "phi",
+    "sentics"
+  ],
+  "numbers": [
+    2,
+    5,
+    618
+  ],
+  "summary": "Waves that fold inward without hurting each other. Dan Winter sees the golden ratio, love and gravity in this one picture. Parts of it can be worked out.",
+  "roots": [],
+  "roots_note": "Implosion: from Latin in, inward, and plaudere, to clap. The opposite of explosion.",
+  "timeline": [
+    {
+      "year": 1907,
+      "when": "1907",
+      "text": "Duncan MacDougall puts dying patients on a scale.",
+      "source": "wiki-21-grams",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1963,
+      "when": "1963",
+      "text": "Bogert, Healy and Tukey take the spectrum of a spectrum and call it cepstrum.",
+      "source": "oppenheim-cepstrum",
+      "lane": "wider"
+    },
+    {
+      "year": 1979,
+      "when": "1979",
+      "text": "Crick, Wang and Bauer answer the question whether DNA is really a double helix.",
+      "source": "crick-1979",
+      "lane": "wider"
+    },
+    {
+      "year": 2005,
+      "when": "about 2005",
+      "text": "Dan Winter collects his lessons on implosion.",
+      "source": "winter-implosion",
+      "lane": "esoteric"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Play two tones in the golden ratio. Their sum and their difference belong to the same family again.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 67"
+        },
+        {
+          "id": "winter-implosion",
+          "at": "glossary, heterodyning"
+        }
+      ],
+      "links": [
+        "golden-ratio",
+        "resonance"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Take 100 and 161.8. The sum is 261.8 and the difference 61.8, and each step is the same ratio. When two tones are mixed in a bent way, as in a radio or a loud speaker, exactly such sums and differences appear. So the family grows by itself. No other ratio does this from one step to the next."
+    },
+    {
+      "text": "Waves that meet in this ratio add and never cancel, so they fall inward faster and faster, past the speed of light. That is gravity.",
+      "sources": [
+        {
+          "id": "winter-implosion",
+          "at": "chapters on implosion"
+        }
+      ],
+      "links": [
+        "gravity-and-charge",
+        "relativity"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The first step is a true sum about tones. The next ones do not follow from it. Waves of any ratio cancel in some places and add in others. No signal has been measured that is faster than light."
+    },
+    {
+      "text": "A heart that loves beats in the golden ratio.",
+      "sources": [
+        {
+          "id": "winter-implosion",
+          "at": "the HeartTuner"
+        }
+      ],
+      "links": [
+        "electric-body"
+      ],
+      "against": [
+        {
+          "id": "own-queries",
+          "at": "question 66"
+        },
+        {
+          "id": "oppenheim-cepstrum",
+          "at": ""
+        }
+      ],
+      "sort": "taught",
+      "note": "He takes the spectrum of the spectrum of a heartbeat. He reads 1.0 as head, 0.79 as balance and 0.62 as love."
+    },
+    {
+      "text": "We gave the same sum a plain pulse that feels nothing. It answered with the time between two beats.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 66"
+        },
+        {
+          "id": "oppenheim-cepstrum",
+          "at": ""
+        }
+      ],
+      "links": [
+        "electric-body",
+        "transduction"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "So 1.0 would be a heart at 60 beats a minute, 0.79 one at 76, and 0.62 one at 97. The method was made in 1963 to find echoes, and a repeating pulse is an echo of itself. We used a made-up signal and not his recordings."
+    },
+    {
+      "text": "One turn of DNA is 34 long and 20 wide, and that is the golden ratio.",
+      "sources": [
+        {
+          "id": "winter-implosion",
+          "at": "the geometry of DNA"
+        }
+      ],
+      "links": [
+        "golden-ratio"
+      ],
+      "against": [
+        {
+          "id": "own-queries",
+          "at": "question 68"
+        }
+      ],
+      "sort": "taught",
+      "note": "The unit is the ångström, a ten millionth of a millimetre."
+    },
+    {
+      "text": "34 to 20 is 1.70. It lies 5 percent above the golden ratio, and closer to 5 to 3.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 68"
+        },
+        {
+          "id": "wang-1979",
+          "at": ""
+        }
+      ],
+      "links": [
+        "golden-ratio",
+        "molecule-shapes"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "In water one turn has about 10.4 steps, not 10. Then the ratio is 1.77. The width is a round number too, because a molecule has no sharp edge."
+    },
+    {
+      "text": "Perhaps DNA is not twisted at all in the living cell, but lies side by side like two ribbons.",
+      "sources": [
+        {
+          "id": "winter-implosion",
+          "at": "an essay by Ken Biegeleisen"
+        }
+      ],
+      "links": [
+        "molecule-shapes"
+      ],
+      "against": [
+        {
+          "id": "crick-1979",
+          "at": ""
+        },
+        {
+          "id": "wang-1979",
+          "at": ""
+        }
+      ],
+      "sort": "taught",
+      "note": "It was a fair question: how can two long threads, wound round each other thousands of times, come apart in 20 minutes? In 1979 Crick and two colleagues took it up. They counted the turns in rings of DNA and found the twist. Enzymes cut a thread, let it turn and close it again."
+    },
+    {
+      "text": "Each feeling has a shape in time. Press a button with love, anger or grief, and the curve is different.",
+      "sources": [
+        {
+          "id": "winter-implosion",
+          "at": "on the work of Manfred Clynes"
+        }
+      ],
+      "links": [
+        "cymatics"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Manfred Clynes, a pianist and engineer, measured such curves and called them sentics. Winter adds numbers: joy has its peak at a sixth, anger at a seventh, love at 0.618 of the time. He says openly that the numbers are his own. We found no test of them."
+    },
+    {
+      "text": "A stranger’s hand on your arm can tell you what the other feels.",
+      "sources": [
+        {
+          "id": "hertenstein-touch",
+          "at": ""
+        }
+      ],
+      "links": [
+        "electric-body"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "In a study with 212 students in the United States, touch alone carried separate feelings such as sympathy, anger and happiness. So the basic thought of Clynes has support, even if the exact curves are open."
+    },
+    {
+      "text": "Capacitors in a cone make their own gravity and rise.",
+      "sources": [
+        {
+          "id": "winter-implosion",
+          "at": "charge and gravity"
+        }
+      ],
+      "links": [
+        "levitation"
+      ],
+      "against": [
+        {
+          "id": "canning-2004",
+          "at": ""
+        },
+        {
+          "id": "wiki-biefeld",
+          "at": ""
+        }
+      ],
+      "sort": "taught",
+      "note": "Light frames of foil and wire do rise at high voltage. Reports for NASA and others explain it by wind: charged air is pushed down. In a vacuum no push was found."
+    },
+    {
+      "text": "The body loses weight at the moment of death.",
+      "sources": [
+        {
+          "id": "winter-implosion",
+          "at": "questions to science"
+        },
+        {
+          "id": "wiki-21-grams",
+          "at": ""
+        }
+      ],
+      "links": [],
+      "against": [],
+      "sort": "past",
+      "note": "It goes back to Duncan MacDougall, a doctor who weighed six patients. One of them lost 21 grams, the others something else or later. He said himself that it had to be repeated many times. It has not been confirmed."
+    },
+    {
+      "text": "Breathe each time 0.618 as long as the time before. All the breaths together last 2.618 times the first.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 67"
+        },
+        {
+          "id": "winter-implosion",
+          "at": "exercises to zero point"
+        }
+      ],
+      "links": [
+        "golden-ratio",
+        "fractals"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "He teaches it as a way to stillness. The sum shows something pretty: endlessly many breaths, and yet they end. Start with ten seconds, and it is over after 26. It is a picture to think with. Never hold your breath to reach it."
+    },
+    {
+      "text": "Peace is where waves agree to share their space.",
+      "sources": [
+        {
+          "id": "winter-implosion",
+          "at": "the science of peacemaking"
+        }
+      ],
+      "links": [
+        "in-step",
+        "resonance"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "He hopes that people who see their own heartbeats on one screen will find it easier to talk. This is the heart of his book, under all the claims."
+    }
+  ]
+}
