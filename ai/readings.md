@@ -150,7 +150,7 @@
 - The Geometry of Art and Life, Matila Ghyka, 1946. Read whole. Warns against mixing root 2, root 3 and golden proportions in one design. Says crystals can never show the pentagon: quasicrystals, found in 1982, do.
 - Order in Space, Keith Critchlow, 1969. Read whole. Builds all regular shapes from touching balls. Three families of proportion: root 2, root 3 and the golden ratio.
 - The Dimensions of Paradise, John Michell, 1988; new ed. 2008. Read whole. Reads Stonehenge, Glastonbury, Plato's cities and Revelation as one plan built on twelve. The figures are rounded to fit: 7,920 miles for the Earth is close, the exact ancient units are his own reconstruction, and word sums may be one off.
-- Implosion's Grand Attractor, Dan Winter, c. 2005. Read in part. Links golden ratio, waves and emotion. The author's own theory. Read to page 52: many claims, no tests so far.
+- Implosion's Grand Attractor, Dan Winter, c. 2005. Read whole. Read whole. One true sum about tones, many claims without tests, and a wish for peace. Left out: its advice on illness, food and sex, and its stories that blame whole families and peoples.
 - Sacred Geometry: Philosophy and Practice, Robert Lawlor, 1982. Read whole. Geometry as an exercise in contemplation, with drawings to follow.
 - LOVE: The Real Da Vinci Code, Leonard G. Horowitz, 2007. Read whole. Joins letter numbers, Rodin's circuit and the Solfeggio tones.
 - Angelic Lightwork, Alana Fairchild, 2020. Read whole. Given by Tommy and read whole. Nine choirs, thirteen named angels and prayers to four archangels. Prayers about illness and danger are left out: for these, people need people.
@@ -930,3 +930,9 @@
 - Charting the Early History of Modern Yoga Through Latin America and Iberia with the Works of Yogi Ramacharaka, Philip Deslippe, 2024. Cited in the almanac. https://www.conferences.uni-hamburg.de/event/350/contributions/1727/contribution.pdf
 - Yoga, St Andrews Encyclopaedia of Theology, 2024. Cited in the almanac. https://www.saet.ac.uk/Hinduism/Yoga
 - Descartes and the Pineal Gland, Stanford Encyclopedia of Philosophy, 2024. Cited in the almanac. https://plato.stanford.edu/archives/sum2024/entries/pineal-gland/
+- Implosion’s Grand Attractor: Sacred Geometry and Coherent Emotion, Dan Winter, 2005. Cited in the almanac. https://soulinvitation.com/
+- From Frequency to Quefrency: A History of the Cepstrum, Alan V. Oppenheim and Ronald W. Schafer, 2004. Cited in the almanac. https://dsp-group.mit.edu/wp-content/uploads/2024/11/SPMhistory_Sep2k4.pdf
+- Is DNA Really a Double Helix?, F. H. C. Crick, J. C. Wang and W. R. Bauer, 1979. Cited in the almanac. https://collections.nlm.nih.gov/catalog/nlm:nlmuid-101584582X448-doc
+- Helical repeat of DNA in solution, J. C. Wang, 1979. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC382905
+- Asymmetrical Capacitors for Propulsion, Francis X. Canning, Cory Melcher and Edwin Winet, for NASA, 2004. Cited in the almanac. https://corpora.tika.apache.org/base/docs/govdocs1/288/288865.pdf
+- Gender and the Communication of Emotion Via Touch, Matthew J. Hertenstein and Dacher Keltner, 2011. Cited in the almanac. https://link.springer.com/article/10.1007/s11199-010-9842-y

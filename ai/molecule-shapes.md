@@ -37,6 +37,7 @@ Matter > Quantum > Shapes of molecules.
 ## Connected to
 
 - [Crystals](crystals.md): Diamond is the shape of marsh gas without end: every atom has four neighbours in a tetrahedron.
+- [Implosion](implosion.md): 34 to 20 is 1.70. It lies 5 percent above the golden ratio, and closer to 5 to 3.
 - [Platonic solids](platonic-solids.md): Pairs of electrons around an atom push each other away. Two make a line, three a triangle, four a tetrahedron, six an octahedron.
 - [Equilateral triangle](triangle.md): Pairs of electrons around an atom push each other away. Two make a line, three a triangle, four a tetrahedron, six an octahedron.
 - [The number four](four.md): Pairs of electrons around an atom push each other away. Two make a line, three a triangle, four a tetrahedron, six an octahedron.
