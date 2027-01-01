@@ -54,6 +54,8 @@ Etymology still to be read.
 - All things exist in one another and with one another, and each will go back to its own root. Note: It is the answer to a question: will matter be destroyed or not? The first six pages of the book are lost, so the talk begins here. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Gospel of Mary, page 7.
 - The highest is not great and not small, not a number and not a thing. You know it by knowing that you do not. Note: The traveller prepares for a hundred years. Then he is told to stop seeking, because the seeking disturbs the stillness in him. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Allogenes, XI 59 to 63.
 - Essence, breath, sweat, moisture, blood and vessel: six names for one breath. Note: I thought it was a single breath, says the emperor, why do you give it six names? Because it does six different things. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 30.
+- There is one God, and we call him by many names because we do not know his own. Note: An old pagan teacher wrote this to Augustine about the year 390. The many gods are for him the powers of the one, and people honour him in a thousand ways that agree in their difference. [Single witness. Taught or told] For: Franz Cumont, The Oriental Religions in Roman Paganism, chapter VIII, Maximus of Madaura.
+- An image of a god is like the lyre of someone you love. You keep it to remember. Note: Maximus of Tyre defends all images at once: the statues of Greece, the animals of Egypt, a river, a fire. None of them is God. Whoever knows, loves and remembers by means of them does well. [Single witness. Taught or told] For: Maximus of Tyre, Oration on images, in Gilbert Murray, Five Stages of Greek Religion, last paragraph.
 
 ## History
 
@@ -91,6 +93,7 @@ Number > Numbers and their meanings > The number one.
 - [Sphere](sphere.md): God is in every place by his power, and in no place by what he is.
 - [The number six](six.md): Essence, breath, sweat, moisture, blood and vessel: six names for one breath.
 - [Chinese medicine](chinese-medicine.md): Essence, breath, sweat, moisture, blood and vessel: six names for one breath.
+- [Gods that travel](travelling-gods.md): There is one God, and we call him by many names because we do not know his own.
 - [The Theosophical Society](theosophy.md): In 1894 Rudolf Steiner wrote that you cannot understand a person through their people, family or sex. Each one is a riddle of their own.
 - [Equilateral triangle](triangle.md): The triangle in your head and the triangle in mine are one triangle, although we are two.
 - [World tree](world-tree.md): An eternal tree grows upside down, with its roots above and its branches below. All worlds rest in it.

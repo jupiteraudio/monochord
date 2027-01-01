@@ -67,6 +67,7 @@ Number > Numbers and their meanings. Holds: The number one, The number two, The 
 - [The number five](five.md): Each element has two numbers, five apart: water 1 and 6, fire 2 and 7, wood 3 and 8, metal 4 and 9. Earth has 5.
 - [Fractals](fractals.md): A coast has no fixed length. The shorter your ruler, the longer the coast.
 - [Gematria](gematria.md): Three questions for every reading by numbers: who fixed what each one means, why count in this way, and has it ever found anything new?
+- [The great year](great-year.md): Babylon counted 432,000 years of kings before the flood. India gives the same number to the present age.
 - [Law of octaves](law-of-octaves.md): Elements with an even number are more common than their odd neighbours.
 - [Ley lines](ley-lines.md): Scatter enough points on a map, and straight lines through four, five or more appear by chance.
 - [As above, so below](macrocosm-and-microcosm.md): Skin is like the sky, flesh like the earth, bones like mountains, veins like rivers, blood like the sea and hair like plants.

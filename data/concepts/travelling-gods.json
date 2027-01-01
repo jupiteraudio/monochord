@@ -190,6 +190,72 @@
       "against": [],
       "sort": "taught",
       "note": "Mithras, Isis, the Stoics and Paul all speak of the faithful as soldiers. Cumont finds the source behind all of them, in the oath that soldiers swore to the kings after Alexander."
+    },
+    {
+      "text": "For Attis people wept, and on 25 March they laughed. By the old calendar the day then grows longer than the night.",
+      "sources": [
+        {
+          "id": "cumont-oriental",
+          "at": "chapter III"
+        },
+        {
+          "id": "sallustius-gods",
+          "at": "chapter IV"
+        }
+      ],
+      "links": [
+        "circle",
+        "first-gods"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The feast ran from 15 to 27 March, with a pine tree wrapped like a dead body, and a day of joy called Hilaria. Sallustius says it openly: the rite follows the sky, and the light that wins stands for the soul that rises."
+    },
+    {
+      "text": "May Osiris give you fresh water, says many a Roman grave.",
+      "sources": [
+        {
+          "id": "cumont-oriental",
+          "at": "chapter IV and its notes 89 to 91"
+        }
+      ],
+      "links": [
+        "first-gods"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The wish comes from the dry land of the Nile. Latin called such refreshment refrigerium, and the word went on into Christian prayers for the dead."
+    },
+    {
+      "text": "The highest god moved beyond the stars, and the Sun became his visible image.",
+      "sources": [
+        {
+          "id": "cumont-oriental",
+          "at": "chapter V"
+        }
+      ],
+      "links": [
+        "one",
+        "sphere"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "When the sky was measured and grew larger, its lord had to grow with it. Stars that always return made people think of a god without beginning or end. In 274 the emperor Aurelian gave Rome a feast of the Unconquered Sun."
+    },
+    {
+      "text": "It was forbidden to eat the fish of the Syrian goddess. Some fish of those rivers really make people ill.",
+      "sources": [
+        {
+          "id": "cumont-oriental",
+          "at": "note 36 to chapter V"
+        }
+      ],
+      "links": [
+        "chinese-medicine"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "She was said to punish with swellings. Travellers of the 19th century became sick after such a meal. Cumont proposes that a good warning had taken the form of a holy law."
     }
   ]
 }

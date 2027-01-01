@@ -537,6 +537,36 @@
       "against": [],
       "sort": "tested",
       "note": "Fourteen hours is Lower Egypt, sixteen and a half is the south of Britain. We worked out all 31 places again: 24 agree within 0.1 degree. One is off by half a degree, and that looks like a slip in copying."
+    },
+    {
+      "text": "A Roman gravestone for a boy of four scolds the astrologer who had promised him a great future.",
+      "sources": [
+        {
+          "id": "cumont-oriental",
+          "at": "chapter VII"
+        }
+      ],
+      "links": [
+        "birth-chart"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "His parents call him a liar with a great name. Old handbooks discuss such failures openly: the maker of the chart had always overlooked something. An explanation that comes after the fact can save any rule."
+    },
+    {
+      "text": "Rome sent astrologers away, and they came back. Magicians it put to death.",
+      "sources": [
+        {
+          "id": "cumont-oriental",
+          "at": "chapter VII"
+        }
+      ],
+      "links": [
+        "omens"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Both taught that all things are tied together. One wanted to know what comes, and the other wanted to change it. Cumont calls magic a physics that lost its way: it looked for laws, and it joined things only because they look alike."
     }
   ]
 }

@@ -269,6 +269,36 @@
       "against": [],
       "sort": "taught",
       "note": "I thought it was a single breath, says the emperor, why do you give it six names? Because it does six different things."
+    },
+    {
+      "text": "There is one God, and we call him by many names because we do not know his own.",
+      "sources": [
+        {
+          "id": "cumont-oriental",
+          "at": "chapter VIII, Maximus of Madaura"
+        }
+      ],
+      "links": [
+        "travelling-gods"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "An old pagan teacher wrote this to Augustine about the year 390. The many gods are for him the powers of the one, and people honour him in a thousand ways that agree in their difference."
+    },
+    {
+      "text": "An image of a god is like the lyre of someone you love. You keep it to remember.",
+      "sources": [
+        {
+          "id": "maximus-tyre",
+          "at": "last paragraph"
+        }
+      ],
+      "links": [
+        "travelling-gods"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Maximus of Tyre defends all images at once: the statues of Greece, the animals of Egypt, a river, a fire. None of them is God. Whoever knows, loves and remembers by means of them does well."
     }
   ]
 }

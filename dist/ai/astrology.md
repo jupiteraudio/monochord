@@ -47,6 +47,8 @@ Zodiac comes from the Greek for circle of animals. Horoscope is the watcher of t
 - An eclipse of the Sun works for as many years as it lasted hours. For the Moon it is months. Note: Its colour tells which planet speaks: dark for Saturn, white for Jupiter, red for Mars, yellow for Venus and many colours for Mercury. It is a rule of likeness, and he gives no counted cases. [Single witness. Taught or told] For: Claudius Ptolemy, Tetrabiblos, Book II, tr. J. M. Ashmand, chapter 7.
 - A circle has no beginning. The zodiac starts in spring because people chose it. Note: Ptolemy says so himself. He gives his reasons: from then on the day is longer than the night, and the season is moist, like everything that begins to grow. [Single witness. About the past] For: Claudius Ptolemy, Tetrabiblos, Book II, tr. J. M. Ashmand, chapter 11.
 - Ptolemy describes a place by the length of its longest day. His table is right to about a tenth of a degree. Note: Fourteen hours is Lower Egypt, sixteen and a half is the south of Britain. We worked out all 31 places again: 24 agree within 0.1 degree. One is off by half a degree, and that looks like a slip in copying. [Several witnesses. Can be tested] For: Claudius Ptolemy, Almagest, Book II, table of latitudes, tr. J. M. Ashmand, chapters 6 and 9; Monochord, Our own sums, with the code to run them again, question 52.
+- A Roman gravestone for a boy of four scolds the astrologer who had promised him a great future. Note: His parents call him a liar with a great name. Old handbooks discuss such failures openly: the maker of the chart had always overlooked something. An explanation that comes after the fact can save any rule. [Single witness. About the past] For: Franz Cumont, The Oriental Religions in Roman Paganism, chapter VII.
+- Rome sent astrologers away, and they came back. Magicians it put to death. Note: Both taught that all things are tied together. One wanted to know what comes, and the other wanted to change it. Cumont calls magic a physics that lost its way: it looked for laws, and it joined things only because they look alike. [Single witness. About the past] For: Franz Cumont, The Oriental Religions in Roman Paganism, chapter VII.
 
 ## History
 
@@ -86,6 +88,7 @@ Cosmos > Astrology. Holds: Reading a birth chart, Planets beyond Saturn, Astrolo
 - [The number four](four.md): Every country received a sign: Britain the Ram, Italy the Lion, Spain the Archer.
 - [Numbers and their meanings](numbers.md): An eclipse of the Sun works for as many years as it lasted hours. For the Moon it is months.
 - [Sphere](sphere.md): Ptolemy describes a place by the length of its longest day. His table is right to about a tenth of a degree.
+- [Omens](omens.md): Rome sent astrologers away, and they came back. Magicians it put to death.
 - [Gematria](gematria.md): Ptolemy leaves out lots and numbers, because he can find no cause in them.
+- [The great year](great-year.md): When all the planets meet in the Crab, the world burns. When they meet in the Goat, it drowns.
 - [Houses and quarters](houses.md): Signs follow the path of the Sun in a year. Houses follow the turning of the Earth in a day.
-- [Omens](omens.md): Babylon had three great books to read the future in: the liver of a sheep, the sky, and births.

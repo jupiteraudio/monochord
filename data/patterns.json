@@ -402,6 +402,10 @@
         {
           "concept": "seven",
           "claim": "Seven powers of anger"
+        },
+        {
+          "concept": "seven",
+          "claim": "The soul puts on a garment"
         }
       ],
       "why": [
@@ -518,6 +522,10 @@
         {
           "concept": "two",
           "claim": "Nothing above should"
+        },
+        {
+          "concept": "twelve",
+          "claim": "A Roman poet gave each sign a god"
         }
       ],
       "why": [
@@ -1786,6 +1794,10 @@
         {
           "concept": "seven",
           "claim": "The days of the week"
+        },
+        {
+          "concept": "great-year",
+          "claim": "The sky does not repeat itself"
         }
       ],
       "why": [
@@ -1826,6 +1838,10 @@
         {
           "concept": "newer-planets",
           "claim": "The old order"
+        },
+        {
+          "concept": "first-gods",
+          "claim": "Every spring was a question"
         }
       ],
       "why": [
@@ -1906,6 +1922,10 @@
         {
           "concept": "aspects",
           "claim": "The main aspects are"
+        },
+        {
+          "concept": "twelve",
+          "claim": "Twelve gods are four kinds of work"
         }
       ],
       "why": [
@@ -2080,6 +2100,46 @@
       ],
       "test": "Take a table of correspondences and mark each cell: seen, reasoned or filled in. Do the filled cells hold as well as the seen ones?",
       "try": "Write the twelve months and give each one a colour. Notice where the answer comes by itself, and where you begin to fill."
+    },
+    {
+      "id": "day-passes",
+      "name": "The day passes, the teaching stays",
+      "figure": "great-year",
+      "lead": "A date is named, and the day goes by like any other. The teaching does not end there. It finds a reason, or a new date.",
+      "see": [
+        {
+          "concept": "great-year",
+          "claim": "In 1186 all planets met"
+        },
+        {
+          "concept": "great-year",
+          "claim": "For February 1524"
+        },
+        {
+          "concept": "astrology",
+          "claim": "A Roman gravestone for a boy"
+        },
+        {
+          "concept": "birth-chart",
+          "claim": "The old rule for the year of death"
+        }
+      ],
+      "why": [
+        {
+          "by": "Mind",
+          "text": "A hit is told for years. A miss is forgotten in a week, or it is explained."
+        },
+        {
+          "by": "Teaching",
+          "text": "A teaching gives more than a date. It gives order, company and hope, and people do not throw that away for one mistake."
+        },
+        {
+          "by": "Science",
+          "text": "Here too a good theory is not dropped after one miss. The difference is that the miss is written down and counted."
+        }
+      ],
+      "test": "Collect dated predictions before the day comes, all of them. Count hits and misses, and compare with dates picked by dice.",
+      "try": "Write down three things you expect for next month, with a date. Put the paper away, and read it when the month is over."
     }
   ]
 }

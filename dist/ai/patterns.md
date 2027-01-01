@@ -168,6 +168,7 @@ A soul, a goddess or a seeker goes through seven gates, and gives something up o
 - Climb by three hymns, fall silent, then come down through the same three. The way up is the way down. Note: The hymns were probably sung by a group together. Heraclitus had said the same of the road up and the road down some seven hundred years before. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Three Steles of Seth, VII 127.
 - 13: seals on the way up. The first three belong to matter, the last to the one who keeps silent. Note: In between come the mind and powers that have no body. Twelve steps can be described. Of the thirteenth the book says only that it was not known. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Marsanes, X 2 to 4.
 - Seven powers of anger stop the soul and ask where it comes from: darkness, desire, ignorance and four more. Note: She passes by naming what no longer holds her. Mary Magdalene tells the story. Peter doubts that a woman was told such a thing, and Levi defends her. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Gospel of Mary, page 16.
+- The soul puts on a garment at each planet on its way down, and takes it off again on its way up. Note: The garments are the passions and the gifts of a life. In the rites of Mithras there were seven grades, and each had its own dress. Cumont thinks that they stood for these seven garments. [Single witness. Taught or told] For: Franz Cumont, The Oriental Religions in Roman Paganism, chapter V, and note 54 to chapter VI.
 
 Why it may be so:
 
@@ -215,6 +216,7 @@ Heavy and light, male and female, above and below. In many texts harmony is not 
 - Galvani found electricity in the frog. Volta said that it came from the metal. Both were right. Note: Volta's answer became the battery, in 1800. Galvani's answer became the science of nerves. A quarrel gave us both. [Single witness. About the past] For: Marco Piccolino, Animal electricity and the birth of electrophysiology: the legacy of Luigi Galvani, abstract.
 - One voice says: I am the first and the last, honoured and scorned, war and peace, silence and many words. Note: It is the voice of a woman, and she never gives her name except as Thunder. She does not choose between the two sides and does not blend them. She is both. The scholars who edited the text found something like it in old Indian hymns, but no source. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Thunder, Perfect Mind, VI 13 to 19.
 - Nothing above should come about without its partner. What Wisdom made alone came out without form. Note: This is how one Christian school of Egypt explained why the world is unfinished. The cure is that the two find each other again. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., A Valentinian Exposition, XI 34 to 36.
+- A Roman poet gave each sign a god. Across the circle a god always faces a goddess. Note: Athena faces Hephaistos, Aphrodite faces Ares, Apollo faces Artemis, Hermes faces Hestia, Zeus faces Hera, Demeter faces Poseidon. By chance it would come out so in 7 of 100 cases. So Manilius, or his source, probably meant it. [Several witnesses. Can be worked out] For: Marcus Manilius, Astronomica, Book II, tr. H. W. Garrod (1911), lines 439 to 447; Monochord, Our own sums, with the code to run them again, question 57.
 
 Why it may be so:
 
@@ -748,6 +750,7 @@ China, Java and the Maya never met over their calendars. Yet they did the same t
 - The Maya read a day from 13 numbers and 20 names: 260 days, and none alike. Note: Together with the year of 365 days it makes a larger wheel, which closes after 52 years. In the highlands of Guatemala day-keepers still use it. [Several witnesses. Can be worked out] For: Wikipedia, Tzolkin; Thomas Chanier, The Mayan Long Count Calendar; Monochord, Our own sums, with the code to run them again, question 27.
 - Java runs a week of five days beside the week of seven. Your birthday returns after 35 days. Note: The pair of names is asked about before a wedding. A longer wheel of 30 weeks closes after 210 days. That is also five times six times seven. [Several witnesses. Can be worked out] For: Authors named at the link, The mathematics of the Javanese calendar; Monochord, Our own sums, with the code to run them again, question 27.
 - The days of the week follow the interval of the fourth. Start with Saturn, count four planets, and you are at the Sun; four more, and you are at the Moon. Note: Dio gives a second reason, with the same result: every hour has its planet, and the first hour names the day. Both work because 24 divided by 7 leaves 3. [Single witness. Can be worked out] For: Cassius Dio, Roman History, book 37, chapters 17 to 19, tr. Earnest Cary, ch. 18.
+- The sky does not repeat itself. Three planets alone need about 47,000 years to come back near their places. Note: That is for Mars, Jupiter and Saturn, each within 5 degrees of its place, on the same day of the year. With a margin of 1 degree it takes almost six million years. And the paths themselves slowly change, so an exact return never comes. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 56.
 
 Why it may be so:
 
@@ -767,6 +770,7 @@ In Greece, in Anatolia and in Babylon the ruler of heaven is not the oldest god.
 - The same story was told in Anatolia about five hundred years before Hesiod. Note: There the kings are called Alalu, Anu and Kumarbi, and a storm god wins. Kumarbi harms the sky god as Cronos does. Most scholars see a link. How the story travelled is open, and some warn against drawing one straight line. [Several witnesses. About the past] For: Adrian Kelly, Sexing and Gendering the Succession Myth in Hesiod and the Ancient Near East; Duke University, Greek, Roman and Byzantine Studies, The Song of Going Forth and Hesiod's Theogony.
 - In Babylon the winner splits the sea-mother like a flat fish. One half becomes the sky. Note: Greece parts sky and earth, Babylon parts the waters above and below. In both a world begins when one thing becomes two. [Single witness. Taught or told] For: E. A. Wallis Budge, British Museum, The Babylonian Legends of the Creation, with the Seven Tablets, Fourth Tablet, lines 137 to 145.
 - The old order of the signs had no seat left for a new planet. Note: Two lights with one sign and five planets with two make twelve. Each newcomer had to take a sign from an old ruler: Uranus took Aquarius from Saturn, Neptune took Pisces from Jupiter, Pluto took Scorpio from Mars. Many astrologers keep both, and some keep only the old ones. [Several witnesses. Can be worked out] For: Wikipedia, Domicile (astrology); Monochord, Our own sums, with the code to run them again, question 28.
+- Every spring was a question: will the food come back? Note: The stores were almost empty, and the fields were bare. So the year was a king who dies and a son who is born. Murray tells of a farmer's wife in modern Greece who feared for the harvest if Christ did not rise. [Single witness. Taught or told] For: Gilbert Murray, Five Stages of Greek Religion, preface and chapter I.
 
 Why it may be so:
 
@@ -805,6 +809,7 @@ The West sorts twelve signs into four elements and three modes. China sorts twel
 - China joins the twelve animals in four triangles, each with its element. Note: Rat, Dragon and Monkey make the water group. Animals that stand opposite each other clash. Western astrology says nearly the same of its signs: triangles share an element, opposites pull. Both cut a circle of twelve, so both find the same shapes in it. [Single witness. Taught or told] For: CosmicChart, The 12 Earthly Branches.
 - Modern books match the four elements with the four functions of Jung. Note: Fire, earth, air and water stand for ways to meet the world: intuition, sensation, thinking and feeling. The four are old. The match with psychology is of the 20th century. [Single witness. Taught or told] For: Astrodienst, Introduction to astrology: the elements.
 - The main aspects are the sides of a line, a triangle, a square and a hexagon in the circle. Note: That gives 180, 120, 90 and 60 degrees. Ptolemy put them beside the ratios of music. Later authors added the pentagon with 72 degrees. [Several witnesses. Taught or told] For: Astrodienst, Introduction to astrology: the aspects; Joseph Crane, Kepler College Library, Ptolemy's Harmonics.
+- Twelve gods are four kinds of work, and each work has a beginning, a middle and an end. Note: Zeus, Poseidon and Hephaistos make the world. Demeter, Hera and Artemis give it life. Apollo, Aphrodite and Hermes bring it into tune. Hestia, Athena and Ares guard it. Four times three is also how the zodiac is built. [Single witness. Taught or told] For: Sallustius, On the Gods and the World, tr. Gilbert Murray, chapter VI.
 
 Why it may be so:
 
@@ -890,3 +895,22 @@ Why it may be so:
 How to test it: Take a table of correspondences and mark each cell: seen, reasoned or filled in. Do the filled cells hold as well as the seen ones?
 
 Try it: Write the twelve months and give each one a colour. Notice where the answer comes by itself, and where you begin to fill.
+
+## The day passes, the teaching stays
+
+A date is named, and the day goes by like any other. The teaching does not end there. It finds a reason, or a new date.
+
+- In 1186 all planets met in the Scales, and a letter foretold the end of the world. The day passed. Note: The Scales belong to air, so people expected a storm. An archbishop ordered a fast of three days. The astronomy was good: in our sums it is the closest meeting of all seven between 1000 BC and today, within 11.5 degrees. [Several witnesses. About the past] For: Moses Gaster, The Letter of Toledo, Folk-Lore 13; Museum of Hoaxes, The Toledo Letter (1184); Monochord, Our own sums, with the code to run them again, question 53.
+- For February 1524 a great flood was foretold, because the planets met in the Fishes. It did not come. Note: Johannes Stöffler had named the date in 1499, and many pamphlets followed. Two years later one of the authors simply printed a new book about the same meeting, without the flood. [Several witnesses. About the past] For: Christof Niederwieser, Astrology in early modern history; Monochord, Our own sums, with the code to run them again, question 53.
+- A Roman gravestone for a boy of four scolds the astrologer who had promised him a great future. Note: His parents call him a liar with a great name. Old handbooks discuss such failures openly: the maker of the chart had always overlooked something. An explanation that comes after the fact can save any rule. [Single witness. About the past] For: Franz Cumont, The Oriental Religions in Roman Paganism, chapter VII.
+- The old rule for the year of death does no better than chance. Note: We tried it on 911 members of ruling families and 561 known French people, all with a recorded hour of birth. The foretold age came within two years of the true one for 3.5 and 2.1 in 100. Chance gives 3.2 and 2.0. A study in an astrological journal looked at 400 violent deaths with another method and found nothing either. [Several witnesses. Can be tested] For: Monochord, Our own sums, with the code to run them again, question 48; Aleksei Borealis, A Statistical Test of Primary Directions in Predicting Violent Death: A Null Result; Thierry Graff, after Michel Gauquelin and Arno Müller, Open Gauquelin Database.
+
+Why it may be so:
+
+- Mind: A hit is told for years. A miss is forgotten in a week, or it is explained.
+- Teaching: A teaching gives more than a date. It gives order, company and hope, and people do not throw that away for one mistake.
+- Science: Here too a good theory is not dropped after one miss. The difference is that the miss is written down and counted.
+
+How to test it: Collect dated predictions before the day comes, all of them. Count hits and misses, and compare with dates picked by dice.
+
+Try it: Write down three things you expect for next month, with a date. Put the paper away, and read it when the month is over.

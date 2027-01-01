@@ -7320,5 +7320,127 @@
     "rights": "Public domain, passage read",
     "url": "https://www.gutenberg.org/ebooks/22213",
     "witness": "cumont-oriental"
+  },
+  {
+    "id": "murray-stages",
+    "author": "Gilbert Murray",
+    "title": "Five Stages of Greek Religion",
+    "year": 1925,
+    "when": "1925",
+    "kind": "scholarship",
+    "rights": "Free to read, passage read",
+    "url": "https://www.gutenberg.org/ebooks/30250",
+    "witness": "murray-stages"
+  },
+  {
+    "id": "sallustius-gods",
+    "author": "Sallustius",
+    "title": "On the Gods and the World, tr. Gilbert Murray",
+    "year": 363,
+    "when": "about 363",
+    "kind": "primary",
+    "rights": "Free to read, passage read",
+    "url": "https://www.gutenberg.org/ebooks/30250",
+    "witness": "sallustius-gods"
+  },
+  {
+    "id": "maximus-tyre",
+    "author": "Maximus of Tyre",
+    "title": "Oration on images, in Gilbert Murray, Five Stages of Greek Religion",
+    "year": 180,
+    "when": "2nd century",
+    "kind": "primary",
+    "rights": "Free to read, passage read",
+    "url": "https://www.gutenberg.org/ebooks/30250",
+    "witness": "maximus-tyre"
+  },
+  {
+    "id": "manilius-2",
+    "author": "Marcus Manilius",
+    "title": "Astronomica, Book II, tr. H. W. Garrod (1911)",
+    "year": 15,
+    "when": "about AD 15",
+    "kind": "primary",
+    "rights": "Free to read, passage read",
+    "url": "https://resources.warburg.sas.ac.uk/pdf/FAH250b2344483.pdf",
+    "witness": "manilius-2"
+  },
+  {
+    "id": "sluijs-great-year",
+    "author": "Marinus Anthony van der Sluijs",
+    "short": "van der Sluijs",
+    "title": "A Possible Babylonian Precursor to the Theory of Ecpyrosis, Culture and Cosmos 9",
+    "year": 2005,
+    "when": "2005",
+    "kind": "scholarship",
+    "rights": "Free to read, passage read",
+    "url": "https://www.cultureandcosmos.org/pdfs/9/9-2_sluijs_babylonian_precursor.pdf",
+    "witness": "sluijs-great-year"
+  },
+  {
+    "id": "tolsa-berossus",
+    "author": "Cristian Tolsa",
+    "title": "Revisiting Berossus' Astronomical Fragments, GRBS",
+    "year": 2023,
+    "when": "date not checked",
+    "kind": "scholarship",
+    "rights": "Free to read, passage read",
+    "url": "https://grbs.library.duke.edu/index.php/grbs/article/download/17187/7630/23750",
+    "witness": "tolsa-berossus"
+  },
+  {
+    "id": "sen-sanskrit",
+    "author": "S. N. Sen",
+    "title": "Planetary Theories in Sanskrit Astronomical Texts",
+    "year": 1987,
+    "when": "date not checked",
+    "kind": "scholarship",
+    "rights": "Free to read, passage read",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0252921100105937",
+    "witness": "sen-sanskrit"
+  },
+  {
+    "id": "grimnismol",
+    "author": "Poetic Edda, tr. H. A. Bellows (1923)",
+    "title": "Grimnismol, the ballad of Grimnir",
+    "year": 1250,
+    "when": "written down about 1270",
+    "kind": "primary",
+    "rights": "Public domain, passage read",
+    "url": "https://voluspa.org/grimnismal21-25.htm",
+    "witness": "grimnismol"
+  },
+  {
+    "id": "toledo-letter",
+    "author": "Moses Gaster",
+    "title": "The Letter of Toledo, Folk-Lore 13",
+    "year": 1902,
+    "when": "1902",
+    "kind": "scholarship",
+    "rights": "Public domain, passage read",
+    "url": "https://en.wikisource.org/wiki/Folk-Lore/Volume_13/The_Letter_of_Toledo",
+    "witness": "toledo-letter"
+  },
+  {
+    "id": "hoaxes-toledo",
+    "author": "Museum of Hoaxes",
+    "title": "The Toledo Letter (1184)",
+    "year": 2026,
+    "when": "date not checked",
+    "kind": "reference",
+    "rights": "Free to read, passage read",
+    "url": "https://hoaxes.org/archive/permalink/the_toledo_letter",
+    "witness": "hoaxes-toledo"
+  },
+  {
+    "id": "niederwieser",
+    "author": "Christof Niederwieser",
+    "title": "Astrology in early modern history",
+    "year": 2022,
+    "when": "2022",
+    "kind": "modern",
+    "rights": "Free to read, passage read",
+    "url": "https://astrologie.de/en/astrology-in-early-modern-history/",
+    "witness": "niederwieser"
   }
 ]

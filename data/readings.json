@@ -7964,11 +7964,12 @@
       ],
       "concepts": [
         "first-gods",
-        "travelling-gods"
+        "travelling-gods",
+        "twelve"
       ],
       "url": "https://www.gutenberg.org/ebooks/30250",
-      "read": "no",
-      "note": ""
+      "read": "whole",
+      "note": "Read whole, with the little book of Sallustius On the Gods and the World at its end."
     },
     {
       "title": "Outline-History of Greek Religion",
@@ -8004,11 +8005,12 @@
       ],
       "concepts": [
         "travelling-gods",
-        "astrology"
+        "astrology",
+        "great-year"
       ],
       "url": "https://www.gutenberg.org/ebooks/22213",
-      "read": "part",
-      "note": "Read up to the chapter on Asia Minor. The rest is next."
+      "read": "whole",
+      "note": "Read whole with its notes. How Isis, Attis, Mithras and the stars came to Rome, and what they became there."
     },
     {
       "title": "After Life in Roman Paganism",
@@ -8264,6 +8266,26 @@
       "url": "https://www.gutenberg.org/ebooks/46963",
       "read": "whole",
       "note": "A small handbook of 1920. Read whole on 31 December. The rules for reading a chart on the Sky page follow it."
+    },
+    {
+      "title": "Astronomica, Book II, with an English translation by H. W. Garrod",
+      "author": "Marcus Manilius",
+      "when": "about AD 15",
+      "theme": "Magic and astrology",
+      "kind": "Primary",
+      "eras": [
+        "gnosis"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "concepts": [
+        "astrology",
+        "twelve"
+      ],
+      "url": "https://resources.warburg.sas.ac.uk/pdf/FAH250b2344483.pdf",
+      "read": "part",
+      "note": "The passage on the gods of the signs. A free copy was found at the Warburg Institute."
     }
   ]
 }

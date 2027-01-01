@@ -331,9 +331,9 @@
 - What Is Real?, Adam Becker, 2018. Still to read. The quarrel about what quantum physics means, told fairly.
 - Theogony, Works and Days, the Homeric Hymns, Hesiod and others, tr. Evelyn-White, about 700 BC. Read whole. Read whole, with the Hymns, the Catalogues, the Epic Cycle and the notes. The star calendar was tested against the computed sky. https://www.gutenberg.org/ebooks/348
 - The Babylonian Legends of the Creation, E. A. Wallis Budge, British Museum, 1921. Read whole. The seven tablets of the creation, with a list of the signs. Read whole on 31 December. https://www.gutenberg.org/ebooks/9914
-- Five Stages of Greek Religion, Gilbert Murray, 1925. Still to read. https://www.gutenberg.org/ebooks/30250
+- Five Stages of Greek Religion, Gilbert Murray, 1925. Read whole. Read whole, with the little book of Sallustius On the Gods and the World at its end. https://www.gutenberg.org/ebooks/30250
 - Outline-History of Greek Religion, L. R. Farnell, 1920. Still to read. https://www.gutenberg.org/ebooks/71402
-- The Oriental Religions in Roman Paganism, Franz Cumont, 1911. Read in part. Read up to the chapter on Asia Minor. The rest is next. https://www.gutenberg.org/ebooks/22213
+- The Oriental Religions in Roman Paganism, Franz Cumont, 1911. Read whole. Read whole with its notes. How Isis, Attis, Mithras and the stars came to Rome, and what they became there. https://www.gutenberg.org/ebooks/22213
 - After Life in Roman Paganism, Franz Cumont, 1922. Still to read. https://www.gutenberg.org/ebooks/64297
 - The Eleusinian Mysteries and Rites, Dudley Wright, 1919. Still to read. https://www.gutenberg.org/ebooks/35087
 - The Sea-Kings of Crete, James Baikie, 1910. Still to read. https://www.gutenberg.org/ebooks/19328
@@ -347,6 +347,7 @@
 - The Popol Vuh, Lewis Spence, 1908. Still to read. https://www.gutenberg.org/ebooks/56550
 - Babylonian-Assyrian Birth-Omens, Morris Jastrow, 1914. Read whole. Read whole with its notes. The lists, how they were made, and what came of them. https://www.gutenberg.org/ebooks/35791
 - Astrology: How to Make and Read Your Own Horoscope, Sepharial, 1920. Read whole. A small handbook of 1920. Read whole on 31 December. The rules for reading a chart on the Sky page follow it. https://www.gutenberg.org/ebooks/46963
+- Astronomica, Book II, with an English translation by H. W. Garrod, Marcus Manilius, about AD 15. Read in part. The passage on the gods of the signs. A free copy was found at the Warburg Institute. https://resources.warburg.sas.ac.uk/pdf/FAH250b2344483.pdf
 - Elements, Book I, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html
 - Elements, subject index (Books I-XIII), Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/subjindex.html
 - Elements, Book XIII, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookXIII/bookXIII.html
@@ -884,3 +885,13 @@
 - The omen series Summa izbu: internal structure and hermeneutic strategies, Nicla De Zorzi, date not checked. Cited in the almanac. https://www.academia.edu/1196992/The_omen_series_shumma_izbu_internal_structure_and_hermeneutic_strategies
 - The Centiloquy, or Hundred Aphorisms, tr. J. M. Ashmand, Ascribed to Ptolemy, date not certain, later than Ptolemy. Cited in the almanac. https://www.gutenberg.org/ebooks/70850
 - Almagest, Book II, table of latitudes, tr. J. M. Ashmand, Claudius Ptolemy, about 150. Cited in the almanac. https://www.gutenberg.org/ebooks/70850
+- On the Gods and the World, tr. Gilbert Murray, Sallustius, about 363. Cited in the almanac. https://www.gutenberg.org/ebooks/30250
+- Oration on images, in Gilbert Murray, Five Stages of Greek Religion, Maximus of Tyre, 2nd century. Cited in the almanac. https://www.gutenberg.org/ebooks/30250
+- Astronomica, Book II, tr. H. W. Garrod (1911), Marcus Manilius, about AD 15. Cited in the almanac. https://resources.warburg.sas.ac.uk/pdf/FAH250b2344483.pdf
+- A Possible Babylonian Precursor to the Theory of Ecpyrosis, Culture and Cosmos 9, Marinus Anthony van der Sluijs, 2005. Cited in the almanac. https://www.cultureandcosmos.org/pdfs/9/9-2_sluijs_babylonian_precursor.pdf
+- Revisiting Berossus' Astronomical Fragments, GRBS, Cristian Tolsa, date not checked. Cited in the almanac. https://grbs.library.duke.edu/index.php/grbs/article/download/17187/7630/23750
+- Planetary Theories in Sanskrit Astronomical Texts, S. N. Sen, date not checked. Cited in the almanac. https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0252921100105937
+- Grimnismol, the ballad of Grimnir, Poetic Edda, tr. H. A. Bellows (1923), written down about 1270. Cited in the almanac. https://voluspa.org/grimnismal21-25.htm
+- The Letter of Toledo, Folk-Lore 13, Moses Gaster, 1902. Cited in the almanac. https://en.wikisource.org/wiki/Folk-Lore/Volume_13/The_Letter_of_Toledo
+- The Toledo Letter (1184), Museum of Hoaxes, date not checked. Cited in the almanac. https://hoaxes.org/archive/permalink/the_toledo_letter
+- Astrology in early modern history, Christof Niederwieser, 2022. Cited in the almanac. https://astrologie.de/en/astrology-in-early-modern-history/

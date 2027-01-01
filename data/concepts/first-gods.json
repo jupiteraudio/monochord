@@ -378,6 +378,112 @@
       "against": [],
       "sort": "past",
       "note": "The king said that the crown belongs to the one who calls people to peace and to the field. The meeting is a story. The choice in it is real, and every age makes it again."
+    },
+    {
+      "text": "A myth tells of things that never happened and always are.",
+      "sources": [
+        {
+          "id": "sallustius-gods",
+          "at": "chapter IV"
+        }
+      ],
+      "links": [
+        "circle"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Sallustius wrote this about Attis and the Great Mother. The story puts in a row what in truth is there all at once. He also gives five ways to read a myth: about God, nature, the soul, matter, or a mixture."
+    },
+    {
+      "text": "Time swallows the hours that it makes. So one old reading explains Kronos, who ate his children.",
+      "sources": [
+        {
+          "id": "sallustius-gods",
+          "at": "chapter IV"
+        }
+      ],
+      "links": [
+        "planet-glyphs"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "It is the second of his five ways, the reading by nature. The Greek names Kronos and Chronos, time, sound almost the same, and that helped. They are probably two different words."
+    },
+    {
+      "text": "If bulls and lions could draw, their gods would look like bulls and lions.",
+      "sources": [
+        {
+          "id": "murray-stages",
+          "at": "chapter I, on Xenophanes"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Xenophanes wrote it in the 6th century BC. For him God is one, and all of him sees, hears and thinks."
+    },
+    {
+      "text": "The gods of Olympus did not make the world. They conquered it.",
+      "sources": [
+        {
+          "id": "murray-stages",
+          "at": "chapter II"
+        }
+      ],
+      "links": [
+        "travelling-gods"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "In most countries a god is the maker. Zeus wins the world in a war and shares it with his brothers. Gilbert Murray sees in it the memory of warriors who came from the north. Today this is one view among several."
+    },
+    {
+      "text": "Hermes was first a stone at the border. From there he became the one who carries messages.",
+      "sources": [
+        {
+          "id": "murray-stages",
+          "at": "chapter II"
+        }
+      ],
+      "links": [
+        "planet-glyphs"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "A stone post marked a grave or the end of your land. It stood between you and the stranger, and between the living and the dead. Homer turned it into a young man with quick feet."
+    },
+    {
+      "text": "The dance came first, and the god was the feeling in it.",
+      "sources": [
+        {
+          "id": "murray-stages",
+          "at": "chapter I, after Edmond Doutté"
+        }
+      ],
+      "links": [
+        "resonance",
+        "in-step"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "A group moves and sings as one, and something seems to lead it. Murray calls the god a shared wish that became a person, as Father Christmas grew out of Christmas. A believer will say that the dance only opened the door."
+    },
+    {
+      "text": "Every spring was a question: will the food come back?",
+      "sources": [
+        {
+          "id": "murray-stages",
+          "at": "preface and chapter I"
+        }
+      ],
+      "links": [
+        "circle"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The stores were almost empty, and the fields were bare. So the year was a king who dies and a son who is born. Murray tells of a farmer's wife in modern Greece who feared for the harvest if Christ did not rise."
     }
   ]
 }

@@ -30,6 +30,10 @@ Syncretism is the scholar's word for the blending of beliefs.
 - The gods of Olympus never die. The gods from the East suffer, die and return, and people wept and rejoiced with them. Note: Cumont names Osiris, Attis and Adonis. Later scholars doubt that all of them truly return, so each story has to be read by itself. [Single witness. Taught or told] For: Franz Cumont, The Oriental Religions in Roman Paganism, chapter II.
 - In the new mysteries a freed slave could stand above a senator. Note: The old gods belonged to a city or a family. The new ones called every human being a child, and the members called each other brothers, wherever they came from. [Single witness. About the past] For: Franz Cumont, The Oriental Religions in Roman Paganism, chapter II.
 - Two faiths that look alike did not always borrow. Sometimes both drank from the same spring. Note: Mithras, Isis, the Stoics and Paul all speak of the faithful as soldiers. Cumont finds the source behind all of them, in the oath that soldiers swore to the kings after Alexander. [Single witness. Taught or told] For: Franz Cumont, The Oriental Religions in Roman Paganism, preface.
+- For Attis people wept, and on 25 March they laughed. By the old calendar the day then grows longer than the night. Note: The feast ran from 15 to 27 March, with a pine tree wrapped like a dead body, and a day of joy called Hilaria. Sallustius says it openly: the rite follows the sky, and the light that wins stands for the soul that rises. [Several witnesses. About the past] For: Franz Cumont, The Oriental Religions in Roman Paganism, chapter III; Sallustius, On the Gods and the World, tr. Gilbert Murray, chapter IV.
+- May Osiris give you fresh water, says many a Roman grave. Note: The wish comes from the dry land of the Nile. Latin called such refreshment refrigerium, and the word went on into Christian prayers for the dead. [Single witness. About the past] For: Franz Cumont, The Oriental Religions in Roman Paganism, chapter IV and its notes 89 to 91.
+- The highest god moved beyond the stars, and the Sun became his visible image. Note: When the sky was measured and grew larger, its lord had to grow with it. Stars that always return made people think of a god without beginning or end. In 274 the emperor Aurelian gave Rome a feast of the Unconquered Sun. [Single witness. About the past] For: Franz Cumont, The Oriental Religions in Roman Paganism, chapter V.
+- It was forbidden to eat the fish of the Syrian goddess. Some fish of those rivers really make people ill. Note: She was said to punish with swellings. Travellers of the 19th century became sick after such a meal. Cumont proposes that a good warning had taken the form of a holy law. [Single witness. Taught or told] For: Franz Cumont, The Oriental Religions in Roman Paganism, note 36 to chapter V.
 
 ## History
 
@@ -44,7 +48,9 @@ Teachings > The first gods > Gods that travel.
 
 - [Astrology](astrology.md): The chart with an hour of birth and twelve houses grew up in Greek Egypt.
 - [The first gods](first-gods.md): The same story was told in Anatolia about five hundred years before Hesiod.
+- [The number four](four.md): Four peoples were said to serve four elements: Egypt water, Phrygia earth, Syria air and Persia fire.
 - [Planets beyond Saturn](newer-planets.md): A new planet gets its name first. The meaning follows the name.
+- [The number one](one.md): There is one God, and we call him by many names because we do not know his own.
 - [The number two](two.md): Serapis joined Osiris, the bull Apis and Zeus in one god for two peoples.
 - [Western esotericism](western-esotericism.md): Serapis joined Osiris, the bull Apis and Zeus in one god for two peoples.
 - [The number seven](seven.md): The planets carry translated gods.
@@ -53,3 +59,6 @@ Teachings > The first gods > Gods that travel.
 - [Signs of the planets](planet-glyphs.md): A late hymn prays to Ares as a planet: a ball of fire among the seven that wander.
 - [The Theosophical Society](theosophy.md): In the new mysteries a freed slave could stand above a senator.
 - [One law, many bodies](same-law.md): Two faiths that look alike did not always borrow. Sometimes both drank from the same spring.
+- [Circle](circle.md): For Attis people wept, and on 25 March they laughed. By the old calendar the day then grows longer than the night.
+- [Sphere](sphere.md): The highest god moved beyond the stars, and the Sun became his visible image.
+- [Chinese medicine](chinese-medicine.md): It was forbidden to eat the fish of the Syrian goddess. Some fish of those rivers really make people ill.

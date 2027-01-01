@@ -522,6 +522,12 @@
       "why": "The lists show how meaning is made: by likeness, by memory, and by forgetting the times when nothing followed.",
       "try": "Choose a sign for one week, such as a black cat or a red car. Write down each time you see it, and also how the day went. Do the same for the days without it.",
       "ask": "How many times must two things come together before you call one the sign of the other?"
+    },
+    "great-year": {
+      "what": "The great year is the time until all planets stand again where they stood. Many peoples tied the beginning and the end of the world to it.",
+      "why": "It shows how a true observation, that the sky goes in circles, can grow into a claim about everything.",
+      "try": "Take two clocks. Let one run five minutes fast each hour. When do both show twelve again? Then add a third clock.",
+      "ask": "If everything came back exactly as before, how could anyone notice it?"
     }
   }
 }

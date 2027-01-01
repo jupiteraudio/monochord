@@ -197,6 +197,40 @@
       "against": [],
       "sort": "taught",
       "note": "This is how one Christian school of Egypt explained why the world is unfinished. The cure is that the two find each other again."
+    },
+    {
+      "text": "Evil is nothing of its own, as darkness is only missing light. Persia answered: no, there are two powers at war.",
+      "sources": [
+        {
+          "id": "sallustius-gods",
+          "at": "chapter XII"
+        },
+        {
+          "id": "cumont-oriental",
+          "at": "chapter VI"
+        }
+      ],
+      "links": [
+        "three"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "In the first view nobody does evil for its own sake: a thief wants the money, and not the theft. In the second view every good act is help in a battle. Cumont says that this gave the followers of Mithras their strength."
+    },
+    {
+      "text": "Two things far apart need a third between them.",
+      "sources": [
+        {
+          "id": "sallustius-gods",
+          "at": "chapter XVI"
+        }
+      ],
+      "links": [
+        "three"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Sallustius says it of gods and human beings. Plato had said it of the elements, and a middle term between two numbers is the same thought in mathematics: 1, 2, 4."
     }
   ]
 }

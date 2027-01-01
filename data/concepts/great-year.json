@@ -1,0 +1,247 @@
+{
+  "id": "great-year",
+  "name": "The great year",
+  "also": [
+    "world year",
+    "cosmic year",
+    "eternal return",
+    "ages of the world",
+    "Kali Yuga",
+    "conflagration",
+    "flood",
+    "end of the world",
+    "432,000"
+  ],
+  "numbers": [
+    7,
+    12,
+    432000
+  ],
+  "summary": "If the sky goes in circles, does the whole world begin again when all the planets come back together?",
+  "roots": [],
+  "roots_note": "Cicero gives the plain meaning: the year that is full when Sun, Moon and the five planets stand again as they stood before.",
+  "timeline": [
+    {
+      "year": -3102,
+      "when": "18 February 3102 BC",
+      "text": "The Kali Yuga begins, in the count of Indian astronomers.",
+      "source": "sen-sanskrit",
+      "lane": "esoteric"
+    },
+    {
+      "year": -280,
+      "when": "about 280 BC",
+      "text": "Berossus of Babylon writes for the Greeks about fire, flood and the planets.",
+      "source": "tolsa-berossus",
+      "lane": "esoteric"
+    },
+    {
+      "year": 1186,
+      "when": "September 1186",
+      "text": "All seven planets meet in the Scales. Europe waits for the storm.",
+      "source": "toledo-letter",
+      "lane": "wider"
+    },
+    {
+      "year": 1524,
+      "when": "February 1524",
+      "text": "The planets meet in the Fishes, and a great flood is foretold.",
+      "source": "niederwieser",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "When all the planets meet in the Crab, the world burns. When they meet in the Goat, it drowns.",
+      "sources": [
+        {
+          "id": "sluijs-great-year",
+          "at": "Seneca, quoting Berossus"
+        },
+        {
+          "id": "cumont-oriental",
+          "at": "chapter VII"
+        },
+        {
+          "id": "tolsa-berossus",
+          "at": "pages 390 to 392"
+        }
+      ],
+      "links": [
+        "astrology",
+        "seven"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The Sun stands highest in the Crab and lowest in the Goat. So fire is the summer of the great year, and flood is its winter. Seneca reports it from Berossus. Scholars have argued whether it is really his, and a recent study thinks it can be."
+    },
+    {
+      "text": "The seven have met in the sign of fire or of flood ten times since 4100 BC. The world is still here.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 53"
+        }
+      ],
+      "links": [
+        "astrology"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "We computed 6,300 years. Sun, Moon and the five old planets came within 30 degrees 67 times. Six times it was the Crab and four times the Goat, by the seasons or by the stars. Berossus asked for one straight line, and that has not happened at all."
+    },
+    {
+      "text": "In 1186 all planets met in the Scales, and a letter foretold the end of the world. The day passed.",
+      "sources": [
+        {
+          "id": "toledo-letter",
+          "at": ""
+        },
+        {
+          "id": "hoaxes-toledo",
+          "at": ""
+        },
+        {
+          "id": "own-queries",
+          "at": "question 53"
+        }
+      ],
+      "links": [
+        "omens"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The Scales belong to air, so people expected a storm. An archbishop ordered a fast of three days. The astronomy was good: in our sums it is the closest meeting of all seven between 1000 BC and today, within 11.5 degrees."
+    },
+    {
+      "text": "For February 1524 a great flood was foretold, because the planets met in the Fishes. It did not come.",
+      "sources": [
+        {
+          "id": "niederwieser",
+          "at": ""
+        },
+        {
+          "id": "own-queries",
+          "at": "question 53"
+        }
+      ],
+      "links": [
+        "modern-astrology",
+        "omens"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Johannes Stöffler had named the date in 1499, and many pamphlets followed. Two years later one of the authors simply printed a new book about the same meeting, without the flood."
+    },
+    {
+      "text": "Babylon counted 432,000 years of kings before the flood. India gives the same number to the present age.",
+      "sources": [
+        {
+          "id": "tolsa-berossus",
+          "at": "page 386"
+        },
+        {
+          "id": "sen-sanskrit",
+          "at": ""
+        }
+      ],
+      "links": [
+        "numbers",
+        "counting-systems"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Ten kings ruled for 120 sars of 3,600 years. The Kali Yuga has 1,200 years of the gods, and each of them is 360 of ours. Astronomy travelled between Babylon, Greece and India, so the two may be related."
+    },
+    {
+      "text": "In the hall of Odin there are 540 doors, and 800 warriors walk out of each. That makes 432,000.",
+      "sources": [
+        {
+          "id": "grimnismol",
+          "at": "stanza 23"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 55"
+        }
+      ],
+      "links": [
+        "numbers"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "The poem does not say the product. People have seen a link with Babylon and India in it. Nobody has shown one, and a northern hundred could also mean 120, which changes the sum."
+    },
+    {
+      "text": "432,000 is made only of twos, threes and fives. Whoever counts in sixties and twelves comes past it.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 55"
+        }
+      ],
+      "links": [
+        "counting-systems",
+        "number-series"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "It is 120 times 3,600, and 360 times 1,200, and 20 full circles of minutes of arc. A round number in one of these counts is round in all of them. That makes a meeting by chance much more likely."
+    },
+    {
+      "text": "India begins the present age with all planets in one point. That night they really stood spread over 41 degrees.",
+      "sources": [
+        {
+          "id": "sen-sanskrit",
+          "at": ""
+        },
+        {
+          "id": "own-queries",
+          "at": "question 54"
+        }
+      ],
+      "links": [
+        "orbits-in-step"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "The date is midnight of 17 February 3102 BC. It was very probably found by counting backwards, long after, and not by looking. The planets were near each other, and that is part of why the date works so well."
+    },
+    {
+      "text": "The same stars bring the same world, said some Stoics: the same people, the same lives, again and again.",
+      "sources": [
+        {
+          "id": "cumont-oriental",
+          "at": "chapter VII"
+        },
+        {
+          "id": "sluijs-great-year",
+          "at": "Cicero, On the Nature of the Gods II"
+        }
+      ],
+      "links": [
+        "number-series",
+        "circle"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "If the sky makes what happens, then an equal sky must make an equal world. Nietzsche had the thought again in the 19th century. Cicero adds that the length of the great year is much debated."
+    },
+    {
+      "text": "The sky does not repeat itself. Three planets alone need about 47,000 years to come back near their places.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 56"
+        }
+      ],
+      "links": [
+        "orbits-in-step",
+        "number-series"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "That is for Mars, Jupiter and Saturn, each within 5 degrees of its place, on the same day of the year. With a margin of 1 degree it takes almost six million years. And the paths themselves slowly change, so an exact return never comes."
+    }
+  ]
+}

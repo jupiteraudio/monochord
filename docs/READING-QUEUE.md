@@ -6,9 +6,7 @@ Every text that is here and still to be read, in order. A night reads about 1,00
 
 | Text | Size, thousand characters | Night it is done, about |
 |---|---|---|
-| The Oriental Religions in Roman Paganism, Cumont (the rest) | 375 | 1 |
-| Five Stages of Greek Religion, Murray | 459 | 3 |
-| Outline-History of Greek Religion, Farnell | 289 | 3 |
+| Outline-History of Greek Religion, Farnell (the rest) | 205 | 3 |
 | The Eleusinian Mysteries and Rites, Wright | 159 | 4 |
 | The Popol Vuh, Spence | 97 | 4 |
 

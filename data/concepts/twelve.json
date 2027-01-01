@@ -168,6 +168,43 @@
       "against": [],
       "sort": "worked",
       "note": "Each place is in exactly one triangle and one square, and no two places share both. That works because three and four have no common divisor. In signs the triangles are the elements and the squares the modes. In music the triangles are the four augmented chords, and the squares the three diminished ones."
+    },
+    {
+      "text": "Twelve gods are four kinds of work, and each work has a beginning, a middle and an end.",
+      "sources": [
+        {
+          "id": "sallustius-gods",
+          "at": "chapter VI"
+        }
+      ],
+      "links": [
+        "three",
+        "four"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Zeus, Poseidon and Hephaistos make the world. Demeter, Hera and Artemis give it life. Apollo, Aphrodite and Hermes bring it into tune. Hestia, Athena and Ares guard it. Four times three is also how the zodiac is built."
+    },
+    {
+      "text": "A Roman poet gave each sign a god. Across the circle a god always faces a goddess.",
+      "sources": [
+        {
+          "id": "manilius-2",
+          "at": "lines 439 to 447"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 57"
+        }
+      ],
+      "links": [
+        "two",
+        "astrology",
+        "circle"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Athena faces Hephaistos, Aphrodite faces Ares, Apollo faces Artemis, Hermes faces Hestia, Zeus faces Hera, Demeter faces Poseidon. By chance it would come out so in 7 of 100 cases. So Manilius, or his source, probably meant it."
     }
   ]
 }

@@ -266,6 +266,21 @@
       "against": [],
       "sort": "worked",
       "note": "In China east is green, south red and west white. For the Navajo rain gods east is white, south blue and west yellow. That directions have colours is shared. Which colour is not."
+    },
+    {
+      "text": "Four peoples were said to serve four elements: Egypt water, Phrygia earth, Syria air and Persia fire.",
+      "sources": [
+        {
+          "id": "cumont-oriental",
+          "at": "chapter VIII, on Firmicus Maternus"
+        }
+      ],
+      "links": [
+        "travelling-gods"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The Nile, the Great Mother, the queen of the sky and the sacred flame. Firmicus wrote it in the 4th century, to fight these religions. Cumont thinks he took the scheme from their own priests."
     }
   ]
 }

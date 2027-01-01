@@ -58,6 +58,7 @@ Etymology still to be read.
 - The harvest needs earth, water, wind and light. In the same way the soul needs faith to root in, hope to drink, love to grow in and knowledge to ripen. Note: From the Gospel of Philip. The fourth element is light here, where most lists say fire. [Single witness. Taught or told] For: Gospel of Philip, translated by Mark M. Mattison, The Gospel of Philip, page 79.
 - Above there are four elements as well: earth and water that live, air made of light, and a fire that does not burn. Note: The traveller sees them twice, on two levels. The world above is not another kind of world here. It is this one without decay. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Zostrianos, VIII 48 and 55.
 - China and the Navajo both give each direction a colour. Only the north is black for both. Note: In China east is green, south red and west white. For the Navajo rain gods east is white, south blue and west yellow. That directions have colours is shared. Which colour is not. [Single witness. Can be worked out] For: George Frederick Kunz, The Curious Lore of Precious Stones, ch. VII.
+- Four peoples were said to serve four elements: Egypt water, Phrygia earth, Syria air and Persia fire. Note: The Nile, the Great Mother, the queen of the sky and the sacred flame. Firmicus wrote it in the 4th century, to fight these religions. Cumont thinks he took the scheme from their own priests. [Single witness. About the past] For: Franz Cumont, The Oriental Religions in Roman Paganism, chapter VIII, on Firmicus Maternus.
 
 ## History
 
@@ -86,6 +87,7 @@ Number > Numbers and their meanings > The number four.
 - [The number one](one.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
 - [The number three](three.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
 - [As above, so below](macrocosm-and-microcosm.md): The harvest needs earth, water, wind and light. In the same way the soul needs faith to root in, hope to drink, love to grow in and knowledge to ripen.
+- [Gods that travel](travelling-gods.md): Four peoples were said to serve four elements: Egypt water, Phrygia earth, Syria air and Persia fire.
 - [Houses and quarters](houses.md): The horizon and the south line cut the sky in four quarters.
 - [Falling into step](in-step.md): In deep sleep the heart often beats exactly four times to one breath.
 - [Law of octaves](law-of-octaves.md): The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number.

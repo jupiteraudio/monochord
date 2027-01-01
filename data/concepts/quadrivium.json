@@ -103,6 +103,21 @@
       ],
       "note": "Calcidius put geometry first instead, and Martianus Capella ranked music highest.",
       "sort": "taught"
+    },
+    {
+      "text": "Epicurus said that the Sun is about as big as it looks. He wanted peace of mind, and there he stopped asking.",
+      "sources": [
+        {
+          "id": "murray-stages",
+          "at": "chapters III and IV"
+        }
+      ],
+      "links": [
+        "same-law"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "His atoms were a fine guess, and he freed people from the fear of angry stars. Others measured and came much closer to the true size. A calm answer and a tested answer are two different things."
     }
   ]
 }

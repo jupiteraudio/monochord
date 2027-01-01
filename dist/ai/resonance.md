@@ -64,6 +64,7 @@ Sound > Resonance. Holds: Falling into step, Cymatics, Transduction, The resonan
 - [Crystals](crystals.md): Each crystal has its own note and heals through it.
 - [Cymatics](cymatics.md): Sand on a sounding plate moves to the lines that stay still.
 - [The electric body](electric-body.md): Take a hand, and your heartbeat can be found on the other person's skin. At 45 centimetres a trace is left. At 1.2 metres it is gone.
+- [The first gods](first-gods.md): The dance came first, and the god was the feeling in it.
 - [Flying saucers](flying-saucers.md): A closed cavity in resonance can push itself forward.
 - [Fractals](fractals.md): In music the rise and fall of loudness and pitch follows a pattern that is alike on short and long times.
 - [Gematria](gematria.md): God made the world with numbers, letters and sounds, and in him the three are one.

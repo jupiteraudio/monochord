@@ -480,6 +480,22 @@
       "against": [],
       "sort": "past",
       "note": "Hermes makes it on the day he is born, and by noon he plays. The seven strings help to date the poem: the Greeks gave that number to Terpander, about 676 BC."
+    },
+    {
+      "text": "The soul puts on a garment at each planet on its way down, and takes it off again on its way up.",
+      "sources": [
+        {
+          "id": "cumont-oriental",
+          "at": "chapter V, and note 54 to chapter VI"
+        }
+      ],
+      "links": [
+        "eight",
+        "astrology"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The garments are the passions and the gifts of a life. In the rites of Mithras there were seven grades, and each had its own dress. Cumont thinks that they stood for these seven garments."
     }
   ]
 }

@@ -399,6 +399,21 @@
       "against": [],
       "sort": "taught",
       "note": "The Hundred Sayings went around under the name of Ptolemy. They also ask the reader to use his own sense, and to check the harmless meaning of a sign before the terrible one."
+    },
+    {
+      "text": "A chart also speaks of the rank of the father. But the father came first. So the stars sometimes only show, and do not cause.",
+      "sources": [
+        {
+          "id": "sallustius-gods",
+          "at": "chapter IX"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Sallustius believed in the power of the stars over the body, and still he makes this point. Ptolemy and Plotinus also let the sky be a sign. Nobody had yet asked whether the sign is right more often than chance."
     }
   ]
 }
