@@ -35,6 +35,7 @@ Sound > Cosmic octave. Holds: Solfeggio tones.
 
 ## Connected to
 
+- [Colours](colours.md): All the light we can see spans a little less than one octave.
 - [Music of the spheres](music-of-the-spheres.md): A tone doubled or halved stays the same note. So a day, doubled 24 times, is heard as a G at 194.18 Hz.
 - [As above, so below](macrocosm-and-microcosm.md): The year, doubled 32 times, is a C sharp at 136.10 Hz.
 - [Solfeggio tones](solfeggio-tones.md): The tone of the day works on the body.
@@ -50,6 +51,7 @@ Sound > Cosmic octave. Holds: Solfeggio tones.
 - [Orbits in step](orbits-in-step.md): Three moons of Jupiter circle in the ratio 1 to 2 to 4: two octaves.
 - [The resonant room](resonant-room.md): Light in a room steers sleep and waking: bright by day, dim before bed, dark at night.
 - [One law, many bodies](same-law.md): Many chemical reactions and all radioactive atoms fade by halves: the same time for each half.
+- [Scales of the world](scales.md): Every people on Earth makes the eighth note the same as the first.
 - [Nikola Tesla](tesla.md): All movement in nature is periodic, from planets and tides to living things and generations.
 - [Matter in tune](tuned-matter.md): In carbon dioxide one swing is almost exactly the octave of another: 1,337 to 667. The two mix, and the gas holds warmth on a wider band.
 - [The number two](two.md): Half a string sounds the octave. Two to one is the first interval of all.

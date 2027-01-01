@@ -28,6 +28,7 @@ Etymology still to be read.
 - Remedies differ physically from plain water in some measurements. [Disputed. Can be tested] For: S. D. Klein and others, Physicochemical investigations of homeopathic preparations: a systematic review. Against: Wikipedia, Evidence and efficacy of homeopathy.
 - It works better than placebo. [No source found. Can be tested] Against: HTAnalysts for NHMRC, Australia, Homeopathy for preventing and treating health conditions: evidence evaluation, little to no benefit for most outcomes; a possible effect in a few, with low certainty.
 - A sick person's trust in the physician sometimes helps more than the medicine. Note: An old remark on what is now called the placebo effect. It was made about all medicine, long before homeopathy. [Single witness. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), ed. W. F. Whitehead, Three Books of Occult Philosophy, book I: Natural Magic, ch. LXVI.
+- A charm has no power of its own. But it can give the sick person courage, and the soul has great power over the body. Note: The discourse is printed under the name of Roger Bacon and leans on Avicenna and a physician called Constantinus. It calls magic signs false, and still lets the doctor use them for this one reason. Today this is called the placebo effect. [Single witness. Taught or told] For: Under the name of Roger Bacon; with Hortulanus and Calid, The Mirror of Alchimy, Discourse of Art and Nature.
 
 ## History
 
@@ -48,3 +49,4 @@ Matter > Homeopathy.
 - [Transduction](transduction.md): Shaking and diluting raise the power of a remedy.
 - [Quantum](quantum.md): Beyond the step called 12C it is unlikely that one molecule of the substance is left.
 - [Resonance](resonance.md): Water keeps an imprint of what was in it.
+- [Alchemy](alchemy.md): A charm has no power of its own. But it can give the sick person courage, and the soul has great power over the body.

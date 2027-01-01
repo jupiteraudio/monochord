@@ -76,6 +76,7 @@ Number > Numbers and their meanings > The number four.
 - [The aura](aura.md): In 30 countries people were asked what colours feel like. Black, red, pink and grey fit the old table. Yellow, orange and white do not.
 - [Reading a birth chart](birth-chart.md): Ptolemy explains the good and the bad planets by weather.
 - [Chinese medicine](chinese-medicine.md): A day is a small year. Morning is spring, noon is summer, sunset is autumn and midnight is winter.
+- [Colours](colours.md): Languages name colours in a partly fixed order: black and white first, then red, then yellow and green, then blue.
 - [The number eight](eight.md): Eight is justice, because it can be halved again and again into equal parts down to one.
 - [The first gods](first-gods.md): First came Chaos, says Hesiod. Then came Earth, the deep, and Love.
 - [The number five](five.md): Five is the number of living beings, because they differ from dead things by their five senses.
@@ -99,6 +100,7 @@ Number > Numbers and their meanings > The number four.
 - [Phi, pi and four](phi-pi-four.md): Four goes into pi in another way: 4 less 4/3, plus 4/5, less 4/7, and on without end.
 - [The pulse](pulse.md): Who knows by looking is called a spirit. Who knows by listening is a sage, by asking an artist, and by touching the pulse a craftsman.
 - [One law, many bodies](same-law.md): Light, sound, gravity and electric force from a point fade with the square of the distance.
+- [Scales of the world](scales.md): There are two old ways to build a scale. One stacks fifths. The other joins small groups of four notes.
 - [Sefirot](sefirot.md): One light without any colour falls through four glasses: white, red, green and black. Only the glass gives it a colour.
 - [The number seven](seven.md): The year has four parts of three months, and one extra day stands at the head of each part: 360 and 4 make 364.
 - [The number twelve](twelve.md): Twelve places on a circle fall into four triangles and three squares.

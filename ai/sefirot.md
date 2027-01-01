@@ -55,12 +55,12 @@ Teachings > Sefirot.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): Like rejoices in like, and likeness is the cause of friendship.
 - [Numbers beyond twelve](beyond-twelve.md): 613: the commands in the Torah. 365 say do not, one for each day of the Sun. 248 say do, one for each part of the body.
 - [Gematria](gematria.md): Torah adds up to 611. Two commands the people heard from God himself, and that makes 613.
 - [Music of the spheres](music-of-the-spheres.md): Four groups of four notes, joined in pairs, with a whole tone between the pairs and one more below, make exactly two octaves.
 - [Transduction](transduction.md): One light without any colour falls through four glasses: white, red, green and black. Only the glass gives it a colour.
 - [The number four](four.md): One light without any colour falls through four glasses: white, red, green and black. Only the glass gives it a colour.
-- [Alchemy](alchemy.md): One light without any colour falls through four glasses: white, red, green and black. Only the glass gives it a colour.
 - [The number one](one.md): One candle lights ten thousand others and loses nothing.
 - [Resonance](resonance.md): In the spirit, near means alike. Two who love the same things are close, and two who are opposite stand as far apart as east and west.
 - [The number two](two.md): In the spirit, near means alike. Two who love the same things are close, and two who are opposite stand as far apart as east and west.

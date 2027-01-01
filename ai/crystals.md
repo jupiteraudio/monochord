@@ -129,6 +129,7 @@ Matter > Crystals.
 
 - [Alchemy](alchemy.md): The same three make up the human being. Salt is the body.
 - [Close packing](close-packing.md): Equal balls fill at most about 74 percent of space, as in a pile of oranges.
+- [Colours](colours.md): One powder, two colours, two forms. Mercury and sulphur make a black one built from cubes. At 235 degrees it turns into a red one built on six sides.
 - [Platonic solids](platonic-solids.md): The regular solids of Plato and the shapes of crystals share a principle: order fixes the form.
 - [Cube](cube.md): The regular solids of Plato and the shapes of crystals share a principle: order fixes the form.
 - [Flower of life](flower-of-life.md): Snow has six corners because small spheres pack in sixes.

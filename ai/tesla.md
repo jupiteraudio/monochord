@@ -60,6 +60,7 @@ Matter > Nikola Tesla.
 - [The electric body](electric-body.md): The Earth rings at about 8 a second, and so does the resting brain. So the brain is tuned to the Earth.
 - [Flying saucers](flying-saucers.md): A disc under high voltage loses weight. This is how saucers fly.
 - [Gravity and electricity](gravity-and-charge.md): Light is electricity and magnetism taking turns. Two numbers measured on a table, with coils and plates, give its speed.
+- [Floating bodies](levitation.md): A man will sit in the middle of a machine and turn a crank, and wings will beat the air like those of a bird.
 - [Ley lines](ley-lines.md): The lines carry an energy of the Earth.
 - [Radiesthesia](radiesthesia.md): On glass or rubber soles the rod is dead. So the force must be electricity.
 - [Resonance](resonance.md): Every body has a rhythm of its own and answers most to that one.

@@ -46,6 +46,7 @@ Form > Square > Cube.
 ## Connected to
 
 - [Numbers beyond twelve](beyond-twelve.md): 42: the last number under a hundred to be written as a sum of three cubes. It took until 2019 and the spare time of 400,000 computers.
+- [Colours](colours.md): One powder, two colours, two forms. Mercury and sulphur make a black one built from cubes. At 235 degrees it turns into a red one built on six sides.
 - [Crystals](crystals.md): The regular solids of Plato and the shapes of crystals share a principle: order fixes the form.
 - [Square](square.md): Earth is made of cubes, because it is the least mobile element and has the most stable bases.
 - [Platonic solids](platonic-solids.md): Earth is made of cubes, because it is the least mobile element and has the most stable bases.

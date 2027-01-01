@@ -104,6 +104,7 @@ Cosmos > As above, so below > Chinese medicine. Holds: Reiki, The pulse, The Div
 - [The number six](six.md): A fever from cold goes inward through six layers in six days, and leaves them in the same order in the next six.
 - [Falling into step](in-step.md): What goes too far does harm. What comes after it holds it back, and only then can things grow.
 - [Microbes](microbes.md): An illness without a cause you can see looks like the work of ghosts. It is an old harm that was hidden.
+- [Colours](colours.md): Black, white, yellow, red: that is the Work of the Greeks. Red, yellow, white, black: that is how China lets one phase give birth to the next. It is the same row, read backwards.
 - [Crystals](crystals.md): Cinnabar brings riches. Keep it in the cash box or hold it in your hand.
 - [The Divine Farmer](divine-farmer.md): 365 medicines, one for each day of the year.
 - [The electric body](electric-body.md): The body gives off light, a thousand times too weak for the eye. It is brightest in the late afternoon, and on the face.

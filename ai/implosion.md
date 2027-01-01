@@ -58,3 +58,4 @@ Form > Golden ratio > Implosion.
 - [Floating bodies](levitation.md): Capacitors in a cone make their own gravity and rise.
 - [Fractals](fractals.md): Breathe each time 0.618 as long as the time before. All the breaths together last 2.618 times the first.
 - [Falling into step](in-step.md): Peace is where waves agree to share their space.
+- [Scales of the world](scales.md): The golden ratio is not a tone that people look for.

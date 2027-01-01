@@ -80,6 +80,7 @@ Cosmos > Music of the spheres. Holds: Orbits in step, Sounding cosmos.
 - [Reading a birth chart](birth-chart.md): Each age of life belongs to a planet, from the Moon for a baby to Saturn for the old.
 - [Chakras](chakras.md): The heart is called 'unstruck': a sound that no two things made by hitting each other.
 - [Chinese medicine](chinese-medicine.md): Each of the five organs has a tone: liver jue, heart zhi, spleen gong, lungs shang, kidneys yu.
+- [Colours](colours.md): All the light we can see spans a little less than one octave.
 - [Cosmic octave](cosmic-octave.md): A tone doubled or halved stays the same note. So a day, doubled 24 times, is heard as a G at 194.18 Hz.
 - [The number eight](eight.md): Above the seven planets lies an eighth nature. The soul lays down one fault at each sphere and enters it free, singing.
 - [The number four](four.md): Four carries all the harmonies of music: the fourth, the fifth, the octave and the double octave.
@@ -110,6 +111,7 @@ Cosmos > Music of the spheres. Holds: Orbits in step, Sounding cosmos.
 - [Quantum](quantum.md): The colours of glowing hydrogen follow a simple rule of whole numbers.
 - [Relativity](relativity.md): Every musical interval has a speed, and every one of these speeds draws a triangle of Pythagoras.
 - [The resonant room](resonant-room.md): The Hypogeum of Malta has nine clear low tones. Most steps between them are close to a whole tone.
+- [Scales of the world](scales.md): Nearly every scale holds a fifth somewhere.
 - [The number seven](seven.md): Seven strings of the lyre answer to seven planets.
 - [Solfeggio tones](solfeggio-tones.md): They are the notes of the old hymn to John the Baptist.
 - [Solomon's temple](solomons-temple.md): The temple was built on the harmonies of music.

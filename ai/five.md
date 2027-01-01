@@ -87,5 +87,6 @@ Number > Numbers and their meanings > The number five.
 - [Squares of the planets](planetary-squares.md): The square of three rows is the oldest. In China it is the Lo Shu, with five in the middle.
 - [The pulse](pulse.md): The pulse of spring is a string, of summer a hook, of autumn a feather, of winter a stone.
 - [Reiki](reiki.md): Five rules, for today only: no anger, no worry, be thankful, work hard, be kind.
+- [Scales of the world](scales.md): Most scales of the world have five or seven notes.
 - [Sefirot](sefirot.md): There are five worlds, five in each of them, and five in each of those. That makes 125 steps.
 - [The number six](six.md): Six joins male and female, because it is two times three.
