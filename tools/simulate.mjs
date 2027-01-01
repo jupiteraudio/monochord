@@ -179,6 +179,8 @@ export const leads = d => Math.log10(1 + 1 / d);
 export function firstDigits(list) { const c = Array(9).fill(0); let n = 0; for (const x of list) { const d = +String(Math.abs(x)).replace(/^[0.]+/, "")[0]; if (d) { c[d - 1]++; n++; } } return c.map(x => x / n); }
 // Two tones and the family of their sums (up) and differences (down).
 export function toneFamily(r, n = 7) { const up = [1, r], down = [1, r]; for (let i = 0; i < n; i++) up.push(up.at(-1) + up.at(-2)); for (let i = 0; i < n; i++) { const d = down[1] - down[0]; if (d < 1e-6) break; down.unshift(d); } return { up: up.slice(2), down: down.slice(0, -2) }; }
+// Groups of four notes, each a fourth wide, stacked up. way: "share" a note, leave a "tone" free, or take "turns" as the Greeks did.
+export function fourthStack(n, way) { const out = []; let low = 1; for (let i = 0; i < n; i++) { const high = low * 4 / 3, gap = way == "tone" || (way == "turns" && i % 2 == 1); out.push({ low, high, shared: !gap && i < n - 1 }); low = gap ? high * 9 / 8 : high; } return out; }
 // The spectrum of a spectrum (cepstrum) of plain equal pulses. Returns the curve over time and its highest point.
 export function pulseEcho(gap, rate = 50, n = 2000) {
   const x = new Float64Array(n); for (let i = 0; i < n; i++) { const t = i / rate, d = t - Math.round(t / gap) * gap; x[i] = Math.exp(-d * d / .0018); }

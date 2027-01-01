@@ -426,6 +426,10 @@
         {
           "concept": "sefirot",
           "claim": "A ladder is there"
+        },
+        {
+          "concept": "sefirot",
+          "claim": "The steps of the ladder"
         }
       ],
       "why": [
@@ -602,6 +606,10 @@
         {
           "concept": "sefirot",
           "claim": "What was buried"
+        },
+        {
+          "concept": "sefirot",
+          "claim": "One soul broke"
         }
       ],
       "why": [
@@ -2150,6 +2158,10 @@
         {
           "concept": "chinese-medicine",
           "claim": "The guarding breath does not"
+        },
+        {
+          "concept": "music-of-the-spheres",
+          "claim": "Four groups of four"
         }
       ],
       "why": [
@@ -2754,6 +2766,10 @@
         {
           "concept": "resonance",
           "claim": "Inside and outside answer"
+        },
+        {
+          "concept": "sefirot",
+          "claim": "A guest is ashamed"
         }
       ],
       "why": [
@@ -2884,6 +2900,54 @@
       ],
       "test": "Let two people look at the same thing without speaking to each other. Where they agree, it may be in the thing. Where they differ, look at the glass.",
       "try": "Ask a friend to draw your room from memory. What is missing tells you about your friend, and what you miss tells you about yourself."
+    },
+    {
+      "id": "next-begun",
+      "name": "The next step has already begun",
+      "figure": "vesica-piscis",
+      "lead": "Where one thing ends, another has often started long ago. Steps, scales, seasons and circles reach into each other.",
+      "see": [
+        {
+          "concept": "sefirot",
+          "claim": "The steps of the ladder"
+        },
+        {
+          "concept": "music-of-the-spheres",
+          "claim": "Four groups of four"
+        },
+        {
+          "concept": "chinese-medicine",
+          "claim": "At its height yin"
+        },
+        {
+          "concept": "in-step",
+          "claim": "Cold and heat come later"
+        },
+        {
+          "concept": "vesica-piscis",
+          "claim": "The two circles"
+        },
+        {
+          "concept": "flower-of-life",
+          "claim": "The pattern is built"
+        }
+      ],
+      "why": [
+        {
+          "by": "Building",
+          "text": "What overlaps holds together. Bricks in a wall do it, and so do the fibres of a rope."
+        },
+        {
+          "by": "Time",
+          "text": "A cause works before anyone can see its effect. So the turn comes earlier than the sign of it."
+        },
+        {
+          "by": "Teaching",
+          "text": "It gives courage to hear that the next step is already in you."
+        }
+      ],
+      "test": "Ask for the shared piece and point to it: one note, one day, one brick. Where nobody can show it, it is only a manner of speaking.",
+      "try": "Sing the first four notes of a scale. Then take the last one as the first of four new ones. Your voice has walked up two steps and never let go."
     }
   ]
 }

@@ -174,6 +174,7 @@ A soul, a goddess or a seeker goes through seven gates, and gives something up o
 - The soul puts on a garment at each planet on its way down, and takes it off again on its way up. Note: The garments are the passions and the gifts of a life. In the rites of Mithras there were seven grades, and each had its own dress. Cumont thinks that they stood for these seven garments. [Single witness. Taught or told] For: Franz Cumont, The Oriental Religions in Roman Paganism, chapter V, and note 54 to chapter VI.
 - Seven great planes, each with seven parts, and each part with seven more. Note: That makes 343, and the book says: and so on. The planes are not places. They fill the same room, as sunlight, lamplight and X-rays do. Fine things pass through every sieve, coarse ones stay where they are. [Single witness. Taught or told] For: Yogi Ramacharaka (William Walker Atkinson), Fourteen Lessons in Yogi Philosophy and Oriental Occultism, lesson 11.
 - A ladder is there to reach the attic. Whoever stops halfway has not understood the ladder. Note: So he named his own commentary: Sulam, the ladder. A book about the way is not yet the way. [Single witness. Taught or told] For: Yehuda Ashlag, with talks by Michael Laitman, Introduction to the Book of Zohar, volume 2, Introduction, section 58.
+- The steps of the ladder overlap. The lower half of each step lies inside the upper half of the one below. Note: So a piece of the next step is already in you, and you do not notice it. Greek scales are built in a similar way: two groups of four notes share one note, the end of one and the beginning of the other. [Single witness. Taught or told] For: Michael Laitman, Attaining the Worlds Beyond, pages 126 to 131.
 
 Why it may be so:
 
@@ -245,6 +246,7 @@ The dreamer is cut in pieces, the king dies in the flask, a giant becomes the wo
 - The Work told as a wedding: king and queen die, are dissolved, become an egg, a bird and ash, and wake again. [Single witness. Taught or told] For: Anonymous (Johann Valentin Andreae), The Chymical Wedding of Christian Rosenkreutz, English of 1690, ed. Benjamin Rowe, days 4 to 6.
 - Learn how things that were joined come apart, and how things that were parted join again. Note: Whoever understands this has had the highest of three washings. Alchemists later put it as a rule for the work: dissolve and bind. That the one comes from the other is not shown. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Zostrianos, VIII 23.
 - What was buried rises again with its old faults, so that everyone can see it is the same one. Note: He reads the rising of the dead as something within. A wish is given up, lies in the dark and comes back. The wish is the same, and the aim is new. [Single witness. Taught or told] For: Yehuda Ashlag, with talks by Michael Laitman, Introduction to the Book of Zohar, volume 2, Introduction, sections 25 to 28.
+- One soul broke into 600,000 parts, so that nobody has more to mend than they can carry. Note: The number is the count of men who leave Egypt in Exodus 12:37. The idea is older than this book and belongs to the school of Luria. [Single witness. Taught or told] For: Michael Laitman, Attaining the Worlds Beyond, page 160.
 
 Why it may be so:
 
@@ -893,6 +895,7 @@ The year does not divide into whole days, and the round of breath does not divid
 - His star calendar now runs more than five weeks late. Note: Arcturus rose in the evening 58 days after the solstice, and today it does so after 96. The axis of the Earth turns slowly, like a spinning top. A rule that was right for its own sky needs a date beside it. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 49.
 - The Egyptian year of 365 days slips against the star Sirius by one day in four years. In the 1,461st year the two meet again, and that return is the phoenix. [Single witness. Taught or told] For: Charles William Heckethorn, The Secret Societies of All Ages and Countries, volume I, pdf p. 93.
 - The guarding breath does not come out even in one day. That is why people wake at different hours, says the classic. Note: It goes round 1.8 times while the sky passes one of its 28 stations. That makes 50.4 rounds, and not 50. The small rest is used to explain what does not fit. [Several witnesses. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 76; Monochord, Our own sums, with the code to run them again, question 50.
+- Four groups of four notes, joined in pairs, with a whole tone between the pairs and one more below, make exactly two octaves. Note: This was the great scale of the Greeks. Within a pair, the last note of one group is the first note of the next. Share a note every time, and no octave ever comes out. Leave one tone free in the right place, and it does. [Several witnesses. Can be worked out] For: Stefan Hagel, Ancient Greek Music: A New Technical History; Wikipedia, Tetrachord; Monochord, Our own sums, with the code to run them again, question 73.
 
 Why it may be so:
 
@@ -1152,6 +1155,7 @@ A loudspeaker can listen, and a pressed crystal can push back. What turns one th
 - Two currents meet in every wheel. The one going up sets free, the one going down makes real: an idea becomes a picture, a word, a plan, a house. Note: Judith takes the pair, freedom and enjoyment, from Woodroffe. Her own point is that the way down is as holy as the way up. To make something you must accept a limit. [Single witness. Taught or told] For: Anodea Judith, Wheels of Life, second edition, pdf pp. 70-74 and 454-463.
 - At its height yin becomes yang, and yang becomes yin. Note: The deepest cold brings heat, says the text, and the greatest heat brings cold. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, ch. 5.
 - Inside and outside answer each other like drum and sound, or a shape and its shadow. So you can read one from the other. Note: Whoever stands far off reads the inside from the outside. Whoever stands near reads the outside from the inside. The book calls this the furthest reach of yin and yang. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 45.
+- A guest is ashamed to eat, because he can only take. Then the host begs him, and now every bite is a gift to the host. Note: The food is the same and the plate is the same. Only the aim has changed, and so taking has become giving. Modern tests come near to this from the other side: in large studies, people who spend money on others feel a little happier, above all when they may choose it freely and see what it does. [Single witness. Taught or told] For: Michael Laitman, Attaining the Worlds Beyond, pages 40 to 55.
 
 Why it may be so:
 
@@ -1208,3 +1212,24 @@ Why it may be so:
 How to test it: Let two people look at the same thing without speaking to each other. Where they agree, it may be in the thing. Where they differ, look at the glass.
 
 Try it: Ask a friend to draw your room from memory. What is missing tells you about your friend, and what you miss tells you about yourself.
+
+## The next step has already begun
+
+Where one thing ends, another has often started long ago. Steps, scales, seasons and circles reach into each other.
+
+- The steps of the ladder overlap. The lower half of each step lies inside the upper half of the one below. Note: So a piece of the next step is already in you, and you do not notice it. Greek scales are built in a similar way: two groups of four notes share one note, the end of one and the beginning of the other. [Single witness. Taught or told] For: Michael Laitman, Attaining the Worlds Beyond, pages 126 to 131.
+- Four groups of four notes, joined in pairs, with a whole tone between the pairs and one more below, make exactly two octaves. Note: This was the great scale of the Greeks. Within a pair, the last note of one group is the first note of the next. Share a note every time, and no octave ever comes out. Leave one tone free in the right place, and it does. [Several witnesses. Can be worked out] For: Stefan Hagel, Ancient Greek Music: A New Technical History; Wikipedia, Tetrachord; Monochord, Our own sums, with the code to run them again, question 73.
+- At its height yin becomes yang, and yang becomes yin. Note: The deepest cold brings heat, says the text, and the greatest heat brings cold. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, ch. 5.
+- Cold and heat come later than their cause, by about thirty degrees of the year. Note: The breath starts to turn at one point, but is strongest only later. We know the same delay: the hottest weeks come after the longest day, because land and sea warm slowly. Everything that is driven and has weight lags behind. That is our reading of a short passage. [Single witness. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Basic Questions (Suwen), edition of Wang Bing, ch. 71 and 74.
+- The two circles of Euclid's first proposition form this shape. [Repeated. Can be worked out] For: Euclid, Elements, Book I, Prop. 1; Wikipedia, Vesica piscis.
+- The pattern is built from circles whose radius equals the distance between their centres. [Single witness. Can be worked out] For: Wolfram MathWorld, Flower of Life.
+
+Why it may be so:
+
+- Building: What overlaps holds together. Bricks in a wall do it, and so do the fibres of a rope.
+- Time: A cause works before anyone can see its effect. So the turn comes earlier than the sign of it.
+- Teaching: It gives courage to hear that the next step is already in you.
+
+How to test it: Ask for the shared piece and point to it: one note, one day, one brick. Where nobody can show it, it is only a manner of speaking.
+
+Try it: Sing the first four notes of a scale. Then take the last one as the first of four new ones. Your voice has walked up two steps and never let go.

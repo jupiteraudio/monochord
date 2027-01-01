@@ -8237,5 +8237,89 @@
     "rights": "Free to read, short passage read",
     "url": "https://www.myjewishlearning.com/article/makkot-24/",
     "witness": "mjl-makkot"
+  },
+  {
+    "id": "laitman-attaining",
+    "author": "Michael Laitman",
+    "short": "Laitman",
+    "title": "Attaining the Worlds Beyond",
+    "year": 2003,
+    "when": "2003",
+    "kind": "modern",
+    "rights": "In copyright; being read",
+    "url": "https://www.kabbalah.info/",
+    "witness": "laitman-attaining"
+  },
+  {
+    "id": "diener-2006",
+    "author": "Ed Diener, Richard Lucas and Christie Scollon",
+    "short": "Diener",
+    "title": "Beyond the Hedonic Treadmill",
+    "year": 2006,
+    "when": "2006",
+    "kind": "scholarship",
+    "rights": "Abstract read",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16719675/",
+    "witness": "diener-2006"
+  },
+  {
+    "id": "aknin-2022",
+    "author": "Lara Aknin and others",
+    "short": "Aknin",
+    "title": "The Emotional Rewards of Prosocial Spending Are Robust and Replicable in Large Samples",
+    "year": 2022,
+    "when": "2022",
+    "kind": "scholarship",
+    "rights": "Abstract read",
+    "url": "https://www.psychologicalscience.org/journals/current-directions/09637214221121100/",
+    "witness": "aknin-2022"
+  },
+  {
+    "id": "hagel-2009",
+    "author": "Stefan Hagel",
+    "short": "Hagel",
+    "title": "Ancient Greek Music: A New Technical History",
+    "year": 2009,
+    "when": "2009",
+    "kind": "scholarship",
+    "rights": "Excerpt read",
+    "url": "https://assets.cambridge.org/97805215/17645/excerpt/9780521517645_excerpt.pdf",
+    "witness": "hagel-2009"
+  },
+  {
+    "id": "tetrachord-wp",
+    "author": "Wikipedia",
+    "short": "Wikipedia",
+    "title": "Tetrachord",
+    "year": 2026,
+    "when": "2026",
+    "kind": "reference",
+    "rights": "Free to read, short passage read",
+    "url": "https://en.wikipedia.org/wiki/Tetrachord",
+    "witness": "tetrachord-wp"
+  },
+  {
+    "id": "chabad-letters",
+    "author": "Chabad.org",
+    "short": "Chabad.org",
+    "title": "Individuality and the Collective",
+    "year": 2026,
+    "when": "2026",
+    "kind": "reference",
+    "rights": "Free to read, short passage read",
+    "url": "https://www.chabad.org/kabbalah/article_cdo/aid/380521/jewish/Individuality-and-the-Collective.htm",
+    "witness": "chabad-letters"
+  },
+  {
+    "id": "chabad-count",
+    "author": "Chabad.org",
+    "short": "Chabad.org, the count",
+    "title": "Are there 600,000 letters in the Torah?",
+    "year": 2026,
+    "when": "2026",
+    "kind": "reference",
+    "rights": "Free to read, short passage read",
+    "url": "https://www.chabad.org/article.aspx?aid=1254056",
+    "witness": "chabad-count"
   }
 ]

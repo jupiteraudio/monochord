@@ -557,6 +557,31 @@
       "against": [],
       "sort": "taught",
       "note": "From a talk between Hermes and his pupil, found in Egypt in 1945. The pupil has just seen the spheres above the planets. He does not say that he plays. He says that he is played."
+    },
+    {
+      "text": "Four groups of four notes, joined in pairs, with a whole tone between the pairs and one more below, make exactly two octaves.",
+      "sources": [
+        {
+          "id": "hagel-2009",
+          "at": ""
+        },
+        {
+          "id": "tetrachord-wp",
+          "at": ""
+        },
+        {
+          "id": "own-queries",
+          "at": "question 73"
+        }
+      ],
+      "links": [
+        "tetractys",
+        "sefirot",
+        "two"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "This was the great scale of the Greeks. Within a pair, the last note of one group is the first note of the next. Share a note every time, and no octave ever comes out. Leave one tone free in the right place, and it does."
     }
   ]
 }

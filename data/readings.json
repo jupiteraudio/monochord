@@ -4187,10 +4187,13 @@
         "Americas",
         "West Asia"
       ],
-      "concepts": [],
+      "concepts": [
+        "sefirot",
+        "music-of-the-spheres"
+      ],
       "url": "",
-      "read": "search",
-      "note": "Modern Kabbalah as a path of practice.",
+      "read": "part",
+      "note": "Read so far: up to page 211 of 446. We keep the pictures: the table, the ladder, the doll. Left out: suffering as a tool, laying reason aside, and hard words about other religions and about people who do not follow this way.",
       "pages": 456,
       "find": {
         "sphere": [

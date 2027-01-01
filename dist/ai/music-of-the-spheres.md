@@ -48,6 +48,7 @@ This is the root of 'harmony'. Before it was music it was carpentry: the joint t
 - God is like the leader of a choir: he gives the sign, and the whole sky moves and sings as one. [Single witness. Taught or told] For: Pseudo-Aristotle, translated by E. S. Forster, On the Universe (De mundo), ch. 6, 399a.
 - Kepler gave each planet a chord: its fastest speed against its slowest. He measured well, but chance would have found chords as good. Note: With today's numbers Saturn, Jupiter, Earth and Venus come within a quarter of a semitone of his chords. Mars and Mercury miss by more than half of one. But notes lie so close together that about every second made-up sky does as well. [Several witnesses. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 6; Johannes Kepler, Harmonies of the World, book V, tr. C. G. Wallis (1939), book V.
 - The seeker is the instrument, and Mind is the plectrum that plucks him. Note: From a talk between Hermes and his pupil, found in Egypt in 1945. The pupil has just seen the spheres above the planets. He does not say that he plays. He says that he is played. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., The Eighth and Ninth, VI 60.
+- Four groups of four notes, joined in pairs, with a whole tone between the pairs and one more below, make exactly two octaves. Note: This was the great scale of the Greeks. Within a pair, the last note of one group is the first note of the next. Share a note every time, and no octave ever comes out. Leave one tone free in the right place, and it does. [Several witnesses. Can be worked out] For: Stefan Hagel, Ancient Greek Music: A New Technical History; Wikipedia, Tetrachord; Monochord, Our own sums, with the code to run them again, question 73.
 
 ## History
 
@@ -98,6 +99,7 @@ Cosmos > Music of the spheres. Holds: Orbits in step, Sounding cosmos.
 - [The number two](two.md): God is like the leader of a choir: he gives the sign, and the whole sky moves and sings as one.
 - [Orbits in step](orbits-in-step.md): Kepler gave each planet a chord: its fastest speed against its slowest. He measured well, but chance would have found chords as good.
 - [The number one](one.md): The seeker is the instrument, and Mind is the plectrum that plucks him.
+- [Sefirot](sefirot.md): Four groups of four notes, joined in pairs, with a whole tone between the pairs and one more below, make exactly two octaves.
 - [Planets beyond Saturn](newer-planets.md): Neptune goes round three times while Pluto goes round twice.
 - [The number nine](nine.md): Nine Muses answer to the nine spheres.
 - [Rows of numbers](number-series.md): A row of doublings gave the places of the planets, foretold two finds, and then broke.

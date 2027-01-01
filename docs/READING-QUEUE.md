@@ -8,7 +8,7 @@ Every text that is here and still to be read, in order. A night reads about 1,00
 |---|---|---|
 | The Crystal Bible | read whole on 1 January 2027 | 0 |
 | Introduction to the Book of Zohar, 2 | read whole on 1 January 2027 | 0 |
-| Attaining the Worlds Beyond | 746 | 9 |
+| Attaining the Worlds Beyond | 408 left of 744 | 9 |
 | Introduction to the Book of Zohar, 1 | 1,284 | 10 |
 | Jung, the notes | 378 | 10 |
 
