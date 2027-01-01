@@ -163,7 +163,7 @@
 - Selected Writings, Paracelsus, ed. Jolande Jacobi, 16th century; ed. 1951. Read whole. An anthology in his own words. Start with man as a small world, then the chapter on alchemy: bringing to completion what nature leaves unfinished.
 - The Chymical Wedding of Christian Rosenkreutz, anonymous (Johann Valentin Andreae), 1616; tr. 1690. Read whole. A seven-day alchemical story, free of copyright. Seven weights test the guests: 126 of them each match a different combination.
 - Fourteen Lessons in Yogi Philosophy and Oriental Occultism, Yogi Ramacharaka, 1903. Read whole. Given by Tommy and read whole. Written by William Walker Atkinson of Chicago under an Indian name. It ranks peoples as higher and lower, as many books of its time did. We do not follow it there.
-- Attaining the Worlds Beyond, Michael Laitman, 2003. Searched, every page. Modern Kabbalah as a path of practice.
+- Attaining the Worlds Beyond, Michael Laitman, 2003. Read in part. Read so far: up to page 211 of 446. We keep the pictures: the table, the ladder, the doll. Left out: suffering as a tool, laying reason aside, and hard words about other religions and about people who do not follow this way.
 - Introduction to the Book of Zohar, vol. 1, Yehuda Ashlag, with Michael Laitman, 20th century; ed. 2005. Searched, every page. Ashlag's Preface to the Wisdom of Kabbalah, Hebrew and English.
 - Introduction to the Book of Zohar, vol. 2, Yehuda Ashlag, with Michael Laitman, 20th century; ed. 2005. Read whole. Read whole. Ashlag explains, and Laitman comments in talks given around 2004. We kept the pictures and the thoughts about seeing, wishing and likeness. Left out: threats of disaster, suffering as a tool, and the call to lean on one teacher and his group.
 - The Zohar, Pritzker Edition, vol. 2, tr. Daniel C. Matt, 13th century; tr. 2004. Searched, every page. Genesis: Lekh Lekha to Toledot and beyond.
@@ -947,3 +947,8 @@
 - Empathy and Pro-Social Behavior in Rats, Inbal Ben-Ami Bartal, Jean Decety and Peggy Mason, 2011. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC3760221
 - The Zohar, National Library of Israel, 2026. Cited in the almanac. https://www.nli.org.il/en/discover/judaism/jewish-bookshelf/zohar
 - Makkot 24, My Jewish Learning, 2025. Cited in the almanac. https://www.myjewishlearning.com/article/makkot-24/
+- Beyond the Hedonic Treadmill, Ed Diener, Richard Lucas and Christie Scollon, 2006. Cited in the almanac. https://pubmed.ncbi.nlm.nih.gov/16719675/
+- The Emotional Rewards of Prosocial Spending Are Robust and Replicable in Large Samples, Lara Aknin and others, 2022. Cited in the almanac. https://www.psychologicalscience.org/journals/current-directions/09637214221121100/
+- Ancient Greek Music: A New Technical History, Stefan Hagel, 2009. Cited in the almanac. https://assets.cambridge.org/97805215/17645/excerpt/9780521517645_excerpt.pdf
+- Individuality and the Collective, Chabad.org, 2026. Cited in the almanac. https://www.chabad.org/kabbalah/article_cdo/aid/380521/jewish/Individuality-and-the-Collective.htm
+- Are there 600,000 letters in the Torah?, Chabad.org, 2026. Cited in the almanac. https://www.chabad.org/article.aspx?aid=1254056
