@@ -76,6 +76,7 @@ Form > Circle. Holds: Vesica piscis.
 - [Flower of life](flower-of-life.md): The pattern is built from circles whose radius equals the distance between their centres.
 - [Fractals](fractals.md): Villages in Africa were laid out as circles made of circles.
 - [Gematria](gematria.md): The number 318 is a sign for Christ. It is also how wide a circle is that measures 1,000 around.
+- [Genesis](genesis.md): The sign that it will not happen again is a bow in the clouds.
 - [The great year](great-year.md): The same stars bring the same world, said some Stoics: the same people, the same lives, again and again.
 - [Iridology](iridology.md): Every organ has its place in the ring of the iris, as every hour has its place on a clock.
 - [Leaf spirals](leaf-spirals.md): New leaves often stand about 137.5 degrees from the last one: the circle cut in the golden ratio.

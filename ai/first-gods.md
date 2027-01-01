@@ -94,4 +94,5 @@ Teachings > The first gods. Holds: Gods that travel, The mysteries, Tales that t
 - [Falling into step](in-step.md): The dance came first, and the god was the feeling in it.
 - [Western esotericism](western-esotericism.md): Greek religion had no holy book. So nobody could be wrong by not believing it.
 - [The mysteries](mysteries.md): Two young men go down to play ball with the lords of death. At home two canes wither and grow green again with them.
+- [Genesis](genesis.md): In Babylon the man in the ship sends out three birds: a dove, a swallow and a raven. In Genesis it is a raven and a dove.
 - [Omens](omens.md): Centaurs, sirens and sphinxes may come from real births, grown larger in the telling.

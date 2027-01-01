@@ -67,6 +67,7 @@ Number > Numbers and their meanings > The number twelve.
 - [Crystals](crystals.md): The list of birthstones was fixed by American jewellers in Kansas City in 1912.
 - [The number eleven](eleven.md): Eleven oversteps ten, the number of the commandments, and does not reach twelve, the number of grace. So it stands for sin and penance.
 - [The first gods](first-gods.md): The Titans are twelve: six brothers and six sisters.
+- [Genesis](genesis.md): The flood lasts one turn of the Sun, told in months of the Moon.
 - [Houses and quarters](houses.md): Signs follow the path of the Sun in a year. Houses follow the turning of the Earth in a day.
 - [Astrology since 1900](modern-astrology.md): The daily horoscope began with a princess in a newspaper.
 - [Planets beyond Saturn](newer-planets.md): The old order of the signs had no seat left for a new planet.

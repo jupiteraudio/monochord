@@ -85,6 +85,7 @@ Cosmos > Music of the spheres. Holds: Orbits in step, Sounding cosmos.
 - [The number eight](eight.md): Above the seven planets lies an eighth nature. The soul lays down one fault at each sphere and enters it free, singing.
 - [The number four](four.md): Four carries all the harmonies of music: the fourth, the fifth, the octave and the double octave.
 - [Fractals](fractals.md): In music the rise and fall of loudness and pitch follows a pattern that is alike on short and long times.
+- [Genesis](genesis.md): Jabal keeps the herds, Jubal plays harp and pipe, Tubal-cain forges bronze and iron: three brothers, and with them cattle, music and metal.
 - [Falling into step](in-step.md): Put the ratios in the order in which they catch, and you get the order of the consonances.
 - [Law of octaves](law-of-octaves.md): Put the elements in order of weight, and every eighth one is like the first, as in a scale.
 - [Floating bodies](levitation.md): Tibetan monks raised stones with drums, trumpets and chant.

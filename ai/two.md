@@ -79,6 +79,7 @@ Number > Numbers and their meanings > The number two.
 - [The first gods](first-gods.md): Sky lay on Earth, and their children could not come into the light. A sickle parted them.
 - [The number five](five.md): Five is marriage, because it joins the first even number with the first odd one.
 - [The number four](four.md): Two forms produced four symbols: the whole and the broken line, each set over both.
+- [Genesis](genesis.md): The book tells the beginning twice. Once people come last, male and female together. Once the man comes before the trees and the beasts.
 - [Gospel of Thomas](gospel-of-thomas.md): The soul is a king's child sent to a far country for a pearl. It falls asleep there, and a letter from home wakes it.
 - [Gravity and electricity](gravity-and-charge.md): And yet the weak one rules the sky. Charges come in two kinds and cancel. Weight comes in one kind and only adds up.
 - [Falling into step](in-step.md): Two clocks on one beam fell into step by themselves.

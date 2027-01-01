@@ -67,6 +67,7 @@ Number > Numbers and their meanings > The number ten.
 - [The first gods](first-gods.md): As far as sky is above earth, so far is the deep below it.
 - [The number five](five.md): Five holds the middle of ten and shares it in two equal halves. So it was called justice.
 - [The number four](four.md): Four holds ten inside it, because one, two, three and four add up to ten.
+- [Genesis](genesis.md): Will you spare the city for fifty good people? For forty-five? For ten?
 - [Measured temples](measured-temples.md): Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep.
 - [The number nine](nine.md): Nine is the horizon, because nothing lies beyond it but ten.
 - [The number one](one.md): The first of the ten Sefirot is the Spirit of the living God.
