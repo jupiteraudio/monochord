@@ -109,6 +109,7 @@
             "bioresonance"
           ]
         ],
+        "scales",
         [
           "cosmic-octave",
           [
@@ -193,6 +194,7 @@
           ]
         ],
         "crystals",
+        "colours",
         [
           "levitation",
           [

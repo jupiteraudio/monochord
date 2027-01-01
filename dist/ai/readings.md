@@ -351,6 +351,21 @@
 - Astronomica, Book II, with an English translation by H. W. Garrod, Marcus Manilius, about AD 15. Read in part. The passage on the gods of the signs. A free copy was found at the Warburg Institute. https://resources.warburg.sas.ac.uk/pdf/FAH250b2344483.pdf
 - The Classic of Difficulties (Nan Jing), Anonymous, 1st century. Read whole. Read whole in Chinese: 81 questions on the pulse, the channels and the needle. https://github.com/xiaopangxia/TCM-Ancient-Books
 - The Divine Farmer's Materia Medica, Anonymous, edition of Sun Xingyan, about the 1st century. Read whole. Read whole in Chinese, with the notes. We leave out doses. https://github.com/xiaopangxia/TCM-Ancient-Books
+- The Mirror of Alchimy, Under the name of Roger Bacon, 1597. Read whole. Read whole: the Mirror, the Emerald Tablet with the commentary of Hortulanus, the book of Calid, and the discourse of Art and Nature. Recipes are left out. https://www.gutenberg.org/ebooks/58393
+- A New Light of Alchymie, Michael Sendivogius, with Paracelsus, 1650. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/61112
+- Goethe’s Theory of Colours, Johann Wolfgang von Goethe, tr. Eastlake, 1840. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/50572
+- Lives of Alchemystical Philosophers, Arthur Edward Waite, 1888. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/68687
+- The Story of Alchemy and the Beginnings of Chemistry, M. M. Pattison Muir, 1902. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/14218
+- Alchemy: Ancient and Modern, H. Stanley Redgrove, 1911. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/43240
+- Hidden Symbolism of Alchemy and the Occult Arts, Herbert Silberer, 1917. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/27755
+- The Mystery and Romance of Alchemy and Pharmacy, C. J. S. Thompson, 1897. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/47004
+- Opticks, Isaac Newton, 1704. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/33504
+- Convergent evolution in a large cross-cultural database of musical scales, John McBride, Sam Passmore and Tsvi Tlusty, 2023. Read in part. We use its free collection of scales, DaMuSc, and counted in it ourselves. https://arxiv.org/abs/2108.00842
+- The Modes of Ancient Greek Music, David Binning Monro, 1894. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/40288
+- The World’s Earliest Music, Hermann Smith, 1904. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/53039
+- The Art of Music, volume 1, Daniel Gregory Mason (editor), 1915. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/65658
+- Curiosities of Music, Louis C. Elson, 1880. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/66216
+- Piano Tuning, Jerry Cree Fischer, 1907. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/17571
 - Elements, Book I, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookI/bookI.html
 - Elements, subject index (Books I-XIII), Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/subjindex.html
 - Elements, Book XIII, Euclid, c. 300 BCE. Cited in the almanac. https://mathcs.clarku.edu/~djoyce/elements/bookXIII/bookXIII.html
@@ -952,3 +967,6 @@
 - Ancient Greek Music: A New Technical History, Stefan Hagel, 2009. Cited in the almanac. https://assets.cambridge.org/97805215/17645/excerpt/9780521517645_excerpt.pdf
 - Individuality and the Collective, Chabad.org, 2026. Cited in the almanac. https://www.chabad.org/kabbalah/article_cdo/aid/380521/jewish/Individuality-and-the-Collective.htm
 - Are there 600,000 letters in the Torah?, Chabad.org, 2026. Cited in the almanac. https://www.chabad.org/article.aspx?aid=1254056
+- The alchemy of red mercury sulphide: the production of vermilion for medieval art, Catarina Miguel and others, 2014. Cited in the almanac. https://docentes.fct.unl.pt/jdvp/publications/alchemy-red-mercury-sulphide-production-vermilion-medieval-art-0
+- Berlin and Kay Theory, C. L. Hardin, 2013. Cited in the almanac. https://sites.socsci.uci.edu/~kjameson/ECST/Hardin_BerlinKayTheory.pdf
+- World Color Survey color naming reveals universal motifs and their within-language diversity, Delwin Lindsey and Angela Brown, 2009. Cited in the almanac. https://pmc.ncbi.nlm.nih.gov/articles/PMC2775038

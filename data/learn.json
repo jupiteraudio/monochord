@@ -588,6 +588,18 @@
       "why": "The pictures teach something that is useful everywhere: how much of what we see comes from the thing, and how much from the glass we look through.",
       "try": "Look at a white lamp through a red sweet wrapper, then a green one, then both. What has changed: the lamp, the paper or you?",
       "ask": "What is your radish: the small world that you took for the whole one?"
+    },
+    "colours": {
+      "what": "A pure colour is light of one frequency. Most colours around us are mixtures, and the eye and the brain finish them.",
+      "why": "Alchemy, medicine, temples and languages all put colours in a row. Laid side by side, the rows show what people share and where each goes its own way.",
+      "try": "Put a black felt pen dot on coffee paper and let water creep through it. See which colours were hidden in the black.",
+      "ask": "Which colour has changed its meaning in your life?"
+    },
+    "scales": {
+      "what": "A scale is a choice: which few pitches, out of all possible ones, we call notes.",
+      "why": "When peoples who never met make similar choices, the reason may lie in the ear, the voice or the instrument. Where they differ, you hear a culture.",
+      "try": "Play only the black keys of a piano. They are five notes that many peoples of the world would know at once.",
+      "ask": "Which notes did you hear as a child, and do others sound wrong to you because of that?"
     }
   }
 }

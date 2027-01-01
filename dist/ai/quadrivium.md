@@ -54,5 +54,6 @@ Number > Quadrivium.
 - [One law, many bodies](same-law.md): Epicurus said that the Sun is about as big as it looks. He wanted peace of mind, and there he stopped asking.
 - [Platonic solids](platonic-solids.md): Plato has five sciences on the way up, and not four. Solids stand on their own.
 - [Relativity](relativity.md): Every musical interval has a speed, and every one of these speeds draws a triangle of Pythagoras.
+- [Scales of the world](scales.md): There are two old ways to build a scale. One stacks fifths. The other joins small groups of four notes.
 - [Solomon's temple](solomons-temple.md): The temple was built on the harmonies of music.
 - [The Theosophical Society](theosophy.md): The Society was born after a talk on the lost canon of proportion of the Egyptians.

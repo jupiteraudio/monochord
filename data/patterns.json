@@ -54,6 +54,10 @@
         {
           "concept": "in-step",
           "claim": "The breath that feeds"
+        },
+        {
+          "concept": "scales",
+          "claim": "Nearly every scale"
         }
       ],
       "why": [
@@ -794,6 +798,10 @@
         {
           "concept": "sound-of-atoms",
           "claim": "Hydrogen holds"
+        },
+        {
+          "concept": "scales",
+          "claim": "The golden ratio is not"
         }
       ],
       "why": [
@@ -846,6 +854,10 @@
         {
           "concept": "molecule-shapes",
           "claim": "Pairs of electrons"
+        },
+        {
+          "concept": "scales",
+          "claim": "The steps of a scale"
         }
       ],
       "why": [
@@ -1198,6 +1210,10 @@
         {
           "concept": "music-of-the-spheres",
           "claim": "The four strings of the oud"
+        },
+        {
+          "concept": "scales",
+          "claim": "There are two old ways"
         }
       ],
       "why": [
@@ -1754,6 +1770,10 @@
         {
           "concept": "leaf-spirals",
           "claim": "Drops that push"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "All metals are children"
         }
       ],
       "why": [
@@ -1850,6 +1870,10 @@
         {
           "concept": "travelling-tales",
           "claim": "Napoleon never lived"
+        },
+        {
+          "concept": "scales",
+          "claim": "Most scales of the world"
         }
       ],
       "why": [
@@ -2514,6 +2538,10 @@
         {
           "concept": "sefirot",
           "claim": "The Zohar was written"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "Roger Bacon wrote"
         }
       ],
       "why": [
@@ -2822,6 +2850,10 @@
         {
           "concept": "alchemy",
           "claim": "The art makes nothing out of nothing"
+        },
+        {
+          "concept": "colours",
+          "claim": "One powder, two colours"
         }
       ],
       "why": [
@@ -2930,6 +2962,10 @@
         {
           "concept": "flower-of-life",
           "claim": "The pattern is built"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "When you find it black"
         }
       ],
       "why": [
@@ -2948,6 +2984,62 @@
       ],
       "test": "Ask for the shared piece and point to it: one note, one day, one brick. Where nobody can show it, it is only a manner of speaking.",
       "try": "Sing the first four notes of a scale. Then take the last one as the first of four new ones. Your voice has walked up two steps and never let go."
+    },
+    {
+      "id": "colour-number-form",
+      "name": "Colour, number and form go together",
+      "figure": "colours",
+      "lead": "A powder turns from cubes to six sides, and its black turns to red. Change one of the three, and the others often follow.",
+      "see": [
+        {
+          "concept": "colours",
+          "claim": "One powder, two colours"
+        },
+        {
+          "concept": "colours",
+          "claim": "Hot iron runs"
+        },
+        {
+          "concept": "colours",
+          "claim": "All the light we can see"
+        },
+        {
+          "concept": "quantum",
+          "claim": "The colours of glowing hydrogen"
+        },
+        {
+          "concept": "crystals",
+          "claim": "A trace of one metal"
+        },
+        {
+          "concept": "beyond-twelve",
+          "claim": "42: the degrees between a rainbow"
+        },
+        {
+          "concept": "seven",
+          "claim": "The old rainbow had five"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "The stone is three and four"
+        }
+      ],
+      "why": [
+        {
+          "by": "Physics",
+          "text": "A colour is a frequency, and a frequency depends on how far apart things stand. So form sets number, and number sets colour."
+        },
+        {
+          "by": "Tradition",
+          "text": "When each step of a path has a number, a shape and a colour, nobody forgets the order."
+        },
+        {
+          "by": "Caution",
+          "text": "In physics the three are tied. In tradition people tied them, and each school did it in its own way."
+        }
+      ],
+      "test": "Change the form and keep the substance. If the colour changes too, the tie is real. If only the book changes, it is a custom.",
+      "try": "Turn a CD in the light of a lamp. The grooves stand at one fixed distance, and your angle picks the colour."
     }
   ]
 }

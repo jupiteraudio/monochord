@@ -40,6 +40,7 @@ Etymology still to be read.
 - Leedskalnin moved the stones of Coral Castle by magnetism or by singing. Note: He said only that he knew the secret of the pyramids. [Disputed. About the past] For: Live Science, Mystery of the Coral Castle Explained, reports the stories. Against: Brian Dunning, Skeptoid, Coral Castle, episode 149, photographs of a tripod and block and tackle; Wikipedia, Coral Castle, photographs and eyewitnesses.
 - A spinning superconductor makes things above it a little lighter. Note: The teams could not rebuild his disc exactly, so the question was never fully closed. [Disputed. Can be tested] For: G. Modanese, Updating the theoretical analysis of the weak gravitational shielding experiment, on Podkletnov's experiments. Against: arXiv 2206.07574, Interaction between macroscopic quantum systems and gravity, an attempt of 2001 did not find it.
 - Gravitation pulls toward the centre of matter. Levitation pulls toward the centre of spirit. That is why birds and feathers stand for the divine. Note: Hall speaks here of symbols, and does not claim that a body floats. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 267.
+- A man will sit in the middle of a machine and turn a crank, and wings will beat the air like those of a bird. Note: So it stands in a discourse under the name of Roger Bacon, printed in English in 1597. It also promises ships without rowers and carts without horses, and all of it by art and nature, without magic. The writer admits that he has never seen the flying machine. [Single witness. About the past] For: Under the name of Roger Bacon; with Hortulanus and Calid, The Mirror of Alchimy, Discourse of Art and Nature.
 
 ## What holds it up
 
@@ -87,3 +88,4 @@ Matter > Floating bodies. Holds: Flying saucers.
 - [Crystals](crystals.md): A magnet floats above a very cold superconductor, which pushes its field out.
 - [Measured temples](measured-temples.md): In Egypt a stone with a written sheet on it was struck, and moved off out of sight.
 - [As above, so below](macrocosm-and-microcosm.md): Whoever holds the mind on the bond of body and space, or on the lightness of cotton, passes through space.
+- [Nikola Tesla](tesla.md): A man will sit in the middle of a machine and turn a crank, and wings will beat the air like those of a bird.

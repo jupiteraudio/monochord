@@ -38,5 +38,6 @@ Form > Sphere > Close packing.
 - [Crystals](crystals.md): Equal balls fill at most about 74 percent of space, as in a pile of oranges.
 - [Platonic solids](platonic-solids.md): In that stack each ball touches twelve others.
 - [Relativity](relativity.md): The world can be finite and still have no edge, as the skin of a ball has none.
+- [Scales of the world](scales.md): The steps of a scale are more even than chance would make them.
 - [The number six](six.md): Small balls lie closest in sixes, six around one. Snow and honeycomb follow.
 - [The number twelve](twelve.md): Twelve equal balls fit around one, each touching it.

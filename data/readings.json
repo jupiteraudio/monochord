@@ -8362,6 +8362,294 @@
       ],
       "url": "https://github.com/xiaopangxia/TCM-Ancient-Books",
       "read": "whole"
+    },
+    {
+      "title": "The Mirror of Alchimy",
+      "author": "Under the name of Roger Bacon",
+      "when": "1597",
+      "concepts": [
+        "alchemy",
+        "colours"
+      ],
+      "note": "Read whole: the Mirror, the Emerald Tablet with the commentary of Hortulanus, the book of Calid, and the discourse of Art and Nature. Recipes are left out.",
+      "theme": "Alchemy",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/58393",
+      "read": "whole"
+    },
+    {
+      "title": "A New Light of Alchymie",
+      "author": "Michael Sendivogius, with Paracelsus",
+      "when": "1650",
+      "concepts": [
+        "alchemy"
+      ],
+      "note": "In the queue, free and complete.",
+      "theme": "Alchemy",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/61112",
+      "read": "no"
+    },
+    {
+      "title": "Goethe’s Theory of Colours",
+      "author": "Johann Wolfgang von Goethe, tr. Eastlake",
+      "when": "1840",
+      "concepts": [
+        "colours"
+      ],
+      "note": "In the queue, free and complete.",
+      "theme": "Alchemy",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/50572",
+      "read": "no"
+    },
+    {
+      "title": "Lives of Alchemystical Philosophers",
+      "author": "Arthur Edward Waite",
+      "when": "1888",
+      "concepts": [
+        "alchemy"
+      ],
+      "note": "In the queue, free and complete.",
+      "theme": "Alchemy",
+      "kind": "Scholarship",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/68687",
+      "read": "no"
+    },
+    {
+      "title": "The Story of Alchemy and the Beginnings of Chemistry",
+      "author": "M. M. Pattison Muir",
+      "when": "1902",
+      "concepts": [
+        "alchemy"
+      ],
+      "note": "In the queue, free and complete.",
+      "theme": "Alchemy",
+      "kind": "Scholarship",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/14218",
+      "read": "no"
+    },
+    {
+      "title": "Alchemy: Ancient and Modern",
+      "author": "H. Stanley Redgrove",
+      "when": "1911",
+      "concepts": [
+        "alchemy"
+      ],
+      "note": "In the queue, free and complete.",
+      "theme": "Alchemy",
+      "kind": "Scholarship",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/43240",
+      "read": "no"
+    },
+    {
+      "title": "Hidden Symbolism of Alchemy and the Occult Arts",
+      "author": "Herbert Silberer",
+      "when": "1917",
+      "concepts": [
+        "alchemy"
+      ],
+      "note": "In the queue, free and complete.",
+      "theme": "Alchemy",
+      "kind": "Scholarship",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/27755",
+      "read": "no"
+    },
+    {
+      "title": "The Mystery and Romance of Alchemy and Pharmacy",
+      "author": "C. J. S. Thompson",
+      "when": "1897",
+      "concepts": [
+        "alchemy"
+      ],
+      "note": "In the queue, free and complete.",
+      "theme": "Alchemy",
+      "kind": "Scholarship",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/47004",
+      "read": "no"
+    },
+    {
+      "title": "Opticks",
+      "author": "Isaac Newton",
+      "when": "1704",
+      "concepts": [
+        "colours"
+      ],
+      "note": "In the queue, free and complete.",
+      "theme": "Alchemy",
+      "kind": "Original text",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/33504",
+      "read": "no"
+    },
+    {
+      "title": "Convergent evolution in a large cross-cultural database of musical scales",
+      "author": "John McBride, Sam Passmore and Tsvi Tlusty",
+      "when": "2023",
+      "concepts": [
+        "scales"
+      ],
+      "note": "We use its free collection of scales, DaMuSc, and counted in it ourselves.",
+      "theme": "Music and harmony",
+      "kind": "Scholarship",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "url": "https://arxiv.org/abs/2108.00842",
+      "read": "part"
+    },
+    {
+      "title": "The Modes of Ancient Greek Music",
+      "author": "David Binning Monro",
+      "when": "1894",
+      "concepts": [
+        "scales",
+        "music-of-the-spheres"
+      ],
+      "note": "In the queue, free and complete.",
+      "theme": "Music and harmony",
+      "kind": "Scholarship",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/40288",
+      "read": "no"
+    },
+    {
+      "title": "The World’s Earliest Music",
+      "author": "Hermann Smith",
+      "when": "1904",
+      "concepts": [
+        "scales"
+      ],
+      "note": "In the queue, free and complete.",
+      "theme": "Music and harmony",
+      "kind": "Scholarship",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/53039",
+      "read": "no"
+    },
+    {
+      "title": "The Art of Music, volume 1",
+      "author": "Daniel Gregory Mason (editor)",
+      "when": "1915",
+      "concepts": [
+        "scales"
+      ],
+      "note": "In the queue, free and complete.",
+      "theme": "Music and harmony",
+      "kind": "Scholarship",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/65658",
+      "read": "no"
+    },
+    {
+      "title": "Curiosities of Music",
+      "author": "Louis C. Elson",
+      "when": "1880",
+      "concepts": [
+        "scales"
+      ],
+      "note": "In the queue, free and complete.",
+      "theme": "Music and harmony",
+      "kind": "Scholarship",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/66216",
+      "read": "no"
+    },
+    {
+      "title": "Piano Tuning",
+      "author": "Jerry Cree Fischer",
+      "when": "1907",
+      "concepts": [
+        "scales",
+        "music-of-the-spheres"
+      ],
+      "note": "In the queue, free and complete.",
+      "theme": "Music and harmony",
+      "kind": "Scholarship",
+      "eras": [
+        "reformations"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "url": "https://www.gutenberg.org/ebooks/17571",
+      "read": "no"
     }
   ]
 }

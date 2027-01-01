@@ -80,4 +80,5 @@ Number > Numbers and their meanings > The number eight.
 - [The number nine](nine.md): The eighth sphere sings to the ninth, and it sings without a sound.
 - [Astrology since 1900](modern-astrology.md): A school in Hamburg reads eight planets that nobody has ever seen.
 - [Numbers and their meanings](numbers.md): Each number has a planet, and all schools agree on which.
+- [Scales of the world](scales.md): Every people on Earth makes the eighth note the same as the first.
 - [The number three](three.md): Three is justice, because it stands in the middle between doing wrong and suffering it.

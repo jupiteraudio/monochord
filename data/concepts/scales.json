@@ -1,0 +1,170 @@
+{
+  "id": "scales",
+  "name": "Scales of the world",
+  "also": [
+    "musical scale",
+    "mode",
+    "maqam",
+    "raga",
+    "gamelan",
+    "tuning",
+    "pentatonic",
+    "interval"
+  ],
+  "numbers": [
+    5,
+    7,
+    12
+  ],
+  "summary": "Every people chooses a few steps from the endless slope of pitch. The choices differ everywhere, and yet they have a family likeness.",
+  "roots": [],
+  "roots_note": "Scale comes from the Latin scala, ladder.",
+  "timeline": [
+    {
+      "year": 2023,
+      "when": "2023",
+      "text": "A free collection of scales from all over the world is published, with a study.",
+      "source": "mcbride-2023",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "Most scales of the world have five or seven notes.",
+      "sources": [
+        {
+          "id": "mcbride-2023",
+          "at": ""
+        },
+        {
+          "id": "own-queries",
+          "at": "question 76"
+        }
+      ],
+      "links": [
+        "five",
+        "seven"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Of 497 scales measured on instruments and voices, 193 have five notes and 245 have seven. Six is rare. Scales from Java and Thailand are many in this collection, and those from voices are few."
+    },
+    {
+      "text": "Nearly every scale holds a fifth somewhere.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 76"
+        },
+        {
+          "id": "mcbride-2023",
+          "at": ""
+        }
+      ],
+      "links": [
+        "music-of-the-spheres",
+        "in-step"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "In 93 of 100 measured scales two notes stand within a fifth of a piano step of 3 to 2. In scales drawn by lot it is 73. So luck alone gives many fifths, and people add more."
+    },
+    {
+      "text": "One distance is avoided almost everywhere: half an octave, the tritone.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 76"
+        },
+        {
+          "id": "mcbride-2023",
+          "at": ""
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Only 18 of 100 measured scales have it, against 48 by lot. Europe has a story that it was the devil in music. The habit is much wider than the story."
+    },
+    {
+      "text": "The golden ratio is not a tone that people look for.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 76"
+        }
+      ],
+      "links": [
+        "golden-ratio",
+        "implosion"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "As an interval it is 833 hundredths of a piano step. In the scales of the world it comes up 4.2 times in a hundred, and by lot 3.8 times. The fifth comes up 8.8 times."
+    },
+    {
+      "text": "The steps of a scale are more even than chance would make them.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 76"
+        },
+        {
+          "id": "mcbride-2023",
+          "at": ""
+        }
+      ],
+      "links": [
+        "circle",
+        "close-packing"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Many scales with seven notes come close to seven equal steps, in Thailand as in Malawi and Guinea. Nobody there copied from the other, as far as we know. Notes, too, seem to keep their distance."
+    },
+    {
+      "text": "Every people on Earth makes the eighth note the same as the first.",
+      "sources": [
+        {
+          "id": "mcbride-2023",
+          "at": "named there as a common opinion"
+        }
+      ],
+      "links": [
+        "eight",
+        "cosmic-octave"
+      ],
+      "against": [
+        {
+          "id": "mcbride-2023",
+          "at": ""
+        }
+      ],
+      "sort": "taught",
+      "note": "Nearly everywhere, yes. Of 60 studies 46 speak for the octave and 3 against it. So it is very wide, and not without exception."
+    },
+    {
+      "text": "There are two old ways to build a scale. One stacks fifths. The other joins small groups of four notes.",
+      "sources": [
+        {
+          "id": "tetrachord-wp",
+          "at": ""
+        },
+        {
+          "id": "leijing-tuyi",
+          "at": "on the pitch pipes"
+        }
+      ],
+      "links": [
+        "music-of-the-spheres",
+        "four",
+        "quadrivium"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Stacking fifths was worked out both in Greece and in China. Groups of four carried the theory of the Greeks. Both meet in the octave: two groups of four and one whole tone fill it exactly."
+    }
+  ]
+}

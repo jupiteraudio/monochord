@@ -63,6 +63,7 @@ Form > Golden ratio. Holds: Pentagram, Leaf spirals, Phi, pi and four, Implosion
 - [Platonic solids](platonic-solids.md): The dodecahedron and the golden ratio belong together.
 - [Quantum](quantum.md): In a magnet near absolute zero, the two lowest tones come close to the golden ratio.
 - [The resonant room](resonant-room.md): By size, material, line and curve a builder can call up a chosen feeling in the person who looks.
+- [Scales of the world](scales.md): The golden ratio is not a tone that people look for.
 - [The number seven](seven.md): The tomb of Christian Rosenkreutz had seven sides, each five feet wide and eight feet high.
 - [The Theosophical Society](theosophy.md): Kandinsky and Mondrian took part of their way to abstract painting from Theosophy.
 - [Vesica piscis](vesica-piscis.md): Dürer did not use the name for a sacred form.

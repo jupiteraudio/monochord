@@ -170,6 +170,22 @@
       "against": [],
       "note": "An old remark on what is now called the placebo effect. It was made about all medicine, long before homeopathy.",
       "sort": "taught"
+    },
+    {
+      "text": "A charm has no power of its own. But it can give the sick person courage, and the soul has great power over the body.",
+      "sources": [
+        {
+          "id": "mirror-1597",
+          "at": "Discourse of Art and Nature"
+        }
+      ],
+      "links": [
+        "crystals",
+        "alchemy"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The discourse is printed under the name of Roger Bacon and leans on Avicenna and a physician called Constantinus. It calls magic signs false, and still lets the doctor use them for this one reason. Today this is called the placebo effect."
     }
   ]
 }

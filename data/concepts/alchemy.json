@@ -360,6 +360,105 @@
       "against": [],
       "sort": "tested",
       "note": "Mix the two and you get a black powder. Heat it in a closed flask, and it settles on the glass as bright red. China made it first, and the West learned it from the Islamic world. So black and then red, as in the Work, could be seen in a flask. Rulers of China took it to live for ever, and some of them died of it."
+    },
+    {
+      "text": "So many colours, so many names.",
+      "sources": [
+        {
+          "id": "mirror-1597",
+          "at": "The Mirror, chapter 6"
+        }
+      ],
+      "links": [
+        "colours"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The stone gets a new name for every colour it takes on. Whoever does not know this thinks that the books speak of many things. They speak of one thing at many hours."
+    },
+    {
+      "text": "When you find it black, know that the white is hidden inside. And in the white the red is hidden.",
+      "sources": [
+        {
+          "id": "mirror-1597",
+          "at": "The Mirror, chapter 6"
+        }
+      ],
+      "links": [
+        "colours",
+        "two"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "So black is not a failure. It is the coat of the next step. Between white and red lies the colour of ash, and the book says: do not despise the ashes."
+    },
+    {
+      "text": "The stone is three and four at once: three colours, black, white and red, and four elements.",
+      "sources": [
+        {
+          "id": "mirror-1597",
+          "at": "Hortulanus on the Emerald Tablet, chapter 13"
+        }
+      ],
+      "links": [
+        "three",
+        "four",
+        "seven"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Three and four make seven, the number that joins soul and body in older books. The fourth colour, yellow, had often fallen out by then: many writers after the 15th century counted it as part of the red."
+    },
+    {
+      "text": "Like rejoices in like, and likeness is the cause of friendship.",
+      "sources": [
+        {
+          "id": "mirror-1597",
+          "at": "The Mirror, chapter 7"
+        }
+      ],
+      "links": [
+        "resonance",
+        "sefirot"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "This is why, the book says, a metal takes in only what is near to its own nature. Ashlag says almost the same of souls, and a string answers only its own tone."
+    },
+    {
+      "text": "All metals are children of one pair, sulphur and mercury. Gold is the one that was finished.",
+      "sources": [
+        {
+          "id": "mirror-1597",
+          "at": "The Mirror, chapter 2"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "In this picture lead is not another thing than gold. It lacks purity, colour and time in the fire. Chemistry decided otherwise: each metal is an element of its own. Yet the elements are again built from a few same parts."
+    },
+    {
+      "text": "Roger Bacon wrote The Mirror of Alchimy.",
+      "sources": [
+        {
+          "id": "mirror-1597",
+          "at": "title page"
+        }
+      ],
+      "links": [
+        "western-esotericism"
+      ],
+      "against": [
+        {
+          "id": "mirror-wp",
+          "at": ""
+        }
+      ],
+      "sort": "past",
+      "note": "The title page of 1597 says so. Today the book is given to somebody unknown between the 13th and the 15th century."
     }
   ]
 }

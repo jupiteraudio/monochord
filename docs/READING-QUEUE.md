@@ -2,6 +2,45 @@
 
 Every text that is here and still to be read, in order. A night reads about 1,000 thousand characters, as measured on 31 December. The first estimate of 2,400 was too high. Update the list after each round.
 
+## First: alchemy and colour (Tommy, 1 January 2027, evening)
+
+Alchemy goes first. Of every four runs two read here, one reads music (next list), and one reads the older lists below, beginning with Laitman. After every book: compare its colours, numbers and forms with everything read before, and file what fits in Colours, Alchemy and the patterns.
+
+| Text | Size, thousand characters |
+|---|---|
+| The Mirror of Alchimy, 1597 | read whole on 1 January 2027 |
+| A New Light of Alchymie, Sendivogius and Paracelsus, 1650 | 514 |
+| Opticks, Newton | 561 |
+| Goethe's Theory of Colours | 568 |
+| Alchemy: Ancient and Modern, Redgrove | 259 |
+| The Story of Alchemy, Muir | 292 |
+| Lives of Alchemystical Philosophers, Waite | 580 |
+| Hidden Symbolism of Alchemy, Silberer | 672 |
+| The Mystery and Romance of Alchemy and Pharmacy, Thompson | 383 |
+| De Re Metallica, the rest | 1,770 |
+
+Online, page by page: Atalanta fugiens (Furnace and Fugue), the Splendor Solis, the Greek alchemists (Berthelot), the Rosarium.
+
+## Second: music, all theory and the build of every system (Tommy, 1 January 2027, night)
+
+Ask of each system: how many notes, which intervals, how it is built (fifths, groups of four, equal steps, free), what gives it movement (mode, raga, maqam, patet), how time is counted, and what the makers say it means. Then compare with the numbers, forms and colours found elsewhere.
+
+| Text | Size, thousand characters |
+|---|---|
+| DaMuSc, scales of the world, with its study | counted on 1 January; the study still to be read whole |
+| The Modes of Ancient Greek Music, Monro | 261 |
+| The World's Earliest Music, Hermann Smith | 529 |
+| The Art of Music, volume 1, Mason | 1,013 |
+| Curiosities of Music, Elson | 506 |
+| A Popular History of the Art of Music, Mathews | 742 |
+| Piano Tuning, Fischer | 217 |
+| Essentials of Music Theory, Gardner | 74 |
+| Simple Counterpoint, Friedrich Lehmann | 50 |
+| Musical Instruments, Engel | 191 |
+| Acoustics of Auditoriums, Watson | 60 |
+
+Systems still without a good book here: India (raga, shruti, tala), the Arab world, Turkey and Iran (maqam, makam, dastgah), China, Japan, Java and Bali, Byzantium, Africa, counterpoint and harmony in Europe, twelve notes and after, just intonation. Free but not here yet: Helmholtz, On the Sensations of Tone; Ellis, On the Musical Scales of Various Nations (1885); Aristoxenus, Harmonics (Macran); Fox Strangways, The Music of Hindostan; Van Aalst, Chinese Music; Rameau, Treatise on Harmony. To buy or borrow, best first: Sethares, Tuning, Timbre, Spectrum, Scale; Partch, Genesis of a Music; Danielou, Music and the Power of Sound; Barker, Greek Musical Writings; Touma, The Music of the Arabs; Farhat, The Dastgah Concept in Persian Music.
+
 ## Books given by Tommy
 
 | Text | Size, thousand characters | Night it is done, about |

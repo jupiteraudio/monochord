@@ -36,6 +36,7 @@ Matter > One law, many bodies. Holds: Gravity and electricity, Relativity, Symme
 
 ## Connected to
 
+- [Colours](colours.md): Hot iron runs through its own row: black, red, orange, yellow, white. Every other solid does the same at the same heat.
 - [The electric body](electric-body.md): The heart has a magnetic field. At the chest it is about half a million times weaker than the Earth's.
 - [Gravity and electricity](gravity-and-charge.md): Gravity and electricity fade in the same way: twice as far, a quarter as strong.
 - [Omens](omens.md): The search for signs taught people to look. The liver led to anatomy, the sky to astronomy.

@@ -87,6 +87,7 @@ Number > Numbers and their meanings > The number seven.
 - [Reading a birth chart](birth-chart.md): Each age of life belongs to a planet, from the Moon for a baby to Saturn for the old.
 - [Chakras](chakras.md): Six lotuses stand one above the other along the spine, and a seventh, with a thousand petals, crowns the head.
 - [Chinese medicine](chinese-medicine.md): A girl changes in steps of seven years, a boy in steps of eight.
+- [Colours](colours.md): All the light we can see spans a little less than one octave.
 - [Crystals](crystals.md): Each planet and each sign of the zodiac has its own stones, but the old lists do not agree. The emerald, for one, goes to Jupiter and also to Venus.
 - [Cube](cube.md): The Kaaba in Mecca is built close to a cube, though its sides are not quite equal.
 - [The number eight](eight.md): Above the seven planets lies an eighth nature. The soul lays down one fault at each sphere and enters it free, singing.
@@ -99,6 +100,7 @@ Number > Numbers and their meanings > The number seven.
 - [The number one](one.md): White light holds many colours. A prism spreads them, a lens gathers them, and the light is white again.
 - [Signs of the planets](planet-glyphs.md): The signs of the planets go back to Greek handwriting of late antiquity.
 - [Squares of the planets](planetary-squares.md): Each planet has its square: Saturn three rows, Jupiter four, Mars five, the Sun six, Venus seven, Mercury eight, the Moon nine.
+- [Scales of the world](scales.md): Most scales of the world have five or seven notes.
 - [Sefirot](sefirot.md): A ladder is there to reach the attic. Whoever stops halfway has not understood the ladder.
 - [Western esotericism](western-esotericism.md): Seven is the birthday of the world: a feast for all the Earth, not for one city.
 - [Tetractys](tetractys.md): Within ten, seven neither makes another number nor is made by one. So it was called motherless, and likened to the ruler of all.

@@ -8321,5 +8321,113 @@
     "rights": "Free to read, short passage read",
     "url": "https://www.chabad.org/article.aspx?aid=1254056",
     "witness": "chabad-count"
+  },
+  {
+    "id": "mirror-1597",
+    "author": "Under the name of Roger Bacon; with Hortulanus and Calid",
+    "short": "The Mirror of Alchimy",
+    "title": "The Mirror of Alchimy",
+    "year": 1597,
+    "when": "1597",
+    "kind": "primary",
+    "rights": "Public domain, read whole",
+    "url": "https://www.gutenberg.org/ebooks/58393",
+    "witness": "mirror-1597"
+  },
+  {
+    "id": "mirror-wp",
+    "author": "Wikipedia",
+    "short": "Wikipedia",
+    "title": "The Mirror of Alchimy",
+    "year": 2026,
+    "when": "2026",
+    "kind": "reference",
+    "rights": "CC BY-SA",
+    "url": "https://en.wikipedia.org/wiki/The_Mirror_of_Alchimy",
+    "witness": "mirror-wp"
+  },
+  {
+    "id": "magnum-opus-wp",
+    "author": "Wikipedia",
+    "short": "Wikipedia",
+    "title": "Magnum opus (alchemy)",
+    "year": 2026,
+    "when": "2026",
+    "kind": "reference",
+    "rights": "CC BY-SA",
+    "url": "https://en.wikipedia.org/wiki/Magnum_opus_(alchemy)",
+    "witness": "magnum-opus-wp"
+  },
+  {
+    "id": "miguel-2014",
+    "author": "Catarina Miguel and others",
+    "short": "Miguel",
+    "title": "The alchemy of red mercury sulphide: the production of vermilion for medieval art",
+    "year": 2014,
+    "when": "2014",
+    "kind": "scholarship",
+    "rights": "Abstract read",
+    "url": "https://docentes.fct.unl.pt/jdvp/publications/alchemy-red-mercury-sulphide-production-vermilion-medieval-art-0",
+    "witness": "miguel-2014"
+  },
+  {
+    "id": "hardin-colour",
+    "author": "C. L. Hardin",
+    "short": "Hardin",
+    "title": "Berlin and Kay Theory",
+    "year": 2013,
+    "when": "2013",
+    "kind": "scholarship",
+    "rights": "Free to read, short passage read",
+    "url": "https://sites.socsci.uci.edu/~kjameson/ECST/Hardin_BerlinKayTheory.pdf",
+    "witness": "hardin-colour"
+  },
+  {
+    "id": "lindsey-2009",
+    "author": "Delwin Lindsey and Angela Brown",
+    "short": "Lindsey",
+    "title": "World Color Survey color naming reveals universal motifs and their within-language diversity",
+    "year": 2009,
+    "when": "2009",
+    "kind": "scholarship",
+    "rights": "Free to read, short passage read",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2775038",
+    "witness": "lindsey-2009"
+  },
+  {
+    "id": "draper-wp",
+    "author": "Wikipedia",
+    "short": "Wikipedia",
+    "title": "Draper point",
+    "year": 2026,
+    "when": "2026",
+    "kind": "reference",
+    "rights": "CC BY-SA",
+    "url": "https://en.wikipedia.org/wiki/Draper_point",
+    "witness": "draper-wp"
+  },
+  {
+    "id": "blackbody-wp",
+    "author": "Wikipedia",
+    "short": "Wikipedia",
+    "title": "Black-body radiation",
+    "year": 2026,
+    "when": "2026",
+    "kind": "reference",
+    "rights": "CC BY-SA",
+    "url": "https://en.wikipedia.org/wiki/Black-body_radiation",
+    "witness": "blackbody-wp"
+  },
+  {
+    "id": "mcbride-2023",
+    "author": "John McBride, Sam Passmore and Tsvi Tlusty",
+    "short": "McBride",
+    "title": "Convergent evolution in a large cross-cultural database of musical scales",
+    "year": 2023,
+    "when": "2023",
+    "kind": "scholarship",
+    "rights": "Free to read; data DaMuSc, CC BY 4.0, used here",
+    "url": "https://arxiv.org/abs/2108.00842",
+    "witness": "mcbride-2023"
   }
 ]

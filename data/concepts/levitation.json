@@ -390,6 +390,22 @@
       "against": [],
       "note": "Hall speaks here of symbols, and does not claim that a body floats.",
       "sort": "taught"
+    },
+    {
+      "text": "A man will sit in the middle of a machine and turn a crank, and wings will beat the air like those of a bird.",
+      "sources": [
+        {
+          "id": "mirror-1597",
+          "at": "Discourse of Art and Nature"
+        }
+      ],
+      "links": [
+        "flying-saucers",
+        "tesla"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "So it stands in a discourse under the name of Roger Bacon, printed in English in 1597. It also promises ships without rowers and carts without horses, and all of it by art and nature, without magic. The writer admits that he has never seen the flying machine."
     }
   ],
   "common": [

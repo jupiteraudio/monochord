@@ -88,6 +88,7 @@ Form > Circle. Holds: Vesica piscis.
 - [Quadrivium](quadrivium.md): Arithmetic studies quantity by itself, and music quantity in relation. Geometry studies size at rest, and astronomy size in motion.
 - [The resonant room](resonant-room.md): People call rounded rooms beautiful more often than straight-lined ones.
 - [One law, many bodies](same-law.md): Mathematics made for one purpose turns out to describe quite another.
+- [Scales of the world](scales.md): The steps of a scale are more even than chance would make them.
 - [Sefirot](sefirot.md): The end comes first in the thought and last in the work, as with a house.
 - [Symmetry](symmetry.md): For each smooth symmetry in the laws of nature, something stays the same for ever.
 - [Thoth of Atlantis](thoth-of-atlantis.md): Hounds guard the edge of time. They move only through corners, never through curves, so a circle keeps you safe.
