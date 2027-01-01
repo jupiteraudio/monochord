@@ -104,6 +104,7 @@ Sound > Resonance > Transduction.
 - [Crystals](crystals.md): A trace of one metal makes the ruby red and the emerald green.
 - [Cymatics](cymatics.md): Sand on a sounding plate moves to the lines that stay still.
 - [The electric body](electric-body.md): The heart has a magnetic field. At the chest it is about half a million times weaker than the Earth's.
+- [Genesis](genesis.md): The world begins with a sentence. God says: let there be light. And it is there.
 - [Gospel of Thomas](gospel-of-thomas.md): Light is in all things: in split wood and under a lifted stone.
 - [Gravity and electricity](gravity-and-charge.md): Light is electricity and magnetism taking turns. Two numbers measured on a table, with coils and plates, give its speed.
 - [Homeopathy](homeopathy.md): Shaking and diluting raise the power of a remedy.

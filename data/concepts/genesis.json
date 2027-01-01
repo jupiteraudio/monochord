@@ -1,0 +1,307 @@
+{
+  "id": "genesis",
+  "name": "Genesis",
+  "also": [
+    "Bereshit",
+    "creation",
+    "Noah",
+    "Abraham",
+    "Jacob",
+    "Torah",
+    "Bible"
+  ],
+  "numbers": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    12,
+    40
+  ],
+  "summary": "The first book of the Torah. It begins with light and ends with one family in a foreign land. Three faiths tell its stories as their own.",
+  "roots": [],
+  "roots_note": "Genesis is Greek for coming into being. In Hebrew the book is called by its first word, Bereshit: in the beginning.",
+  "timeline": [],
+  "claims": [
+    {
+      "text": "The world begins with a sentence. God says: let there be light. And it is there.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Genesis 1:1-5"
+        }
+      ],
+      "links": [
+        "one",
+        "transduction"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Ten times in the first chapter it says: and God said. Sun and Moon come only on the fourth day. So the first light is older than every lamp."
+    },
+    {
+      "text": "First three days of parting, then three days of filling. What is made on day four, five and six moves into the rooms of day one, two and three.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Genesis 1"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 78"
+        }
+      ],
+      "links": [
+        "three",
+        "six",
+        "seven"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Light and dark get Sun and Moon. Sea and sky get fish and birds. The dry land gets animals and people. The seventh day stands outside the pairs: nothing is made on it but rest."
+    },
+    {
+      "text": "The book tells the beginning twice. Once people come last, male and female together. Once the man comes before the trees and the beasts.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Genesis 1:24-27; 2:4-22"
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Believers often read the second as a closer look at the sixth day. Many scholars see two older texts that somebody set side by side and did not smooth out."
+    },
+    {
+      "text": "One river goes out of Eden and becomes four.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Genesis 2:10-14"
+        }
+      ],
+      "links": [
+        "four",
+        "world-tree"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Two of the four everyone can find on a map, Tigris and Euphrates. The other two nobody has found for sure. In the middle of the garden stands a tree, as in the North and in India."
+    },
+    {
+      "text": "Jabal keeps the herds, Jubal plays harp and pipe, Tubal-cain forges bronze and iron: three brothers, and with them cattle, music and metal.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Genesis 4:20-22"
+        }
+      ],
+      "links": [
+        "music-of-the-spheres",
+        "alchemy",
+        "three"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "So the first musician and the first smith are brothers. Greece tells that Pythagoras found the intervals at a forge. The link between hammer and tone is older than the sum behind it."
+    },
+    {
+      "text": "All nineteen ages from Adam to Noah end in 0, 2, 5 or 7. They are whole fives, or whole fives and seven more.",
+      "sources": [
+        {
+          "id": "christensen-ages",
+          "at": ""
+        },
+        {
+          "id": "jps-1917",
+          "at": "Genesis 5"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 78"
+        }
+      ],
+      "links": [
+        "five",
+        "seven",
+        "number-series"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "If the last figures fell by chance, this would happen once in about 36 million cases. So the ages were made to a plan and not copied from a register. What the plan meant is not known."
+    },
+    {
+      "text": "Enoch lives 365 years, and then he is not there, for God takes him.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Genesis 5:21-24"
+        }
+      ],
+      "links": [
+        "beyond-twelve",
+        "angels"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Everyone else in the list dies. He alone has as many years as the year has days. Later books tell how he travels through the heavens and learns the paths of the stars."
+    },
+    {
+      "text": "Methuselah, the oldest of all, dies in the year of the flood.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Genesis 5; 7:6"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 78"
+        }
+      ],
+      "links": [
+        "number-series"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "The text does not say it. It comes out when you add: he is born in the year 687 after Adam, lives 969 years, and the flood comes in 1656. Another old version of the text, the Greek, has other numbers."
+    },
+    {
+      "text": "The flood lasts one turn of the Sun, told in months of the Moon.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Genesis 7:11; 8:14"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 78"
+        }
+      ],
+      "links": [
+        "great-year",
+        "twelve"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "It begins on the 17th day of the second month and ends on the 27th day of the same month a year later. Twelve moons are 354 days. Eleven more, counted with both ends, make 365."
+    },
+    {
+      "text": "In Babylon the man in the ship sends out three birds: a dove, a swallow and a raven. In Genesis it is a raven and a dove.",
+      "sources": [
+        {
+          "id": "thetorah-birds",
+          "at": ""
+        },
+        {
+          "id": "jps-1917",
+          "at": "Genesis 8:6-12"
+        }
+      ],
+      "links": [
+        "first-gods",
+        "travelling-tales"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The stories of Babylon were mostly written down earlier. So scholars think that one flows into the other. Each asks something different: there the gods are kept awake by the noise of people, here it is about right and wrong."
+    },
+    {
+      "text": "The sign that it will not happen again is a bow in the clouds.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Genesis 9:12-17"
+        }
+      ],
+      "links": [
+        "colours",
+        "circle"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "It is a promise to people and animals alike, and God hangs the bow there to remind himself. The rainbow can be seen only with the Sun at your back and rain before you: both must be there."
+    },
+    {
+      "text": "The whole earth had one language. Then they built a tower to heaven, and nobody understood his neighbour.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Genesis 11:1-9"
+        }
+      ],
+      "links": [
+        "one",
+        "gematria"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The name Babel is heard here as confusion. In the language of Babylon it was read as gate of god."
+    },
+    {
+      "text": "Jacob sleeps with a stone under his head and dreams of a ladder. Angels go up on it, and down.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Genesis 28:10-22"
+        }
+      ],
+      "links": [
+        "angels",
+        "sefirot",
+        "seven"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "They go up first, so they were already below. In the morning he sets the stone upright, pours oil on it and calls the place the gate of heaven. Ashlag named his commentary after this ladder."
+    },
+    {
+      "text": "The younger one gets the blessing: Abel before Cain, Isaac before Ishmael, Jacob before Esau, Rachel before Leah.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Genesis 4; 21; 27; 29"
+        }
+      ],
+      "links": [
+        "first-gods"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "It goes against the custom of the time, and the book says so itself: here the younger is not given before the first-born. The one passed over is not forgotten. Ishmael too becomes the father of twelve princes."
+    },
+    {
+      "text": "Two quarrel about water. Isaac does not fight for his well. He digs a third one and calls it Room.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Genesis 26:17-22"
+        }
+      ],
+      "links": [
+        "three"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The first two wells he names Quarrel and Hostility. Rehoboth, the third, means wide places."
+    },
+    {
+      "text": "Will you spare the city for fifty good people? For forty-five? For ten?",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Genesis 18:22-33"
+        }
+      ],
+      "links": [
+        "ten"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Abraham bargains with God for the lives of strangers, in six steps down to ten. He asks: shall the judge of all the earth not do justly?"
+    }
+  ]
+}

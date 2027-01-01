@@ -77,6 +77,7 @@ Number > Numbers and their meanings > The number one.
 - [The electric body](electric-body.md): The heart's field is five thousand times stronger than the brain's, and reaches metres into the room.
 - [The first gods](first-gods.md): First came Chaos, says Hesiod. Then came Earth, the deep, and Love.
 - [The number four](four.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
+- [Genesis](genesis.md): The world begins with a sentence. God says: let there be light. And it is there.
 - [Gravity and electricity](gravity-and-charge.md): And yet the weak one rules the sky. Charges come in two kinds and cancel. Weight comes in one kind and only adds up.
 - [Falling into step](in-step.md): A galloping horse breathes once with each stride.
 - [As above, so below](macrocosm-and-microcosm.md): The world was made from the body of one giant being, Purusha: the Moon from his mind, the Sun from his eye. One quarter of him is all creatures, and three quarters are immortal in heaven.

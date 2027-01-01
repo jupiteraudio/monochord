@@ -91,6 +91,7 @@ Number > Numbers and their meanings > The number four.
 - [The number three](three.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
 - [As above, so below](macrocosm-and-microcosm.md): The harvest needs earth, water, wind and light. In the same way the soul needs faith to root in, hope to drink, love to grow in and knowledge to ripen.
 - [Gods that travel](travelling-gods.md): Four peoples were said to serve four elements: Egypt water, Phrygia earth, Syria air and Persia fire.
+- [Genesis](genesis.md): One river goes out of Eden and becomes four.
 - [Houses and quarters](houses.md): The horizon and the south line cut the sky in four quarters.
 - [Falling into step](in-step.md): In deep sleep the heart often beats exactly four times to one breath.
 - [Law of octaves](law-of-octaves.md): The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number.

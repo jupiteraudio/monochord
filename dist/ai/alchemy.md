@@ -81,6 +81,7 @@ Teachings > Western esotericism > Alchemy.
 - [Circle](circle.md): Make a circle out of man and woman, then a square, then a triangle, then a circle again. That is the stone of the wise.
 - [The first gods](first-gods.md): There were five ages of mankind: gold, silver, bronze, the heroes, and iron.
 - [Gematria](gematria.md): A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55.
+- [Genesis](genesis.md): Jabal keeps the herds, Jubal plays harp and pipe, Tubal-cain forges bronze and iron: three brothers, and with them cattle, music and metal.
 - [Homeopathy](homeopathy.md): A charm has no power of its own. But it can give the sick person courage, and the soul has great power over the body.
 - [The number one](one.md): In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements.
 - [Signs of the planets](planet-glyphs.md): One set of signs serves the planets, the metals and the sexes.

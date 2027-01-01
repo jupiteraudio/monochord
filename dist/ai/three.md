@@ -79,6 +79,7 @@ Number > Numbers and their meanings > The number three.
 - [The first gods](first-gods.md): Three kings rule heaven in turn, and each one falls to his youngest son.
 - [The number five](five.md): Five is marriage, because it joins the first even number with the first odd one.
 - [The number four](four.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
+- [Genesis](genesis.md): First three days of parting, then three days of filling. What is made on day four, five and six moves into the rooms of day one, two and three.
 - [Falling into step](in-step.md): The simpler the ratio, the wider the door. One to one catches most easily, then two to one, then three to two.
 - [As above, so below](macrocosm-and-microcosm.md): There are three worlds, elementary, celestial and intellectual, and each lower one is ruled by the one above.
 - [Planets beyond Saturn](newer-planets.md): Neptune goes round three times while Pluto goes round twice.

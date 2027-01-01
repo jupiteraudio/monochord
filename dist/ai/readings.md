@@ -366,7 +366,7 @@
 - The Art of Music, volume 1, Daniel Gregory Mason (editor), 1915. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/65658
 - Curiosities of Music, Louis C. Elson, 1880. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/66216
 - Piano Tuning, Jerry Cree Fischer, 1907. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/17571
-- The Torah and the Hebrew Bible, Jewish Publication Society, 1917, about the 10th to 2nd century BC. Searched, every page. Counted for numbers, colours and metals. To be read whole. https://www.sefaria.org/texts/Tanakh
+- The Torah and the Hebrew Bible, Jewish Publication Society, 1917, about the 10th to 2nd century BC. Read in part. Read so far: Genesis 1 to 36, in English, with the Hebrew beside it. https://www.sefaria.org/texts/Tanakh
 - The New Testament, King James Version, 1st to 2nd century. Searched, every page. Counted for numbers, colours and metals. To be read whole. https://www.gutenberg.org/ebooks/30
 - The Quran, tr. Marmaduke Pickthall, 7th century. Searched, every page. Counted for numbers, colours and metals. To be read whole. https://www.gutenberg.org/ebooks/16955
 - The Apocrypha, King James translators, 3rd century BC to 1st century. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/124
@@ -986,3 +986,5 @@
 - The Holy Scriptures according to the Masoretic Text, Jewish Publication Society, 1917. Cited in the almanac. https://www.sefaria.org/texts/Tanakh
 - The Bible, King James Version, Translators of King James, 1611. Cited in the almanac. https://www.gutenberg.org/ebooks/30
 - The Meaning of the Glorious Koran, The Quran, translated by Marmaduke Pickthall, 1930. Cited in the almanac. https://www.gutenberg.org/ebooks/16955
+- Did people live to be hundreds of years old before the Flood?, Duane Christensen, after Umberto Cassuto and Nahum Sarna, date not checked. Cited in the almanac. https://mail.jbburnett.com/resources/ot/christensen-patr-ages.pdf
+- The Motif of Releasing Birds in Ancient Near Eastern Flood Stories, TheTorah.com, 2017. Cited in the almanac. https://www.thetorah.com/article/the-motif-of-releasing-birds-in-ane-flood-stories

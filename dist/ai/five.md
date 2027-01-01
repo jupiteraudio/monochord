@@ -81,6 +81,7 @@ Number > Numbers and their meanings > The number five.
 - [Sphere](sphere.md): A stone tower in Japan stacks five shapes: a cube for earth, a sphere for water, a pyramid for fire, a half-moon for wind and a jewel for space.
 - [Platonic solids](platonic-solids.md): A stone tower in Japan stacks five shapes: a cube for earth, a sphere for water, a pyramid for fire, a half-moon for wind and a jewel for space.
 - [Numbers and their meanings](numbers.md): Each element has two numbers, five apart: water 1 and 6, fire 2 and 7, wood 3 and 8, metal 4 and 9. Earth has 5.
+- [Genesis](genesis.md): All nineteen ages from Adam to Noah end in 0, 2, 5 or 7. They are whole fives, or whole fives and seven more.
 - [Planets beyond Saturn](newer-planets.md): Five bodies are officially dwarf planets: Ceres, Pluto, Haumea, Makemake and Eris.
 - [The number nine](nine.md): One to nine in a square give fifteen in every row, column and diagonal. A turtle brought the figure out of the river Luo.
 - [Phi, pi and four](phi-pi-four.md): Phi is twice the cosine of a fifth of pi. That is exact.

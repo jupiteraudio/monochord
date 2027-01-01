@@ -84,6 +84,7 @@ Number > Gematria.
 - [Sphere](sphere.md): Vowels are the shape of the soul, and consonants serve them.
 - [Astrology](astrology.md): Ptolemy leaves out lots and numbers, because he can find no cause in them.
 - [Sefirot](sefirot.md): Torah adds up to 611. Two commands the people heard from God himself, and that makes 613.
+- [Genesis](genesis.md): The whole earth had one language. Then they built a tower to heaven, and nobody understood his neighbour.
 - [The mysteries](mysteries.md): The high priest gave up his name. It was thrown into the sea.
 - [Planets beyond Saturn](newer-planets.md): A new planet gets its name first. The meaning follows the name.
 - [The number one](one.md): The first of the ten Sefirot is the Spirit of the living God.

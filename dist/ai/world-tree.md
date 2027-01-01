@@ -42,6 +42,7 @@ Cosmos > World tree.
 - [Chakras](chakras.md): Six lotuses stand one above the other along the spine, and a seventh, with a thousand petals, crowns the head.
 - [The first gods](first-gods.md): Sky lay on Earth, and their children could not come into the light. A sickle parted them.
 - [Fractals](fractals.md): The airways of the lung branch about 23 times. That is how a surface almost as large as a tennis court fits into your chest.
+- [Genesis](genesis.md): One river goes out of Eden and becomes four.
 - [Ley lines](ley-lines.md): Around Cusco 41 or 42 lines ran out from the Temple of the Sun, with 328 shrines along them.
 - [Solomon's temple](solomons-temple.md): There was not one temple. After the first came a second, which Herod made far larger.
 - [Tetractys](tetractys.md): The four Hindu ages last 1,728,000, 1,296,000, 864,000 and 432,000 years. They stand to each other as 4, 3, 2 and 1.

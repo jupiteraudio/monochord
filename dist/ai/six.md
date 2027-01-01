@@ -73,6 +73,7 @@ Number > Numbers and their meanings > The number six.
 - [Crystals](crystals.md): A crystal can turn onto itself by a half, a third, a quarter or a sixth, and by nothing else. A fifth is barred by the golden ratio.
 - [The first gods](first-gods.md): The Titans are twelve: six brothers and six sisters.
 - [Gematria](gematria.md): 666 is the emperor Nero, written in Hebrew letters.
+- [Genesis](genesis.md): First three days of parting, then three days of filling. What is made on day four, five and six moves into the rooms of day one, two and three.
 - [Measured temples](measured-temples.md): Noah's ark has the measures of a human body lying down: six times as long as wide, and ten times as long as deep.
 - [Microbes](microbes.md): The number of parts in such a shell is 60 times 1, 3, 4, 7, 9, 12 or 13. Two and five are left out.
 - [Shapes of molecules](molecule-shapes.md): Marsh gas, one carbon with four hydrogens, has the angle at which the edges of soap foam meet: 109.5 degrees.

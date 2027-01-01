@@ -434,6 +434,10 @@
         {
           "concept": "sefirot",
           "claim": "The steps of the ladder"
+        },
+        {
+          "concept": "genesis",
+          "claim": "Jacob sleeps with a stone"
         }
       ],
       "why": [
@@ -734,6 +738,10 @@
         {
           "concept": "resonance",
           "claim": "A sacred text works only"
+        },
+        {
+          "concept": "genesis",
+          "claim": "The world begins with a sentence"
         }
       ],
       "why": [
@@ -1166,6 +1174,14 @@
         {
           "concept": "beyond-twelve",
           "claim": "613: the commands"
+        },
+        {
+          "concept": "genesis",
+          "claim": "Enoch lives 365"
+        },
+        {
+          "concept": "genesis",
+          "claim": "The flood lasts one turn"
         }
       ],
       "why": [
@@ -1962,6 +1978,10 @@
         {
           "concept": "first-gods",
           "claim": "Every spring was a question"
+        },
+        {
+          "concept": "genesis",
+          "claim": "The younger one gets"
         }
       ],
       "why": [
@@ -2002,6 +2022,10 @@
         {
           "concept": "two",
           "claim": "Two is the mother"
+        },
+        {
+          "concept": "genesis",
+          "claim": "First three days of parting"
         }
       ],
       "why": [
@@ -2186,6 +2210,10 @@
         {
           "concept": "music-of-the-spheres",
           "claim": "Four groups of four"
+        },
+        {
+          "concept": "genesis",
+          "claim": "The flood lasts one turn"
         }
       ],
       "why": [
@@ -2390,6 +2418,10 @@
         {
           "concept": "thoth-of-atlantis",
           "claim": "Tablet III is the advice"
+        },
+        {
+          "concept": "genesis",
+          "claim": "In Babylon the man in the ship"
         }
       ],
       "why": [

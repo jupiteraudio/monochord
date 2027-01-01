@@ -8656,11 +8656,11 @@
       "author": "Jewish Publication Society, 1917",
       "when": "about the 10th to 2nd century BC",
       "concepts": [
+        "genesis",
         "seven",
-        "beyond-twelve",
         "gematria"
       ],
-      "note": "Counted for numbers, colours and metals. To be read whole.",
+      "note": "Read so far: Genesis 1 to 36, in English, with the Hebrew beside it.",
       "theme": "World traditions",
       "kind": "Original text",
       "eras": [
@@ -8670,7 +8670,7 @@
         "West Asia"
       ],
       "url": "https://www.sefaria.org/texts/Tanakh",
-      "read": "search"
+      "read": "part"
     },
     {
       "title": "The New Testament",
