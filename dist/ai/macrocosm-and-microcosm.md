@@ -68,6 +68,7 @@ Cosmos > As above, so below. Holds: Chakras, Chinese medicine, Iridology, Microb
 
 - [Alchemy](alchemy.md): The same three make up the human being. Salt is the body.
 - [Astrology](astrology.md): The sky first spoke to the king. Only later did it speak to everyone who is born.
+- [The aura](aura.md): We look at the world through the cloud of our own habits of thought, as through coloured glass.
 - [Numbers beyond twelve](beyond-twelve.md): 360: twelve powers give rise to seventy-two, and each of these to five. The year is their picture, with its twelve months and 360 days.
 - [Reading a birth chart](birth-chart.md): Each planet rules parts of the body: Saturn the bones, the Sun the heart, Mercury the tongue.
 - [Chakras](chakras.md): Two currents meet in every wheel. The one going up sets free, the one going down makes real: an idea becomes a picture, a word, a plan, a house.

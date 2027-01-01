@@ -7533,5 +7533,108 @@
     "rights": "Free to read, summary read",
     "url": "https://greekreporter.com/2026/02/17/ancient-greeks-ergot-fungus-eleusinian-mysteries/",
     "witness": "greekreporter-ergot"
+  },
+  {
+    "id": "thought-forms",
+    "author": "Annie Besant and C. W. Leadbeater",
+    "short": "Besant and Leadbeater",
+    "title": "Thought-Forms",
+    "year": 1901,
+    "when": "1901",
+    "kind": "modern",
+    "rights": "Free to read, passage read",
+    "url": "https://www.gutenberg.org/ebooks/16269",
+    "witness": "thought-forms"
+  },
+  {
+    "id": "panchadasi-aura",
+    "author": "Swami Panchadasi (William Walker Atkinson)",
+    "short": "Panchadasi",
+    "title": "The Human Aura",
+    "year": 1912,
+    "when": "1912",
+    "kind": "modern",
+    "rights": "Free to read, passage read",
+    "url": "https://www.gutenberg.org/ebooks/22739",
+    "witness": "panchadasi-aura"
+  },
+  {
+    "id": "kilner-atmosphere",
+    "author": "Walter J. Kilner",
+    "title": "The Human Atmosphere",
+    "year": 1911,
+    "when": "1911",
+    "kind": "primary",
+    "rights": "Free to read, short passage read",
+    "url": "https://wellcomecollection.org/works/t94es3zc/items?canvas=2",
+    "witness": "kilner-atmosphere"
+  },
+  {
+    "id": "blackmore-aura",
+    "author": "Susan Blackmore",
+    "title": "Out-of-Body Experiences: The Human Aura",
+    "year": 2019,
+    "when": "2019",
+    "kind": "scholarship",
+    "rights": "Free to read, short passage read",
+    "url": "https://www.psychologytoday.com/us/blog/ten-zen-questions/201907/out-body-experiences-the-human-aura",
+    "witness": "blackmore-aura"
+  },
+  {
+    "id": "ward-aura",
+    "author": "University College London",
+    "short": "UCL",
+    "title": "Why some people see auras around their loved ones",
+    "year": 2004,
+    "when": "2004",
+    "kind": "scholarship",
+    "rights": "Free to read, short passage read",
+    "url": "https://www.ucl.ac.uk/news/2004/oct/my-favourite-aunt-purple-why-some-people-see-auras-around-their-loved-ones",
+    "witness": "ward-aura"
+  },
+  {
+    "id": "skepticblog-aura",
+    "author": "Skepticblog",
+    "title": "Is Aura Reading Synaesthesia? Probably Not",
+    "year": 2012,
+    "when": "2012",
+    "kind": "reference",
+    "rights": "Free to read, short passage read",
+    "url": "https://skepticblog.org/2012/05/07/is-aura-reading-synaesthesia-probably-not/",
+    "witness": "skepticblog-aura"
+  },
+  {
+    "id": "jonauskaite-colour",
+    "author": "D. Jonauskaite and others",
+    "short": "Jonauskaite",
+    "title": "Universal Patterns in Color-Emotion Associations, Psychological Science 31",
+    "year": 2020,
+    "when": "2020",
+    "kind": "scholarship",
+    "rights": "Free to read, abstract read",
+    "url": "https://eprints.whiterose.ac.uk/id/eprint/169496/",
+    "witness": "jonauskaite-colour"
+  },
+  {
+    "id": "bps-colour",
+    "author": "Emma Young, British Psychological Society",
+    "title": "Seeing red or feeling blue?",
+    "year": 2020,
+    "when": "2020",
+    "kind": "reference",
+    "rights": "Free to read, short passage read",
+    "url": "https://bps.org.uk/node/1441",
+    "witness": "bps-colour"
+  },
+  {
+    "id": "wiki-atkinson",
+    "author": "Wikipedia",
+    "title": "William Walker Atkinson",
+    "year": 2026,
+    "when": "2026",
+    "kind": "reference",
+    "rights": "CC BY-SA",
+    "url": "https://en.wikipedia.org/wiki/William_Walker_Atkinson",
+    "witness": "wiki-atkinson"
   }
 ]

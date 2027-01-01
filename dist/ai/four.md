@@ -72,6 +72,7 @@ Number > Numbers and their meanings > The number four.
 
 - [Alchemy](alchemy.md): The Work has four colours: black, white, yellow, red.
 - [Astrology](astrology.md): Every country received a sign: Britain the Ram, Italy the Lion, Spain the Archer.
+- [The aura](aura.md): In 30 countries people were asked what colours feel like. Black, red, pink and grey fit the old table. Yellow, orange and white do not.
 - [Reading a birth chart](birth-chart.md): Ptolemy explains the good and the bad planets by weather.
 - [Chinese medicine](chinese-medicine.md): A day is a small year. Morning is spring, noon is summer, sunset is autumn and midnight is winter.
 - [The number eight](eight.md): Eight is justice, because it can be halved again and again into equal parts down to one.

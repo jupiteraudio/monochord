@@ -126,7 +126,12 @@
         [
           "macrocosm-and-microcosm",
           [
-            "chakras",
+            [
+              "chakras",
+              [
+                "aura"
+              ]
+            ],
             [
               "chinese-medicine",
               [

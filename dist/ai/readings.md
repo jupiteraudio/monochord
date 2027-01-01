@@ -85,7 +85,8 @@
 - The Triumph of the Moon, Ronald Hutton, 1999. Still to read.
 - New Age Religion and Western Culture, Wouter J. Hanegraaff, 1996. Still to read.
 - Dogme et rituel de la haute magie, Éliphas Lévi, 1854-56. Still to read.
-- Thought-Forms, Annie Besant and C. W. Leadbeater, 1905. Still to read.
+- Thought-Forms, Annie Besant and C. W. Leadbeater, 1901. Read whole. Read whole. Painted thoughts, music as buildings of colour, and a table of colours. https://www.gutenberg.org/ebooks/16269
+- The Human Aura, Swami Panchadasi, 1912. Read whole. Read whole. Written by the American William Walker Atkinson under an Indian name. https://www.gutenberg.org/ebooks/22739
 - Claiming Knowledge, Olav Hammer, 2001. Still to read.
 - The Magicians of the Golden Dawn, Ellic Howe, 1972. Still to read.
 - A Wicked Pack of Cards, Decker, Depaulis and Dummett, 1996. Still to read.
@@ -901,3 +902,9 @@
 - Summary of a lecture on the Eleusinian Mysteries, Stockton University, Dickerson, date not checked. Cited in the almanac. https://stockton.edu/hellenic-studies/documents/chs-summaries/dickerson93.pdf
 - The hypothesis on the presence of entheogens in the Eleusinian Mysteries, Medicina Historica 2, Jacopo Bizzotto, 2018. Cited in the almanac. https://mattioli1885journals.com/index.php/MedHistor/article/download/7443/7419
 - Ergot fungus and the Eleusinian Mysteries, Greek Reporter, 2026. Cited in the almanac. https://greekreporter.com/2026/02/17/ancient-greeks-ergot-fungus-eleusinian-mysteries/
+- The Human Atmosphere, Walter J. Kilner, 1911. Cited in the almanac. https://wellcomecollection.org/works/t94es3zc/items?canvas=2
+- Out-of-Body Experiences: The Human Aura, Susan Blackmore, 2019. Cited in the almanac. https://www.psychologytoday.com/us/blog/ten-zen-questions/201907/out-body-experiences-the-human-aura
+- Why some people see auras around their loved ones, University College London, 2004. Cited in the almanac. https://www.ucl.ac.uk/news/2004/oct/my-favourite-aunt-purple-why-some-people-see-auras-around-their-loved-ones
+- Is Aura Reading Synaesthesia? Probably Not, Skepticblog, 2012. Cited in the almanac. https://skepticblog.org/2012/05/07/is-aura-reading-synaesthesia-probably-not/
+- Universal Patterns in Color-Emotion Associations, Psychological Science 31, D. Jonauskaite and others, 2020. Cited in the almanac. https://eprints.whiterose.ac.uk/id/eprint/169496/
+- Seeing red or feeling blue?, Emma Young, British Psychological Society, 2020. Cited in the almanac. https://bps.org.uk/node/1441

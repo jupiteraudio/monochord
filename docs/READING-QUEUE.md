@@ -6,8 +6,6 @@ Every text that is here and still to be read, in order. A night reads about 1,00
 
 | Text | Size, thousand characters | Night it is done, about |
 |---|---|---|
-| The Human Aura, Swami Panchadasi | 95 | 4 |
-| Thought-Forms, Besant and Leadbeater | 123 | 4 |
 | Classic of Difficulties (Nan Jing) | 148 | 5 |
 | The Divine Farmer's Materia Medica | 744 | 5 |
 | Curious Myths of the Middle Ages, the other chapters | 242 | 6 |

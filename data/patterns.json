@@ -1198,6 +1198,10 @@
         {
           "concept": "bioresonance",
           "claim": "Three testers"
+        },
+        {
+          "concept": "aura",
+          "claim": "If the aura sticks out"
         }
       ],
       "why": [
@@ -2010,6 +2014,10 @@
         {
           "concept": "birth-chart",
           "claim": "Ptolemy explains the good"
+        },
+        {
+          "concept": "aura",
+          "claim": "Two pendulums draw"
         }
       ],
       "why": [
@@ -2208,6 +2216,54 @@
       ],
       "test": "Take a list of myths that somebody else made. Count how many have a way down and a way up, and compare peoples who farm with peoples who hunt.",
       "try": "Plant one bean in a glass with wet paper, where you can see it, and one in earth. Notice which of the two you worry about."
+    },
+    {
+      "id": "one-source",
+      "name": "Two voices, one source",
+      "figure": "aura",
+      "lead": "Two books agree, two peoples tell the same story, two seers name the same colour. Before it counts as two, ask whether one has heard it from the other.",
+      "see": [
+        {
+          "concept": "aura",
+          "claim": "Two famous books give"
+        },
+        {
+          "concept": "chakras",
+          "claim": "Grounding, feeling, power"
+        },
+        {
+          "concept": "travelling-gods",
+          "claim": "Two faiths that look alike"
+        },
+        {
+          "concept": "great-year",
+          "claim": "Babylon counted 432,000"
+        },
+        {
+          "concept": "first-gods",
+          "claim": "The same story was told in Anatolia"
+        },
+        {
+          "concept": "western-esotericism",
+          "claim": "All who walk the same road"
+        }
+      ],
+      "why": [
+        {
+          "by": "Road",
+          "text": "Ideas travel with merchants, soldiers, books and now with screens. Most agreements are old contacts."
+        },
+        {
+          "by": "Thing",
+          "text": "Sometimes two really look at the same thing, such as the Moon or a string, and so they say the same."
+        },
+        {
+          "by": "Mind",
+          "text": "And sometimes the likeness lies in us: all people have ten fingers, and see blood as red."
+        }
+      ],
+      "test": "Find out who read whom, and when. Agreement counts most between people who never met, and about details that nobody would guess.",
+      "try": "Take a saying that everybody knows. Look for its oldest source. How many of the later ones copied it?"
     }
   ]
 }

@@ -1,0 +1,217 @@
+{
+ "id": "aura",
+ "name": "The aura",
+ "also": [
+  "human aura",
+  "thought-forms",
+  "astral colours",
+  "halo",
+  "clairvoyance",
+  "colour meanings"
+ ],
+ "numbers": [
+  3,
+  10
+ ],
+ "summary": "A cloud of colour around a person, which shows what they feel. Some people say they see it. What is it that they see?",
+ "roots": [],
+ "roots_note": "Latin aura, a breeze, from Greek.",
+ "timeline": [
+  {
+   "year": 1901,
+   "when": "1901",
+   "text": "Besant and Leadbeater paint thoughts as shapes and colours.",
+   "source": "thought-forms",
+   "lane": "esoteric"
+  },
+  {
+   "year": 1911,
+   "when": "1911",
+   "text": "The doctor Walter Kilner looks for the aura through screens with dyes.",
+   "source": "kilner-atmosphere",
+   "lane": "wider"
+  },
+  {
+   "year": 1912,
+   "when": "1912",
+   "text": "A book on the aura appears under an Indian name. The author is an American lawyer.",
+   "source": "panchadasi-aura",
+   "lane": "esoteric"
+  },
+  {
+   "year": 2004,
+   "when": "2004",
+   "text": "A study describes a woman who sees colours around people she knows.",
+   "source": "ward-aura",
+   "lane": "wider"
+  }
+ ],
+ "claims": [
+  {
+   "text": "Every person stands in an egg of light, two or three feet wide, and its colours change with the mood.",
+   "sources": [
+    {
+     "id": "panchadasi-aura",
+     "at": "chapter I"
+    },
+    {
+     "id": "thought-forms",
+     "at": "introduction"
+    }
+   ],
+   "links": [
+    "chakras",
+    "theosophy"
+   ],
+   "against": [],
+   "sort": "taught",
+   "note": "Most people are said to feel it, and a few to see it. The egg has layers: one for health, one for feelings, one for thoughts."
+  },
+  {
+   "text": "What you think gives the colour. How you think gives the shape. How clearly you think gives the edge.",
+   "sources": [
+    {
+     "id": "thought-forms",
+     "at": "General principles"
+    }
+   ],
+   "links": [
+    "cymatics"
+   ],
+   "against": [],
+   "sort": "taught",
+   "note": "Love is a rose cloud when it is vague, and a comet when it knows where it is going. The authors say it is like sand on a plate that sounds: each tone has its own figure."
+  },
+  {
+   "text": "Two famous books give the same meaning to the same ten colours. That is one witness, and not two.",
+   "sources": [
+    {
+     "id": "own-queries",
+     "at": "question 59"
+    },
+    {
+     "id": "thought-forms",
+     "at": "The meaning of the colours"
+    },
+    {
+     "id": "panchadasi-aura",
+     "at": "chapters III and IV"
+    },
+    {
+     "id": "blackmore-aura",
+     "at": "on Andrew Neher"
+    }
+   ],
+   "links": [
+    "newer-planets"
+   ],
+   "against": [],
+   "sort": "worked",
+   "note": "Red is anger, rose love, orange pride, yellow intellect, green sympathy or envy, blue devotion, violet high ideals, brown greed, grey fear, black hate. The later author very likely knew the theosophical books. When the psychologist Andrew Neher compared many more aura readers, their colours did not agree."
+  },
+  {
+   "text": "In 30 countries people were asked what colours feel like. Black, red, pink and grey fit the old table. Yellow, orange and white do not.",
+   "sources": [
+    {
+     "id": "jonauskaite-colour",
+     "at": ""
+    },
+    {
+     "id": "bps-colour",
+     "at": ""
+    },
+    {
+     "id": "own-queries",
+     "at": "question 59"
+    }
+   ],
+   "links": [
+    "four"
+   ],
+   "against": [],
+   "sort": "tested",
+   "note": "The study asked 4,598 people. Yellow was joy for them, and not intellect. Orange was amusement, and not pride. So a part of the table is something that many people share, and a part belongs to one school."
+  },
+  {
+   "text": "If the aura sticks out from the body, it should show past the edge of a door. In tests, seers did not find it there.",
+   "sources": [
+    {
+     "id": "blackmore-aura",
+     "at": "on Tart and Palmer, and others"
+    }
+   ],
+   "links": [
+    "radiesthesia"
+   ],
+   "against": [],
+   "sort": "tested",
+   "note": "Somebody stands behind a wall, close to the doorway or further away, and the seer says which. One well known healer tried it ten times and did as well as luck. Other groups tried too, with the same result."
+  },
+  {
+   "text": "Some people really do see a colour around a friend. It is made in their own brain.",
+   "sources": [
+    {
+     "id": "ward-aura",
+     "at": ""
+    }
+   ],
+   "links": [
+    "in-step"
+   ],
+   "against": [
+    {
+     "id": "skepticblog-aura",
+     "at": ""
+    }
+   ],
+   "sort": "tested",
+   "note": "It is called synaesthesia: one sense wakes another, as when a name has a colour. The woman in the study saw purple or blue for people she knew. So a seer can be honest, and the colour can still not be in the air."
+  },
+  {
+   "text": "Hold your hand in dim light against a dark cloth, with the eyes half closed. A pale rim appears around the fingers.",
+   "sources": [
+    {
+     "id": "panchadasi-aura",
+     "at": "chapter II"
+    }
+   ],
+   "links": [
+    "iridology"
+   ],
+   "against": [],
+   "sort": "worked",
+   "note": "The book calls it the aura of life. Now cut a hand out of grey paper and look at it in the same way. If the paper has a rim as well, the rim is made by the eye, which sharpens every edge."
+  },
+  {
+   "text": "We look at the world through the cloud of our own habits of thought, as through coloured glass.",
+   "sources": [
+    {
+     "id": "thought-forms",
+     "at": "The form and its effect"
+    }
+   ],
+   "links": [
+    "macrocosm-and-microcosm"
+   ],
+   "against": [],
+   "sort": "taught",
+   "note": "Besant and Leadbeater mean it literally. It is also a good picture of something that psychology finds again and again: a mood colours what we notice."
+  },
+  {
+   "text": "Two pendulums draw a figure from the ratio of their swings. Besant asked whether a thought holds a ratio too.",
+   "sources": [
+    {
+     "id": "thought-forms",
+     "at": "The form and its effect, with drawings by F. Bligh Bond"
+    }
+   ],
+   "links": [
+    "cymatics",
+    "music-of-the-spheres"
+   ],
+   "against": [],
+   "sort": "taught",
+   "note": "Some drawings of the machine look like the thoughts that were seen. The likeness can also run the other way: the painters knew such figures. The Monitor can draw them for you."
+  }
+ ]
+}
