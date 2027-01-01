@@ -47,10 +47,11 @@ First the wheel of a cart and the disc of the Sun. Much later the wheels inside 
 
 ## Its place
 
-Cosmos > As above, so below > Chakras.
+Cosmos > As above, so below > Chakras. Holds: The aura.
 
 ## Connected to
 
+- [The aura](aura.md): Every person stands in an egg of light, two or three feet wide, and its colours change with the mood.
 - [Numbers beyond twelve](beyond-twelve.md): 50: the petals of the six lower lotuses, one for each letter of Sanskrit.
 - [The number seven](seven.md): Six lotuses stand one above the other along the spine, and a seventh, with a thousand petals, crowns the head.
 - [The number six](six.md): Six lotuses stand one above the other along the spine, and a seventh, with a thousand petals, crowns the head.

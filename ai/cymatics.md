@@ -44,6 +44,7 @@ Sound > Resonance > Cymatics.
 
 ## Connected to
 
+- [The aura](aura.md): What you think gives the colour. How you think gives the shape. How clearly you think gives the edge.
 - [Bioresonance](bioresonance.md): Royal Rife broke germs in the 1930s by playing them their own tone.
 - [Chakras](chakras.md): Every lotus has a seed sound: lam, vam, ram, yam, ham. The opening changes from step to step, and the vowel stays the same.
 - [Resonance](resonance.md): Sand on a sounding plate moves to the lines that stay still.

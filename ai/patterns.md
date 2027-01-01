@@ -493,6 +493,7 @@ A pendulum, a healing hand, a photograph of an eye, a needle, a drop of water. A
 - On glass or rubber soles the rod is dead. So the force must be electricity. Note: Latimer, a railway engineer, stood on four ink bottles. But he knew that he stood on them. Professor Henry of the Smithsonian told him that the force was he himself. [Disputed. Taught or told] For: Charles Latimer, The Divining Rod, p. 1 and conclusion. Against: Sabine Baring-Gould, Curious Myths of the Middle Ages, on the divining rod, on Bleton, who failed this test in Paris.
 - Some people fall ill near phones and power lines. In 46 tests, with 1,175 of them, they could not tell when the field was on. Note: The illness is real. The field does not seem to be its cause. Strong fields do act on the body, and there are limits for them. [Single witness. Can be tested] For: G. James Rubin and others, Idiopathic environmental intolerance attributed to electromagnetic fields: an updated systematic review of provocation studies, abstract.
 - Three testers with a Vega machine could not tell who was allergic, in more than 1,500 tries on thirty people. Note: A skin test had shown before who was allergic and who was not. No tester did better than the others. [Single witness. Can be tested] For: George Lewith and others, Is electrodermal testing as effective as skin prick tests for diagnosing allergies? BMJ 322, results.
+- If the aura sticks out from the body, it should show past the edge of a door. In tests, seers did not find it there. Note: Somebody stands behind a wall, close to the doorway or further away, and the seer says which. One well known healer tried it ten times and did as well as luck. Other groups tried too, with the same result. [Single witness. Can be tested] For: Susan Blackmore, Out-of-Body Experiences: The Human Aura, on Tart and Palmer, and others.
 
 Why it may be so:
 
@@ -849,6 +850,7 @@ When a new force or machine is found, people soon use it to explain the mind, th
 
 - Sepharial compared the brain with a radio that is tuned at birth. Note: He wrote that the electric state of the air at birth sets the waves to which a brain will answer. Radio was the great news of those years. No such waves from the planets have been measured, and he gives no measurement. [Single witness. Taught or told] For: Sepharial, Astrology: How to Make and Read Your Own Horoscope, section IV, chapter V.
 - Ptolemy explains the good and the bad planets by weather. Note: Warm and wet make things grow, so Jupiter and Venus are good. Cold and dry make things wither, so Saturn and Mars are hard. The same four qualities stand behind the four elements and the old medicine of Greece. [Single witness. Taught or told] For: Claudius Ptolemy, Tetrabiblos, Book I, tr. J. M. Ashmand, chapters 4 and 5.
+- Two pendulums draw a figure from the ratio of their swings. Besant asked whether a thought holds a ratio too. Note: Some drawings of the machine look like the thoughts that were seen. The likeness can also run the other way: the painters knew such figures. The Monitor can draw them for you. [Single witness. Taught or told] For: Annie Besant and C. W. Leadbeater, Thought-Forms, The form and its effect, with drawings by F. Bligh Bond.
 
 Why it may be so:
 
@@ -940,3 +942,24 @@ Why it may be so:
 How to test it: Take a list of myths that somebody else made. Count how many have a way down and a way up, and compare peoples who farm with peoples who hunt.
 
 Try it: Plant one bean in a glass with wet paper, where you can see it, and one in earth. Notice which of the two you worry about.
+
+## Two voices, one source
+
+Two books agree, two peoples tell the same story, two seers name the same colour. Before it counts as two, ask whether one has heard it from the other.
+
+- Two famous books give the same meaning to the same ten colours. That is one witness, and not two. Note: Red is anger, rose love, orange pride, yellow intellect, green sympathy or envy, blue devotion, violet high ideals, brown greed, grey fear, black hate. The later author very likely knew the theosophical books. When the psychologist Andrew Neher compared many more aura readers, their colours did not agree. [Several witnesses. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 59; Annie Besant and C. W. Leadbeater, Thought-Forms, The meaning of the colours; Swami Panchadasi (William Walker Atkinson), The Human Aura, chapters III and IV; Susan Blackmore, Out-of-Body Experiences: The Human Aura, on Andrew Neher.
+- Grounding, feeling, power, love, speech, sight and knowing: this list of meanings is modern. In 1977 it was joined to the rainbow. Note: Young does not mean worthless. Many people use the list as a mirror for their own life. It is just not an ancient teaching. [Several witnesses. About the past] For: Kurt Leland, The Rainbow Body: How the Western Chakra System Came to Be; Anodea Judith, Wheels of Life, second edition, pdf pp. 24-26.
+- Two faiths that look alike did not always borrow. Sometimes both drank from the same spring. Note: Mithras, Isis, the Stoics and Paul all speak of the faithful as soldiers. Cumont finds the source behind all of them, in the oath that soldiers swore to the kings after Alexander. [Single witness. Taught or told] For: Franz Cumont, The Oriental Religions in Roman Paganism, preface.
+- Babylon counted 432,000 years of kings before the flood. India gives the same number to the present age. Note: Ten kings ruled for 120 sars of 3,600 years. The Kali Yuga has 1,200 years of the gods, and each of them is 360 of ours. Astronomy travelled between Babylon, Greece and India, so the two may be related. [Several witnesses. About the past] For: Cristian Tolsa, Revisiting Berossus' Astronomical Fragments, GRBS, page 386; S. N. Sen, Planetary Theories in Sanskrit Astronomical Texts.
+- The same story was told in Anatolia about five hundred years before Hesiod. Note: There the kings are called Alalu, Anu and Kumarbi, and a storm god wins. Kumarbi harms the sky god as Cronos does. Most scholars see a link. How the story travelled is open, and some warn against drawing one straight line. [Several witnesses. About the past] For: Adrian Kelly, Sexing and Gendering the Succession Myth in Hesiod and the Ancient Near East; Duke University, Greek, Roman and Byzantine Studies, The Song of Going Forth and Hesiod's Theogony.
+- All who walk the same road say the same things, although they never met. Note: Kirchberger found one thought in Jacob Boehme and in Madame Guyon, who could not have read each other. There is a second way to explain it: both grew up with the same Bible and the same older mystics. [Single witness. Taught or told] For: Louis Claude de Saint-Martin and Niklaus Anton Kirchberger, Theosophic Correspondence, 1792 to 1797, translated by Edward Burton Penny (1863), letters 5 and 8.
+
+Why it may be so:
+
+- Road: Ideas travel with merchants, soldiers, books and now with screens. Most agreements are old contacts.
+- Thing: Sometimes two really look at the same thing, such as the Moon or a string, and so they say the same.
+- Mind: And sometimes the likeness lies in us: all people have ten fingers, and see blood as red.
+
+How to test it: Find out who read whom, and when. Agreement counts most between people who never met, and about details that nobody would guess.
+
+Try it: Take a saying that everybody knows. Look for its oldest source. How many of the later ones copied it?
