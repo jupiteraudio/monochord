@@ -58,3 +58,4 @@ Number > Ways of counting > Rows of numbers.
 - [Orbits in step](orbits-in-step.md): A row of doublings gave the places of the planets, foretold two finds, and then broke.
 - [Circle](circle.md): 1, 2, 4, 8, 16: what comes next? On a circle it is 31.
 - [Omens](omens.md): The lists run on past what can happen. They say what it means if a ewe has ten lambs.
+- [Scales of the world](scales.md): A fourth can be cut into three simple steps in just 26 ways.

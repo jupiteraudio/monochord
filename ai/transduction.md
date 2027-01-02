@@ -118,6 +118,7 @@ Sound > Resonance > Transduction.
 - [Resonance](resonance.md): A glass can be burst by singing its note.
 - [The resonant room](resonant-room.md): Near 110 Hz, brain activity at the front of the head shifted from the left side to the right.
 - [One law, many bodies](same-law.md): A weight on a spring and a current in a circuit obey the same equation.
+- [Scales of the world](scales.md): Every Greek word was already a small melody.
 - [Sefirot](sefirot.md): One light without any colour falls through four glasses: white, red, green and black. Only the glass gives it a colour.
 - [The sound of atoms](sound-of-atoms.md): A student gave every element its chord by lowering all the light we can see.
 - [Sounding cosmos](sounding-cosmos.md): Two black holes that fell together gave a rising tone from 35 to 250 Hz, inside the range of hearing.
