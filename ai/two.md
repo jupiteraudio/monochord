@@ -78,6 +78,7 @@ Number > Numbers and their meanings > The number two.
 - [The electric body](electric-body.md): Every living cell is a small battery. Inside it is about seven hundredths of a volt lower than outside.
 - [Exodus](exodus.md): The king of Egypt has no name in this book. The two midwives who disobey him do: Shiphrah and Puah.
 - [The first gods](first-gods.md): Sky lay on Earth, and their children could not come into the light. A sickle parted them.
+- [The first instruments](first-instruments.md): Lady Maket lay in her tomb with two thin reed pipes beside her, one with four holes and one with three.
 - [The number five](five.md): Five is marriage, because it joins the first even number with the first odd one.
 - [The number four](four.md): Two forms produced four symbols: the whole and the broken line, each set over both.
 - [Genesis](genesis.md): The book tells the beginning twice. Once people come last, male and female together. Once the man comes before the trees and the beasts.

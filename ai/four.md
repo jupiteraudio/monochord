@@ -79,6 +79,7 @@ Number > Numbers and their meanings > The number four.
 - [Colours](colours.md): Languages name colours in a partly fixed order: black and white first, then red, then yellow and green, then blue.
 - [The number eight](eight.md): Eight is justice, because it can be halved again and again into equal parts down to one.
 - [The first gods](first-gods.md): First came Chaos, says Hesiod. Then came Earth, the deep, and Love.
+- [The first instruments](first-instruments.md): Lady Maket lay in her tomb with two thin reed pipes beside her, one with four holes and one with three.
 - [The number five](five.md): Five is the number of living beings, because they differ from dead things by their five senses.
 - [Tetractys](tetractys.md): Four holds ten inside it, because one, two, three and four add up to ten.
 - [The number ten](ten.md): Four holds ten inside it, because one, two, three and four add up to ten.

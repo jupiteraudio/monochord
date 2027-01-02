@@ -362,7 +362,7 @@
 - Opticks, Isaac Newton, 1704. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/33504
 - Convergent evolution in a large cross-cultural database of musical scales, John McBride, Sam Passmore and Tsvi Tlusty, 2023. Read in part. We use its free collection of scales, DaMuSc, and counted in it ourselves. https://arxiv.org/abs/2108.00842
 - The Modes of Ancient Greek Music, David Binning Monro, 1894. Read whole. One clear argument: the old modes were heights of pitch, and the seven orders of steps came later. Scholars have gone on arguing. The end, on speech and song, is the finest part. https://www.gutenberg.org/ebooks/40288
-- The World’s Earliest Music, Hermann Smith, 1904. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/53039
+- The World’s Earliest Music, Hermann Smith, 1904. Read in part. Read so far: Egypt, Etruria and the first Greek pipes, about a quarter. Written with love by an organ builder who copied old flutes. Some dates are out of date, and some pages judge whole peoples in the tone of 1900. We leave those out. https://www.gutenberg.org/ebooks/53039
 - The Art of Music, volume 1, Daniel Gregory Mason (editor), 1915. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/65658
 - Curiosities of Music, Louis C. Elson, 1880. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/66216
 - Piano Tuning, Jerry Cree Fischer, 1907. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/17571
@@ -1003,3 +1003,9 @@
 - How Exodus Revises the Laws of Hammurabi, David P. Wright, 2019. Cited in the almanac. https://www.thetorah.com/article/how-exodus-revises-the-laws-of-hammurabi
 - The Law Code of Hammurabi, Caleb Howard, 2023. Cited in the almanac. https://tyndale.cam.ac.uk/explore/articles/hammurabi/
 - The Tabernacle, the Creation, and the Ideal of an Orderly World, TheTorah.com, 2015. Cited in the almanac. https://www.thetorah.com/article/tabernacle-creation-and-the-ideal-of-an-orderly-world
+- Prehistoric flute in Germany is oldest known, Phys.org, after Nicholas Conard, 2009. Cited in the almanac. https://phys.org/news/2009-06-prehistoric-flute-germany-oldest.html
+- Evidence of ancient roots, Science News, date not checked. Cited in the almanac. https://www.sciencenews.org/article/evidence-ancient-roots
+- The destruction of the silver pipes from Ur: a new proposal, Daniel Sánchez Muñoz, 2023. Cited in the almanac. https://doi.org/10.11606/issn.2448-1750.revmae.2023.210884
+- Ur of the Chaldees, Leon Legrain, Penn Museum, 1944. Cited in the almanac. https://www.penn.museum/sites/bulletin/2567/
+- The Tomb of Maket and its Mycenaean Import, Annual of the British School at Athens, 1973. Cited in the almanac. https://doi.org/10.1017/s0068245400004408
+- Musical Mathematics: al-Farabi’s uds, Cris Forster, after al-Farabi, date not checked. Cited in the almanac. https://www.chrysalis-foundation.org/musical-mathematics-pages/al-farabi-uds

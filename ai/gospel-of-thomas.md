@@ -37,6 +37,7 @@ Teachings > Western esotericism > Gospel of Thomas.
 
 ## Connected to
 
+- [The first instruments](first-instruments.md): The purse of Judas was a box for reeds.
 - [As above, so below](macrocosm-and-microcosm.md): The Kingdom is within you and outside you.
 - [Transduction](transduction.md): Light is in all things: in split wood and under a lifted stone.
 - [Resonance](resonance.md): The sign of the Father in you is movement and rest.

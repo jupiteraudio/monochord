@@ -54,6 +54,7 @@ Sound > Resonance > Falling into step.
 - [Chinese medicine](chinese-medicine.md): What goes too far does harm. What comes after it holds it back, and only then can things grow.
 - [Crystals](crystals.md): Gerolamo Cardano wore one stone after another and noted how his luck went with each.
 - [The first gods](first-gods.md): The dance came first, and the god was the feeling in it.
+- [The first instruments](first-instruments.md): From Egypt to India people blew two pipes at once. Nobody knows for sure why.
 - [Implosion](implosion.md): Peace is where waves agree to share their space.
 - [Resonance](resonance.md): Two clocks on one beam fell into step by themselves.
 - [The number two](two.md): Two clocks on one beam fell into step by themselves.
