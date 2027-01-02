@@ -40,6 +40,7 @@ Matter > One law, many bodies > Gravity and electricity.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): The slower the planet, the worse its metal carries a current. Only quicksilver spoils the row.
 - [Crystals](crystals.md): You carry crystals in your ears. They tell you which way is down.
 - [One law, many bodies](same-law.md): Gravity and electricity fade in the same way: twice as far, a quarter as strong.
 - [Square](square.md): Gravity and electricity fade in the same way: twice as far, a quarter as strong.

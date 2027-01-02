@@ -42,6 +42,7 @@ Matter > Homeopathy.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): What nature ends, people cannot bring back. What people undo, they can.
 - [Chinese medicine](chinese-medicine.md): Needles ease long-lasting pain a little more than sham needles do.
 - [Crystals](crystals.md): Crystals heal.
 - [The Divine Farmer](divine-farmer.md): Begin with a grain as small as millet. When the illness goes, stop.
@@ -49,4 +50,3 @@ Matter > Homeopathy.
 - [Transduction](transduction.md): Shaking and diluting raise the power of a remedy.
 - [Quantum](quantum.md): Beyond the step called 12C it is unlikely that one molecule of the substance is left.
 - [Resonance](resonance.md): Water keeps an imprint of what was in it.
-- [Alchemy](alchemy.md): A charm has no power of its own. But it can give the sick person courage, and the soul has great power over the body.
