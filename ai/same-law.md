@@ -38,6 +38,7 @@ Matter > One law, many bodies. Holds: Gravity and electricity, Relativity, Symme
 
 - [Colours](colours.md): Hot iron runs through its own row: black, red, orange, yellow, white. Every other solid does the same at the same heat.
 - [The electric body](electric-body.md): The heart has a magnetic field. At the chest it is about half a million times weaker than the Earth's.
+- [Exodus](exodus.md): Wind can really push water off its bed. In a model, 28 metres a second laid a lagoon in the Nile delta dry for four hours.
 - [Gravity and electricity](gravity-and-charge.md): Gravity and electricity fade in the same way: twice as far, a quarter as strong.
 - [Omens](omens.md): The search for signs taught people to look. The liver led to anatomy, the sky to astronomy.
 - [Quadrivium](quadrivium.md): Epicurus said that the Sun is about as big as it looks. He wanted peace of mind, and there he stopped asking.

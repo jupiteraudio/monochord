@@ -69,6 +69,7 @@ Teachings > The first gods. Holds: Gods that travel, The mysteries, Tales that t
 ## Connected to
 
 - [Astrology](astrology.md): In the Babylonian creation, Marduk gives each of the twelve months three stars.
+- [Exodus](exodus.md): A king of Babylonia too was laid in a basket of reeds and pitch and given to the river.
 - [The number four](four.md): First came Chaos, says Hesiod. Then came Earth, the deep, and Love.
 - [The number one](one.md): First came Chaos, says Hesiod. Then came Earth, the deep, and Love.
 - [The number two](two.md): Sky lay on Earth, and their children could not come into the light. A sickle parted them.

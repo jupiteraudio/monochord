@@ -55,4 +55,5 @@ Teachings > Angels.
 - [Numbers and their meanings](numbers.md): See 444 again and again, and the angels are near.
 - [The number two](two.md): Two wolves fight in every heart. The one that you feed will win.
 - [The mysteries](mysteries.md): Ask for help, and then respect that the other person is free.
+- [Exodus](exodus.md): When the sea closed over the army, the angels wanted to sing. God said: the work of my hands is drowning, and you want to sing?
 - [Genesis](genesis.md): Enoch lives 365 years, and then he is not there, for God takes him.

@@ -76,6 +76,7 @@ Number > Numbers and their meanings > The number three.
 - [Numbers beyond twelve](beyond-twelve.md): 40: Moses stayed forty days on the mountain, three times over: for the law, its soul and the soul of its soul.
 - [Reading a birth chart](birth-chart.md): There are three kinds of friendship: one from the heart, one for gain and one for pleasure.
 - [The Divine Farmer](divine-farmer.md): The highest medicines rule like a king and answer to heaven. The middle ones are ministers and answer to the human being. The lowest are servants, and answer to the earth.
+- [Exodus](exodus.md): The ten plagues are three times three and one more.
 - [The first gods](first-gods.md): Three kings rule heaven in turn, and each one falls to his youngest son.
 - [The number five](five.md): Five is marriage, because it joins the first even number with the first odd one.
 - [The number four](four.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
