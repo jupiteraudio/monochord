@@ -8560,5 +8560,76 @@
     "rights": "In copyright, named only",
     "url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/sendivogius-sedzimir-or-sedzioj-michael",
     "witness": "dsb-sendivogius"
+  },
+  {
+    "id": "drews-han-2010",
+    "author": "Carl Drews and Weiqing Han",
+    "short": "Drews and Han",
+    "title": "Dynamics of Wind Setdown at Suez and the Eastern Nile Delta",
+    "year": 2010,
+    "when": "2010",
+    "kind": "scholarship",
+    "rights": "Open access, abstract read",
+    "url": "https://doi.org/10.1371/journal.pone.0012481",
+    "witness": "drews-han-2010"
+  },
+  {
+    "id": "ark-moses-ej",
+    "author": "Encyclopaedia Judaica",
+    "title": "Ark of Moses",
+    "year": 2007,
+    "when": "2007",
+    "kind": "reference",
+    "rights": "Free to read, short passage read",
+    "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ark-moses",
+    "witness": "ark-moses-ej"
+  },
+  {
+    "id": "sargon-legend",
+    "author": "Ancient History Sourcebook, Fordham University",
+    "short": "Legend of Sargon",
+    "title": "The Legend of Sargon of Akkad",
+    "year": 1999,
+    "when": "copy of the 7th century BC",
+    "kind": "primary",
+    "rights": "Free to read, short passage read",
+    "url": "https://sourcebooks.web.fordham.edu/ancient/2300sargon1.asp",
+    "witness": "sargon-legend"
+  },
+  {
+    "id": "famine-stela",
+    "author": "Translated by Miriam Lichtheim and Günther Roeder",
+    "short": "Famine Stele",
+    "title": "The Famine Stele on the Island of Sehel",
+    "year": 1980,
+    "when": "332 to 31 BC",
+    "kind": "primary",
+    "rights": "Free to read, short passage read",
+    "url": "https://www.attalus.org/egypt/famine_stele.html",
+    "witness": "famine-stela"
+  },
+  {
+    "id": "megillah-10b",
+    "author": "Babylonian Talmud",
+    "short": "Talmud",
+    "title": "Megillah 10b",
+    "year": "c. 500",
+    "when": "c. 500",
+    "kind": "primary",
+    "rights": "Free to read, short passage read",
+    "url": "https://www.sefaria.org/sheets/115751",
+    "witness": "megillah-10b"
+  },
+  {
+    "id": "exodus-wp",
+    "author": "Wikipedia",
+    "short": "Wikipedia",
+    "title": "Sources and parallels of the Exodus",
+    "year": 2026,
+    "when": "2026",
+    "kind": "reference",
+    "rights": "CC BY-SA",
+    "url": "https://en.wikipedia.org/wiki/Sources_and_parallels_of_the_Exodus",
+    "witness": "exodus-wp"
   }
 ]

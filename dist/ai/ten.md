@@ -64,6 +64,7 @@ Number > Numbers and their meanings > The number ten.
 - [Numbers beyond twelve](beyond-twelve.md): 32: ten Sefirot and twenty-two letters are the thirty-two paths of wisdom.
 - [Ways of counting](counting-systems.md): The Babylonians counted in sixties. They had only two signs, one for a unit and one for ten.
 - [The number eleven](eleven.md): Eleven oversteps ten, the number of the commandments, and does not reach twelve, the number of grace. So it stands for sin and penance.
+- [Exodus](exodus.md): The ten plagues are three times three and one more.
 - [The first gods](first-gods.md): As far as sky is above earth, so far is the deep below it.
 - [The number five](five.md): Five holds the middle of ten and shares it in two equal halves. So it was called justice.
 - [The number four](four.md): Four holds ten inside it, because one, two, three and four add up to ten.

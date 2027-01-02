@@ -76,6 +76,7 @@ Number > Numbers and their meanings > The number one.
 - [Ways of counting](counting-systems.md): Ninety-nine lacks one, so it stands on the left. Find the one, and the whole passes to the right.
 - [Crystals](crystals.md): A disc of quartz glass can hold all the letters of a human genome, perhaps for billions of years.
 - [The electric body](electric-body.md): The heart's field is five thousand times stronger than the brain's, and reaches metres into the room.
+- [Exodus](exodus.md): Asked for his name, God answers: I am that I am.
 - [The first gods](first-gods.md): First came Chaos, says Hesiod. Then came Earth, the deep, and Love.
 - [The number four](four.md): One is the Sun god, two is Eros, three is the Tree of Life, and four is the devil, who opens all that is closed.
 - [Genesis](genesis.md): The world begins with a sentence. God says: let there be light. And it is there.

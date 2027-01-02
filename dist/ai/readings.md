@@ -366,7 +366,7 @@
 - The Art of Music, volume 1, Daniel Gregory Mason (editor), 1915. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/65658
 - Curiosities of Music, Louis C. Elson, 1880. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/66216
 - Piano Tuning, Jerry Cree Fischer, 1907. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/17571
-- The Torah and the Hebrew Bible, Jewish Publication Society, 1917, about the 10th to 2nd century BC. Read in part. Read so far: Genesis 1 to 36, in English, with the Hebrew beside it. https://www.sefaria.org/texts/Tanakh
+- The Torah and the Hebrew Bible, Jewish Publication Society, 1917, about the 10th to 2nd century BC. Read in part. Read so far: all of Genesis and Exodus 1 to 19, in English, with the Hebrew beside it. https://www.sefaria.org/texts/Tanakh
 - The New Testament, King James Version, 1st to 2nd century. Searched, every page. Counted for numbers, colours and metals. To be read whole. https://www.gutenberg.org/ebooks/30
 - The Quran, tr. Marmaduke Pickthall, 7th century. Searched, every page. Counted for numbers, colours and metals. To be read whole. https://www.gutenberg.org/ebooks/16955
 - The Apocrypha, King James translators, 3rd century BC to 1st century. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/124
@@ -991,3 +991,8 @@
 - Of the Nature of Things, printed with A New Light of Alchymie, Under the name of Paracelsus, translated by J. F., 16th century, English 1650. Cited in the almanac. https://www.gutenberg.org/ebooks/61112
 - The Life and Work of Michael Sendivogius, Andrew Szydlo, 1991. Cited in the almanac. https://core.ac.uk/download/390094453.pdf
 - Sendivogius, Michael, Dictionary of Scientific Biography, 1975. Cited in the almanac. https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/sendivogius-sedzimir-or-sedzioj-michael
+- Dynamics of Wind Setdown at Suez and the Eastern Nile Delta, Carl Drews and Weiqing Han, 2010. Cited in the almanac. https://doi.org/10.1371/journal.pone.0012481
+- Ark of Moses, Encyclopaedia Judaica, 2007. Cited in the almanac. https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/ark-moses
+- The Legend of Sargon of Akkad, Ancient History Sourcebook, Fordham University, copy of the 7th century BC. Cited in the almanac. https://sourcebooks.web.fordham.edu/ancient/2300sargon1.asp
+- The Famine Stele on the Island of Sehel, Translated by Miriam Lichtheim and Günther Roeder, 332 to 31 BC. Cited in the almanac. https://www.attalus.org/egypt/famine_stele.html
+- Megillah 10b, Babylonian Talmud, c. 500. Cited in the almanac. https://www.sefaria.org/sheets/115751

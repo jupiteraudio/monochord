@@ -76,6 +76,7 @@ Number > Numbers and their meanings > The number two.
 - [Crystals](crystals.md): The quartz in a watch swings 32,768 times a second: one, doubled fifteen times.
 - [The number eight](eight.md): Four symbols produced eight trigrams, and from them come 64 hexagrams.
 - [The electric body](electric-body.md): Every living cell is a small battery. Inside it is about seven hundredths of a volt lower than outside.
+- [Exodus](exodus.md): The king of Egypt has no name in this book. The two midwives who disobey him do: Shiphrah and Puah.
 - [The first gods](first-gods.md): Sky lay on Earth, and their children could not come into the light. A sickle parted them.
 - [The number five](five.md): Five is marriage, because it joins the first even number with the first odd one.
 - [The number four](four.md): Two forms produced four symbols: the whole and the broken line, each set over both.

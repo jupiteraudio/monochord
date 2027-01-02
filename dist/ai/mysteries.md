@@ -49,6 +49,7 @@ Teachings > The first gods > The mysteries.
 - [Alchemy](alchemy.md): The alchemist makes the stone in a dream. He jumps for joy, drops the glass, and wakes up with a handful of matches.
 - [Angels](angels.md): Ask for help, and then respect that the other person is free.
 - [The first gods](first-gods.md): Two young men go down to play ball with the lords of death. At home two canes wither and grow green again with them.
+- [Genesis](genesis.md): Joseph goes down into a pit, then into a prison, and comes up beside the throne.
 - [The great year](great-year.md): The torches were needed. On that evening the Moon came up only about three hours after sunset.
 - [Gods that travel](travelling-gods.md): Women, strangers and slaves could enter. You had to speak Greek and have no blood on your hands.
 - [Quadrivium](quadrivium.md): The mysteries have five steps: to be made clean, to be told, to see, to be crowned, and to become a friend of God.

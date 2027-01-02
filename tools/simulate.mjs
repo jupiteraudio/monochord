@@ -222,3 +222,7 @@ export function ringFrom(steps, n) { const r = steps.slice(n).concat(steps.slice
 export const OLD_ROW = ["Saturn", "Jupiter", "Mars", "Sun", "Venus", "Mercury", "Moon"];
 export const SIGN_LORDS = [2, 4, 5, 6, 3, 5, 4, 2, 1, 0, 0, 1];
 export const readsBothWays = a => a.every((x, i) => x === a[a.length - 1 - i]);
+// Steady wind over a closed, flat, shallow lake: h dh/dx = wind stress / (density x g). d is the depth at rest, L the length in metres.
+export const windPush = U => 1.225 * 2e-3 * U * U / (1025 * 9.81);
+export function windLake(U, d, L) { const k = 2 * windPush(U), x0 = k ? L - (1.5 * d * L / Math.sqrt(k)) ** (2 / 3) : -1; if (x0 >= 0) return { dry: x0, h: x => x <= x0 ? 0 : Math.sqrt(k * (x - x0)) };
+  let lo = 0, hi = d * d; const vol = q => k ? ((q + k * L) ** 1.5 - q ** 1.5) / (1.5 * k) : Math.sqrt(q) * L; for (let i = 0; i < 80; i++) { const m = (lo + hi) / 2; vol(m) > d * L ? hi = m : lo = m; } return { dry: 0, h: x => Math.sqrt(lo + k * x) }; }

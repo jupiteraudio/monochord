@@ -57,6 +57,7 @@ Teachings > Sefirot.
 
 - [Alchemy](alchemy.md): Like rejoices in like, and likeness is the cause of friendship.
 - [Numbers beyond twelve](beyond-twelve.md): 613: the commands in the Torah. 365 say do not, one for each day of the Sun. 248 say do, one for each part of the body.
+- [Exodus](exodus.md): Asked for his name, God answers: I am that I am.
 - [Gematria](gematria.md): Torah adds up to 611. Two commands the people heard from God himself, and that makes 613.
 - [Genesis](genesis.md): Jacob sleeps with a stone under his head and dreams of a ladder. Angels go up on it, and down.
 - [Music of the spheres](music-of-the-spheres.md): Four groups of four notes, joined in pairs, with a whole tone between the pairs and one more below, make exactly two octaves.

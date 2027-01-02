@@ -71,6 +71,7 @@ Number > Numbers and their meanings > The number nine.
 - [Chinese medicine](chinese-medicine.md): The five tones come from one length of 81. Take away a third and add a third in turn: 81, 54, 72, 48, 64.
 - [Ways of counting](counting-systems.md): A digit sum belongs to counting in tens. Count in twelves, and the same number leads to another digit.
 - [The number eight](eight.md): The eighth sphere sings to the ninth, and it sings without a sound.
+- [Exodus](exodus.md): The ten plagues are three times three and one more.
 - [The first gods](first-gods.md): As far as sky is above earth, so far is the deep below it.
 - [Gematria](gematria.md): The Hebrew word for 'alive', chai, adds up to 18, and 18 became a lucky number.
 - [The number ten](ten.md): Nine is the horizon, because nothing lies beyond it but ten.

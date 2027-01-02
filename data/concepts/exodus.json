@@ -1,0 +1,265 @@
+{
+  "id": "exodus",
+  "name": "Exodus",
+  "also": [
+    "Shemot",
+    "Moses",
+    "Passover",
+    "Red Sea",
+    "plagues",
+    "manna",
+    "Torah",
+    "Bible"
+  ],
+  "numbers": [
+    3,
+    7,
+    10,
+    12,
+    40,
+    70
+  ],
+  "summary": "The second book of the Torah. A people of slaves walks out of Egypt, through the sea and into the desert, to a mountain that speaks.",
+  "roots": [],
+  "roots_note": "Exodus is Greek for the way out. In Hebrew the book is called Shemot, names, after its first words.",
+  "timeline": [],
+  "claims": [
+    {
+      "text": "The king of Egypt has no name in this book. The two midwives who disobey him do: Shiphrah and Puah.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 1:15-21"
+        }
+      ],
+      "links": [
+        "two",
+        "genesis"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "He orders them to kill the newborn boys, and they let the boys live. It is one of the oldest stories of people who say no to a cruel order."
+    },
+    {
+      "text": "Noah and Moses are saved in the same thing. Hebrew has one word for both, and uses it nowhere else in the Bible.",
+      "sources": [
+        {
+          "id": "ark-moses-ej",
+          "at": ""
+        },
+        {
+          "id": "own-queries",
+          "at": "question 83"
+        }
+      ],
+      "links": [
+        "genesis"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "The word is tevah, a box or chest. One is as long as a ship and one fits a child of three months. Both are sealed with pitch, and both carry a beginning over the water."
+    },
+    {
+      "text": "A king of Babylonia too was laid in a basket of reeds and pitch and given to the river.",
+      "sources": [
+        {
+          "id": "sargon-legend",
+          "at": "lines 5 to 11"
+        },
+        {
+          "id": "ark-moses-ej",
+          "at": ""
+        }
+      ],
+      "links": [
+        "travelling-tales",
+        "first-gods"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Sargon of Akkad lived about 2300 BC, and the copy we have is from the 7th century. A gardener finds him, and he becomes king. Moses goes the other way: from the palace to the slaves."
+    },
+    {
+      "text": "The bush burns and is not burnt up.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 3:1-6"
+        }
+      ],
+      "links": [
+        "tuned-matter"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Moses steps aside to see why. Only then does the voice call him. Take off your shoes, it says, for the ground is holy. The place had looked like any other."
+    },
+    {
+      "text": "Asked for his name, God answers: I am that I am.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 3:13-15"
+        }
+      ],
+      "links": [
+        "one",
+        "sefirot"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The Hebrew can also mean: I will be what I will be. It sounds like the name of four letters that Jews write and do not speak aloud. A name that is a verb cannot be made into a picture."
+    },
+    {
+      "text": "The ten plagues are three times three and one more.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 7:14 to 11:10"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 84"
+        }
+      ],
+      "links": [
+        "ten",
+        "three",
+        "nine"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "In each group of three the first comes with a warning in the early morning, the second with a warning, and the third without one. The tenth stands alone. Ten strokes are easy to forget. Three rounds and an end are not."
+    },
+    {
+      "text": "Ten times it says that Pharaoh hardens, and ten times that God hardens him.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 4:21 to 14:17"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 84"
+        }
+      ],
+      "links": [
+        "ten",
+        "two"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "In the first five plagues he does it alone. Only from the sixth on does it say that God does it. So is he free, or not? Readers of all three faiths have argued about it ever since. The text leaves both sentences standing."
+    },
+    {
+      "text": "A strong wind blows all night, and in the morning the ground of the sea is dry.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 14:21-22"
+        }
+      ],
+      "links": [
+        "genesis"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The waters stand like a wall on the right and on the left. In the morning they come back. For Jews this is the birth of their people, and it is told every spring at table."
+    },
+    {
+      "text": "Wind can really push water off its bed. In a model, 28 metres a second laid a lagoon in the Nile delta dry for four hours.",
+      "sources": [
+        {
+          "id": "drews-han-2010",
+          "at": ""
+        }
+      ],
+      "links": [
+        "same-law"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "It works where the water is shallow and the wind has a long way to run. It shows that such a thing is possible at one place that the authors chose. It does not show that it happened, nor that it was no wonder."
+    },
+    {
+      "text": "When the sea closed over the army, the angels wanted to sing. God said: the work of my hands is drowning, and you want to sing?",
+      "sources": [
+        {
+          "id": "megillah-10b",
+          "at": ""
+        }
+      ],
+      "links": [
+        "angels"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "So the Talmud tells it. In the book itself the people do sing, with Miriam and the drums in front. An older form of the story has another reason: my own are still in danger."
+    },
+    {
+      "text": "In the desert each one gathers bread, some more and some less. When they measure it, nobody has too much and nobody too little.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 16:14-21"
+        }
+      ],
+      "links": [
+        "one"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Who keeps some for tomorrow finds worms in it. Only before the day of rest is there twice as much, and it stays good. The bread has the name of a question: man hu, what is it?"
+    },
+    {
+      "text": "You will wear yourself out, says the father-in-law. Choose judges over a thousand, over a hundred, over fifty and over ten.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 18:13-26"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 85"
+        }
+      ],
+      "links": [
+        "same-law",
+        "ten"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Moses had sat alone from morning to evening. For the 600,000 men of the story it would take 78,600 judges. That is more than one in eight, but each one has at most ten people before him. It is one of the oldest plans for sharing out work."
+    },
+    {
+      "text": "One law for the one born here and for the stranger.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 12:49"
+        }
+      ],
+      "links": [
+        "one"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "It is said on the night of leaving, about the meal. Later the book gives the reason: you know how it feels to be a stranger."
+    },
+    {
+      "text": "No trace of so many people has been found in the desert.",
+      "sources": [
+        {
+          "id": "exodus-wp",
+          "at": ""
+        }
+      ],
+      "links": [
+        "western-esotericism"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Most scholars do not read the book as a report. Many of them think it may hold the memory of a smaller flight. Others hold to the account as it stands. The first stone that names Israel was cut about 1207 BC, in Egypt."
+    }
+  ]
+}

@@ -322,6 +322,138 @@
       "against": [],
       "sort": "worked",
       "note": "In the middle stands the verse in which God remembers Noah. Hebrew writers liked to fold a story like this. But some of these days are counted twice, and the long dates of the same story do not fold. So it is a shape in the telling, and not a calendar."
+    },
+    {
+      "text": "Abraham lives 175 years, Isaac 180, Jacob 147. That is 7 times 5 times 5, 5 times 6 times 6, and 3 times 7 times 7.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Genesis 25:7; 35:28; 47:28"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 82"
+        }
+      ],
+      "links": [
+        "seven",
+        "five",
+        "number-series"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Add the three factors and you get 17 each time. Joseph lives 110 years, and that is 25 and 36 and 49 together. Others saw this long before us. It looks made, but nobody says in the text what it is for."
+    },
+    {
+      "text": "The dreams of Joseph come in pairs: two of his own, two in prison, two of the king.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Genesis 37; 40; 41"
+        }
+      ],
+      "links": [
+        "two",
+        "seven"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "He explains it himself. When a dream is told twice, the matter is settled and near. Seven fat cows and seven thin ones, seven full ears and seven empty ones: one dream in two pictures."
+    },
+    {
+      "text": "On a rock in the Nile stands a story of seven years without a flood, and of a king who gets his answer in a dream.",
+      "sources": [
+        {
+          "id": "famine-stela",
+          "at": ""
+        }
+      ],
+      "links": [
+        "seven",
+        "travelling-tales"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "It tells of King Djoser, and it was cut more than two thousand years after him. So it proves no famine in the time of Joseph. It shows that seven hungry years were a way of telling in Egypt too."
+    },
+    {
+      "text": "Jacob cheats his father with the skin of a goat and a coat. His sons cheat him with the blood of a goat and a coat.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Genesis 27:15-16; 37:31-33; 38:17-26"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 83"
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Then Judah, who sold his brother, is caught by a goat he promised and by his own staff and seal. Both times somebody holds out the thing and says: look closely, please. In the whole Hebrew Bible these two words stand only in these two places."
+    },
+    {
+      "text": "Joseph goes down into a pit, then into a prison, and comes up beside the throne.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Genesis 37 to 41"
+        }
+      ],
+      "links": [
+        "mysteries"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Each time he loses his coat on the way down, and he gets a new one on the way up. He needed the fall to get there, he says later."
+    },
+    {
+      "text": "You meant it for evil, and God meant it for good.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Genesis 50:20"
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Joseph says this to the brothers who sold him, and then he feeds them. He does not say that it was not evil. The book that began with a brother killing a brother ends with one forgiving."
+    },
+    {
+      "text": "Old Jacob crosses his hands, so that the right one rests on the younger boy.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Genesis 48:13-19"
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Joseph has placed his sons with care and wants to move the hand back. I know it, my son, says the blind man, I know it. He too was once the younger one before a father who could not see."
+    },
+    {
+      "text": "To feed Egypt, Joseph buys the cattle, then the land, then the people themselves.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Genesis 47:13-26"
+        }
+      ],
+      "links": [
+        "five"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "He takes a fifth of each harvest and leaves four fifths. They thank him for their lives. A few pages on, another king makes slaves of his own people. The book sets the two side by side and does not comment."
     }
   ]
 }
