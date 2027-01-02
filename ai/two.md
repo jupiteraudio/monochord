@@ -87,6 +87,7 @@ Number > Numbers and their meanings > The number two.
 - [Gravity and electricity](gravity-and-charge.md): And yet the weak one rules the sky. Charges come in two kinds and cancel. Weight comes in one kind and only adds up.
 - [Falling into step](in-step.md): Two clocks on one beam fell into step by themselves.
 - [Law of octaves](law-of-octaves.md): The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number.
+- [Leviticus, the book in the middle](leviticus.md): Two goats, and a lot is cast. One is offered. The other carries all wrongs into the desert.
 - [As above, so below](macrocosm-and-microcosm.md): Life swings like a pendulum. Thinking carries us out into the whole, feeling brings us back to ourselves.
 - [Music of the spheres](music-of-the-spheres.md): God is like the leader of a choir: he gives the sign, and the whole sky moves and sings as one.
 - [The mysteries](mysteries.md): The first rule of a temple in Rhodes: be clean in hand and heart, and free from a bad conscience.

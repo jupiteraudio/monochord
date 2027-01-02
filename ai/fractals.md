@@ -57,6 +57,7 @@ Form > Fractals.
 - [Music of the spheres](music-of-the-spheres.md): In music the rise and fall of loudness and pitch follows a pattern that is alike on short and long times.
 - [Golden ratio](golden-ratio.md): A growth spiral, made larger or smaller, is the same spiral again.
 - [Implosion](implosion.md): Breathe each time 0.618 as long as the time before. All the breaths together last 2.618 times the first.
+- [Leviticus, the book in the middle](leviticus.md): The same seven is used four times, each time larger: seven days, seven weeks, seven years, seven times seven years.
 - [Rows of numbers](number-series.md): Colour the odd numbers in this triangle, and a fractal appears.
 - [Sefirot](sefirot.md): There are five worlds, five in each of them, and five in each of those. That makes 125 steps.
 - [Yoga](yoga.md): Seven great planes, each with seven parts, and each part with seven more.

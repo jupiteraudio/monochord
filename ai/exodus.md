@@ -69,3 +69,4 @@ Teachings > Exodus.
 - [The number seven](seven.md): The book sets a limit to slavery and does not end it.
 - [Alchemy](alchemy.md): I threw the gold into the fire, and out came this calf, says Aaron.
 - [Quantum](quantum.md): On one page Moses speaks with God face to face. Ten verses later nobody can see that face and live.
+- [Leviticus, the book in the middle](leviticus.md): Love your neighbour as yourself stands in the middle of a list about harvests, wages and scales.

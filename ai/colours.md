@@ -60,4 +60,5 @@ Matter > Colours.
 - [The number two](two.md): A second prism adds no new colour. It only bends each one again by its own amount.
 - [Relativity](relativity.md): Light from the Sun takes about seven minutes, says Newton. Today we say eight and a third.
 - [Genesis](genesis.md): The sign that it will not happen again is a bow in the clouds.
+- [Leviticus, the book in the middle](leviticus.md): The leprosy of the Bible is not leprosy. It can also sit in a coat or in a wall.
 - [The tent of meeting](tent-of-meeting.md): Blue, purple and scarlet: always these three, and always in this order.

@@ -97,6 +97,7 @@ Number > Numbers and their meanings > The number seven.
 - [Genesis](genesis.md): First three days of parting, then three days of filling. What is made on day four, five and six moves into the rooms of day one, two and three.
 - [The great year](great-year.md): When all the planets meet in the Crab, the world burns. When they meet in the Goat, it drowns.
 - [Law of octaves](law-of-octaves.md): Put the elements in order of weight, and every eighth one is like the first, as in a scale.
+- [Leviticus, the book in the middle](leviticus.md): The same seven is used four times, each time larger: seven days, seven weeks, seven years, seven times seven years.
 - [As above, so below](macrocosm-and-microcosm.md): A human being is a small heaven that lives a short time, and carries starlike natures within.
 - [Measured temples](measured-temples.md): The Great Pyramid was planned 280 cubits high on a side of 440: seven parts up for eleven along each side.
 - [Microbes](microbes.md): Water swings, and its overtones cut gaps in the light under the sea. In the colours between the gaps live microbes, each with a pigment that fits.

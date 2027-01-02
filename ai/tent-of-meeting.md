@@ -43,6 +43,7 @@ Teachings > The tent of meeting.
 
 ## Connected to
 
+- [Leviticus, the book in the middle](leviticus.md): Leviticus is built like the holy tent, says Mary Douglas: forecourt, room, inner room.
 - [Genesis](genesis.md): The tent is built like a second creation: seven speeches, and the seventh is about rest.
 - [The number seven](seven.md): The tent is built like a second creation: seven speeches, and the seventh is about rest.
 - [Cube](cube.md): The inner room is a cube of ten. The temple of Solomon doubles it: a cube of twenty.

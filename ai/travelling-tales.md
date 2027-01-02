@@ -45,6 +45,7 @@ Teachings > The first gods > Tales that travel.
 - [Exodus](exodus.md): A king of Babylonia too was laid in a basket of reeds and pitch and given to the river.
 - [The first instruments](first-instruments.md): Greece, China and Peru all tie pipes into a row, the long ones on one side and the short ones on the other.
 - [Genesis](genesis.md): In Babylon the man in the ship sends out three birds: a dove, a swallow and a raven. In Genesis it is a raven and a dove.
+- [Leviticus, the book in the middle](leviticus.md): Kings of Babylon also cancelled debts, and their word for it is a sister of the word here.
 - [Thoth of Atlantis](thoth-of-atlantis.md): Tablet III is the advice of a real Egyptian, the vizier Ptahhotep, in the English words of 1906.
 - [Gods that travel](travelling-gods.md): In Wales they show the grave of Gelert, the dog who saved a child and was killed by mistake. The story comes from India, where he is a mongoose.
 - [The number one](one.md): William Tell shot an apple from the head of his son. A Danish king had forced another archer to do so, in a book written a century before.

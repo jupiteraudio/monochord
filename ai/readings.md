@@ -366,7 +366,7 @@
 - The Art of Music, volume 1, Daniel Gregory Mason (editor), 1915. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/65658
 - Curiosities of Music, Louis C. Elson, 1880. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/66216
 - Piano Tuning, Jerry Cree Fischer, 1907. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/17571
-- The Torah and the Hebrew Bible, Jewish Publication Society, 1917, about the 10th to 2nd century BC. Read in part. Read so far: Genesis, Exodus and Leviticus 1 to 11, in English, with the Hebrew beside it. https://www.sefaria.org/texts/Tanakh
+- The Torah and the Hebrew Bible, Jewish Publication Society, 1917, about the 10th to 2nd century BC. Read in part. Genesis, Exodus and Leviticus are read whole, in the Jewish translation of 1917 with the Hebrew beside it. Numbers is next. https://www.sefaria.org/texts/Tanakh
 - The New Testament, King James Version, 1st to 2nd century. Searched, every page. Counted for numbers, colours and metals. To be read whole. https://www.gutenberg.org/ebooks/30
 - The Quran, tr. Marmaduke Pickthall, 7th century. Searched, every page. Counted for numbers, colours and metals. To be read whole. https://www.gutenberg.org/ebooks/16955
 - The Apocrypha, King James translators, 3rd century BC to 1st century. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/124
@@ -1010,3 +1010,13 @@
 - The Tomb of Maket and its Mycenaean Import, Annual of the British School at Athens, 1973. Cited in the almanac. https://doi.org/10.1017/s0068245400004408
 - Musical Mathematics: al-Farabi’s uds, Cris Forster, after al-Farabi, date not checked. Cited in the almanac. https://www.chrysalis-foundation.org/musical-mathematics-pages/al-farabi-uds
 - A Chymicall Dictionary, printed with A New Light of Alchymie, J. F., translator, 1650. Cited in the almanac. https://www.gutenberg.org/ebooks/61112
+- Leviticus as a Literary Tabernacle, Gary A. Rendsburg, 2018. Cited in the almanac. https://www.thetorah.com/article/leviticus-as-a-literary-tabernacle
+- The Literary Structure of Leviticus, Moshe Kline, 2006. Cited in the almanac. https://chaver.com/Torah/The%20Literary%20Structure%20of%20Leviticus.htm
+- The Scapegoat Ritual and Its Ancient Near Eastern Parallels, TheTorah.com, 2020. Cited in the almanac. https://www.thetorah.com/article/the-scapegoat-ritual-and-its-ancient-near-eastern-parallels
+- Proclaim debt amnesty throughout all the land?, The Conversation, in Religion News Service, 2022. Cited in the almanac. https://religionnews.com/2022/07/27/proclaim-debt-amnesty-throughout-all-the-land-a-biblical-solution-to-a-present-day-problem/
+- Andurarum and Misharum: Comments on the Problem of Social Edicts, Niels Peter Lemche, date not checked. Cited in the almanac. https://www.journals.uchicago.edu/doi/10.1086/372688
+- Mold: tsaraat, Leviticus, and the history of a confusion, Heller, Heller and Sasson, date not checked. Cited in the almanac. https://ir.vanderbilt.edu/bitstream/handle/1803/7482/Sasson-Mold.pdf
+- Biblical leprosy: a dermatologist’s perspective, Harry Goldin, 2023. Cited in the almanac. https://hekint.org/2023/08/24/biblical-leprosy-a-dermatologists-perspective/
+- Kiddushin 30a, on the scribes who counted, Babylonian Talmud, compiled about 500. Cited in the almanac. https://www.sefaria.org/Kiddushin.30a
+- What is the Middle of the Torah?, Biblequestions.info, 2019. Cited in the almanac. https://biblequestions.info/2019/04/20/what-is-the-middle-of-the-torah/
+- The Liberty Bell, US National Park Service, date not checked. Cited in the almanac. https://www.nps.gov/inde/learn/historyculture/stories-libertybell.htm

@@ -52,5 +52,6 @@ Matter > Quantum > Law of octaves.
 - [Tetractys](tetractys.md): The core of the atom has its own full numbers. They begin with 2, 8 and 20: twice 1, 4 and 10.
 - [The sound of atoms](sound-of-atoms.md): The core of the atom has its own full numbers. They begin with 2, 8 and 20: twice 1, 4 and 10.
 - [Numbers and their meanings](numbers.md): Elements with an even number are more common than their odd neighbours.
+- [Leviticus, the book in the middle](leviticus.md): Seven days belong to the making. On the eighth something new begins.
 - [Microbes](microbes.md): Seven parts of ten are water. The rest is carbon, oxygen, nitrogen and hydrogen, with a little phosphorus and sulphur.
 - [Platonic solids](platonic-solids.md): The four old elements became four new ones: water is hydrogen, air is oxygen, fire is nitrogen and earth is carbon.

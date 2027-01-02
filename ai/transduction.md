@@ -111,6 +111,7 @@ Sound > Resonance > Transduction.
 - [Homeopathy](homeopathy.md): Shaking and diluting raise the power of a remedy.
 - [Implosion](implosion.md): We gave the same sum a plain pulse that feels nothing. It answered with the time between two beats.
 - [Floating bodies](levitation.md): A strong magnet lifts a living frog, drops of water and hazelnuts, because almost all matter is weakly pushed away by magnets.
+- [Leviticus, the book in the middle](leviticus.md): Proclaim liberty throughout the land: this verse stands on the Liberty Bell.
 - [Microbes](microbes.md): A common gut bacterium is about two thousandths of a millimetre long. That is only a few waves of visible light.
 - [Music of the spheres](music-of-the-spheres.md): We do not hear the sound because it is too great for our ears.
 - [Quantum](quantum.md): A very short tone has no clear pitch. The same sum forbids knowing at once where a particle is and how fast it goes.

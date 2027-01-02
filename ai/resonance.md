@@ -77,6 +77,7 @@ Sound > Resonance. Holds: Falling into step, Cymatics, Transduction, The resonan
 - [Implosion](implosion.md): Play two tones in the golden ratio. Their sum and their difference belong to the same family again.
 - [Falling into step](in-step.md): Two clocks on one beam fell into step by themselves.
 - [Floating bodies](levitation.md): Strong sound pushes. In a standing wave it holds small things at the quiet points.
+- [Leviticus, the book in the middle](leviticus.md): When all begin with the same and trade by chance, a few soon own most of it. A jubilee undoes this.
 - [As above, so below](macrocosm-and-microcosm.md): The world is one long string from the First Cause to the lowest thing. Touch one end and the whole of it trembles, like strings in a well tuned lute.
 - [Microbes](microbes.md): When a bacterium stops swimming it glides on for less than the width of an atom.
 - [Music of the spheres](music-of-the-spheres.md): The universe is a monochord: one string, fixed above to spirit and below to matter.

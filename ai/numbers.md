@@ -70,6 +70,7 @@ Number > Numbers and their meanings. Holds: The number one, The number two, The 
 - [Gematria](gematria.md): Three questions for every reading by numbers: who fixed what each one means, why count in this way, and has it ever found anything new?
 - [The great year](great-year.md): Babylon counted 432,000 years of kings before the flood. India gives the same number to the present age.
 - [Law of octaves](law-of-octaves.md): Elements with an even number are more common than their odd neighbours.
+- [Leviticus, the book in the middle](leviticus.md): The scribes counted every letter and marked the middle one. It is not the middle.
 - [Ley lines](ley-lines.md): Scatter enough points on a map, and straight lines through four, five or more appear by chance.
 - [As above, so below](macrocosm-and-microcosm.md): Skin is like the sky, flesh like the earth, bones like mountains, veins like rivers, blood like the sea and hair like plants.
 - [The number nine](nine.md): Add nine to a number, or take nine away, and its last digit sum stays the same. So nine stands for mere appearance.
