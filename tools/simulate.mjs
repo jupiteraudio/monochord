@@ -247,3 +247,10 @@ export const fluteTones = (L, first, gap, holes) => [L, ...Array.from({ length: 
 // Glass and water: index = a + b / (wavelength in micrometres) squared. Bending in a prism held for least bending, in radians.
 export const GLASSES = { crown: ["Window glass", 1.5046, .0042], flint: ["Crystal glass with lead", 1.728, .01342], water: ["Water between glass plates", 1.324, .00305] };
 export function prismBend(glass, angle, um) { const [, a, b] = GLASSES[glass], s = (a + b / um ** 2) * Math.sin(angle * Math.PI / 360); return s < 1 ? 2 * Math.asin(s) - angle * Math.PI / 180 : NaN; }
+// A hundred families trade by fair chance (the yard sale model). Every `reset` years all go back to one field; 0 means never. Same seed, same story.
+export function fieldTrade(years, reset, stake = .2, seed = 3) {
+  let s = seed, a = Array(100).fill(1); const r = () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }, top = [];
+  for (let y = 1; y <= years; y++) { for (let t = 0; t < 50; t++) { const i = Math.floor(r() * 100), j = Math.floor(r() * 100); if (i == j) continue; const d = stake * Math.min(a[i], a[j]) * (r() < .5 ? 1 : -1); a[i] += d; a[j] -= d; }
+    top.push([...a].sort((p, q) => q - p).slice(0, 10).reduce((p, q) => p + q, 0)); if (reset && y % reset == 0) a = Array(100).fill(1); }
+  return { fields: a.sort((p, q) => q - p), top };
+}

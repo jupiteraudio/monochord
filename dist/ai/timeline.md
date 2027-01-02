@@ -175,6 +175,7 @@
 - from about 1720: Alchemy and chemistry are now kept apart. (Wikipedia, Alchemy)
 - 1728: Newton's description and plan of the temple are printed, one year after his death. (Isaac Newton, The Chronology of Ancient Kingdoms Amended, chapter V: the Temple of Solomon)
 - about 1750: Linnaeus uses the signs of Venus and Mars for female and male. (Wikipedia, Planetary symbols)
+- 1752: A verse of Leviticus is ordered for a bell in Philadelphia. In 1835 enemies of slavery call it the Liberty Bell. (US National Park Service, The Liberty Bell)
 - 1758: Swedenborg publishes Heaven and Hell. (Wikipedia, Emanuel Swedenborg)
 - 1766: Kant answers Swedenborg with Dreams of a Spirit-Seer. (Lucas Thorpe, The Realm of Ends as a Community of Spirits: Kant and Swedenborg)
 - 1779: Hamann uses the German noun Esoterismus. (Wikipedia, Western esotericism)

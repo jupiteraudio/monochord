@@ -78,6 +78,7 @@ Number > Numbers and their meanings > The number eight.
 - [Law of octaves](law-of-octaves.md): As in a scale, the eighth is the first again. Newlands saw it in the elements.
 - [Cosmic octave](cosmic-octave.md): As in a scale, the eighth is the first again. Newlands saw it in the elements.
 - [The number nine](nine.md): The eighth sphere sings to the ninth, and it sings without a sound.
+- [Leviticus, the book in the middle](leviticus.md): Seven days belong to the making. On the eighth something new begins.
 - [Astrology since 1900](modern-astrology.md): A school in Hamburg reads eight planets that nobody has ever seen.
 - [Numbers and their meanings](numbers.md): Each number has a planet, and all schools agree on which.
 - [Scales of the world](scales.md): Every people on Earth makes the eighth note the same as the first.

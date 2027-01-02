@@ -366,6 +366,10 @@
         {
           "concept": "nine",
           "claim": "Nine days it falls"
+        },
+        {
+          "concept": "leviticus",
+          "claim": "The same seven"
         }
       ],
       "why": [
@@ -518,6 +522,14 @@
         {
           "concept": "tent-of-meeting",
           "claim": "In the very middle"
+        },
+        {
+          "concept": "leviticus",
+          "claim": "Leviticus is built"
+        },
+        {
+          "concept": "leviticus",
+          "claim": "The scribes counted"
         }
       ],
       "why": [
@@ -850,6 +862,10 @@
         {
           "concept": "scales",
           "claim": "The golden ratio is not"
+        },
+        {
+          "concept": "leviticus",
+          "claim": "The scribes counted"
         }
       ],
       "why": [
@@ -1054,6 +1070,10 @@
         {
           "concept": "tent-of-meeting",
           "claim": "The inner room is a cube"
+        },
+        {
+          "concept": "leviticus",
+          "claim": "The same seven"
         }
       ],
       "why": [
@@ -1646,6 +1666,10 @@
         {
           "concept": "alchemy",
           "claim": "Lay iron in blue"
+        },
+        {
+          "concept": "leviticus",
+          "claim": "The leprosy of the Bible"
         }
       ],
       "why": [
@@ -1970,6 +1994,10 @@
         {
           "concept": "first-instruments",
           "claim": "Greece, China and Peru"
+        },
+        {
+          "concept": "leviticus",
+          "claim": "The goat has older"
         }
       ],
       "why": [
@@ -2770,6 +2798,10 @@
         {
           "concept": "alchemy",
           "claim": "Everything shows in the fire"
+        },
+        {
+          "concept": "leviticus",
+          "claim": "The priest looks"
         }
       ],
       "why": [
@@ -3158,6 +3190,10 @@
         {
           "concept": "alchemy",
           "claim": "When you find it black"
+        },
+        {
+          "concept": "leviticus",
+          "claim": "Seven days belong"
         }
       ],
       "why": [

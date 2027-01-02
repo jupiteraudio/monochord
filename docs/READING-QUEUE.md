@@ -45,7 +45,7 @@ Read each one whole and in its own voice, as its own people understand it. Note 
 
 | Text | Size, thousand characters |
 |---|---|
-| Torah, the five books (JPS 1917, with the Hebrew) | 417 left of 837, read to Leviticus 11 |
+| Torah, the five books (JPS 1917, with the Hebrew) | 331 left of 837, read to the end of Leviticus |
 | Prophets and Writings (JPS 1917) | 2,449 |
 | New Testament (King James) | 1,038 |
 | Quran (Pickthall, with Yusuf Ali, Shakir and the Arabic beside it) | 842 |

@@ -48,6 +48,7 @@ Cosmos > Omens.
 
 - [Astrology](astrology.md): Rome sent astrologers away, and they came back. Magicians it put to death.
 - [The great year](great-year.md): In 1186 all planets met in the Scales, and a letter foretold the end of the world. The day passed.
+- [Leviticus, the book in the middle](leviticus.md): Two goats, and a lot is cast. One is offered. The other carries all wrongs into the desert.
 - [As above, so below](macrocosm-and-microcosm.md): Babylon had three great books to read the future in: the liver of a sheep, the sky, and births.
 - [Astrology since 1900](modern-astrology.md): If something happened once after a sign, the two were joined for good.
 - [The number two](two.md): Right is you, and left is the enemy.
