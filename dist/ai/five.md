@@ -70,6 +70,7 @@ Number > Numbers and their meanings > The number five.
 - [Crystals](crystals.md): A crystal can turn onto itself by a half, a third, a quarter or a sixth, and by nothing else. A fifth is barred by the golden ratio.
 - [The Divine Farmer](divine-farmer.md): The upper grade is sweet, and the lower one is sharp and bitter.
 - [The first gods](first-gods.md): There were five ages of mankind: gold, silver, bronze, the heroes, and iron.
+- [The first instruments](first-instruments.md): The oldest flute we have is the wing bone of a vulture with five holes. It is at least 35,000 years old.
 - [The number two](two.md): Five is marriage, because it joins the first even number with the first odd one.
 - [The number three](three.md): Five is marriage, because it joins the first even number with the first odd one.
 - [The number four](four.md): Five is the number of living beings, because they differ from dead things by their five senses.

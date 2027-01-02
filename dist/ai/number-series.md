@@ -41,6 +41,7 @@ Number > Ways of counting > Rows of numbers.
 - [Astrology](astrology.md): Champions were said to be born more often when Mars was rising or high in the sky.
 - [Crystals](crystals.md): A ruby lost its shine, and the jeweller feared a death. It was a drop of water.
 - [The first gods](first-gods.md): A nymph lives 9,720 times as long as an old man.
+- [The first instruments](first-instruments.md): Holes at equal distances do not give equal steps. Each step is wider than the one before.
 - [Genesis](genesis.md): All nineteen ages from Adam to Noah end in 0, 2, 5 or 7. They are whole fives, or whole fives and seven more.
 - [Golden ratio](golden-ratio.md): Take any two numbers above zero and keep adding the last two. Sooner or later every step is the golden ratio.
 - [The great year](great-year.md): 432,000 is made only of twos, threes and fives. Whoever counts in sixties and twelves comes past it.

@@ -52,6 +52,7 @@ Sound > Scales of the world.
 
 ## Connected to
 
+- [The first instruments](first-instruments.md): First the holes were cut where the fingers fall. Then the ear learned to love what came out.
 - [The number five](five.md): Most scales of the world have five or seven notes.
 - [The number seven](seven.md): Most scales of the world have five or seven notes.
 - [Music of the spheres](music-of-the-spheres.md): Nearly every scale holds a fifth somewhere.

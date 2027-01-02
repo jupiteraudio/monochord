@@ -8739,5 +8739,89 @@
     "rights": "Free to read, short passage read",
     "url": "https://www.thetorah.com/article/tabernacle-creation-and-the-ideal-of-an-orderly-world",
     "witness": "tabernacle-creation"
+  },
+  {
+    "id": "smith-earliest",
+    "author": "Hermann Smith",
+    "short": "Smith",
+    "title": "The World’s Earliest Music",
+    "year": 1904,
+    "when": "date not checked",
+    "kind": "scholarship",
+    "rights": "Public domain, being read",
+    "url": "https://www.gutenberg.org/ebooks/53039",
+    "witness": "smith-earliest"
+  },
+  {
+    "id": "hohle-fels-phys",
+    "author": "Phys.org, after Nicholas Conard",
+    "short": "Phys.org",
+    "title": "Prehistoric flute in Germany is oldest known",
+    "year": 2009,
+    "when": "2009",
+    "kind": "reference",
+    "rights": "Free to read, short passage read",
+    "url": "https://phys.org/news/2009-06-prehistoric-flute-germany-oldest.html",
+    "witness": "hohle-fels-phys"
+  },
+  {
+    "id": "ancient-roots-sn",
+    "author": "Science News",
+    "short": "Science News",
+    "title": "Evidence of ancient roots",
+    "year": "date not checked",
+    "when": "date not checked",
+    "kind": "reference",
+    "rights": "Free to read, short passage read",
+    "url": "https://www.sciencenews.org/article/evidence-ancient-roots",
+    "witness": "ancient-roots-sn"
+  },
+  {
+    "id": "ur-pipes-2023",
+    "author": "Daniel Sánchez Muñoz",
+    "short": "Sánchez Muñoz",
+    "title": "The destruction of the silver pipes from Ur: a new proposal",
+    "year": 2023,
+    "when": "2023",
+    "kind": "scholarship",
+    "rights": "Open access, abstract read",
+    "url": "https://doi.org/10.11606/issn.2448-1750.revmae.2023.210884",
+    "witness": "ur-pipes-2023"
+  },
+  {
+    "id": "ur-penn",
+    "author": "Leon Legrain, Penn Museum",
+    "short": "Legrain",
+    "title": "Ur of the Chaldees",
+    "year": 1944,
+    "when": "1944",
+    "kind": "scholarship",
+    "rights": "Free to read, short passage read",
+    "url": "https://www.penn.museum/sites/bulletin/2567/",
+    "witness": "ur-penn"
+  },
+  {
+    "id": "maket-hankey",
+    "author": "Annual of the British School at Athens",
+    "short": "The Tomb of Maket",
+    "title": "The Tomb of Maket and its Mycenaean Import",
+    "year": 1973,
+    "when": "1973",
+    "kind": "scholarship",
+    "rights": "Abstract read",
+    "url": "https://doi.org/10.1017/s0068245400004408",
+    "witness": "maket-hankey"
+  },
+  {
+    "id": "farabi-chrysalis",
+    "author": "Cris Forster, after al-Farabi",
+    "short": "Forster",
+    "title": "Musical Mathematics: al-Farabi’s uds",
+    "year": 2010,
+    "when": "date not checked",
+    "kind": "scholarship",
+    "rights": "Free to read, short passage read",
+    "url": "https://www.chrysalis-foundation.org/musical-mathematics-pages/al-farabi-uds",
+    "witness": "farabi-chrysalis"
   }
 ]

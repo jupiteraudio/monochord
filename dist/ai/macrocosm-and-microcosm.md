@@ -78,6 +78,7 @@ Cosmos > As above, so below. Holds: Chakras, Chinese medicine, Iridology, Microb
 - [Crystals](crystals.md): Yellow stones were given for jaundice, red ones to stop blood, green ones to rest the eyes.
 - [Cube](cube.md): The holiest room in the tent of Moses was a cube, ten cubits each way.
 - [The first gods](first-gods.md): As far as sky is above earth, so far is the deep below it.
+- [The first instruments](first-instruments.md): First the holes were cut where the fingers fall. Then the ear learned to love what came out.
 - [The number five](five.md): Two arms, two legs and a head: five is the sign of the human being.
 - [The number four](four.md): The harvest needs earth, water, wind and light. In the same way the soul needs faith to root in, hope to drink, love to grow in and knowledge to ripen.
 - [Fractals](fractals.md): Every drop of a pond is a pond again, and every branch of a plant is a garden.

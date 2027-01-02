@@ -1,0 +1,260 @@
+{
+  "id": "first-instruments",
+  "name": "The first instruments",
+  "also": [
+    "flute",
+    "aulos",
+    "double pipes",
+    "Pan",
+    "syrinx",
+    "lute",
+    "Lady Maket"
+  ],
+  "numbers": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "summary": "What the oldest pipes tell about the oldest music. They were made for a hand before they were made for a theory.",
+  "roots": [],
+  "roots_note": "Aulos is Greek for a pipe or hollow stalk. Most ancient flutes of the books were reed pipes, closer to an oboe.",
+  "timeline": [
+    {
+      "year": -2450,
+      "when": "around 2450 BC",
+      "text": "Two silver pipes go into a grave in Ur.",
+      "source": "ur-pipes-2023",
+      "lane": "wider"
+    },
+    {
+      "year": -1450,
+      "when": "around 1450 BC",
+      "text": "Lady Maket is buried in Egypt with a pair of reed pipes.",
+      "source": "maket-hankey",
+      "lane": "wider"
+    },
+    {
+      "year": 835,
+      "when": "early 9th century",
+      "text": "Zalzal ties a new fret on the lute in Baghdad.",
+      "source": "farabi-chrysalis",
+      "lane": "wider"
+    }
+  ],
+  "claims": [
+    {
+      "text": "The oldest flute we have is the wing bone of a vulture with five holes. It is at least 35,000 years old.",
+      "sources": [
+        {
+          "id": "hohle-fels-phys",
+          "at": ""
+        },
+        {
+          "id": "ancient-roots-sn",
+          "at": ""
+        }
+      ],
+      "links": [
+        "five"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "It lay in a cave in the south of Germany, less than a metre from a small figure of a woman. In China people played on crane bones 9,000 years ago, with five to eight holes. So music is far older than any writing about it."
+    },
+    {
+      "text": "First the holes were cut where the fingers fall. Then the ear learned to love what came out.",
+      "sources": [
+        {
+          "id": "smith-earliest",
+          "at": "chapters 1 and 2"
+        }
+      ],
+      "links": [
+        "scales",
+        "macrocosm-and-microcosm"
+      ],
+      "against": [
+        {
+          "id": "own-queries",
+          "at": "question 76"
+        }
+      ],
+      "sort": "taught",
+      "note": "So thought Hermann Smith, who built organs and copied old flutes. People are animals that measure, he says, and a hand is the first ruler. It explains why scales differ. It does not explain why nearly all of them hold a fifth."
+    },
+    {
+      "text": "Holes at equal distances do not give equal steps. Each step is wider than the one before.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 92"
+        }
+      ],
+      "links": [
+        "five",
+        "number-series"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "A pipe of 30 units with a hole every 3 units climbs by 182, 204, 231, 267 and 316 hundredths of a piano step. So whoever measures evenly with the eye hears something uneven. Try it below."
+    },
+    {
+      "text": "Lady Maket lay in her tomb with two thin reed pipes beside her, one with four holes and one with three.",
+      "sources": [
+        {
+          "id": "smith-earliest",
+          "at": "chapter 3"
+        },
+        {
+          "id": "maket-hankey",
+          "at": ""
+        }
+      ],
+      "links": [
+        "two",
+        "three",
+        "four"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "She lived in Egypt around 1450 BC, in the time of Thutmose III. The pipes are as thin as a straw and were stained orange. Around the holes the colour is worn away by her fingers."
+    },
+    {
+      "text": "The pipes of Lady Maket play steps that no piano has.",
+      "sources": [
+        {
+          "id": "smith-earliest",
+          "at": "chapter 4, tones measured by D. J. Blaikley"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 92"
+        }
+      ],
+      "links": [
+        "scales"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "After a wide first leap come steps of about 162, 155 and 170 hundredths, where a piano has 100 or 200. They lie close to the tones 11, 12 and 13 of a natural horn. But nobody knows how she blew them, and that changes the pitch."
+    },
+    {
+      "text": "In Ur lay two silver pipes, a thousand years older, with holes at equal distances.",
+      "sources": [
+        {
+          "id": "ur-pipes-2023",
+          "at": ""
+        },
+        {
+          "id": "ur-penn",
+          "at": ""
+        }
+      ],
+      "links": [
+        "two",
+        "first-gods"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "They are from about 2450 BC. They were broken and bent. One scholar thinks that this was done on purpose: they had played on the way to the grave, and nobody was to play them again."
+    },
+    {
+      "text": "From Egypt to India people blew two pipes at once. Nobody knows for sure why.",
+      "sources": [
+        {
+          "id": "smith-earliest",
+          "at": "chapters 2 to 5"
+        }
+      ],
+      "links": [
+        "two",
+        "in-step"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "They stand in the mouth like a V, in the tombs of Egypt and Etruria, on Greek vases and on a gate in India. Perhaps one held a long note under the tune. Perhaps the two were a hair apart, so that the sound shimmered, as Egyptian players still do it."
+    },
+    {
+      "text": "The nymph Syrinx ran from Pan and turned into reeds. The wind moaned in them, and he cut them into pipes.",
+      "sources": [
+        {
+          "id": "smith-earliest",
+          "at": "chapter 2"
+        }
+      ],
+      "links": [
+        "travelling-gods"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "So the first tune is a loss, and the breath that plays it is a sigh. The Greek word syrinx still means a set of pipes, and also the voice box of birds."
+    },
+    {
+      "text": "Greece, China and Peru all tie pipes into a row, the long ones on one side and the short ones on the other.",
+      "sources": [
+        {
+          "id": "smith-earliest",
+          "at": "chapter 2"
+        }
+      ],
+      "links": [
+        "travelling-tales",
+        "resonance"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Did they learn it from each other? Smith leaves it open. Whoever cuts reeds and wants more than one note comes to the same thing, for the length makes the note. In one set from Peru there are two rows, one open and one closed, an octave apart."
+    },
+    {
+      "text": "A lute player in Baghdad gave his idle middle finger something to do, and music got a new third.",
+      "sources": [
+        {
+          "id": "smith-earliest",
+          "at": "chapter 2, after A. J. Ellis"
+        },
+        {
+          "id": "farabi-chrysalis",
+          "at": ""
+        }
+      ],
+      "links": [
+        "three",
+        "scales"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Zalzal, in the early 9th century, tied a fret half way between two others. As al-Farabi measures it, the note stands 27 to 22 above the open string. That is neither our minor third nor our major one. It can still be heard from Morocco to Iran."
+    },
+    {
+      "text": "In Egypt Herodotus hears a song of mourning that he knows from home.",
+      "sources": [
+        {
+          "id": "smith-earliest",
+          "at": "chapter 5, after Herodotus"
+        }
+      ],
+      "links": [
+        "travelling-tales"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The Greeks call it Linus. The Egyptians say it is for Maneros, the only son of their first king, and that it was once their only song. He cannot find out where his own people had it from."
+    },
+    {
+      "text": "The purse of Judas was a box for reeds.",
+      "sources": [
+        {
+          "id": "smith-earliest",
+          "at": "chapter 4, after John Stainer"
+        }
+      ],
+      "links": [
+        "gospel-of-thomas"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The Greek word in the Gospel of John means first a case for the tongues of pipes. Players took the thin reeds off and kept them in a small box. Later any small box was called so. That Judas was a musician, as Smith says with a smile, does not follow."
+    }
+  ]
+}

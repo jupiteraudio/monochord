@@ -49,6 +49,7 @@ Teachings > The first gods > Gods that travel.
 
 - [Astrology](astrology.md): The chart with an hour of birth and twelve houses grew up in Greek Egypt.
 - [The first gods](first-gods.md): The same story was told in Anatolia about five hundred years before Hesiod.
+- [The first instruments](first-instruments.md): The nymph Syrinx ran from Pan and turned into reeds. The wind moaned in them, and he cut them into pipes.
 - [The number four](four.md): Four peoples were said to serve four elements: Egypt water, Phrygia earth, Syria air and Persia fire.
 - [The mysteries](mysteries.md): Women, strangers and slaves could enter. You had to speak Greek and have no blood on your hands.
 - [Planets beyond Saturn](newer-planets.md): A new planet gets its name first. The meaning follows the name.

@@ -242,3 +242,5 @@ export function exchange(plate, dissolved) { const [, a, p, m] = IN_WATER[plate]
 // Boxes of the Bible in cubits: length, width, height. The inner sizes of the tent follow from its boards and curtains.
 export const HOLY_BOXES = { ark: ["The ark of the covenant", 2.5, 1.5, 1.5], table: ["The table", 2, 1, 1.5], incense: ["The altar of incense", 1, 1, 2], altar: ["The great altar", 5, 5, 3], tent: ["The whole tent", 30, 10, 10], inner: ["Its inner room", 10, 10, 10], temple: ["The temple of Solomon", 60, 20, 30], holy: ["The inner room of the temple", 20, 20, 20], noah: ["The ship of Noah", 300, 50, 30] };
 export function smallRatio(l) { const gcd = (a, b) => b ? gcd(b, a % b) : a, n = l.map(x => Math.round(x * 2)), g = n.reduce(gcd); return n.map(x => x / g); }
+// A plain open flute: length, first hole and distance between holes in metres. The tone goes as one over the length that still sounds.
+export const fluteTones = (L, first, gap, holes) => [L, ...Array.from({ length: holes }, (_, i) => L - first - i * gap)].filter(l => l > .03).map(l => 343 / (2 * l));
