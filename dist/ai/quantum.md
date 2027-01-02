@@ -47,6 +47,7 @@ Matter > Quantum. Holds: Law of octaves, The sound of atoms, Shapes of molecules
 - [Crystals](crystals.md): Some diamonds shine in the dark after they have been in the sun.
 - [Cymatics](cymatics.md): Chladni found a formula that foretells the figures of round plates.
 - [The electric body](electric-body.md): Water sings in the Earth's field. Its hydrogen turns about 2,000 times a second, a high tone that a coil can make audible.
+- [Exodus](exodus.md): On one page Moses speaks with God face to face. Ten verses later nobody can see that face and live.
 - [Gravity and electricity](gravity-and-charge.md): Between a proton and an electron, electricity is stronger than gravity by a two with 39 zeros.
 - [Homeopathy](homeopathy.md): Beyond the step called 12C it is unlikely that one molecule of the substance is left.
 - [Law of octaves](law-of-octaves.md): The shells of an atom hold 2, 8, 18 and 32 electrons: twice a square number.

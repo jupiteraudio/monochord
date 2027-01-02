@@ -80,4 +80,5 @@ Number > Numbers and their meanings > The number ten.
 - [Western esotericism](western-esotericism.md): Ten powers come in the new birth and drive out twelve torments. The human being is then made divine.
 - [Chinese medicine](chinese-medicine.md): Ten fingers answer to the ten days of the old week, and the twelve channels of the legs to the twelve months.
 - [The number seven](seven.md): A life goes by tens. At ten a child likes to run, at twenty to hurry, at thirty to walk, at forty to sit, at sixty to lie down.
+- [The tent of meeting](tent-of-meeting.md): The inner room is a cube of ten. The temple of Solomon doubles it: a cube of twenty.
 - [World tree](world-tree.md): The ten Sefirot are drawn as a tree, which shows how the universe came into being.

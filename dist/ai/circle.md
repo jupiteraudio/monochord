@@ -92,5 +92,6 @@ Form > Circle. Holds: Vesica piscis.
 - [Scales of the world](scales.md): The steps of a scale are more even than chance would make them.
 - [Sefirot](sefirot.md): The end comes first in the thought and last in the work, as with a house.
 - [Symmetry](symmetry.md): For each smooth symmetry in the laws of nature, something stays the same for ever.
+- [The tent of meeting](tent-of-meeting.md): The poles are never pulled out of the ark. It is always ready to go.
 - [Thoth of Atlantis](thoth-of-atlantis.md): Hounds guard the edge of time. They move only through corners, never through curves, so a circle keeps you safe.
 - [Gods that travel](travelling-gods.md): For Attis people wept, and on 25 March they laughed. By the old calendar the day then grows longer than the night.

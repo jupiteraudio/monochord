@@ -45,6 +45,7 @@ Cosmos > World tree.
 - [Genesis](genesis.md): One river goes out of Eden and becomes four.
 - [Ley lines](ley-lines.md): Around Cusco 41 or 42 lines ran out from the Temple of the Sun, with 328 shrines along them.
 - [Solomon's temple](solomons-temple.md): There was not one temple. After the first came a second, which Herod made far larger.
+- [The tent of meeting](tent-of-meeting.md): The lampstand has seven lamps and twenty-two cups like almond blossoms, as many as the Hebrew alphabet has letters.
 - [Tetractys](tetractys.md): The four Hindu ages last 1,728,000, 1,296,000, 864,000 and 432,000 years. They stand to each other as 4, 3, 2 and 1.
 - [Tales that travel](travelling-tales.md): Paradise lay in the far east of the map. When people had drawn the far east, it moved on.
 - [The number nine](nine.md): A great tree with roots under the ground holds nine worlds.

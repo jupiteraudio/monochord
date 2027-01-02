@@ -92,6 +92,7 @@ Number > Numbers and their meanings > The number seven.
 - [Crystals](crystals.md): Each planet and each sign of the zodiac has its own stones, but the old lists do not agree. The emerald, for one, goes to Jupiter and also to Venus.
 - [Cube](cube.md): The Kaaba in Mecca is built close to a cube, though its sides are not quite equal.
 - [The number eight](eight.md): Above the seven planets lies an eighth nature. The soul lays down one fault at each sphere and enters it free, singing.
+- [Exodus](exodus.md): The book sets a limit to slavery and does not end it.
 - [Gematria](gematria.md): The Hebrew letters mirror the sky: twelve simple ones for the signs, seven double ones for the planets and three mothers for fire, water and earth.
 - [Genesis](genesis.md): First three days of parting, then three days of filling. What is made on day four, five and six moves into the rooms of day one, two and three.
 - [The great year](great-year.md): When all the planets meet in the Crab, the world burns. When they meet in the Goat, it drowns.
@@ -120,6 +121,7 @@ Number > Numbers and their meanings > The number seven.
 - [The number nine](nine.md): The years of care are 7, 16, 25, 34, 43, 52 and 61. Each time nine years are added.
 - [Solomon's temple](solomons-temple.md): Demons built Jerusalem for Solomon, and he then shut them in seven water jars.
 - [The number ten](ten.md): A life goes by tens. At ten a child likes to run, at twenty to hurry, at thirty to walk, at forty to sit, at sixty to lie down.
+- [The tent of meeting](tent-of-meeting.md): The tent is built like a second creation: seven speeches, and the seventh is about rest.
 - [The Theosophical Society](theosophy.md): A human being has seven parts, from the body up to pure spirit.
 - [Thoth of Atlantis](thoth-of-atlantis.md): Seven Lords sit below the earth, and their names are numbers: Three, Four, Five, Six, Seven, Eight and Nine.
 - [Gods that travel](travelling-gods.md): The planets carry translated gods.

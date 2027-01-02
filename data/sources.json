@@ -8679,5 +8679,65 @@
     "rights": "Free to read",
     "url": "https://ch301.cm.utexas.edu/data/standard-potentials.php",
     "witness": "utexas-potentials"
+  },
+  {
+    "id": "decalogue-baker",
+    "author": "David Baker",
+    "short": "Baker",
+    "title": "Ten Commandments, Two Tablets: The Shape of the Decalogue",
+    "year": 2005,
+    "when": "date not checked",
+    "kind": "scholarship",
+    "rights": "Free to read, short passage read",
+    "url": "https://www.thegospelcoalition.org/themelios/article/ten-commandments-two-tablets-the-shape-of-the-decalogue/",
+    "witness": "decalogue-baker"
+  },
+  {
+    "id": "wright-hammurabi",
+    "author": "David P. Wright",
+    "short": "Wright",
+    "title": "How Exodus Revises the Laws of Hammurabi",
+    "year": 2019,
+    "when": "2019",
+    "kind": "scholarship",
+    "rights": "Free to read, short passage read",
+    "url": "https://www.thetorah.com/article/how-exodus-revises-the-laws-of-hammurabi",
+    "witness": "wright-hammurabi"
+  },
+  {
+    "id": "hammurabi-tyndale",
+    "author": "Caleb Howard",
+    "short": "Howard",
+    "title": "The Law Code of Hammurabi",
+    "year": 2023,
+    "when": "2023",
+    "kind": "scholarship",
+    "rights": "Free to read, short passage read",
+    "url": "https://tyndale.cam.ac.uk/explore/articles/hammurabi/",
+    "witness": "hammurabi-tyndale"
+  },
+  {
+    "id": "horns-moses-wp",
+    "author": "Wikipedia",
+    "short": "Wikipedia",
+    "title": "Horns of Moses",
+    "year": 2026,
+    "when": "2026",
+    "kind": "reference",
+    "rights": "CC BY-SA",
+    "url": "https://en.wikipedia.org/wiki/Horns_of_Moses",
+    "witness": "horns-moses-wp"
+  },
+  {
+    "id": "tabernacle-creation",
+    "author": "TheTorah.com",
+    "short": "TheTorah.com",
+    "title": "The Tabernacle, the Creation, and the Ideal of an Orderly World",
+    "year": 2015,
+    "when": "2015",
+    "kind": "scholarship",
+    "rights": "Free to read, short passage read",
+    "url": "https://www.thetorah.com/article/tabernacle-creation-and-the-ideal-of-an-orderly-world",
+    "witness": "tabernacle-creation"
   }
 ]

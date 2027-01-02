@@ -109,6 +109,7 @@ Teachings > Western esotericism > Alchemy.
 - [Gravity and electricity](gravity-and-charge.md): The slower the planet, the worse its metal carries a current. Only quicksilver spoils the row.
 - [Homeopathy](homeopathy.md): What nature ends, people cannot bring back. What people undo, they can.
 - [Circle](circle.md): Make a circle out of man and woman, then a square, then a triangle, then a circle again. That is the stone of the wise.
+- [Exodus](exodus.md): I threw the gold into the fire, and out came this calf, says Aaron.
 - [The first gods](first-gods.md): There were five ages of mankind: gold, silver, bronze, the heroes, and iron.
 - [Gematria](gematria.md): A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55.
 - [Genesis](genesis.md): Jabal keeps the herds, Jubal plays harp and pipe, Tubal-cain forges bronze and iron: three brothers, and with them cattle, music and metal.

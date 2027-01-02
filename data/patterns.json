@@ -310,6 +310,10 @@
         {
           "concept": "tuned-matter",
           "claim": "In carbon dioxide one swing"
+        },
+        {
+          "concept": "tent-of-meeting",
+          "claim": "The inner room is a cube"
         }
       ],
       "why": [
@@ -506,6 +510,10 @@
         {
           "concept": "alchemy",
           "claim": "The planets stand in pairs"
+        },
+        {
+          "concept": "tent-of-meeting",
+          "claim": "In the very middle"
         }
       ],
       "why": [
@@ -758,6 +766,10 @@
         {
           "concept": "genesis",
           "claim": "The world begins with a sentence"
+        },
+        {
+          "concept": "tent-of-meeting",
+          "claim": "The tent is built like"
         }
       ],
       "why": [
@@ -1026,6 +1038,10 @@
         {
           "concept": "sefirot",
           "claim": "There are five worlds"
+        },
+        {
+          "concept": "tent-of-meeting",
+          "claim": "The inner room is a cube"
         }
       ],
       "why": [
@@ -1074,6 +1090,10 @@
         {
           "concept": "first-gods",
           "claim": "Sun, Hearth and Winds"
+        },
+        {
+          "concept": "exodus",
+          "claim": "When Moses came down"
         }
       ],
       "why": [
@@ -1318,6 +1338,10 @@
         {
           "concept": "crystals",
           "claim": "Eighty people held"
+        },
+        {
+          "concept": "tent-of-meeting",
+          "claim": "Golden bells"
         }
       ],
       "why": [
@@ -1710,6 +1734,10 @@
         {
           "concept": "radiesthesia",
           "claim": "The rods of Moses"
+        },
+        {
+          "concept": "exodus",
+          "claim": "When Moses came down"
         }
       ],
       "why": [
@@ -2310,6 +2338,10 @@
         {
           "concept": "astrology",
           "claim": "Five fingers and seven"
+        },
+        {
+          "concept": "exodus",
+          "claim": "All agree that there"
         }
       ],
       "why": [
@@ -2482,6 +2514,10 @@
         {
           "concept": "exodus",
           "claim": "A king of Babylonia"
+        },
+        {
+          "concept": "exodus",
+          "claim": "An eye for an eye"
         }
       ],
       "why": [
@@ -3138,6 +3174,10 @@
         {
           "concept": "alchemy",
           "claim": "The stone is three and four"
+        },
+        {
+          "concept": "tent-of-meeting",
+          "claim": "Blue, purple and scarlet"
         }
       ],
       "why": [

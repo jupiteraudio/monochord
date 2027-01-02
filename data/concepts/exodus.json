@@ -260,6 +260,144 @@
       "against": [],
       "sort": "past",
       "note": "Most scholars do not read the book as a report. Many of them think it may hold the memory of a smaller flight. Others hold to the account as it stands. The first stone that names Israel was cut about 1207 BC, in Egypt."
+    },
+    {
+      "text": "All agree that there are ten words on the stones. They do not agree which ten.",
+      "sources": [
+        {
+          "id": "decalogue-baker",
+          "at": ""
+        },
+        {
+          "id": "jps-1917",
+          "at": "Exodus 20:2-14; 34:28"
+        }
+      ],
+      "links": [
+        "ten"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Most Jews count the opening as the first: I am the one who brought you out of Egypt. Catholics and Lutherans divide the last one, about wanting what others have, into two. Reformed and Orthodox churches give the ban on images a number of its own. The text has no numbers at all."
+    },
+    {
+      "text": "An eye for an eye was already law in Babylon, and so was the ox that is known to gore.",
+      "sources": [
+        {
+          "id": "wright-hammurabi",
+          "at": ""
+        },
+        {
+          "id": "hammurabi-tyndale",
+          "at": "sections 250 and 251"
+        },
+        {
+          "id": "jps-1917",
+          "at": "Exodus 21:22-32"
+        }
+      ],
+      "links": [
+        "two",
+        "first-gods"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The laws of Hammurabi are from the 18th century BC. Wright thinks that the writer of Exodus knew them and changed them. One change: who knocks out the eye or a tooth of his slave must let him go free."
+    },
+    {
+      "text": "The book sets a limit to slavery and does not end it.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 21:2-11; 21:16; 21:20-21"
+        }
+      ],
+      "links": [
+        "seven"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "A Hebrew servant goes free in the seventh year. Who steals a human being to sell him must die. But the same chapter calls a slave the money of his master. Both readings have been used: by those who held slaves, and by those who fought to free them."
+    },
+    {
+      "text": "If the donkey of your enemy lies under its load, help him to lift it.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 23:4-5"
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "And if his ox has run away, bring it back. The law does not ask you to like him. It gives you a piece of work to do together."
+    },
+    {
+      "text": "You know the heart of a stranger, for you were strangers in Egypt.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 22:20; 23:9"
+        }
+      ],
+      "links": [
+        "one"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "It is said twice in two pages. A reason is given that nobody can look up, only remember."
+    },
+    {
+      "text": "I threw the gold into the fire, and out came this calf, says Aaron.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 32"
+        }
+      ],
+      "links": [
+        "alchemy"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "It is the most famous bad excuse in the Bible. What follows is not funny: Moses breaks the stones, and three thousand people are killed by their own. Then he asks to be wiped out of the book himself, if they cannot be forgiven."
+    },
+    {
+      "text": "On one page Moses speaks with God face to face. Ten verses later nobody can see that face and live.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 33:11; 33:20-23"
+        }
+      ],
+      "links": [
+        "sefirot",
+        "quantum"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "So he stands in a crack of the rock, a hand covers him, and he sees only the back. The text leaves both sentences as they are. Readers have said: you cannot see what is there, only where it has passed."
+    },
+    {
+      "text": "When Moses came down, his face shone. In Latin it grew horns.",
+      "sources": [
+        {
+          "id": "horns-moses-wp",
+          "at": ""
+        },
+        {
+          "id": "jps-1917",
+          "at": "Exodus 34:29-35"
+        }
+      ],
+      "links": [
+        "genesis"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The Hebrew verb sounds like the word for horn, and it can also mean to send out rays. Jerome wrote horned. So Michelangelo, and many before him, gave Moses two horns. One word made a thousand years of pictures."
     }
   ]
 }

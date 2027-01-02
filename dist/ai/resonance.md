@@ -97,4 +97,5 @@ Sound > Resonance. Holds: Falling into step, Cymatics, Transduction, The resonan
 - [Solfeggio tones](solfeggio-tones.md): The tones heal.
 - [The sound of atoms](sound-of-atoms.md): Each element has one deep inner tone, in X-rays. From step to step it rises with the square of its place in the table.
 - [Sounding cosmos](sounding-cosmos.md): The Sun rings like a bell, in millions of tones at once.
+- [The tent of meeting](tent-of-meeting.md): Golden bells hang on the hem of the priest, between pomegranates of wool.
 - [The number three](three.md): One thought comes into the world three times: first as a voice, then as speech, then as a word.

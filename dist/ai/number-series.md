@@ -59,3 +59,4 @@ Number > Ways of counting > Rows of numbers.
 - [Circle](circle.md): 1, 2, 4, 8, 16: what comes next? On a circle it is 31.
 - [Omens](omens.md): The lists run on past what can happen. They say what it means if a ewe has ten lambs.
 - [Scales of the world](scales.md): A fourth can be cut into three simple steps in just 26 ways.
+- [The tent of meeting](tent-of-meeting.md): The silver adds up to the last shekel.

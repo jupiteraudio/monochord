@@ -1,0 +1,244 @@
+{
+  "id": "tent-of-meeting",
+  "name": "The tent of meeting",
+  "also": [
+    "tabernacle",
+    "Mishkan",
+    "ark of the covenant",
+    "menorah",
+    "Bezalel",
+    "cubit"
+  ],
+  "numbers": [
+    3,
+    5,
+    7,
+    10,
+    22
+  ],
+  "summary": "A holy house that can be taken apart and carried. Thirteen chapters give its measures, its colours and its weight in silver.",
+  "roots": [],
+  "roots_note": "Mishkan, the Hebrew name, comes from a word for dwelling. Tabernacle is Latin for a small hut or tent.",
+  "timeline": [],
+  "claims": [
+    {
+      "text": "The tent is built like a second creation: seven speeches, and the seventh is about rest.",
+      "sources": [
+        {
+          "id": "tabernacle-creation",
+          "at": ""
+        },
+        {
+          "id": "jps-1917",
+          "at": "Exodus 25:1; 30:11; 30:17; 30:22; 30:34; 31:1; 31:12"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 90"
+        }
+      ],
+      "links": [
+        "genesis",
+        "seven"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Six times come orders for work, and then: keep the seventh day. As in the first chapter of Genesis, something is set apart each time. One makes a world for people. The other makes a small world for God."
+    },
+    {
+      "text": "As the Lord commanded Moses: it stands seven times where they make the clothes, and seven times where they put up the tent.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 39 and 40"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 90"
+        }
+      ],
+      "links": [
+        "seven"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "No line in the text says: count this. Who reads it aloud hears it all the same, like the beat under a song."
+    },
+    {
+      "text": "The inner room is a cube of ten. The temple of Solomon doubles it: a cube of twenty.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 26:1-33"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 91"
+        }
+      ],
+      "links": [
+        "cube",
+        "solomons-temple",
+        "ten"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "The text does not give the size of the room, but it comes out. Five curtains of four cubits reach twenty cubits back, and there the veil hangs. Ten are left, and the boards are ten high. In music and in building, doubling keeps the shape."
+    },
+    {
+      "text": "The lampstand has seven lamps and twenty-two cups like almond blossoms, as many as the Hebrew alphabet has letters.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 25:31-37"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 91"
+        }
+      ],
+      "links": [
+        "seven",
+        "gematria",
+        "world-tree"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Three cups on each of six arms, and four on the stem. The text says nothing about letters, and 22 can come about by itself. But it is a tree of gold, with branches, buds and flowers, and it gives light."
+    },
+    {
+      "text": "The silver adds up to the last shekel.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 38:25-28"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 91"
+        }
+      ],
+      "links": [
+        "number-series"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Each of 603,550 men gives half a shekel, rich and poor the same. That is 100 talents and 1,775 shekels. Each of the 100 feet of the building is one talent, and the rest becomes hooks. So we learn in passing that a talent had 3,000 shekels."
+    },
+    {
+      "text": "The ark is 5 to 3, the table 4 to 2 to 3, the court 2 to 1. As strings they would sound well together.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 25 and 27"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 91"
+        }
+      ],
+      "links": [
+        "music-of-the-spheres",
+        "measured-temples"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Five to three is a sixth, two to one an octave. That is no proof of a secret music. Whoever builds with whole and half cubits nearly always gets simple ratios. The golden ratio, which some find here, is three hundredths away."
+    },
+    {
+      "text": "Blue, purple and scarlet: always these three, and always in this order.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 25 to 39"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 91"
+        }
+      ],
+      "links": [
+        "colours",
+        "three"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "With them go white linen and gold. The colours grow richer the nearer one comes to the inner room, and the metals too: bronze in the court, silver underfoot, gold inside."
+    },
+    {
+      "text": "In the very middle there is nothing to see.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 25:22"
+        }
+      ],
+      "links": [
+        "one"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Two golden winged figures look at one another over the lid of the ark. The voice comes from the space between them. In other temples of the time a statue stood there."
+    },
+    {
+      "text": "Golden bells hang on the hem of the priest, between pomegranates of wool.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 28:33-35"
+        }
+      ],
+      "links": [
+        "resonance"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "They must be heard when he goes in and when he comes out. Nobody can see him behind the curtain. They can only listen."
+    },
+    {
+      "text": "The people bring so much that Moses has to tell them to stop.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 35:21-29; 36:3-7"
+        }
+      ],
+      "links": [
+        "one"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Nobody is forced. Everyone gives whose heart moves them, women and men. They had just given their gold for the calf. Now the same people give it for a house that they will carry together."
+    },
+    {
+      "text": "The basin for washing is made from the mirrors of the women at the door.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 38:8"
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "In Egypt and here a mirror was a disc of polished bronze. Where they once looked at themselves, the priests now wash their hands and feet."
+    },
+    {
+      "text": "The poles are never pulled out of the ark. It is always ready to go.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Exodus 25:15; 40:36-38"
+        }
+      ],
+      "links": [
+        "circle"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "When the cloud lifts they break camp, and when it rests they stay. A temple of stone makes a place holy. This one makes the road holy."
+    }
+  ]
+}

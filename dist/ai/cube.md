@@ -63,3 +63,4 @@ Form > Square > Cube.
 - [Shapes of molecules](molecule-shapes.md): Of the five solids of Plato only three are such shapes of rest. The cube and the dodecahedron lose.
 - [The number six](six.md): Six directions hold the world: up, down, east, west, north and south.
 - [Solomon's temple](solomons-temple.md): The house was 60 cubits long, 20 wide and 30 high.
+- [The tent of meeting](tent-of-meeting.md): The inner room is a cube of ten. The temple of Solomon doubles it: a cube of twenty.

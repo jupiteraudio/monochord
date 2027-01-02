@@ -239,3 +239,6 @@ export const walkRound = (start, step, n = 7) => Array.from({ length: n }, (_, i
 // Metals in water: [name, standard potential in volts, charge of the ion, atomic mass].
 export const IN_WATER = { Zn: ["zinc", -.76, 2, 65.38], Fe: ["iron", -.44, 2, 55.85], Sn: ["tin", -.14, 2, 118.71], Pb: ["lead", -.13, 2, 207.2], Cu: ["copper", .34, 2, 63.55], Ag: ["silver", .8, 1, 107.87], Au: ["gold", 1.5, 3, 196.97] };
 export function exchange(plate, dissolved) { const [, a, p, m] = IN_WATER[plate], [, b, q, n] = IN_WATER[dissolved]; return { volts: b - a, goes: b > a, atoms: p / q, grams: p / q * n / m }; }
+// Boxes of the Bible in cubits: length, width, height. The inner sizes of the tent follow from its boards and curtains.
+export const HOLY_BOXES = { ark: ["The ark of the covenant", 2.5, 1.5, 1.5], table: ["The table", 2, 1, 1.5], incense: ["The altar of incense", 1, 1, 2], altar: ["The great altar", 5, 5, 3], tent: ["The whole tent", 30, 10, 10], inner: ["Its inner room", 10, 10, 10], temple: ["The temple of Solomon", 60, 20, 30], holy: ["The inner room of the temple", 20, 20, 20], noah: ["The ship of Noah", 300, 50, 30] };
+export function smallRatio(l) { const gcd = (a, b) => b ? gcd(b, a % b) : a, n = l.map(x => Math.round(x * 2)), g = n.reduce(gcd); return n.map(x => x / g); }
