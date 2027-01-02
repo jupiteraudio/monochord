@@ -41,6 +41,7 @@ Matter > One law, many bodies > Relativity.
 
 ## Connected to
 
+- [Colours](colours.md): Light from the Sun takes about seven minutes, says Newton. Today we say eight and a third.
 - [Implosion](implosion.md): Waves that meet in this ratio add and never cancel, so they fall inward faster and faster, past the speed of light. That is gravity.
 - [Music of the spheres](music-of-the-spheres.md): Every musical interval has a speed, and every one of these speeds draws a triangle of Pythagoras.
 - [Equilateral triangle](triangle.md): Every musical interval has a speed, and every one of these speeds draws a triangle of Pythagoras.

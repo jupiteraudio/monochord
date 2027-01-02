@@ -39,6 +39,7 @@ Form > Sphere > Platonic solids.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): Gnomes live in the earth, nymphs in the water, sylphs in the air and salamanders in the fire.
 - [Chakras](chakras.md): Each of the five lower lotuses holds an element, and each element has a shape: a square for earth, a crescent for water, a triangle for fire, a six-pointed star for air, a circle for space.
 - [Close packing](close-packing.md): In that stack each ball touches twelve others.
 - [Crystals](crystals.md): The regular solids of Plato and the shapes of crystals share a principle: order fixes the form.
@@ -51,7 +52,6 @@ Form > Sphere > Platonic solids.
 - [Music of the spheres](music-of-the-spheres.md): Kepler tied the spacing of the planets to the five regular solids and their speeds to musical ratios.
 - [Sphere](sphere.md): There are constructions for all five: pyramid, octahedron, cube, icosahedron and dodecahedron.
 - [Golden ratio](golden-ratio.md): The dodecahedron and the golden ratio belong together.
-- [Alchemy](alchemy.md): In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe.
 - [Tetractys](tetractys.md): The four elements stand in proportion: fire is twice as thin as air, three times as mobile and four times as bright, and so on down to earth.
 - [Law of octaves](law-of-octaves.md): The four old elements became four new ones: water is hydrogen, air is oxygen, fire is nitrogen and earth is carbon.
 - [Quadrivium](quadrivium.md): Plato has five sciences on the way up, and not four. Solids stand on their own.

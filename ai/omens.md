@@ -58,3 +58,4 @@ Cosmos > Omens.
 - [One law, many bodies](same-law.md): The search for signs taught people to look. The liver led to anatomy, the sky to astronomy.
 - [Iridology](iridology.md): From the look of an animal people went on to read the human face. Della Porta gave Plato the forehead of a dog.
 - [The first gods](first-gods.md): Centaurs, sirens and sphinxes may come from real births, grown larger in the telling.
+- [Radiesthesia](radiesthesia.md): If the rod shows something right once, it fails ten times.

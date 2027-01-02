@@ -32,6 +32,7 @@ Etymology still to be read.
 - In a barn near Munich 43 dowsers walked above a hidden pipe 843 times. The best of them did better than chance. Note: Both sides look at the same numbers. Betz finds a small and rare gift. Enright plots all 843 points and sees no line, only a cloud. [Disputed. Can be tested] For: Hans-Dieter Betz and J. T. Enright, Dowsing Successful, and a reply, Skeptical Inquirer, the letter by Betz. Against: Hans-Dieter Betz and J. T. Enright, Dowsing Successful, and a reply, Skeptical Inquirer, the reply by Enright.
 - In many places water lies under almost every field. Dig deep enough and the dowser is right. Note: A fair test must therefore ask where there is no water. [Single witness. Can be tested] For: United States Geological Survey, Water Dowsing, overview.
 - A stone on a thread strikes the hour against a glass. The mind moves the hand, said a doctor in 1609. Note: Anselmus de Boot tried it with a turquoise, and it worked. He saw why: whoever expects five strokes gives five strokes without knowing it. That is the answer science gave again two and a half centuries later. [Single witness. Can be tested] For: George Frederick Kunz, The Curious Lore of Precious Stones, ch. III, turquoise.
+- If the rod shows something right once, it fails ten times. Note: This is not a modern critic. It stands in the book under the name of Paracelsus, which believes in the stars of the metals and in ghosts. Miners should trust the colours of the earth, it says, and go on digging. [Single witness. About the past] For: Under the name of Paracelsus, translated by J. F., Of the Nature of Things, printed with A New Light of Alchymie, book 9.
 
 ## History
 
@@ -57,4 +58,5 @@ Matter > The electric body > Radiesthesia.
 - [Alchemy](alchemy.md): A forked hazel twig dips where metal lies below. Miners in Germany used it, and argued about it.
 - [Nikola Tesla](tesla.md): On glass or rubber soles the rod is dead. So the force must be electricity.
 - [Transduction](transduction.md): A stone on a thread strikes the hour against a glass. The mind moves the hand, said a doctor in 1609.
+- [Omens](omens.md): If the rod shows something right once, it fails ten times.
 - [Reiki](reiki.md): Behind a screen, healers could not feel over which of their hands another hand was held. They were right 123 times out of 280.

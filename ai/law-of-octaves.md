@@ -40,6 +40,7 @@ Matter > Quantum > Law of octaves.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): The element cobalt is named after a goblin.
 - [The number eight](eight.md): As in a scale, the eighth is the first again. Newlands saw it in the elements.
 - [The number seven](seven.md): Put the elements in order of weight, and every eighth one is like the first, as in a scale.
 - [Music of the spheres](music-of-the-spheres.md): Put the elements in order of weight, and every eighth one is like the first, as in a scale.

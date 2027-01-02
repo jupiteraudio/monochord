@@ -62,6 +62,7 @@ Number > Gematria.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): Adam was the first to sign things: he gave each one the name that fits its nature.
 - [Numbers beyond twelve](beyond-twelve.md): 22: the letters of the Hebrew alphabet, from which everything made and still to be made was formed.
 - [Chakras](chakras.md): Count the petals: 4, 6, 10, 12, 16 and 2 make 50, one for each letter of Sanskrit. Say them twenty times and you have the thousand of the crown.
 - [Ways of counting](counting-systems.md): Hebrew and Greek had no separate digits. Letters were numbers, so every word had a sum.
@@ -72,7 +73,6 @@ Number > Gematria.
 - [Tetractys](tetractys.md): Aristotle links the Greek practice with the Pythagoreans.
 - [The number nine](nine.md): The Hebrew word for 'alive', chai, adds up to 18, and 18 became a lucky number.
 - [The number six](six.md): 666 is the emperor Nero, written in Hebrew letters.
-- [Alchemy](alchemy.md): A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55.
 - [The number seven](seven.md): The Hebrew letters mirror the sky: twelve simple ones for the signs, seven double ones for the planets and three mothers for fire, water and earth.
 - [The resonant room](resonant-room.md): The measures of a building can be read like the letters of a word. They tell what it was made for.
 - [As above, so below](macrocosm-and-microcosm.md): The measures of a building can be read like the letters of a word. They tell what it was made for.
