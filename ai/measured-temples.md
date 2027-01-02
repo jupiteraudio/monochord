@@ -57,5 +57,6 @@ Form > Measured temples. Holds: Solomon's temple, Ley lines.
 - [Ways of counting](counting-systems.md): The pyramid of Kukulkan at Chichén Itzá has one step for each day of the year.
 - [Phi, pi and four](phi-pi-four.md): The slope of the Great Pyramid comes close to pi and to phi at the same time.
 - [Solomon's temple](solomons-temple.md): A temple at Ain Dara in Syria shares more than thirty features with the description.
+- [The tent of meeting](tent-of-meeting.md): The ark is 5 to 3, the table 4 to 2 to 3, the court 2 to 1. As strings they would sound well together.
 - [The Theosophical Society](theosophy.md): The Society was born after a talk on the lost canon of proportion of the Egyptians.
 - [Thoth of Atlantis](thoth-of-atlantis.md): Thoth, a priest king of Atlantis, flew to Egypt, built the Great Pyramid and wrote his wisdom on twelve green tablets that nothing can break.

@@ -91,6 +91,7 @@ Number > Gematria.
 - [Pentagram](pentagram.md): The Pythagoreans wrote the letters of the Greek word for health in the inner angles of the star.
 - [Solfeggio tones](solfeggio-tones.md): Six of the tones come from the verse numbers of Numbers 7, reduced to one digit.
 - [The number ten](ten.md): Ten Sefirot out of nothing: ten and not nine, ten and not eleven.
+- [The tent of meeting](tent-of-meeting.md): The lampstand has seven lamps and twenty-two cups like almond blossoms, as many as the Hebrew alphabet has letters.
 - [The number three](three.md): Three letters are mothers of the rest: Aleph, Mem and Shin, for air, water and fire.
 - [Transduction](transduction.md): Give each letter its own note, and two musicians can talk through their instruments.
 - [Tales that travel](travelling-tales.md): The number 14 followed King Henry IV of France all his life. He was born on the 14th, he was killed on the 14th, and his name has 14 letters.

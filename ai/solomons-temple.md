@@ -56,3 +56,4 @@ Form > Measured temples > Solomon's temple.
 - [As above, so below](macrocosm-and-microcosm.md): Newton worked out the plan and measured it in a sacred cubit, longer than the common one by a sixth.
 - [World tree](world-tree.md): There was not one temple. After the first came a second, which Herod made far larger.
 - [The number seven](seven.md): Demons built Jerusalem for Solomon, and he then shut them in seven water jars.
+- [The tent of meeting](tent-of-meeting.md): The inner room is a cube of ten. The temple of Solomon doubles it: a cube of twenty.

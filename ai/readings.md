@@ -366,7 +366,7 @@
 - The Art of Music, volume 1, Daniel Gregory Mason (editor), 1915. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/65658
 - Curiosities of Music, Louis C. Elson, 1880. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/66216
 - Piano Tuning, Jerry Cree Fischer, 1907. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/17571
-- The Torah and the Hebrew Bible, Jewish Publication Society, 1917, about the 10th to 2nd century BC. Read in part. Read so far: all of Genesis and Exodus 1 to 19, in English, with the Hebrew beside it. https://www.sefaria.org/texts/Tanakh
+- The Torah and the Hebrew Bible, Jewish Publication Society, 1917, about the 10th to 2nd century BC. Read in part. Read so far: Genesis, Exodus and Leviticus 1 to 11, in English, with the Hebrew beside it. https://www.sefaria.org/texts/Tanakh
 - The New Testament, King James Version, 1st to 2nd century. Searched, every page. Counted for numbers, colours and metals. To be read whole. https://www.gutenberg.org/ebooks/30
 - The Quran, tr. Marmaduke Pickthall, 7th century. Searched, every page. Counted for numbers, colours and metals. To be read whole. https://www.gutenberg.org/ebooks/16955
 - The Apocrypha, King James translators, 3rd century BC to 1st century. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/124
@@ -999,3 +999,7 @@
 - The Sevenfold of the Metals, Nick Kollerstrom, date not checked. Cited in the almanac. https://alchemywebsite.com/kollerstrom_sevenfold.html
 - De natura rerum, Theatrum Paracelsicum, date not checked. Cited in the almanac. https://www.theatrum-paracelsicum.com/De_natura_rerum
 - Standard Potentials at 25 degrees, University of Texas at Austin, 2013. Cited in the almanac. https://ch301.cm.utexas.edu/data/standard-potentials.php
+- Ten Commandments, Two Tablets: The Shape of the Decalogue, David Baker, date not checked. Cited in the almanac. https://www.thegospelcoalition.org/themelios/article/ten-commandments-two-tablets-the-shape-of-the-decalogue/
+- How Exodus Revises the Laws of Hammurabi, David P. Wright, 2019. Cited in the almanac. https://www.thetorah.com/article/how-exodus-revises-the-laws-of-hammurabi
+- The Law Code of Hammurabi, Caleb Howard, 2023. Cited in the almanac. https://tyndale.cam.ac.uk/explore/articles/hammurabi/
+- The Tabernacle, the Creation, and the Ideal of an Orderly World, TheTorah.com, 2015. Cited in the almanac. https://www.thetorah.com/article/tabernacle-creation-and-the-ideal-of-an-orderly-world

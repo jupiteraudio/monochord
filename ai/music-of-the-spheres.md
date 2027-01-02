@@ -119,6 +119,7 @@ Cosmos > Music of the spheres. Holds: Orbits in step, Sounding cosmos.
 - [The sound of atoms](sound-of-atoms.md): Hydrogen holds the steps of the old scale. The end of its first series lies above the first line by a fourth, above the second by a whole tone, above the third by a semitone.
 - [Sounding cosmos](sounding-cosmos.md): The Sun rings like a bell, in millions of tones at once.
 - [The number ten](ten.md): Ten holds every ratio of harmony within itself.
+- [The tent of meeting](tent-of-meeting.md): The ark is 5 to 3, the table 4 to 2 to 3, the court 2 to 1. As strings they would sound well together.
 - [The Theosophical Society](theosophy.md): The universe appears, grows, fades and rests, again and again.
 - [Gods that travel](travelling-gods.md): The planets carry translated gods.
 - [The number twelve](twelve.md): Twelve is the measure of the sky: twelve signs, twelve months, and twelve years for one round of Jupiter.

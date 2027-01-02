@@ -54,3 +54,4 @@ Matter > Colours.
 - [Music of the spheres](music-of-the-spheres.md): All the light we can see spans a little less than one octave.
 - [The number seven](seven.md): All the light we can see spans a little less than one octave.
 - [Genesis](genesis.md): The sign that it will not happen again is a bow in the clouds.
+- [The tent of meeting](tent-of-meeting.md): Blue, purple and scarlet: always these three, and always in this order.

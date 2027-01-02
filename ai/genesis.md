@@ -82,3 +82,4 @@ Teachings > Genesis.
 - [The number ten](ten.md): Will you spare the city for fifty good people? For forty-five? For ten?
 - [Symmetry](symmetry.md): The days of the flood read the same from both ends: 7, 7, 40, 150, 150, 40, 7, 7.
 - [The mysteries](mysteries.md): Joseph goes down into a pit, then into a prison, and comes up beside the throne.
+- [The tent of meeting](tent-of-meeting.md): The tent is built like a second creation: seven speeches, and the seventh is about rest.
