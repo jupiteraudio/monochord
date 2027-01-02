@@ -36,6 +36,7 @@ Genesis is Greek for coming into being. In Hebrew the book is called by its firs
 - The younger one gets the blessing: Abel before Cain, Isaac before Ishmael, Jacob before Esau, Rachel before Leah. Note: It goes against the custom of the time, and the book says so itself: here the younger is not given before the first-born. The one passed over is not forgotten. Ishmael too becomes the father of twelve princes. [Single witness. About the past] For: Jewish Publication Society, The Holy Scriptures according to the Masoretic Text, Genesis 4; 21; 27; 29.
 - Two quarrel about water. Isaac does not fight for his well. He digs a third one and calls it Room. Note: The first two wells he names Quarrel and Hostility. Rehoboth, the third, means wide places. [Single witness. Taught or told] For: Jewish Publication Society, The Holy Scriptures according to the Masoretic Text, Genesis 26:17-22.
 - Will you spare the city for fifty good people? For forty-five? For ten? Note: Abraham bargains with God for the lives of strangers, in six steps down to ten. He asks: shall the judge of all the earth not do justly? [Single witness. Taught or told] For: Jewish Publication Society, The Holy Scriptures according to the Masoretic Text, Genesis 18:22-33.
+- The days of the flood read the same from both ends: 7, 7, 40, 150, 150, 40, 7, 7. Note: In the middle stands the verse in which God remembers Noah. Hebrew writers liked to fold a story like this. But some of these days are counted twice, and the long dates of the same story do not fold. So it is a shape in the telling, and not a calendar. [Several witnesses. Can be worked out] For: Jewish Publication Society, The Holy Scriptures according to the Masoretic Text, Genesis 7:4 to 8:12; Monochord, Our own sums, with the code to run them again, question 81.
 
 ## History
 
@@ -70,3 +71,4 @@ Teachings > Genesis.
 - [Gematria](gematria.md): The whole earth had one language. Then they built a tower to heaven, and nobody understood his neighbour.
 - [Sefirot](sefirot.md): Jacob sleeps with a stone under his head and dreams of a ladder. Angels go up on it, and down.
 - [The number ten](ten.md): Will you spare the city for fifty good people? For forty-five? For ten?
+- [Symmetry](symmetry.md): The days of the flood read the same from both ends: 7, 7, 40, 150, 150, 40, 7, 7.

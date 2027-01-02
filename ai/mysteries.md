@@ -46,6 +46,7 @@ Teachings > The first gods > The mysteries.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): The alchemist makes the stone in a dream. He jumps for joy, drops the glass, and wakes up with a handful of matches.
 - [Angels](angels.md): Ask for help, and then respect that the other person is free.
 - [The first gods](first-gods.md): Two young men go down to play ball with the lords of death. At home two canes wither and grow green again with them.
 - [The great year](great-year.md): The torches were needed. On that evening the Moon came up only about three hours after sunset.

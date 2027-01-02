@@ -63,6 +63,7 @@ Cosmos > Astrology. Holds: Reading a birth chart, Planets beyond Saturn, Astrolo
 
 ## Connected to
 
+- [Alchemy](alchemy.md): The planets stand in pairs around the Sun: Saturn and Moon, Jupiter and Mercury, Mars and Venus.
 - [Angels](angels.md): Four faces look out of the wheel: a man, a lion, an ox and an eagle. They are also four signs of the zodiac.
 - [As above, so below](macrocosm-and-microcosm.md): The sky first spoke to the king. Only later did it speak to everyone who is born.
 - [The number twelve](twelve.md): The twelve signs are equal. The twelve constellations they are named after are not.

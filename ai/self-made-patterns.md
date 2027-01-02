@@ -37,6 +37,7 @@ Matter > One law, many bodies > Patterns that make themselves.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): A book under the name of Paracelsus promises a tiny human being, grown in a glass in forty weeks.
 - [The electric body](electric-body.md): Skin makes an electric field where it is cut. Cells follow it into the wound.
 - [Cymatics](cymatics.md): Two chemicals that react and spread can make spots and stripes from an even mixture.
 - [The number two](two.md): Two chemicals that react and spread can make spots and stripes from an even mixture.

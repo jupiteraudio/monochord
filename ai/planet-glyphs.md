@@ -39,12 +39,12 @@ Cosmos > Astrology > Signs of the planets.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): The planets stand in pairs around the Sun: Saturn and Moon, Jupiter and Mercury, Mars and Venus.
 - [Reading a birth chart](birth-chart.md): A chart is read like a sentence. The planet says who, the sign how, and the house where.
 - [The first gods](first-gods.md): Time swallows the hours that it makes. So one old reading explains Kronos, who ate his children.
 - [The number seven](seven.md): The signs of the planets go back to Greek handwriting of late antiquity.
 - [Circle](circle.md): Circle is spirit, crescent is soul, cross is matter.
 - [The Theosophical Society](theosophy.md): Circle is spirit, crescent is soul, cross is matter.
 - [The number three](three.md): Circle is spirit, crescent is soul, cross is matter.
-- [Alchemy](alchemy.md): One set of signs serves the planets, the metals and the sexes.
 - [Planets beyond Saturn](newer-planets.md): The sign of Pluto is made of its first two letters.
 - [Gods that travel](travelling-gods.md): A late hymn prays to Ares as a planet: a ball of fire among the seven that wander.

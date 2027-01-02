@@ -352,7 +352,7 @@
 - The Classic of Difficulties (Nan Jing), Anonymous, 1st century. Read whole. Read whole in Chinese: 81 questions on the pulse, the channels and the needle. https://github.com/xiaopangxia/TCM-Ancient-Books
 - The Divine Farmer's Materia Medica, Anonymous, edition of Sun Xingyan, about the 1st century. Read whole. Read whole in Chinese, with the notes. We leave out doses. https://github.com/xiaopangxia/TCM-Ancient-Books
 - The Mirror of Alchimy, Under the name of Roger Bacon, 1597. Read whole. Read whole: the Mirror, the Emerald Tablet with the commentary of Hortulanus, the book of Calid, and the discourse of Art and Nature. Recipes are left out. https://www.gutenberg.org/ebooks/58393
-- A New Light of Alchymie, Michael Sendivogius, with Paracelsus, 1650. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/61112
+- A New Light of Alchymie, Michael Sendivogius, with Paracelsus, 1650. Read in part. The whole of Sendivogius has been read: twelve treatises, a riddle, two comedies and a book on sulphur. Of the Nature of Things, printed behind it, is being read. https://www.gutenberg.org/ebooks/61112
 - Goethe’s Theory of Colours, Johann Wolfgang von Goethe, tr. Eastlake, 1840. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/50572
 - Lives of Alchemystical Philosophers, Arthur Edward Waite, 1888. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/68687
 - The Story of Alchemy and the Beginnings of Chemistry, M. M. Pattison Muir, 1902. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/14218
@@ -988,3 +988,6 @@
 - The Meaning of the Glorious Koran, The Quran, translated by Marmaduke Pickthall, 1930. Cited in the almanac. https://www.gutenberg.org/ebooks/16955
 - Did people live to be hundreds of years old before the Flood?, Duane Christensen, after Umberto Cassuto and Nahum Sarna, date not checked. Cited in the almanac. https://mail.jbburnett.com/resources/ot/christensen-patr-ages.pdf
 - The Motif of Releasing Birds in Ancient Near Eastern Flood Stories, TheTorah.com, 2017. Cited in the almanac. https://www.thetorah.com/article/the-motif-of-releasing-birds-in-ane-flood-stories
+- Of the Nature of Things, printed with A New Light of Alchymie, Under the name of Paracelsus, translated by J. F., 16th century, English 1650. Cited in the almanac. https://www.gutenberg.org/ebooks/61112
+- The Life and Work of Michael Sendivogius, Andrew Szydlo, 1991. Cited in the almanac. https://core.ac.uk/download/390094453.pdf
+- Sendivogius, Michael, Dictionary of Scientific Biography, 1975. Cited in the almanac. https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/sendivogius-sedzimir-or-sedzioj-michael

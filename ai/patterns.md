@@ -200,6 +200,7 @@ The Sun between two octaves, five in the square of nine, fire among seven powers
 - The human being stands in the middle of the world with no fixed nature, free to shape itself. Note: This is a claim about freedom, not about a place in space. [Single witness. Taught or told] For: Giovanni Pico della Mirandola, Oration on the Dignity of Man (excerpt in English), God speaks to Adam.
 - The heart is called 'unstruck': a sound that no two things made by hitting each other. Note: It is the fourth of seven, so three lie below it and three above. Its star is two triangles, one pointing up and one down. [Repeated. Taught or told] For: Arthur Avalon (Sir John Woodroffe), The Serpent Power, with the Description of the Six Centres of Purnananda, pp. 119-121; Anodea Judith, Wheels of Life, second edition, pdf pp. 273-274.
 - The middle string is to music what the word and is to speech. Note: If another string is out of tune, you notice it when it sounds. If the middle one is off, the whole song is off, for good melodies come back to it again and again. It is the oldest description of a home note that we know of. [Single witness. Taught or told] For: David Binning Monro, The Modes of Ancient Greek Music, pages 42 to 44, after the Problems under the name of Aristotle.
+- The planets stand in pairs around the Sun: Saturn and Moon, Jupiter and Mercury, Mars and Venus. Note: In the old order the Sun is the fourth of seven. Jupiter is the second from above, and Mercury the second from below. For an alchemist these are also lead and silver, tin and quicksilver, iron and copper. [Single witness. Taught or told] For: Michael Sendivogius, translated by J. F., A New Light of Alchymie, ninth treatise.
 
 Why it may be so:
 
@@ -888,6 +889,7 @@ When a new force or machine is found, people soon use it to explain the mind, th
 - Two pendulums draw a figure from the ratio of their swings. Besant asked whether a thought holds a ratio too. Note: Some drawings of the machine look like the thoughts that were seen. The likeness can also run the other way: the painters knew such figures. The Monitor can draw them for you. [Single witness. Taught or told] For: Annie Besant and C. W. Leadbeater, Thought-Forms, The form and its effect, with drawings by F. Bligh Bond.
 - A text that hides its sources can still be a good one. It cannot be a witness for Atlantis. Note: The tablets speak of ionised atoms, atomic engines and flying ships. A book knows what its own century knows. This is how scholars date a letter or a charter. [Several witnesses. Can be tested] For: Monochord, Our own sums, with the code to run them again, question 63; Wikipedia, Emerald Tablets of Thoth the Atlantean.
 - The lessons of 1903 explain the soul with X-rays, wireless, telegraph, telephone, phonograph, telescope and batteries. Note: Most of these were younger than the writer. The nerves are wires, the solar plexus is a battery, a thought is a wireless message. He says that the yogis knew it all for centuries. The words show the year. [Several witnesses. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 65; Yogi Ramacharaka (William Walker Atkinson), Fourteen Lessons in Yogi Philosophy and Oriental Occultism, lessons 1, 4, 5, 6, 7, 8 and 10.
+- The world is a distillery. Note: A fire in the middle of the Earth heats the water, which rises, thickens in the air and falls again. Rain does go round like this. But the heat comes from the Sun, and the springs are fed by rain and not by salt water from the sea. He saw the sky through the tool on his own table. [Single witness. Taught or told] For: Michael Sendivogius, translated by J. F., A New Light of Alchymie, on the element of water.
 
 Why it may be so:
 
@@ -1220,6 +1222,7 @@ A worm in a radish, a lion that would give its god a mane, a light that takes th
 - The pictures are not in the crystal ball. A mist comes between, and the soul sees. Note: So wrote the historian Ibn Khaldun in the 14th century. Kunz tells of a woman who had thrown away a letter and forgot the address. She looked into her crystal and read it there. She had seen it before, and the ball gave it back. [Single witness. Taught or told] For: George Frederick Kunz, The Curious Lore of Precious Stones, ch. VI, after Ibn Khaldun.
 - This world is the reflection of a reflection. Note: Its maker saw only an image and copied that. Each level is modelled on the one above it and is a little less exact. [Single witness. Taught or told] For: James M. Robinson and others, The Nag Hammadi Library in English, 3rd ed., Zostrianos, VIII 10.
 - The same kind of birth was read against the Protestants in 1569 and against the Pope in 1605. Note: Both times twins had grown together. Between the two dates France had made peace with its Protestants. The sign stayed the same, and its meaning followed the times. [Single witness. About the past] For: Morris Jastrow, Babylonian-Assyrian Birth-Omens and Their Cultural Significance, part X.
+- One water runs over a table. Where it meets red it turns red, and where it meets salt it turns salty. Note: So, says Sendivogius, one seed of nature becomes lead in one place and gold in another. The place changes the water, and the water does not change the place. He needed it to explain metals. It is a good picture for many other things. [Single witness. Taught or told] For: Michael Sendivogius, translated by J. F., A New Light of Alchymie, second treatise.
 
 Why it may be so:
 
@@ -1275,3 +1278,24 @@ Why it may be so:
 How to test it: Change the form and keep the substance. If the colour changes too, the tie is real. If only the book changes, it is a custom.
 
 Try it: Turn a CD in the light of a lamp. The grooves stand at one fixed distance, and your angle picks the colour.
+
+## Fold it in the middle
+
+Take a row, fold it at its middle, and the ends meet. Planets, signs, a scale and the days of the flood all do it.
+
+- The planets stand in pairs around the Sun: Saturn and Moon, Jupiter and Mercury, Mars and Venus. Note: In the old order the Sun is the fourth of seven. Jupiter is the second from above, and Mercury the second from below. For an alchemist these are also lead and silver, tin and quicksilver, iron and copper. [Single witness. Taught or told] For: Michael Sendivogius, translated by J. F., A New Light of Alchymie, ninth treatise.
+- The rulers of opposite signs are the same three pairs of planets. Note: Cancer belongs to the Moon, and Capricorn on the other side to Saturn. Mercury faces Jupiter, and Venus faces Mars. By luck the two lists would agree one time in fifteen. But it is not luck: both are made from one row, ordered by speed and folded in the middle. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 80.
+- Sun and Moon have one sign each, and the five planets two each. That makes twelve. Note: Moon and Sun sit side by side in Cancer and Leo. From there the planets go out on both sides, in order of speed: Mercury, Venus, Mars, Jupiter, Saturn. The slowest sits opposite the lights. It is a neat fit with no seat left over. [Several witnesses. Can be worked out] For: Wikipedia, Domicile (astrology); Monochord, Our own sums, with the code to run them again, question 28.
+- One of the seven windows is its own mirror. From d the white keys climb and fall by the same steps. Note: One, a half, one, one, one, a half, one. The other six change when you turn them upside down: the scale from c becomes the one from e. Only the diatonic ring has such a window. The coloured ring and the ring with quarter tones have none. [Single witness. Can be worked out] For: Monochord, Our own sums, with the code to run them again, question 80.
+- Opposite houses always add up to ten. A wind from your own house feeds you, and one from the opposite house harms. Note: The sum is worked out: 1 and 9, 8 and 2, 3 and 7, 4 and 6, with 5 between them. The rest is teaching. A cold wind in summer is a wind from the wrong side, and that much a farmer can check. [Several witnesses. Taught or told] For: Anonymous, The Inner Classic of the Yellow Emperor, Lingshu, with notes by Zhou Xuehai, ch. 77; Monochord, Our own sums, with the code to run them again, question 50.
+- The days of the flood read the same from both ends: 7, 7, 40, 150, 150, 40, 7, 7. Note: In the middle stands the verse in which God remembers Noah. Hebrew writers liked to fold a story like this. But some of these days are counted twice, and the long dates of the same story do not fold. So it is a shape in the telling, and not a calendar. [Several witnesses. Can be worked out] For: Jewish Publication Society, The Holy Scriptures according to the Masoretic Text, Genesis 7:4 to 8:12; Monochord, Our own sums, with the code to run them again, question 81.
+
+Why it may be so:
+
+- Number: Any row with an odd count has a middle, and the ends always pair up. So the fold alone proves nothing. What matters is whether the pairs have something in common.
+- Memory: A story that goes out and comes back the same way is easy to keep in mind without a book.
+- Meaning: The fold puts one thing in the centre. Who chose the row also chose what stands there.
+
+How to test it: Write down the pairs before you look up what they mean. Then ask a second person whether they belong together.
+
+Try it: Fold a strip of paper with the days of your week on it. What stands in the middle, and which days meet?

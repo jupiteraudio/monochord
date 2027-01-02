@@ -46,6 +46,7 @@ Teachings > Yoga.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): There is a secret food of life in the air.
 - [Crystals](crystals.md): Quartz is a library. It keeps what has happened on Earth, for those who can read it.
 - [Sefirot](sefirot.md): The mind is not the master of the house. First comes a wish, and then the thoughts that serve it.
 - [The number three](three.md): In the Bhagavad Gita, three is the number that returns most.
