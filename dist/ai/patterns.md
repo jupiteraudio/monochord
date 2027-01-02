@@ -199,6 +199,7 @@ The Sun between two octaves, five in the square of nine, fire among seven powers
 - Five holds the middle of ten and shares it in two equal halves. So it was called justice. [Several witnesses. Taught or told] For: Heinrich Cornelius Agrippa, tr. J. F. (1651), Three Books of Occult Philosophy, book II: Celestial Magic, ch. VIII; Manly P. Hall, The Secret Teachings of All Ages, pdf p. 212.
 - The human being stands in the middle of the world with no fixed nature, free to shape itself. Note: This is a claim about freedom, not about a place in space. [Single witness. Taught or told] For: Giovanni Pico della Mirandola, Oration on the Dignity of Man (excerpt in English), God speaks to Adam.
 - The heart is called 'unstruck': a sound that no two things made by hitting each other. Note: It is the fourth of seven, so three lie below it and three above. Its star is two triangles, one pointing up and one down. [Repeated. Taught or told] For: Arthur Avalon (Sir John Woodroffe), The Serpent Power, with the Description of the Six Centres of Purnananda, pp. 119-121; Anodea Judith, Wheels of Life, second edition, pdf pp. 273-274.
+- The middle string is to music what the word and is to speech. Note: If another string is out of tune, you notice it when it sounds. If the middle one is off, the whole song is off, for good melodies come back to it again and again. It is the oldest description of a home note that we know of. [Single witness. Taught or told] For: David Binning Monro, The Modes of Ancient Greek Music, pages 42 to 44, after the Problems under the name of Aristotle.
 
 Why it may be so:
 
@@ -1194,6 +1195,7 @@ Diamond and pencil are one substance. Ruby and emerald owe their colour to one m
 - The shape of the plate decides which figures can appear. The tone only picks one of them. [Single witness. Can be tested] For: Wikipedia, Cymatics, on Jenny's work.
 - The art makes nothing out of nothing. It helps along what already grows, and does quickly what nature does slowly. Note: He quotes a text by A. Dee: art should not ask for what nature refuses. [Single witness. Taught or told] For: Manly P. Hall, The Secret Teachings of All Ages, pdf p. 484 and 486.
 - One powder, two colours, two forms. Mercury and sulphur make a black one built from cubes. At 235 degrees it turns into a red one built on six sides. Note: No atom is added and none is taken away. It is vermilion, the red of the old books. From black to red: the alchemists could really see this happen. Mercury vapour is poison, so look at it in a museum. [Single witness. Can be tested] For: Catarina Miguel and others, The alchemy of red mercury sulphide: the production of vermilion for medieval art.
+- One ring of notes gives seven scales. Start one step further on, and the same steps come in another order. Note: So after seven starts you are home again. Eratocles saw this before Aristoxenus, and the white keys of a piano show it. A ring of equal steps would give only one. [Several witnesses. Can be worked out] For: David Binning Monro, The Modes of Ancient Greek Music, pages 49 to 57; Monochord, Our own sums, with the code to run them again, question 79.
 
 Why it may be so:
 

@@ -8501,5 +8501,17 @@
     "rights": "CC BY-SA",
     "url": "https://en.wikipedia.org/wiki/Genesis_flood_narrative",
     "witness": "flood-wp"
+  },
+  {
+    "id": "monro-1894",
+    "author": "David Binning Monro",
+    "short": "Monro",
+    "title": "The Modes of Ancient Greek Music",
+    "year": 1894,
+    "when": "1894",
+    "kind": "scholarship",
+    "rights": "Public domain, being read",
+    "url": "https://www.gutenberg.org/ebooks/40288",
+    "witness": "monro-1894"
   }
 ]

@@ -28,7 +28,7 @@ Ask of each system: how many notes, which intervals, how it is built (fifths, gr
 | Text | Size, thousand characters |
 |---|---|
 | DaMuSc, scales of the world, with its study | counted on 1 January; the study still to be read whole |
-| The Modes of Ancient Greek Music, Monro | 261 |
+| The Modes of Ancient Greek Music, Monro | 121 left of 261 |
 | The World's Earliest Music, Hermann Smith | 529 |
 | The Art of Music, volume 1, Mason | 1,013 |
 | Curiosities of Music, Elson | 506 |

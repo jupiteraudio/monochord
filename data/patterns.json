@@ -490,6 +490,10 @@
         {
           "concept": "chakras",
           "claim": "The heart is called"
+        },
+        {
+          "concept": "scales",
+          "claim": "The middle string"
         }
       ],
       "why": [
@@ -2886,6 +2890,10 @@
         {
           "concept": "colours",
           "claim": "One powder, two colours"
+        },
+        {
+          "concept": "scales",
+          "claim": "One ring of notes"
         }
       ],
       "why": [

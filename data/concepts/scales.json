@@ -165,6 +165,119 @@
       "against": [],
       "sort": "past",
       "note": "Stacking fifths was worked out both in Greece and in China. Groups of four carried the theory of the Greeks. Both meet in the octave: two groups of four and one whole tone fill it exactly."
+    },
+    {
+      "text": "Plato let only two kinds of music into his city: one for courage and one for calm.",
+      "sources": [
+        {
+          "id": "monro-1894",
+          "at": "pages 7 to 9"
+        }
+      ],
+      "links": [
+        "quadrivium",
+        "four"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Dorian and Phrygian may stay. What weeps too much or is too soft must go. Aristotle argues with him, and lets in more. Both are sure that music forms character, and not only mood."
+    },
+    {
+      "text": "Was a Greek mode an order of steps, or a height of voice? Monro says: a height.",
+      "sources": [
+        {
+          "id": "monro-1894",
+          "at": "pages 1 to 30"
+        }
+      ],
+      "links": [],
+      "against": [],
+      "sort": "past",
+      "note": "High was felt as tense and sad, low as slack and soft, the middle as steady. Most scholars of his time read it the other way, as an order of steps like our major and minor. The quarrel is over a hundred years old, so be careful with tables that give each mode one feeling."
+    },
+    {
+      "text": "Four strings, three families. The two outer ones stand still, and the two inner ones move.",
+      "sources": [
+        {
+          "id": "monro-1894",
+          "at": "pages 31 to 33"
+        }
+      ],
+      "links": [
+        "four",
+        "two"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Inside the same fourth the Greeks had wide steps, half steps, or quarter steps with one great leap. They called them diatonic, chromatic and enharmonic. Chromatic means coloured. Later writers heard the first as manly and strict, the second as sweet and plaintive."
+    },
+    {
+      "text": "The middle string is to music what the word and is to speech.",
+      "sources": [
+        {
+          "id": "monro-1894",
+          "at": "pages 42 to 44, after the Problems under the name of Aristotle"
+        }
+      ],
+      "links": [
+        "seven"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "If another string is out of tune, you notice it when it sounds. If the middle one is off, the whole song is off, for good melodies come back to it again and again. It is the oldest description of a home note that we know of."
+    },
+    {
+      "text": "The Spartans hung up the instrument of a musician because it had four strings too many.",
+      "sources": [
+        {
+          "id": "monro-1894",
+          "at": "page 38, after Pausanias"
+        }
+      ],
+      "links": [
+        "seven",
+        "eleven"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Timotheus had added four to the old seven. Whether it is a true story or a good one, it shows how holy a number of strings can be."
+    },
+    {
+      "text": "The Greeks raised a note by turning its letter.",
+      "sources": [
+        {
+          "id": "monro-1894",
+          "at": "pages 69 to 72"
+        }
+      ],
+      "links": [
+        "symmetry",
+        "circle"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Epsilon upright is our c. Laid on its back, it is a quarter tone higher. Turned around, it is higher again. A turn for the hand stands for a step for the ear."
+    },
+    {
+      "text": "One ring of notes gives seven scales. Start one step further on, and the same steps come in another order.",
+      "sources": [
+        {
+          "id": "monro-1894",
+          "at": "pages 49 to 57"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 79"
+        }
+      ],
+      "links": [
+        "circle",
+        "seven",
+        "symmetry"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "So after seven starts you are home again. Eratocles saw this before Aristoxenus, and the white keys of a piano show it. A ring of equal steps would give only one."
     }
   ]
 }
