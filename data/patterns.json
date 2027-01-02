@@ -778,6 +778,10 @@
         {
           "concept": "tent-of-meeting",
           "claim": "The tent is built like"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "Adam was the first"
         }
       ],
       "why": [
@@ -1102,6 +1106,10 @@
         {
           "concept": "exodus",
           "claim": "When Moses came down"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "The element cobalt"
         }
       ],
       "why": [
@@ -1750,6 +1758,10 @@
         {
           "concept": "first-instruments",
           "claim": "The purse of Judas"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "Alcohol first meant"
         }
       ],
       "why": [
@@ -2106,6 +2118,10 @@
         {
           "concept": "exodus",
           "claim": "A strong wind blows"
+        },
+        {
+          "concept": "colours",
+          "claim": "Newton let the Sun"
         }
       ],
       "why": [
@@ -2750,6 +2766,10 @@
         {
           "concept": "alchemy",
           "claim": "The human mind holds the signature"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "Everything shows in the fire"
         }
       ],
       "why": [
@@ -3198,6 +3218,10 @@
         {
           "concept": "tent-of-meeting",
           "claim": "Blue, purple and scarlet"
+        },
+        {
+          "concept": "colours",
+          "claim": "Newton let the Sun"
         }
       ],
       "why": [

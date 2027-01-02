@@ -72,6 +72,7 @@ Number > Numbers and their meanings > The number two.
 - [Reading a birth chart](birth-chart.md): A hard planet is softened by its opposite. That is why Saturn belongs to the day and Mars to the night.
 - [Chakras](chakras.md): Power sleeps at the root like a snake, coiled three and a half times. When she wakes she climbs to the crown and meets stillness there.
 - [Chinese medicine](chinese-medicine.md): At its height yin becomes yang, and yang becomes yin.
+- [Colours](colours.md): A second prism adds no new colour. It only bends each one again by its own amount.
 - [Ways of counting](counting-systems.md): The Book of Changes is built by doubling: 1, 2, 4, 8, and on to 64.
 - [Crystals](crystals.md): The quartz in a watch swings 32,768 times a second: one, doubled fifteen times.
 - [The number eight](eight.md): Four symbols produced eight trigrams, and from them come 64 hexagrams.

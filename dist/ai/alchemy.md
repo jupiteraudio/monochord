@@ -60,6 +60,12 @@ No etymology read yet.
 - What nature ends, people cannot bring back. What people undo, they can. Note: The book tells two powders apart. One, the calx, turns back into metal in the fire, and the other only into slag. A chemist would say: some changes can be run backwards, and some cannot, unless you spend more. [Single witness. Taught or told] For: Under the name of Paracelsus, translated by J. F., Of the Nature of Things, printed with A New Light of Alchymie, book 6.
 - Everything has its own life. The life of water is running, the life of fire is air, the life of a pearl is its shine. Note: And the life of musk is its smell, and that of sugar its sweetness. So each thing dies when it loses what makes it itself. Ice is dead water: nobody drowns in it. [Single witness. Taught or told] For: Under the name of Paracelsus, translated by J. F., Of the Nature of Things, printed with A New Light of Alchymie, book 4.
 - True chemists wear leather aprons and not gold rings. They are black as charcoal burners, and they do not praise their medicine to the sick. Note: It is a blow at the doctors of the time in velvet, with gloves and silver swords. The work must praise the worker, says the book, and nobody is cured by fine words. [Single witness. About the past] For: Under the name of Paracelsus, translated by J. F., Of the Nature of Things, printed with A New Light of Alchymie, book 8.
+- In a dictionary of 1650 quicksilver has nineteen names. Note: Gold has five, copper three, iron one. Some are borrowed from Arabic, some are pictures: living gold, mother of metals, the one that flies away. So nobody from outside could follow. But those inside often lost their way too. [Several witnesses. Can be worked out] For: J. F., translator, A Chymicall Dictionary, printed with A New Light of Alchymie; Monochord, Our own sums, with the code to run them again, question 93.
+- Alcohol first meant a very fine powder. Note: Al-kuhl is Arabic for the black powder that is put around the eyes. Then it meant the finest part of anything, and so the finest part of wine. Alkali too is Arabic, from the ashes of plants. [Single witness. About the past] For: J. F., translator, A Chymicall Dictionary, printed with A New Light of Alchymie.
+- Gnomes live in the earth, nymphs in the water, sylphs in the air and salamanders in the fire. Note: They are neither angels nor devils, but a kind of people, each in its own element. Paracelsus gave sylph and perhaps gnome their names. They came into fairy tales from a book on nature, and not the other way round. [Several witnesses. Taught or told] For: J. F., translator, A Chymicall Dictionary, printed with A New Light of Alchymie; Online Etymology Dictionary, Sylph; zinc; synovia.
+- The element cobalt is named after a goblin. Note: Miners in Germany found ore that looked good, gave no silver and made them ill. A kobold must have put it there. What made them ill was arsenic. [Single witness. About the past] For: Wordorigins.org, Cobalt.
+- Adam was the first to sign things: he gave each one the name that fits its nature. Note: So whoever finds the true name knows what a thing can do. In Genesis too Adam names the animals. Today most scholars of language say that a name is a habit. Only a few words, such as cuckoo, sound like what they mean. [Single witness. Taught or told] For: Under the name of Paracelsus, translated by J. F., Of the Nature of Things, printed with A New Light of Alchymie, book 9.
+- Everything shows in the fire what it is. Note: Iron throws clear sparks, pure silver flashes, oil burns with a flame and herbs begin with smoke. Chemists still hold a grain of salt in a flame and read its colour. Since 1859 they have read the stars in the same way. [Single witness. About the past] For: Under the name of Paracelsus, translated by J. F., Of the Nature of Things, printed with A New Light of Alchymie, book 9.
 
 ## History
 
@@ -108,12 +114,15 @@ Teachings > Western esotericism > Alchemy.
 - [Pentagram](pentagram.md): Walk round the seven planets and always skip one. Their metals then stand in the order of the chemists.
 - [Gravity and electricity](gravity-and-charge.md): The slower the planet, the worse its metal carries a current. Only quicksilver spoils the row.
 - [Homeopathy](homeopathy.md): What nature ends, people cannot bring back. What people undo, they can.
+- [Transduction](transduction.md): Alcohol first meant a very fine powder.
+- [Platonic solids](platonic-solids.md): Gnomes live in the earth, nymphs in the water, sylphs in the air and salamanders in the fire.
+- [Law of octaves](law-of-octaves.md): The element cobalt is named after a goblin.
+- [Gematria](gematria.md): Adam was the first to sign things: he gave each one the name that fits its nature.
+- [Genesis](genesis.md): Adam was the first to sign things: he gave each one the name that fits its nature.
+- [The sound of atoms](sound-of-atoms.md): Everything shows in the fire what it is.
 - [Circle](circle.md): Make a circle out of man and woman, then a square, then a triangle, then a circle again. That is the stone of the wise.
 - [Exodus](exodus.md): I threw the gold into the fire, and out came this calf, says Aaron.
 - [The first gods](first-gods.md): There were five ages of mankind: gold, silver, bronze, the heroes, and iron.
-- [Gematria](gematria.md): A riddle of 1616 hides a name in numbers. With A as 1 and M as 13, every clue fits ALCHIMIA. The letters add up to 56, though the text says 55.
-- [Genesis](genesis.md): Jabal keeps the herds, Jubal plays harp and pipe, Tubal-cain forges bronze and iron: three brothers, and with them cattle, music and metal.
-- [Platonic solids](platonic-solids.md): In an alchemical story of 1616 five ships carry the five regular solids as their signs. The narrator's own ship carries a globe.
 - [Radiesthesia](radiesthesia.md): A forked hazel twig dips where metal lies below. Miners in Germany used it, and argued about it.
 - [Relativity](relativity.md): Gold is yellow and quicksilver is liquid because their electrons move so fast.
 - [Symmetry](symmetry.md): Energy is never lost because the laws of today are the laws of tomorrow.

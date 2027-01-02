@@ -352,14 +352,14 @@
 - The Classic of Difficulties (Nan Jing), Anonymous, 1st century. Read whole. Read whole in Chinese: 81 questions on the pulse, the channels and the needle. https://github.com/xiaopangxia/TCM-Ancient-Books
 - The Divine Farmer's Materia Medica, Anonymous, edition of Sun Xingyan, about the 1st century. Read whole. Read whole in Chinese, with the notes. We leave out doses. https://github.com/xiaopangxia/TCM-Ancient-Books
 - The Mirror of Alchimy, Under the name of Roger Bacon, 1597. Read whole. Read whole: the Mirror, the Emerald Tablet with the commentary of Hortulanus, the book of Calid, and the discourse of Art and Nature. Recipes are left out. https://www.gutenberg.org/ebooks/58393
-- A New Light of Alchymie, Michael Sendivogius, with Paracelsus, 1650. Read in part. The whole of Sendivogius has been read, and eight of the nine books Of the Nature of Things. Specialists think that at least three people wrote those nine, and that the parts on death, on coming back to life and on signs are most likely by Paracelsus. https://www.gutenberg.org/ebooks/61112
+- A New Light of Alchymie, Michael Sendivogius, with Paracelsus, 1650. Read whole. Sendivogius, the nine books Of the Nature of Things, and a dictionary of 700 hard words. Comedies, dreams, sharp eyes and wrong theories side by side. Do not follow the recipes: many are poison. https://www.gutenberg.org/ebooks/61112
 - Goethe’s Theory of Colours, Johann Wolfgang von Goethe, tr. Eastlake, 1840. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/50572
 - Lives of Alchemystical Philosophers, Arthur Edward Waite, 1888. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/68687
 - The Story of Alchemy and the Beginnings of Chemistry, M. M. Pattison Muir, 1902. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/14218
 - Alchemy: Ancient and Modern, H. Stanley Redgrove, 1911. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/43240
 - Hidden Symbolism of Alchemy and the Occult Arts, Herbert Silberer, 1917. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/27755
 - The Mystery and Romance of Alchemy and Pharmacy, C. J. S. Thompson, 1897. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/47004
-- Opticks, Isaac Newton, 1704. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/33504
+- Opticks, Isaac Newton, 1704. Read in part. Just begun: the axioms and the first prisms. Every step is an experiment that can be done again. https://www.gutenberg.org/ebooks/33504
 - Convergent evolution in a large cross-cultural database of musical scales, John McBride, Sam Passmore and Tsvi Tlusty, 2023. Read in part. We use its free collection of scales, DaMuSc, and counted in it ourselves. https://arxiv.org/abs/2108.00842
 - The Modes of Ancient Greek Music, David Binning Monro, 1894. Read whole. One clear argument: the old modes were heights of pitch, and the seven orders of steps came later. Scholars have gone on arguing. The end, on speech and song, is the finest part. https://www.gutenberg.org/ebooks/40288
 - The World’s Earliest Music, Hermann Smith, 1904. Read in part. Read so far: Egypt, Etruria and the first Greek pipes, about a quarter. Written with love by an organ builder who copied old flutes. Some dates are out of date, and some pages judge whole peoples in the tone of 1900. We leave those out. https://www.gutenberg.org/ebooks/53039
@@ -1009,3 +1009,4 @@
 - Ur of the Chaldees, Leon Legrain, Penn Museum, 1944. Cited in the almanac. https://www.penn.museum/sites/bulletin/2567/
 - The Tomb of Maket and its Mycenaean Import, Annual of the British School at Athens, 1973. Cited in the almanac. https://doi.org/10.1017/s0068245400004408
 - Musical Mathematics: al-Farabi’s uds, Cris Forster, after al-Farabi, date not checked. Cited in the almanac. https://www.chrysalis-foundation.org/musical-mathematics-pages/al-farabi-uds
+- A Chymicall Dictionary, printed with A New Light of Alchymie, J. F., translator, 1650. Cited in the almanac. https://www.gutenberg.org/ebooks/61112

@@ -9,8 +9,7 @@ The runs take turns: alchemy, scripture, music, and again from the start. After 
 | Text | Size, thousand characters |
 |---|---|
 | The Mirror of Alchimy, 1597 | read whole on 1 January 2027 |
-| A New Light of Alchymie, Sendivogius and Paracelsus, 1650 | 94 left of 514 |
-| Opticks, Newton | 561 |
+| Opticks, Newton | 509 left of 561 |
 | Goethe's Theory of Colours | 568 |
 | Alchemy: Ancient and Modern, Redgrove | 259 |
 | The Story of Alchemy, Muir | 292 |

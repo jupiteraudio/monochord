@@ -198,6 +198,55 @@
       "against": [],
       "sort": "past",
       "note": "What comes dead from the fire takes on new colours in the air: red, yellow, white, green, blue, or all of them like the tail of a peacock. So that famous sign had a model on the workbench. Water, salts and the gases of the air form new compounds on the metal."
+    },
+    {
+      "text": "Newton let the Sun through a small hole and a prism. It should have been round. It was five times as long as wide.",
+      "sources": [
+        {
+          "id": "newton-opticks",
+          "at": "book 1, part 1, experiment 3"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 94"
+        }
+      ],
+      "links": [
+        "symmetry"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "On the wall 18 feet away stood a strip of about ten inches by two, red at one end and violet at the other. So white light is not simple. It holds many lights, and each bends by its own amount. Our sum gives nearly the same length."
+    },
+    {
+      "text": "A second prism adds no new colour. It only bends each one again by its own amount.",
+      "sources": [
+        {
+          "id": "newton-opticks",
+          "at": "book 1, part 1, experiment 5"
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "tested",
+      "note": "Many thought that the glass stains the light. Then a second glass would stain it more and spread it sideways. It did not. This is how Newton asks nature a question that can be answered with yes or no."
+    },
+    {
+      "text": "Light from the Sun takes about seven minutes, says Newton. Today we say eight and a third.",
+      "sources": [
+        {
+          "id": "newton-opticks",
+          "at": "definition 2"
+        }
+      ],
+      "links": [
+        "relativity"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "He had it from the moons of Jupiter. Their eclipses come early when Jupiter is near us, and late when it is far. So a clock hangs in the sky, and light is the post that brings the time."
     }
   ]
 }

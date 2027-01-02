@@ -741,6 +741,108 @@
       "against": [],
       "sort": "past",
       "note": "It is a blow at the doctors of the time in velvet, with gloves and silver swords. The work must praise the worker, says the book, and nobody is cured by fine words."
+    },
+    {
+      "text": "In a dictionary of 1650 quicksilver has nineteen names.",
+      "sources": [
+        {
+          "id": "chymical-dictionary-1650",
+          "at": ""
+        },
+        {
+          "id": "own-queries",
+          "at": "question 93"
+        }
+      ],
+      "links": [
+        "one",
+        "two"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Gold has five, copper three, iron one. Some are borrowed from Arabic, some are pictures: living gold, mother of metals, the one that flies away. So nobody from outside could follow. But those inside often lost their way too."
+    },
+    {
+      "text": "Alcohol first meant a very fine powder.",
+      "sources": [
+        {
+          "id": "chymical-dictionary-1650",
+          "at": ""
+        }
+      ],
+      "links": [
+        "transduction"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Al-kuhl is Arabic for the black powder that is put around the eyes. Then it meant the finest part of anything, and so the finest part of wine. Alkali too is Arabic, from the ashes of plants."
+    },
+    {
+      "text": "Gnomes live in the earth, nymphs in the water, sylphs in the air and salamanders in the fire.",
+      "sources": [
+        {
+          "id": "chymical-dictionary-1650",
+          "at": ""
+        },
+        {
+          "id": "etym-sylph",
+          "at": ""
+        }
+      ],
+      "links": [
+        "four",
+        "platonic-solids"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "They are neither angels nor devils, but a kind of people, each in its own element. Paracelsus gave sylph and perhaps gnome their names. They came into fairy tales from a book on nature, and not the other way round."
+    },
+    {
+      "text": "The element cobalt is named after a goblin.",
+      "sources": [
+        {
+          "id": "cobalt-wo",
+          "at": ""
+        }
+      ],
+      "links": [
+        "law-of-octaves"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Miners in Germany found ore that looked good, gave no silver and made them ill. A kobold must have put it there. What made them ill was arsenic."
+    },
+    {
+      "text": "Adam was the first to sign things: he gave each one the name that fits its nature.",
+      "sources": [
+        {
+          "id": "nature-things-1650",
+          "at": "book 9"
+        }
+      ],
+      "links": [
+        "gematria",
+        "genesis"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "So whoever finds the true name knows what a thing can do. In Genesis too Adam names the animals. Today most scholars of language say that a name is a habit. Only a few words, such as cuckoo, sound like what they mean."
+    },
+    {
+      "text": "Everything shows in the fire what it is.",
+      "sources": [
+        {
+          "id": "nature-things-1650",
+          "at": "book 9"
+        }
+      ],
+      "links": [
+        "sound-of-atoms",
+        "colours"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Iron throws clear sparks, pure silver flashes, oil burns with a flame and herbs begin with smoke. Chemists still hold a grain of salt in a flame and read its colour. Since 1859 they have read the stars in the same way."
     }
   ]
 }

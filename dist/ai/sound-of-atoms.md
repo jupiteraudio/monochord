@@ -46,6 +46,7 @@ Matter > Quantum > The sound of atoms.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): Everything shows in the fire what it is.
 - [Crystals](crystals.md): A trace of one metal makes the ruby red and the emerald green.
 - [Law of octaves](law-of-octaves.md): The core of the atom has its own full numbers. They begin with 2, 8 and 20: twice 1, 4 and 10.
 - [Shapes of molecules](molecule-shapes.md): The shape decides the chord. A line of three atoms swings differently from a bent one.

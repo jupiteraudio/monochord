@@ -35,6 +35,7 @@ Matter > One law, many bodies > Symmetry.
 
 ## Connected to
 
+- [Colours](colours.md): Newton let the Sun through a small hole and a prism. It should have been round. It was five times as long as wide.
 - [Crystals](crystals.md): There are 7 families of crystals, 14 grids, 32 kinds of symmetry and 230 patterns in all. Nobody chose these numbers.
 - [Genesis](genesis.md): The days of the flood read the same from both ends: 7, 7, 40, 150, 150, 40, 7, 7.
 - [Microbes](microbes.md): About half of all families of viruses build their shell on the icosahedron, the solid with twenty faces.

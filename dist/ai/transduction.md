@@ -99,6 +99,7 @@ Sound > Resonance > Transduction.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): Alcohol first meant a very fine powder.
 - [Chakras](chakras.md): A Kirlian photograph does not show the subtle body. The glow changes with the moisture on the skin.
 - [Chinese medicine](chinese-medicine.md): No one has shown that the points and channels carry electricity differently from the skin beside them.
 - [Crystals](crystals.md): A trace of one metal makes the ruby red and the emerald green.

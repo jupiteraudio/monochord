@@ -4549,7 +4549,7 @@
     "year": 1718,
     "when": "1718",
     "kind": "primary",
-    "rights": "Free to read online",
+    "rights": "Public domain, being read",
     "url": "https://newtonproject.ox.ac.uk/view/texts/xml/NATP00046",
     "witness": "newton-opticks"
   },
@@ -8522,7 +8522,7 @@
     "year": 1650,
     "when": "1604, English 1650",
     "kind": "primary",
-    "rights": "Public domain, read from the title page to the end of the book on sulphur",
+    "rights": "Public domain, read whole",
     "url": "https://www.gutenberg.org/ebooks/61112",
     "witness": "newlight-1650"
   },
@@ -8534,7 +8534,7 @@
     "year": 1650,
     "when": "16th century, English 1650",
     "kind": "primary",
-    "rights": "Public domain, being read",
+    "rights": "Public domain, read whole",
     "url": "https://www.gutenberg.org/ebooks/61112",
     "witness": "nature-things-1650"
   },
@@ -8823,5 +8823,41 @@
     "rights": "Free to read, short passage read",
     "url": "https://www.chrysalis-foundation.org/musical-mathematics-pages/al-farabi-uds",
     "witness": "farabi-chrysalis"
+  },
+  {
+    "id": "chymical-dictionary-1650",
+    "author": "J. F., translator",
+    "short": "Chymicall Dictionary",
+    "title": "A Chymicall Dictionary, printed with A New Light of Alchymie",
+    "year": 1650,
+    "when": "1650",
+    "kind": "primary",
+    "rights": "Public domain, read whole",
+    "url": "https://www.gutenberg.org/ebooks/61112",
+    "witness": "chymical-dictionary-1650"
+  },
+  {
+    "id": "etym-sylph",
+    "author": "Online Etymology Dictionary",
+    "short": "Etymonline",
+    "title": "Sylph; zinc; synovia",
+    "year": "date not checked",
+    "when": "date not checked",
+    "kind": "etymology",
+    "rights": "Free to read, short passage read",
+    "url": "https://www.etymonline.com/word/sylph",
+    "witness": "etym-sylph"
+  },
+  {
+    "id": "cobalt-wo",
+    "author": "Wordorigins.org",
+    "short": "Wordorigins",
+    "title": "Cobalt",
+    "year": 2023,
+    "when": "2023",
+    "kind": "etymology",
+    "rights": "Free to read, short passage read",
+    "url": "https://www.wordorigins.org/big-list-entries/cobalt",
+    "witness": "cobalt-wo"
   }
 ]

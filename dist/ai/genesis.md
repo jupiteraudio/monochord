@@ -56,6 +56,7 @@ Teachings > Genesis.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): Adam was the first to sign things: he gave each one the name that fits its nature.
 - [Exodus](exodus.md): The king of Egypt has no name in this book. The two midwives who disobey him do: Shiphrah and Puah.
 - [The number one](one.md): The world begins with a sentence. God says: let there be light. And it is there.
 - [Transduction](transduction.md): The world begins with a sentence. God says: let there be light. And it is there.
@@ -66,7 +67,6 @@ Teachings > Genesis.
 - [The number four](four.md): One river goes out of Eden and becomes four.
 - [World tree](world-tree.md): One river goes out of Eden and becomes four.
 - [Music of the spheres](music-of-the-spheres.md): Jabal keeps the herds, Jubal plays harp and pipe, Tubal-cain forges bronze and iron: three brothers, and with them cattle, music and metal.
-- [Alchemy](alchemy.md): Jabal keeps the herds, Jubal plays harp and pipe, Tubal-cain forges bronze and iron: three brothers, and with them cattle, music and metal.
 - [The number five](five.md): All nineteen ages from Adam to Noah end in 0, 2, 5 or 7. They are whole fives, or whole fives and seven more.
 - [Rows of numbers](number-series.md): All nineteen ages from Adam to Noah end in 0, 2, 5 or 7. They are whole fives, or whole fives and seven more.
 - [Numbers beyond twelve](beyond-twelve.md): Enoch lives 365 years, and then he is not there, for God takes him.

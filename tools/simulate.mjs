@@ -244,3 +244,6 @@ export const HOLY_BOXES = { ark: ["The ark of the covenant", 2.5, 1.5, 1.5], tab
 export function smallRatio(l) { const gcd = (a, b) => b ? gcd(b, a % b) : a, n = l.map(x => Math.round(x * 2)), g = n.reduce(gcd); return n.map(x => x / g); }
 // A plain open flute: length, first hole and distance between holes in metres. The tone goes as one over the length that still sounds.
 export const fluteTones = (L, first, gap, holes) => [L, ...Array.from({ length: holes }, (_, i) => L - first - i * gap)].filter(l => l > .03).map(l => 343 / (2 * l));
+// Glass and water: index = a + b / (wavelength in micrometres) squared. Bending in a prism held for least bending, in radians.
+export const GLASSES = { crown: ["Window glass", 1.5046, .0042], flint: ["Crystal glass with lead", 1.728, .01342], water: ["Water between glass plates", 1.324, .00305] };
+export function prismBend(glass, angle, um) { const [, a, b] = GLASSES[glass], s = (a + b / um ** 2) * Math.sin(angle * Math.PI / 360); return s < 1 ? 2 * Math.asin(s) - angle * Math.PI / 180 : NaN; }
