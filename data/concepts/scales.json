@@ -294,6 +294,112 @@
       "against": [],
       "sort": "worked",
       "note": "One, a half, one, one, one, a half, one. The other six change when you turn them upside down: the scale from c becomes the one from e. Only the diatonic ring has such a window. The coloured ring and the ring with quarter tones have none."
+    },
+    {
+      "text": "A fourth can be cut into three simple steps in just 26 ways.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 86"
+        }
+      ],
+      "links": [
+        "four",
+        "three",
+        "number-series"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "A simple step is one where the two numbers are neighbours, such as 9 to 8 or 16 to 15. Ptolemy allowed only such steps. Three of them must multiply to 4 to 3. All four kinds that his players tuned by this rule stand in the list, and so does our own major scale."
+    },
+    {
+      "text": "The common lyre of Ptolemy has the number seven in its tuning: 28 to 27, 8 to 7 and 9 to 8.",
+      "sources": [
+        {
+          "id": "monro-1894",
+          "at": "pages 83 to 87"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 86"
+        }
+      ],
+      "links": [
+        "seven",
+        "resonance"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Our music stops at five: every interval of the pure major scale is made of twos, threes and fives. The lyre of the second century went one prime number further. Today singers of blues and barbershop find the same seventh by ear."
+    },
+    {
+      "text": "On paper Ptolemy makes seventy scales. The players of the cithara use six.",
+      "sources": [
+        {
+          "id": "monro-1894",
+          "at": "pages 79, 85 and 109"
+        }
+      ],
+      "links": [
+        "seven"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Five ways to tune a group, seven places to begin, two octaves: that gives seventy. Monro concludes that most of them were sums and never sounded. It is a good question to ask of any full table."
+    },
+    {
+      "text": "Every Greek word was already a small melody.",
+      "sources": [
+        {
+          "id": "monro-1894",
+          "at": "pages 113 to 117, after Aristoxenus and Dionysius"
+        }
+      ],
+      "links": [
+        "transduction",
+        "resonance"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The accent on a vowel meant higher, not louder. Dionysius says that speech moves within about a fifth. Aristoxenus hears one difference between speaking and singing: the speaking voice glides, and the singing voice stands still on each step."
+    },
+    {
+      "text": "On a gravestone stands the oldest whole song we have. Its tune climbs where the words climb.",
+      "sources": [
+        {
+          "id": "monro-1894",
+          "at": "pages 89 to 91 and 133"
+        },
+        {
+          "id": "seikilos-wp",
+          "at": ""
+        },
+        {
+          "id": "own-queries",
+          "at": "question 87"
+        }
+      ],
+      "links": [
+        "five"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Shine as long as you live, it says, for time asks for its end. Seikilos had it cut in stone in the first or second century. In eight of ten accented syllables the music does what the voice would do: it peaks, or it falls."
+    },
+    {
+      "text": "Greek music had many shades in one voice. Europe has few shades and many voices at once.",
+      "sources": [
+        {
+          "id": "monro-1894",
+          "at": "pages 111 and 121 to 124"
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "The Greeks knew what sounds well together, but they sang in one line. Where several voices must fit, steps of a quarter tone are in the way. So perhaps harmony cost us the finer steps."
     }
   ]
 }

@@ -8510,7 +8510,7 @@
     "year": 1894,
     "when": "1894",
     "kind": "scholarship",
-    "rights": "Public domain, being read",
+    "rights": "Public domain, read whole",
     "url": "https://www.gutenberg.org/ebooks/40288",
     "witness": "monro-1894"
   },
@@ -8631,5 +8631,17 @@
     "rights": "CC BY-SA",
     "url": "https://en.wikipedia.org/wiki/Sources_and_parallels_of_the_Exodus",
     "witness": "exodus-wp"
+  },
+  {
+    "id": "seikilos-wp",
+    "author": "Wikipedia",
+    "short": "Wikipedia",
+    "title": "Seikilos epitaph",
+    "year": 2026,
+    "when": "2026",
+    "kind": "reference",
+    "rights": "CC BY-SA",
+    "url": "https://en.wikipedia.org/wiki/Seikilos_epitaph",
+    "witness": "seikilos-wp"
   }
 ]

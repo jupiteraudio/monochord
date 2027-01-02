@@ -90,6 +90,7 @@ Number > Numbers and their meanings > The number three.
 - [Signs of the planets](planet-glyphs.md): Circle is spirit, crescent is soul, cross is matter.
 - [The pulse](pulse.md): Press as lightly as three beans weigh, and you meet the lungs. Six beans is the heart, nine the spleen, twelve the liver, and at the bone are the kidneys.
 - [Relativity](relativity.md): Speeds do not simply add, but intervals do. A fifth and a fourth make an octave, in the sky as on the string.
+- [Scales of the world](scales.md): A fourth can be cut into three simple steps in just 26 ways.
 - [The number seven](seven.md): Seven ages of life follow the planets: Moon, Mercury, Venus, Sun, Mars, Jupiter and, last, Saturn.
 - [The number six](six.md): Six joins male and female, because it is two times three.
 - [Solomon's temple](solomons-temple.md): The house was 60 cubits long, 20 wide and 30 high.

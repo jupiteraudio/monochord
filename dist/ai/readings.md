@@ -361,7 +361,7 @@
 - The Mystery and Romance of Alchemy and Pharmacy, C. J. S. Thompson, 1897. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/47004
 - Opticks, Isaac Newton, 1704. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/33504
 - Convergent evolution in a large cross-cultural database of musical scales, John McBride, Sam Passmore and Tsvi Tlusty, 2023. Read in part. We use its free collection of scales, DaMuSc, and counted in it ourselves. https://arxiv.org/abs/2108.00842
-- The Modes of Ancient Greek Music, David Binning Monro, 1894. Read in part. Read so far: a little more than half. A book with one clear argument: the old modes were heights of pitch. Later scholars have gone on arguing. https://www.gutenberg.org/ebooks/40288
+- The Modes of Ancient Greek Music, David Binning Monro, 1894. Read whole. One clear argument: the old modes were heights of pitch, and the seven orders of steps came later. Scholars have gone on arguing. The end, on speech and song, is the finest part. https://www.gutenberg.org/ebooks/40288
 - The World’s Earliest Music, Hermann Smith, 1904. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/53039
 - The Art of Music, volume 1, Daniel Gregory Mason (editor), 1915. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/65658
 - Curiosities of Music, Louis C. Elson, 1880. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/66216

@@ -226,3 +226,10 @@ export const readsBothWays = a => a.every((x, i) => x === a[a.length - 1 - i]);
 export const windPush = U => 1.225 * 2e-3 * U * U / (1025 * 9.81);
 export function windLake(U, d, L) { const k = 2 * windPush(U), x0 = k ? L - (1.5 * d * L / Math.sqrt(k)) ** (2 / 3) : -1; if (x0 >= 0) return { dry: x0, h: x => x <= x0 ? 0 : Math.sqrt(k * (x - x0)) };
   let lo = 0, hi = d * d; const vol = q => k ? ((q + k * L) ** 1.5 - q ** 1.5) / (1.5 * k) : Math.sqrt(q) * L; for (let i = 0; i < 80; i++) { const m = (lo + hi) / 2; vol(m) > d * L ? hi = m : lo = m; } return { dry: 0, h: x => Math.sqrt(lo + k * x) }; }
+// All ways to make a fourth, 4/3, from three steps (n+1)/n, the widest step first.
+export function fourthCuts() { const out = []; for (let a = 4; a < 10; a++) for (let b = a; b < 64; b++) { const p = 4 * a * b, q = 3 * (a + 1) * (b + 1), d = p - q; if (d > 0 && q % d === 0 && q / d >= b) out.push([a, b, q / d]); } return out; }
+// The song of Seikilos: [syllable, accent (/ high, ~ high and falling, empty), [[half steps above the low a, length], ...]].
+export const SEIKILOS = [[["ho", "/", [[0, 1]]], ["son", "", [[7, 2]]], ["zes", "~", [[7, 3]]], ["phai", "/", [[4, 1], [5, 1], [7, 1]]], ["nou", "", [[5, 3]]]],
+  [["me", "", [[4, 1]]], ["den", "", [[5, 2]]], ["ho", "/", [[7, 1]]], ["los", "", [[5, 1], [4, 1]]], ["sy", "", [[2, 1]]], ["ly", "", [[0, 2]]], ["pou", "~", [[2, 1], [-2, 2]]]],
+  [["pros", "", [[0, 1]]], ["o", "", [[4, 2]]], ["li", "/", [[7, 1]]], ["gon", "", [[5, 1], [4, 1]]], ["es", "", [[5, 1]]], ["ti", "", [[4, 2]]], ["to", "", [[0, 1]]], ["zen", "~", [[2, 1], [-2, 1]]]],
+  [["to", "", [[0, 1]]], ["te", "/", [[4, 2]]], ["los", "", [[2, 1]]], ["ho", "", [[5, 1]]], ["chro", "/", [[7, 1]]], ["nos", "", [[4, 1]]], ["a", "", [[0, 1]]], ["pai", "", [[0, 1]]], ["tei", "~", [[0, 1], [-3, 1], [-5, 1]]]]];
