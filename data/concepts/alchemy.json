@@ -459,6 +459,159 @@
       ],
       "sort": "past",
       "note": "The title page of 1597 says so. Today the book is given to somebody unknown between the 13th and the 15th century."
+    },
+    {
+      "text": "One water runs over a table. Where it meets red it turns red, and where it meets salt it turns salty.",
+      "sources": [
+        {
+          "id": "newlight-1650",
+          "at": "second treatise"
+        }
+      ],
+      "links": [
+        "one",
+        "sefirot"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "So, says Sendivogius, one seed of nature becomes lead in one place and gold in another. The place changes the water, and the water does not change the place. He needed it to explain metals. It is a good picture for many other things."
+    },
+    {
+      "text": "The planets stand in pairs around the Sun: Saturn and Moon, Jupiter and Mercury, Mars and Venus.",
+      "sources": [
+        {
+          "id": "newlight-1650",
+          "at": "ninth treatise"
+        }
+      ],
+      "links": [
+        "seven",
+        "astrology",
+        "planet-glyphs"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "In the old order the Sun is the fourth of seven. Jupiter is the second from above, and Mercury the second from below. For an alchemist these are also lead and silver, tin and quicksilver, iron and copper."
+    },
+    {
+      "text": "The rulers of opposite signs are the same three pairs of planets.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 80"
+        }
+      ],
+      "links": [
+        "astrology",
+        "houses",
+        "twelve"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Cancer belongs to the Moon, and Capricorn on the other side to Saturn. Mercury faces Jupiter, and Venus faces Mars. By luck the two lists would agree one time in fifteen. But it is not luck: both are made from one row, ordered by speed and folded in the middle."
+    },
+    {
+      "text": "There is a secret food of life in the air.",
+      "sources": [
+        {
+          "id": "newlight-1650",
+          "at": "epilogue of the twelve treatises"
+        },
+        {
+          "id": "szydlo-1991",
+          "at": "abstract"
+        },
+        {
+          "id": "dsb-sendivogius",
+          "at": ""
+        }
+      ],
+      "links": [
+        "yoga",
+        "tuned-matter"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Without fresh air, he writes, water goes bad, a flame dies and a person dies. Some historians see here the first idea of oxygen. He did not separate the gas and weigh it, as chemists did in the 1770s, and he called it by many names. So it was a good thought, and not yet a discovery that others could repeat."
+    },
+    {
+      "text": "Four elements make three principles, three make two, and two make one.",
+      "sources": [
+        {
+          "id": "newlight-1650",
+          "at": "on the three principles"
+        }
+      ],
+      "links": [
+        "tetractys",
+        "four",
+        "three",
+        "two",
+        "one"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "Fire works on air and sulphur comes. Air works on water and mercury comes. Water works on earth and salt comes. Earth has nothing below it to work on. So four in a row have three meetings. Add the steps, 4, 3, 2 and 1, and you have ten."
+    },
+    {
+      "text": "The world is a distillery.",
+      "sources": [
+        {
+          "id": "newlight-1650",
+          "at": "on the element of water"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "A fire in the middle of the Earth heats the water, which rises, thickens in the air and falls again. Rain does go round like this. But the heat comes from the Sun, and the springs are fed by rain and not by salt water from the sea. He saw the sky through the tool on his own table."
+    },
+    {
+      "text": "An alchemist questions quicksilver, and quicksilver laughs at him.",
+      "sources": [
+        {
+          "id": "newlight-1650",
+          "at": "dialogue of Mercury, the Alchymist and Nature"
+        }
+      ],
+      "links": [
+        "two"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "He sings spells to it and heats it with everything he can find. At last Nature comes in and tells him that he does not handle her children: they handle him. It was written by an alchemist, about his own colleagues."
+    },
+    {
+      "text": "The alchemist makes the stone in a dream. He jumps for joy, drops the glass, and wakes up with a handful of matches.",
+      "sources": [
+        {
+          "id": "newlight-1650",
+          "at": "on sulphur, the vision"
+        }
+      ],
+      "links": [
+        "mysteries"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "Sulphur was good for lighting candles, and so he had made something useful after all. In the same story sulphur sits in prison, guarded by his own family, and holds a mirror in which the whole world can be seen."
+    },
+    {
+      "text": "A book under the name of Paracelsus promises a tiny human being, grown in a glass in forty weeks.",
+      "sources": [
+        {
+          "id": "nature-things-1650",
+          "at": "book 1"
+        }
+      ],
+      "links": [
+        "self-made-patterns"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "This is the famous homunculus, the little man. Nobody has ever shown one. The idea lived on in Goethe and in many later stories, and its question is still open: what may be made by art, and what not?"
     }
   ]
 }

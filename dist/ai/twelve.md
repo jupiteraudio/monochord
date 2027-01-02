@@ -59,6 +59,7 @@ Number > Numbers and their meanings > The number twelve.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): The rulers of opposite signs are the same three pairs of planets.
 - [Astrology](astrology.md): The twelve signs are equal. The twelve constellations they are named after are not.
 - [Numbers beyond twelve](beyond-twelve.md): 108: twelve parts of the sky times nine planets. So the number stands for the universe.
 - [Reading a birth chart](birth-chart.md): A sign needs between 51 minutes and almost three hours to rise in The Hague.

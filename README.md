@@ -6,7 +6,7 @@ A free, open-source map of esoteric ideas: where a concept comes from, how its n
 
 It starts slowly for newcomers: **seven gates** with something to do at each one, seven **paths** through the sources, and every idea explained in plain words with a question to take away. **Shared laws** follow eleven rules through mathematics, physics, chemistry, life, music and old teachings. **Patterns** show what returns, why it might, and how to test it. **Symbols** and **monuments** keep what is known apart from what is said.
 
-Then there are the tools and lists. The **decoder** reads a word, a name or a number the way different traditions do. The **frequencies** follow one key, Hertz, from galaxies through the human body to light. The **monitor** plays a tone, draws its figure in sand and shows the same rhythm in other bodies. **Harmonise** takes measures of any kind, or a 3D model, and tunes them with the least change. It also works out a room: how sound runs through its plan, how long it rings and what its walls need. The **concepts** say where an idea comes from, in six themes built on the quadrivium. The **timeline** says when. The **readings** list what to read, by period, concept, place, kind and reading state. This is a first prototype: 101 concepts, 1187 claims, 763 sources. The thinking behind it is in `docs/FOUNDATION.md`.
+Then there are the tools and lists. The **decoder** reads a word, a name or a number the way different traditions do. The **frequencies** follow one key, Hertz, from galaxies through the human body to light. The **monitor** plays a tone, draws its figure in sand and shows the same rhythm in other bodies. **Harmonise** takes measures of any kind, or a 3D model, and tunes them with the least change. It also works out a room: how sound runs through its plan, how long it rings and what its walls need. The **concepts** say where an idea comes from, in six themes built on the quadrivium. The **timeline** says when. The **readings** list what to read, by period, concept, place, kind and reading state. This is a first prototype: 101 concepts, 1198 claims, 767 sources. The thinking behind it is in `docs/FOUNDATION.md`.
 
 ## The name
 
@@ -95,7 +95,7 @@ GitHub Pages serves the branch `gh-pages`. `sh tools/publish.sh` builds, tests a
 
 `src/monitor.js` is the live part, `tools/transduce.mjs` the arithmetic. A tone, a word, a sound file or the microphone draws a figure on a model plate. The table below it keeps three things apart: what physics carries, what octaves move, and what a tradition reads as meaning. The figures are a model of an ideal plate, and the round one is simplified. The microphone and the phone's motor need the page to have its own address. iPhones do not let any website use the motor.
 
-Below the plate are 63 experiments: `src/bench.js` draws them, `tools/simulate.mjs` holds their physics and is tested. What is still missing is in `docs/QUEUE.md`.
+Below the plate are 64 experiments: `src/bench.js` draws them, `tools/simulate.mjs` holds their physics and is tested. What is still missing is in `docs/QUEUE.md`.
 
 ## For AIs
 

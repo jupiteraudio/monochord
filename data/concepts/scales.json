@@ -278,6 +278,22 @@
       "against": [],
       "sort": "worked",
       "note": "So after seven starts you are home again. Eratocles saw this before Aristoxenus, and the white keys of a piano show it. A ring of equal steps would give only one."
+    },
+    {
+      "text": "One of the seven windows is its own mirror. From d the white keys climb and fall by the same steps.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 80"
+        }
+      ],
+      "links": [
+        "symmetry",
+        "seven"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "One, a half, one, one, one, a half, one. The other six change when you turn them upside down: the scale from c becomes the one from e. Only the diatonic ring has such a window. The coloured ring and the ring with quarter tones have none."
     }
   ]
 }

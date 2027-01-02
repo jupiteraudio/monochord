@@ -494,6 +494,10 @@
         {
           "concept": "scales",
           "claim": "The middle string"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "The planets stand in pairs"
         }
       ],
       "why": [
@@ -2166,6 +2170,10 @@
         {
           "concept": "yoga",
           "claim": "The lessons of 1903"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "The world is a distillery"
         }
       ],
       "why": [
@@ -2954,6 +2962,10 @@
         {
           "concept": "omens",
           "claim": "The same kind of birth"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "One water runs"
         }
       ],
       "why": [
@@ -3080,6 +3092,54 @@
       ],
       "test": "Change the form and keep the substance. If the colour changes too, the tie is real. If only the book changes, it is a custom.",
       "try": "Turn a CD in the light of a lamp. The grooves stand at one fixed distance, and your angle picks the colour."
+    },
+    {
+      "id": "folded",
+      "name": "Fold it in the middle",
+      "figure": "symmetry",
+      "lead": "Take a row, fold it at its middle, and the ends meet. Planets, signs, a scale and the days of the flood all do it.",
+      "see": [
+        {
+          "concept": "alchemy",
+          "claim": "The planets stand in pairs"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "The rulers of opposite"
+        },
+        {
+          "concept": "astrology",
+          "claim": "Sun and Moon have one"
+        },
+        {
+          "concept": "scales",
+          "claim": "One of the seven windows"
+        },
+        {
+          "concept": "planetary-squares",
+          "claim": "Opposite houses always"
+        },
+        {
+          "concept": "genesis",
+          "claim": "The days of the flood"
+        }
+      ],
+      "why": [
+        {
+          "by": "Number",
+          "text": "Any row with an odd count has a middle, and the ends always pair up. So the fold alone proves nothing. What matters is whether the pairs have something in common."
+        },
+        {
+          "by": "Memory",
+          "text": "A story that goes out and comes back the same way is easy to keep in mind without a book."
+        },
+        {
+          "by": "Meaning",
+          "text": "The fold puts one thing in the centre. Who chose the row also chose what stands there."
+        }
+      ],
+      "test": "Write down the pairs before you look up what they mean. Then ask a second person whether they belong together.",
+      "try": "Fold a strip of paper with the days of your week on it. What stands in the middle, and which days meet?"
     }
   ]
 }

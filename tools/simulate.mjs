@@ -218,3 +218,7 @@ export function pureFifths(s, near = 20) { const o = s.at(-1), p = s.slice(0, -1
 export const GREEK_RINGS = { dia: [100, 200, 200, 200, 100, 200, 200], chr: [100, 100, 300, 200, 100, 100, 300], enh: [50, 50, 400, 200, 50, 50, 400] };
 // The same ring begun n steps later: the sum of the steps so far, from 0 to 1200.
 export function ringFrom(steps, n) { const r = steps.slice(n).concat(steps.slice(0, n)), out = [0]; for (const s of r) out.push(out.at(-1) + s); return out; }
+// The seven planets of the old sky, from the slowest to the fastest, and the ruler of each sign from Aries on (places in that row).
+export const OLD_ROW = ["Saturn", "Jupiter", "Mars", "Sun", "Venus", "Mercury", "Moon"];
+export const SIGN_LORDS = [2, 4, 5, 6, 3, 5, 4, 2, 1, 0, 0, 1];
+export const readsBothWays = a => a.every((x, i) => x === a[a.length - 1 - i]);

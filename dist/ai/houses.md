@@ -38,6 +38,7 @@ Cosmos > Astrology > Houses and quarters.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): The rulers of opposite signs are the same three pairs of planets.
 - [Reading a birth chart](birth-chart.md): A chart is read like a sentence. The planet says who, the sign how, and the house where.
 - [The number twelve](twelve.md): Signs follow the path of the Sun in a year. Houses follow the turning of the Earth in a day.
 - [Astrology](astrology.md): Signs follow the path of the Sun in a year. Houses follow the turning of the Earth in a day.

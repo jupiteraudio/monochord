@@ -43,6 +43,7 @@ Number > Tetractys.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): Four elements make three principles, three make two, and two make one.
 - [Numbers beyond twelve](beyond-twelve.md): 36: the first four odd and the first four even numbers together. The Pythagoreans swore by it and called it the world.
 - [The number four](four.md): Four holds ten inside it, because one, two, three and four add up to ten.
 - [Gematria](gematria.md): Aristotle links the Greek practice with the Pythagoreans.

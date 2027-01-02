@@ -8513,5 +8513,52 @@
     "rights": "Public domain, being read",
     "url": "https://www.gutenberg.org/ebooks/40288",
     "witness": "monro-1894"
+  },
+  {
+    "id": "newlight-1650",
+    "author": "Michael Sendivogius, translated by J. F.",
+    "short": "Sendivogius",
+    "title": "A New Light of Alchymie",
+    "year": 1650,
+    "when": "1604, English 1650",
+    "kind": "primary",
+    "rights": "Public domain, read from the title page to the end of the book on sulphur",
+    "url": "https://www.gutenberg.org/ebooks/61112",
+    "witness": "newlight-1650"
+  },
+  {
+    "id": "nature-things-1650",
+    "author": "Under the name of Paracelsus, translated by J. F.",
+    "short": "Of the Nature of Things",
+    "title": "Of the Nature of Things, printed with A New Light of Alchymie",
+    "year": 1650,
+    "when": "16th century, English 1650",
+    "kind": "primary",
+    "rights": "Public domain, being read",
+    "url": "https://www.gutenberg.org/ebooks/61112",
+    "witness": "nature-things-1650"
+  },
+  {
+    "id": "szydlo-1991",
+    "author": "Andrew Szydlo",
+    "short": "Szydlo",
+    "title": "The Life and Work of Michael Sendivogius",
+    "year": 1991,
+    "when": "1991",
+    "kind": "scholarship",
+    "rights": "Thesis, free to read online; only the abstract was read",
+    "url": "https://core.ac.uk/download/390094453.pdf",
+    "witness": "szydlo-1991"
+  },
+  {
+    "id": "dsb-sendivogius",
+    "author": "Dictionary of Scientific Biography",
+    "title": "Sendivogius, Michael",
+    "year": 1975,
+    "when": "1975",
+    "kind": "reference",
+    "rights": "In copyright, named only",
+    "url": "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/sendivogius-sedzimir-or-sedzioj-michael",
+    "witness": "dsb-sendivogius"
   }
 ]

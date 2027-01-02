@@ -45,6 +45,7 @@ Sound > Resonance > Matter in tune.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): There is a secret food of life in the air.
 - [The Divine Farmer](divine-farmer.md): Medicines are like people. Some help each other, some tame each other, and some must never meet.
 - [Microbes](microbes.md): Seven parts of ten are water. The rest is carbon, oxygen, nitrogen and hydrogen, with a little phosphorus and sulphur.
 - [Shapes of molecules](molecule-shapes.md): Water is bent. It is a tetrahedron too, but two of its four corners are empty.

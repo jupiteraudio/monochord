@@ -69,6 +69,7 @@ Number > Numbers and their meanings > The number one.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): One water runs over a table. Where it meets red it turns red, and where it meets salt it turns salty.
 - [Numbers beyond twelve](beyond-twelve.md): 72: the colours that go into one vat at the dye works, and come out white.
 - [Bioresonance](bioresonance.md): Every organ and every illness has its own swing. A machine takes it up at the hands, turns it round, and sends it back until the bad swing is gone.
 - [Colours](colours.md): Before the true white comes, all colours of the world appear.
@@ -91,7 +92,6 @@ Number > Numbers and their meanings > The number one.
 - [Tetractys](tetractys.md): One is the point, from which line, surface and body follow.
 - [Circle](circle.md): One is the point, from which line, surface and body follow.
 - [Western esotericism](western-esotericism.md): Its Pythagorean names include mind, Apollo, the seed, the axis and the tower of Jupiter.
-- [Alchemy](alchemy.md): In the scale of one stand the Sun in the sky, the heart in the body and the philosopher's stone among the elements.
 - [Gematria](gematria.md): The first of the ten Sefirot is the Spirit of the living God.
 - [The number ten](ten.md): The first of the ten Sefirot is the Spirit of the living God.
 - [The number seven](seven.md): White light holds many colours. A prism spreads them, a lens gathers them, and the light is white again.

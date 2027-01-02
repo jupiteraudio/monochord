@@ -302,6 +302,26 @@
       "against": [],
       "sort": "taught",
       "note": "Abraham bargains with God for the lives of strangers, in six steps down to ten. He asks: shall the judge of all the earth not do justly?"
+    },
+    {
+      "text": "The days of the flood read the same from both ends: 7, 7, 40, 150, 150, 40, 7, 7.",
+      "sources": [
+        {
+          "id": "jps-1917",
+          "at": "Genesis 7:4 to 8:12"
+        },
+        {
+          "id": "own-queries",
+          "at": "question 81"
+        }
+      ],
+      "links": [
+        "seven",
+        "symmetry"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "In the middle stands the verse in which God remembers Noah. Hebrew writers liked to fold a story like this. But some of these days are counted twice, and the long dates of the same story do not fold. So it is a shape in the telling, and not a calendar."
     }
   ]
 }
