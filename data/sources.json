@@ -8643,5 +8643,41 @@
     "rights": "CC BY-SA",
     "url": "https://en.wikipedia.org/wiki/Seikilos_epitaph",
     "witness": "seikilos-wp"
+  },
+  {
+    "id": "kollerstrom-sevenfold",
+    "author": "Nick Kollerstrom",
+    "short": "Kollerstrom",
+    "title": "The Sevenfold of the Metals",
+    "year": "date not checked",
+    "when": "date not checked",
+    "kind": "modern",
+    "rights": "Free to read, passage read",
+    "url": "https://alchemywebsite.com/kollerstrom_sevenfold.html",
+    "witness": "kollerstrom-sevenfold"
+  },
+  {
+    "id": "natura-rerum-tp",
+    "author": "Theatrum Paracelsicum",
+    "short": "Theatrum Paracelsicum",
+    "title": "De natura rerum",
+    "year": "date not checked",
+    "when": "date not checked",
+    "kind": "scholarship",
+    "rights": "Free to read",
+    "url": "https://www.theatrum-paracelsicum.com/De_natura_rerum",
+    "witness": "natura-rerum-tp"
+  },
+  {
+    "id": "utexas-potentials",
+    "author": "University of Texas at Austin",
+    "short": "Table of potentials",
+    "title": "Standard Potentials at 25 degrees",
+    "year": "2013",
+    "when": "2013",
+    "kind": "reference",
+    "rights": "Free to read",
+    "url": "https://ch301.cm.utexas.edu/data/standard-potentials.php",
+    "witness": "utexas-potentials"
   }
 ]

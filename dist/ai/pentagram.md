@@ -40,6 +40,7 @@ Form > Golden ratio > Pentagram.
 
 ## Connected to
 
+- [Alchemy](alchemy.md): Walk round the seven planets and always skip one. Their metals then stand in the order of the chemists.
 - [Aspects, midpoints and waves](aspects.md): Mercury never stands more than 28 degrees from the Sun, and Venus never more than 47.
 - [Crystals](crystals.md): No crystal can have fivefold symmetry.
 - [The number five](five.md): Wood overcomes earth, earth water, water fire, fire metal, and metal wood.

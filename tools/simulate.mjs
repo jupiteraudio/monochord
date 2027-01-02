@@ -233,3 +233,9 @@ export const SEIKILOS = [[["ho", "/", [[0, 1]]], ["son", "", [[7, 2]]], ["zes", 
   [["me", "", [[4, 1]]], ["den", "", [[5, 2]]], ["ho", "/", [[7, 1]]], ["los", "", [[5, 1], [4, 1]]], ["sy", "", [[2, 1]]], ["ly", "", [[0, 2]]], ["pou", "~", [[2, 1], [-2, 2]]]],
   [["pros", "", [[0, 1]]], ["o", "", [[4, 2]]], ["li", "/", [[7, 1]]], ["gon", "", [[5, 1], [4, 1]]], ["es", "", [[5, 1]]], ["ti", "", [[4, 2]]], ["to", "", [[0, 1]]], ["zen", "~", [[2, 1], [-2, 1]]]],
   [["to", "", [[0, 1]]], ["te", "/", [[4, 2]]], ["los", "", [[2, 1]]], ["ho", "", [[5, 1]]], ["chro", "/", [[7, 1]]], ["nos", "", [[4, 1]]], ["a", "", [[0, 1]]], ["pai", "", [[0, 1]]], ["tei", "~", [[0, 1], [-3, 1], [-5, 1]]]]];
+// The metals of the seven planets, in the order of OLD_ROW, with their atomic numbers.
+export const OLD_METALS = [["lead", 82], ["tin", 50], ["iron", 26], ["gold", 79], ["copper", 29], ["quicksilver", 80], ["silver", 47]];
+export const walkRound = (start, step, n = 7) => Array.from({ length: n }, (_, i) => (start + i * step) % 7);
+// Metals in water: [name, standard potential in volts, charge of the ion, atomic mass].
+export const IN_WATER = { Zn: ["zinc", -.76, 2, 65.38], Fe: ["iron", -.44, 2, 55.85], Sn: ["tin", -.14, 2, 118.71], Pb: ["lead", -.13, 2, 207.2], Cu: ["copper", .34, 2, 63.55], Ag: ["silver", .8, 1, 107.87], Au: ["gold", 1.5, 3, 196.97] };
+export function exchange(plate, dissolved) { const [, a, p, m] = IN_WATER[plate], [, b, q, n] = IN_WATER[dissolved]; return { volts: b - a, goes: b > a, atoms: p / q, grams: p / q * n / m }; }

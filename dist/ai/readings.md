@@ -352,7 +352,7 @@
 - The Classic of Difficulties (Nan Jing), Anonymous, 1st century. Read whole. Read whole in Chinese: 81 questions on the pulse, the channels and the needle. https://github.com/xiaopangxia/TCM-Ancient-Books
 - The Divine Farmer's Materia Medica, Anonymous, edition of Sun Xingyan, about the 1st century. Read whole. Read whole in Chinese, with the notes. We leave out doses. https://github.com/xiaopangxia/TCM-Ancient-Books
 - The Mirror of Alchimy, Under the name of Roger Bacon, 1597. Read whole. Read whole: the Mirror, the Emerald Tablet with the commentary of Hortulanus, the book of Calid, and the discourse of Art and Nature. Recipes are left out. https://www.gutenberg.org/ebooks/58393
-- A New Light of Alchymie, Michael Sendivogius, with Paracelsus, 1650. Read in part. The whole of Sendivogius has been read: twelve treatises, a riddle, two comedies and a book on sulphur. Of the Nature of Things, printed behind it, is being read. https://www.gutenberg.org/ebooks/61112
+- A New Light of Alchymie, Michael Sendivogius, with Paracelsus, 1650. Read in part. The whole of Sendivogius has been read, and eight of the nine books Of the Nature of Things. Specialists think that at least three people wrote those nine, and that the parts on death, on coming back to life and on signs are most likely by Paracelsus. https://www.gutenberg.org/ebooks/61112
 - Goethe’s Theory of Colours, Johann Wolfgang von Goethe, tr. Eastlake, 1840. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/50572
 - Lives of Alchemystical Philosophers, Arthur Edward Waite, 1888. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/68687
 - The Story of Alchemy and the Beginnings of Chemistry, M. M. Pattison Muir, 1902. Still to read. In the queue, free and complete. https://www.gutenberg.org/ebooks/14218
@@ -996,3 +996,6 @@
 - The Legend of Sargon of Akkad, Ancient History Sourcebook, Fordham University, copy of the 7th century BC. Cited in the almanac. https://sourcebooks.web.fordham.edu/ancient/2300sargon1.asp
 - The Famine Stele on the Island of Sehel, Translated by Miriam Lichtheim and Günther Roeder, 332 to 31 BC. Cited in the almanac. https://www.attalus.org/egypt/famine_stele.html
 - Megillah 10b, Babylonian Talmud, c. 500. Cited in the almanac. https://www.sefaria.org/sheets/115751
+- The Sevenfold of the Metals, Nick Kollerstrom, date not checked. Cited in the almanac. https://alchemywebsite.com/kollerstrom_sevenfold.html
+- De natura rerum, Theatrum Paracelsicum, date not checked. Cited in the almanac. https://www.theatrum-paracelsicum.com/De_natura_rerum
+- Standard Potentials at 25 degrees, University of Texas at Austin, 2013. Cited in the almanac. https://ch301.cm.utexas.edu/data/standard-potentials.php

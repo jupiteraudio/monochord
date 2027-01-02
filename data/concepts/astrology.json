@@ -567,6 +567,38 @@
       "against": [],
       "sort": "past",
       "note": "Both taught that all things are tied together. One wanted to know what comes, and the other wanted to change it. Cumont calls magic a physics that lost its way: it looked for laws, and it joined things only because they look alike."
+    },
+    {
+      "text": "The wise rule the stars. Who was born a child of Saturn can become a child of the Sun.",
+      "sources": [
+        {
+          "id": "nature-things-1650",
+          "at": "book 9"
+        }
+      ],
+      "links": [
+        "macrocosm-and-microcosm"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "A miner can say one day that he has worked long enough under the mountain, and look for another master. So can a person leave a hard planet. The stars show what leans, and do not force it. Only those who do not know themselves are led like a reed in water."
+    },
+    {
+      "text": "Five fingers and seven planets: who decided that Mars and the Moon should go without?",
+      "sources": [
+        {
+          "id": "nature-things-1650",
+          "at": "book 9"
+        }
+      ],
+      "links": [
+        "five",
+        "seven",
+        "planet-glyphs"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The thumb belongs to Venus, the others to Jupiter, Saturn, the Sun and Mercury. The book laughs at it. Did the planets draw lots in the sky? No wonder, it says, if Mars is angry with the one who shared them out."
     }
   ]
 }

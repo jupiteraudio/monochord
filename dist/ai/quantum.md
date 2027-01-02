@@ -42,6 +42,7 @@ Matter > Quantum. Holds: Law of octaves, The sound of atoms, Shapes of molecules
 
 ## Connected to
 
+- [Alchemy](alchemy.md): Walk round the seven planets and always skip one. Their metals then stand in the order of the chemists.
 - [Bioresonance](bioresonance.md): There is a real medicine of resonance: the scanner. Hydrogen in the body is tuned by a strong magnet, struck with radio, and answers.
 - [Crystals](crystals.md): Some diamonds shine in the dark after they have been in the sun.
 - [Cymatics](cymatics.md): Chladni found a formula that foretells the figures of round plates.

@@ -604,6 +604,10 @@
         {
           "id": "nature-things-1650",
           "at": "book 1"
+        },
+        {
+          "id": "natura-rerum-tp",
+          "at": ""
         }
       ],
       "links": [
@@ -611,7 +615,132 @@
       ],
       "against": [],
       "sort": "past",
-      "note": "This is the famous homunculus, the little man. Nobody has ever shown one. The idea lived on in Goethe and in many later stories, and its question is still open: what may be made by art, and what not?"
+      "note": "This is the famous homunculus, the little man. Nobody has ever shown one. Most specialists doubt that Paracelsus wrote this part. The idea lived on in Goethe and in many later stories, and its question is still open: what may be made by art, and what not?"
+    },
+    {
+      "text": "Seven steps lead to the change: burning, rising, dissolving, rotting, dripping, setting and colouring.",
+      "sources": [
+        {
+          "id": "nature-things-1650",
+          "at": "book 7"
+        }
+      ],
+      "links": [
+        "seven"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The old names are calcination, sublimation, solution, putrefaction, distillation, coagulation and tincture. They hang together like the links of a chain, says the book. Take one rung out of the middle of a ladder, and people fall."
+    },
+    {
+      "text": "Lay iron in blue vitriol, and it comes out as copper.",
+      "sources": [
+        {
+          "id": "nature-things-1650",
+          "at": "book 7"
+        },
+        {
+          "id": "utexas-potentials",
+          "at": ""
+        },
+        {
+          "id": "own-queries",
+          "at": "question 89"
+        }
+      ],
+      "links": [
+        "tuned-matter"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "It really looks like that, and the book calls it a transmutation. Blue vitriol is copper dissolved in acid. The iron goes into the water, and the copper that was hidden there sits down in its place. Nothing has changed its nature. Two have changed places."
+    },
+    {
+      "text": "Walk round the seven planets and always skip one. Their metals then stand in the order of the chemists.",
+      "sources": [
+        {
+          "id": "own-queries",
+          "at": "question 88"
+        },
+        {
+          "id": "kollerstrom-sevenfold",
+          "at": ""
+        }
+      ],
+      "links": [
+        "seven",
+        "quantum",
+        "pentagram"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Iron 26, copper 29, silver 47, tin 50, gold 79, mercury 80, lead 82. Skip two instead, and you get the days of the week. By luck such an even walk would turn up once in 120 cases. Nobody knows a cause, and people have looked for many such orders."
+    },
+    {
+      "text": "The slower the planet, the worse its metal carries a current. Only quicksilver spoils the row.",
+      "sources": [
+        {
+          "id": "kollerstrom-sevenfold",
+          "at": ""
+        },
+        {
+          "id": "own-queries",
+          "at": "question 88"
+        }
+      ],
+      "links": [
+        "seven",
+        "gravity-and-charge"
+      ],
+      "against": [],
+      "sort": "worked",
+      "note": "Lead, tin, iron, gold, copper, silver: these six climb without a mistake, from Saturn to the Moon. Quicksilver should stand last but one, and it is the worst of all. We also tried density, melting point and two more. None of them fits."
+    },
+    {
+      "text": "What nature ends, people cannot bring back. What people undo, they can.",
+      "sources": [
+        {
+          "id": "nature-things-1650",
+          "at": "book 6"
+        }
+      ],
+      "links": [
+        "homeopathy"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "The book tells two powders apart. One, the calx, turns back into metal in the fire, and the other only into slag. A chemist would say: some changes can be run backwards, and some cannot, unless you spend more."
+    },
+    {
+      "text": "Everything has its own life. The life of water is running, the life of fire is air, the life of a pearl is its shine.",
+      "sources": [
+        {
+          "id": "nature-things-1650",
+          "at": "book 4"
+        }
+      ],
+      "links": [
+        "tuned-matter",
+        "one"
+      ],
+      "against": [],
+      "sort": "taught",
+      "note": "And the life of musk is its smell, and that of sugar its sweetness. So each thing dies when it loses what makes it itself. Ice is dead water: nobody drowns in it."
+    },
+    {
+      "text": "True chemists wear leather aprons and not gold rings. They are black as charcoal burners, and they do not praise their medicine to the sick.",
+      "sources": [
+        {
+          "id": "nature-things-1650",
+          "at": "book 8"
+        }
+      ],
+      "links": [
+        "western-esotericism"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "It is a blow at the doctors of the time in velvet, with gloves and silver swords. The work must praise the worker, says the book, and nobody is cured by fine words."
     }
   ]
 }

@@ -40,6 +40,7 @@ Cosmos > Astrology > Signs of the planets.
 ## Connected to
 
 - [Alchemy](alchemy.md): The planets stand in pairs around the Sun: Saturn and Moon, Jupiter and Mercury, Mars and Venus.
+- [Astrology](astrology.md): Five fingers and seven planets: who decided that Mars and the Moon should go without?
 - [Reading a birth chart](birth-chart.md): A chart is read like a sentence. The planet says who, the sign how, and the house where.
 - [The first gods](first-gods.md): Time swallows the hours that it makes. So one old reading explains Kronos, who ate his children.
 - [The number seven](seven.md): The signs of the planets go back to Greek handwriting of late antiquity.

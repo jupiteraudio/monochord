@@ -442,6 +442,10 @@
         {
           "concept": "genesis",
           "claim": "Jacob sleeps with a stone"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "Seven steps lead"
         }
       ],
       "why": [
@@ -1598,6 +1602,10 @@
         {
           "concept": "crystals",
           "claim": "A disc of quartz glass"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "Lay iron in blue"
         }
       ],
       "why": [
@@ -1950,6 +1958,10 @@
         {
           "concept": "great-year",
           "claim": "The sky does not repeat itself"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "Walk round the seven"
         }
       ],
       "why": [
@@ -2294,6 +2306,10 @@
         {
           "concept": "scales",
           "claim": "On paper Ptolemy makes"
+        },
+        {
+          "concept": "astrology",
+          "claim": "Five fingers and seven"
         }
       ],
       "why": [
@@ -2558,6 +2574,10 @@
         {
           "concept": "angels",
           "claim": "See 444"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "The slower the planet"
         }
       ],
       "why": [
@@ -2766,6 +2786,10 @@
         {
           "concept": "sounding-cosmos",
           "claim": "Sound in the young universe"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "What nature ends"
         }
       ],
       "why": [
@@ -2938,6 +2962,10 @@
         {
           "concept": "scales",
           "claim": "One ring of notes"
+        },
+        {
+          "concept": "alchemy",
+          "claim": "Walk round the seven"
         }
       ],
       "why": [

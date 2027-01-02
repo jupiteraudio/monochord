@@ -183,6 +183,21 @@
       "against": [],
       "sort": "worked",
       "note": "White comes first in both, with 29 and 11 mentions. In the Hebrew Bible blue is there 49 times, but it is mostly a dye: the thread and cloth of the holy tent. This fits the finding that blue gets its word late. Be careful, though: we counted in translations, and one word of the Arabic is read by some as blue."
+    },
+    {
+      "text": "Copper comes black out of the fire. In the air it turns green by itself.",
+      "sources": [
+        {
+          "id": "nature-things-1650",
+          "at": "book 5"
+        }
+      ],
+      "links": [
+        "alchemy"
+      ],
+      "against": [],
+      "sort": "past",
+      "note": "What comes dead from the fire takes on new colours in the air: red, yellow, white, green, blue, or all of them like the tail of a peacock. So that famous sign had a model on the workbench. Water, salts and the gases of the air form new compounds on the metal."
     }
   ]
 }
